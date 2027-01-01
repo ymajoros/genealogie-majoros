@@ -44,7 +44,7 @@ Recherche FS `q.fatherGivenName=Herman + q.motherGivenName=Josefine + q.motherSu
 | 3 | **Kramer Sigmund** | **24 décembre 1871** | Ujlak, **Nyitra** | ⭐ = notre Zsigmond — nouvelle date précise (Kozma DB disait 1872) |
 | 4 | **Krámer Sali** | 15 juillet 1873 | Ujlak, **Nyitra** | nouveau — destin inconnu |
 | 5 | **Krámer Julie** | 1 janvier 1877 | Ujlak, **Nyitra** | = notre Júlia (Frank Mórné, †1962) |
-| 6 | **Krámer Isák** | 11 décembre 1878 | Ujlak, **Nyitra** | nouveau — possible = Sámuel (mariage 1924 Göttler Fanni) sous prénom hébreu Isák |
+| 6 | **Krámer Isák** | 11 décembre 1878 | Ujlak, **Nyitra** | destin inconnu ; **ce n'est pas Sámuel**, né en 1869 |
 | 7 | **Krámer Adolf** | 12 août 1881 | Ujlak, **Temes** ⚠️ | nouveau — destin inconnu |
 
 **Anomalie « Ujlak, Temes »** (Regi 1867 + Adolf 1881) : Temes est un comitat différent (Banat sud Hongrie, aujourd'hui Roumanie/Serbie). Plusieurs Ujlak existaient (Nyitraújlak, Pozsonyújlak, Vágújlak…). Hypothèses :
@@ -60,9 +60,9 @@ Recherche FS `q.fatherGivenName=Herman + q.motherGivenName=Josefine + q.motherSu
 - ⭐ **Júlia 1877** confirmée parfaitement (date exacte 1.1.1877)
 - **[?]** **Regi 1867** = Krammer Róza ? Les prénoms diffèrent et Róza serait née vers 1871 : possible, non établi
 
-**Sámuel marié 1924** : peut-être **Isák 1878** sous un autre prénom, ou un enfant supplémentaire. Sali est exclue (c'est une fille). L'acte de mariage de 1924 donnerait sa date de naissance.
+**Sámuel marié en 1924** : tranché le 1er janvier 2027. Son [acte de mariage](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) le dit né à Nyitraújlak le **13 février 1869** : c'est un huitième enfant, que la recherche par parents n'avait pas renvoyé.
 
-→ **Notre lignée Kramer-Brunn Jozefa = 7 enfants confirmés par index FS**, tous nés à Ujlak (NW Hongrie, Nyitra) entre 1865 et 1881.
+→ **Notre lignée Kramer-Brunn Jozefa = 7 enfants confirmés par index FS, 8 avec Sámuel**, tous nés à Ujlak (NW Hongrie, Nyitra) entre 1865 et 1881.
 
 ### 3.bis. ARK FamilySearch des 7 actes de naissance — **TOUS TÉLÉCHARGÉS 26.4.2026**
 
@@ -128,7 +128,7 @@ Les szinóbányai Kramer (Ignácz Kramer 1789-1881) habitaient **Pest** (Nagy Ko
 1. **Image 64 de Item 6 folder 004542024** — fac-similé de la naissance de Netti 1865 (entrée 207, page 71)
 2. **Acte de mariage Ármin × Brunn Jozefa ~1862-1864** — chercher dans le même Item 6, sections mariages
 3. **Acte de naissance Krámer Zsigmond 1872 Nyitra** — devrait être dans le même registre, ~7 ans après Netti
-4. **Acte de naissance Krámer Júlia 1877 Nyitra**, **Krámer Sámuel** (date inconnue), **Krámer Róza ~1871** — idem
+4. **Acte de naissance Krámer Júlia 1877 Nyitra**, **Krámer Sámuel** (13.2.1869), **Krámer Róza ~1871** — idem
 
 ### B. Recherches FS suggérées
 

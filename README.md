@@ -118,23 +118,25 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓ source primaire]** **Père : Kramer Ármin** (déjà *néhai* en 1928) ; **Mère : Brunn (Braun) Jozefa**. Source : lecture directe de l'image de l'acte civil n° 785 (Budapest VII., Halottak 1928) ARK [`S3HT-D553-567`](https://www.familysearch.org/ark:/61903/3:1:S3HT-D553-567?cc=1452460&lang=en) ; index FS [`6TFN-D6MW`](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW). L'acte donne **âge 56**, **né 1872**, **épouse Beck Sarolta**, **domicile V. Lipót-körút 11**, **profession magántisztviselő**.
 
-**[✓ source primaire, 7 actes relus sur image]** Les registres juifs de Nyitra donnent 7 enfants de Hermán Kramer × Josefine Braun, tous nés à **Ujlak (Nyitra)** :
+**[✓ source primaire, 8 actes lus sur image]** Hermán (Ármin) Kramer × Josefine (Jozefa) Braun ont eu **au moins huit enfants**, tous nés à **Ujlak (Nyitra)**. Sept viennent du registre juif de Nyitra, le huitième, Sámuel, de son acte de mariage de 1924 :
 
 | Ord | Enfant | Naissance Ujlak | Maison ; métier du père | Devenir |
 |---|---|---|---|---|
 | 1 | **Netti** | 7 mai 1865 | n° 54 ; *Oeconom* (cultivateur, régisseur) | inconnu |
 | 2 | **Regi** | 5 mars 1867 | n° 54 ; *Oeconom* | [?] peut-être Krammer Róza (mariage Perlhefter Fábián 1920, †20.12.1933 Bp), voir ci-dessous |
-| 3 | **Sigmund** | **24 décembre 1871** | n° 193 ; *Bäcker* (boulanger) | ⭐ notre Zsigmond |
-| 4 | **Sali** (une fille) | 15 juillet 1873 | n° 193 ; boulanger | inconnu |
-| 5 | **Julie** | 1 janvier 1877 | n° 193 ; boulanger | notre Júlia (Frank Mórné, †21.10.1962 Bp) |
-| 6 | **Isák** | 11 décembre 1878 | n° 193 ; *Handelsmann* (marchand) | inconnu |
-| 7 | **Adolf** | 12 août 1881 | n° 193 ; boulanger | inconnu |
+| 3 | **Sámuel** | 13 février 1869 (acte de mariage ; naissance à retrouver) | — | divorcé, puis ⚭ Göttler Fanni, Budapest, 5.10.1924 |
+| 4 | **Sigmund** | **24 décembre 1871** | n° 193 ; *Bäcker* (boulanger) | ⭐ notre Zsigmond |
+| 5 | **Sali** (une fille) | 15 juillet 1873 | n° 193 ; boulanger | inconnu |
+| 6 | **Julie** | 1 janvier 1877 | n° 193 ; boulanger | notre Júlia (Frank Mórné, †21.10.1962 Bp) |
+| 7 | **Isák** | 11 décembre 1878 | n° 193 ; *Handelsmann* (marchand) | inconnu |
+| 8 | **Adolf** | 12 août 1881 | n° 193 ; boulanger | inconnu |
 
-→ Notre Zsigmond a au moins **6 frères et sœurs germains**. Le père, Ármin (= Hermán), passe donc de l'agriculture à la boulangerie, à Ujlak, entre 1867 et 1871. Le « Temes » que l'index FamilySearch affiche pour Regi et Adolf est une erreur d'indexation. Actes en PDF et lecture détaillée : [actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/](actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md). Pistes : [docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md](docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md).
+→ Notre Zsigmond a au moins **7 frères et sœurs germains**. Le père, Ármin (= Hermán), passe donc de l'agriculture à la boulangerie, à Ujlak, entre 1867 et 1871. Le « Temes » que l'index FamilySearch affiche pour Regi et Adolf est une erreur d'indexation. Actes en PDF et lecture détaillée : [actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/](actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md). Pistes : [docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md](docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md).
 
 **Devenir des enfants d'Ármin × Jozefa** :
-- **[◐]** **Sámuel et Róza** — deux autres actes de Budapest donnent les mêmes parents (index FamilySearch, images non archivées) : mariage de **Kramer Sámuel** × Göttler Fanni le 5.10.1924, mariage (1920) et décès (1933) de **Krammer Róza**. Aucun des sept actes d'Ujlak ne porte ces prénoms. Soit ce sont Isák et Regi sous un autre nom, soit la fratrie comptait huit ou neuf enfants. L'acte de mariage de Sámuel donnerait sa date de naissance et trancherait.
-- ❓ **Regi 1867** = Perlhefter Fábiánné Krámer Róza †20.12.1933 Bp (Kozma 38/B) ? Róza serait née vers 1871 d'après les actes : l'écart de 4 ans et le prénom différent laissent ouverte l'hypothèse d'un **huitième enfant**, né entre 1867 et 1871.
+- **[✓ source primaire image]** **Sámuel**, né à Nyitraújlak le **13 février 1869**, vendeur occasionnel, **divorcé**, épouse la veuve Göttler Fanni à Budapest le 5 octobre 1924 (acte n° 1365). Ce n'est donc pas Isák. L'acte dit son père *néhai* mais pas sa mère : **Jozefa vivait encore**, ce qui concorde avec sa mort le 10.11.1925. Le témoin **Frank Mór** (V. Váci út 70) est très probablement le mari de Júlia. Son premier mariage et d'éventuels enfants, cousins germains de Mária, restent à trouver. Voir [actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md](actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md).
+- **[◐]** **Róza** — son mariage (1920) et son décès (1933) à Budapest donnent les mêmes parents (index FamilySearch, images non archivées). Aucun acte d'Ujlak ne porte ce prénom.
+- ❓ **Regi 1867** = Perlhefter Fábiánné Krámer Róza †20.12.1933 Bp (Kozma 38/B) ? Róza serait née vers 1871 d'après les actes : l'écart de 4 ans et le prénom différent laissent ouverte l'hypothèse d'un **neuvième enfant**, né en 1870 ou au tout début de 1871.
 - ✅ **Sigmund/Zsigmond 1871** = notre Zsigmond †16.5.1928 (Kozma 15/31/20)
 - ✅ **Julie 1877** = Frank Mórné Krámer Júlia †21.10.1962 Bp (Kozma 38/D/33/26)
 - ❓ **Netti, Sali, Isák, Adolf** : destin inconnu. La colonne « Remarques » du registre ne signale pour aucun des sept un décès en bas âge, alors qu'elle le fait pour d'autres enfants (indice faible). Pistes : Štátny archív v Nitre, recensements tchécoslovaques 1921/1930. Hypothèses Kozma testées et réfutées : voir [docs/notes-recherche/CORRECTION-devenir-enfants-kramer-2026-05-02.md](docs/notes-recherche/CORRECTION-devenir-enfants-kramer-2026-05-02.md).
@@ -375,6 +377,7 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 |---|---|---|
 | `ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg` | FamilySearch | [ARK `1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3) |
 | `ODon-Majoros-deces-1966-Budapest-XIV-cert978-registre.jpg` | Scan famille (Michel Majoros, mai 2026) | Copie identique (même MD5) du fichier précédent, pas une seconde source |
+| `Mariage_Kramer_Gottler_1924-10-05_Budapest_acte1365.jpg` | FamilySearch `3:1:S3HY-6SP7-4LV` (Yannick, 1.1.2027) | Mariage de Kramer Sámuel, frère de Zsigmond, acte n° 1365, p. 459 |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p1.jpg` | Scan famille (Michel Majoros, mai 2026) | Acte civil n° 607, p. 203, Budapest V. (signatures, mentions marginales) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p2.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (vue de page) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p3.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (col. 1-7) |
@@ -437,7 +440,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 **Notes de recherche détaillées** ([docs/notes-recherche/](docs/notes-recherche/)) :
 
 *Branche Kramer-Beck-Ujlak (avril 2026)* :
-- [kramer-armin-ujlak-nyitra-2026-04-26.md](docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md) — origine Krámer = Ujlak (Veľké Zálužie), 7 enfants identifiés
+- [kramer-armin-ujlak-nyitra-2026-04-26.md](docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md) — origine Krámer = Ujlak (Veľké Zálužie), 7 naissances au registre (Sámuel, le 8e enfant, vient de son mariage)
 - [cousinage-kramer-nyitra-2026-04-26.md](docs/notes-recherche/cousinage-kramer-nyitra-2026-04-26.md) — Adolf Ferrenit, Hermán marchand, Ignác Szeged
 - [fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md](docs/notes-recherche/fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md) — analyse catalogue FS registres juifs Nitra
 - [cimetiere_kozma_famille_kramer_2026-04-25.md](docs/notes-recherche/cimetiere_kozma_famille_kramer_2026-04-25.md) — sépultures Kozma

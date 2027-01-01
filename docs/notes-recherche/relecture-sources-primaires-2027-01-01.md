@@ -2,7 +2,7 @@
 
 Les actes d'état civil, les registres de Nyitra, le diplôme, la fiche brésilienne et les fac-similés d'annuaires de la branche Majoros-Kramer ont été relus **sur image**, chiffre par chiffre, en comparant les graphies de chaque scribe. Les transcriptions d'avril et mai 2026 contenaient des erreurs qui s'étaient propagées dans une quinzaine de fichiers. Cette note liste les corrections, leur degré de certitude et ce qu'elles ouvrent. **En cas de contradiction avec une note plus ancienne, c'est elle qui fait foi.**
 
-Non accessibles pendant la relecture : FamilySearch, Hungaricana, Arcanum. Rien de ce qui suit ne vient donc d'un nouveau document : ce sont les mêmes images, mieux lues. **Non relus** : l'acte de décès de Zsigmond (1928) et les actes de Júlia, Sámuel et Róza, dont le dépôt n'a pas l'image ; la décision 3304/1963 ; la branche Geelens-Smolski.
+Non accessibles pendant la relecture : FamilySearch, Hungaricana, Arcanum. Sauf l'acte de Sámuel (§1.7), ajouté ensuite, rien ne vient donc d'un nouveau document : ce sont les mêmes images, mieux lues. **Non relus** : l'acte de décès de Zsigmond (1928) et les actes de Júlia et Róza, dont le dépôt n'a pas l'image ; la décision 3304/1963 ; la branche Geelens-Smolski.
 
 ## 1. Les découvertes
 
@@ -36,6 +36,10 @@ L'acte de décès de 1937 nomme « néhai Rauschnitz Mária ». La filiation Bec
 ### 1.6. Ferenc en mars 1948
 
 L'annuaire cité pour Ödön contient aussi « Majoros Ferenc dr. », même adresse, même numéro. Il vivait encore chez ses parents quelques mois avant Varsovie.
+
+### 1.7. Sámuel, huitième enfant d'Ármin et Jozefa
+
+Seul document nouveau, fourni par Yannick le 1er janvier 2027 : l'[acte de mariage de 1924](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md). Sámuel est né à Nyitraújlak le **13 février 1869**. Il n'est donc pas Isák. L'acte montre aussi que **Jozefa vivait encore en octobre 1924**, et que Sámuel était divorcé : son premier mariage ouvre une piste de cousins germains de Mária.
 
 ## 2. Corrections, avant et après
 
@@ -80,7 +84,8 @@ L'annuaire cité pour Ödön contient aussi « Majoros Ferenc dr. », même adre
 | Zsigmond dans *Munkás-Heti-Krónika* 1876 | il avait 4 ans | réfuté |
 | László et Mária survivants à Szolnok | noms courants ; Mária était officiellement Majoros Ödönné | [?] |
 | Bokor Panni morte en 1944 | déduit du point précédent et d'une case vide | aucune preuve, sort inconnu |
-| Regi = Krammer Róza ; Isák = Sámuel | prénoms différents, date de naissance différente pour Róza | [?] |
+| Isák = Sámuel | Sámuel est né en 1869, Isák en 1878 | réfuté |
+| Regi = Krammer Róza | prénom et date de naissance différents | [?] |
 | Montag Henrik, frère ou demi-frère d'Ödön | même nom, même ville, rien d'autre | [?] |
 | Krämer Hermán « droguiste », « produits chimiques » | *vegyeskereskedő* = marchand de denrées mêlées ; un second Herman Kramer vivait à Pár | [?] |
 | Ödön dans *Hídverők* 1959 (RFA) | il vit et meurt à Budapest | homonyme probable |
@@ -94,7 +99,7 @@ Par ordre de rendement :
 2. **Naissance de László**, 20 avril 1903 : parcourir les naissances de Budapest **VI.**, puis VII. et V.
 3. **Re-télécharger deux pages Hungaricana** : [*Központi Értesítő* 1897, `pg=338`](https://library.hungaricana.hu/en/view/SZTNH_KozpontiErtesito_1897/?pg=338&layout=s) et Tolnay 1898, page imprimée 383.
 4. **Paroisse luthérienne de la place Deák** (*Deák téri evangélikus gyülekezet*, Budapest) : registre des conversions du 25 novembre 1938, n° 1543-1544. L'acte peut nommer les parents et les parrains. Ferenc, 15 ans, y est-il aussi ? Selon une étude de la revue [*Turul* (2012)](https://epa.hu/03600/03610/00013/pdf/EPA03610_turul_2012_1_008-010.pdf), vue seulement en extrait, la série complète des registres est restée à la paroisse. L'[USHMM](https://collections.ushmm.org/search/catalog/irn74197) conserve aussi des copies d'archives luthériennes hongroises.
-5. **Mariage de Kramer Sámuel × Göttler Fanni**, 5.10.1924 (image FS `3:1:S3HY-6SP7-4LV`) : sa date de naissance dira s'il est Isák (11.12.1878) ou un enfant de plus.
+5. **Sámuel Kramer** : retrouver sa naissance (Ujlak, février 1869, Folder 004542024) et surtout son **premier mariage**, dissous avant 1924, avec ses enfants.
 6. **Naissance d'« Eliás Montag »**, Zenta, 3 avril 1884 : avec la date exacte, une demande aux archives de Senta devient simple. Demander aussi 1882 (Montag Henrik).
 7. **Hadtörténelmi Levéltár** (Budapest) : dossier du certificat n° 3328/1936.
 8. **Demander à Michel** ce qu'il sait de la conversion de 1938, du service d'Ödön pendant la guerre, et de la page de titre du livre édité au Brésil.

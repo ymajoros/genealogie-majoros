@@ -39,6 +39,7 @@ Les sept entrées ont été lues **sur l'image**. Parents à chaque fois : **Her
 | Adolf | circoncision 19.8.1881 | Guttmán Breuer ; témoin : le père | Regine Braun | אברהם (Avraham) |
 
 - **Sali est une fille** : colonne *weiblich* cochée, nomination et non circoncision. L'hypothèse « Sali = Salamon » tombe, et donc « Sali = Sámuel ».
+- **Un huitième enfant, Sámuel**, né à Nyitraújlak le 13 février 1869 d'après son [acte de mariage de 1924](../Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md). Son entrée n'a pas encore été retrouvée : elle devrait être dans le Folder 004542024 (naissances 1850-1869), entre Regi et Sigmund.
 - **Le « Temes » de l'index** (Regi, Adolf) est une erreur d'indexation : les deux actes sont dans le registre de Nyitra, à Ujlak comme les autres.
 - **Métier du père** : *Oeconom* (cultivateur, régisseur) en 1865-1867, boulanger à partir de 1871, *Handelsmann* (marchand) en 1878.
 - **Décès en bas âge** : la colonne des remarques n'en signale pour aucun des sept, alors qu'elle le fait pour d'autres enfants du registre. Indice faible de survie.

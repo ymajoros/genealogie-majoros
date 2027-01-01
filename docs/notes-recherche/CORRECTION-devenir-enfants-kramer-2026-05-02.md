@@ -107,8 +107,7 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 ### Pour Isák 1878 Ujlak
 
 - Mêmes sources que pour Adolf
-- Possible émigration vers Bp avec un Sámuel comme deuxième prénom (Isák = Sámuel hypothèse)
-- Vérifier `Krámer Sámuel × Göttler Fanni 1924 Bp` (mariage déjà identifié) — si Krámer Sámuel = Isák/Sámuel sous double prénom
+- ~~Isák = Sámuel~~ : réfuté le 1.1.2027, Sámuel est né le 13.2.1869 ([acte de mariage](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md))
 
 ### Pour Krámer Rozália Lichtblau
 

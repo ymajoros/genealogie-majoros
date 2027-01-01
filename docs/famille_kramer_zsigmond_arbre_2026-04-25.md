@@ -21,7 +21,7 @@ cultivateur puis boulanger    ~1840 – 10.11.1925 Budapest    († avant 1937) 
         │                                   József Békési      Ignác Beck       Sarolta Beck
         │                                    1854-1918         1864-1934        Komárom ~1873 –
         │                                                                       Budapest 3.7.1937
-        ├── Netti 1865, Regi 1867, Sali 1873,                                         │
+        ├── Netti 1865, Regi 1867, Sámuel 1869, Sali 1873,                            │
         │   Julie 1877, Isák 1878, Adolf 1881                                         │
         │                                                                             │
         └── Kramer Zsigmond (Nyitraújlak 24.12.1871 – Budapest 16.5.1928)  ⚭  ────────┘
@@ -47,7 +47,7 @@ Le registre de naissance de Nyitra (24.12.1871) l'appelle **Hermán Kramer**, bo
 
 **[? homonyme probable]** Le faire-part de Stern Józsefné née Beck Gizella (Pécs, 6 janvier 1901) nomme un « Kramer Ármin, sógor », mari de Beck Nina. Notre Ármin était marié à Brunn Jozefa, qui vivait encore et fut inhumée en 1925 sous le nom de « Kramer Árminné » : il s'agit très probablement d'un autre Kramer Ármin.
 
-**Homonyme à écarter** : l'acte civil hongrois ARK [`6693-5H6V`](https://www.familysearch.org/ark:/61903/1:1:6693-5H6V) concerne **un autre Krámer Ármin** (parents Krámer Mór × Rosenfeld Róza, b ~1856 d 29 octobre 1898 Budapest). Notre Ármin est encore vivant en janvier 1901, donc ce ne peut être lui.
+**Homonyme à écarter** : l'acte civil hongrois ARK [`6693-5H6V`](https://www.familysearch.org/ark:/61903/1:1:6693-5H6V) concerne **un autre Krámer Ármin** (parents Krámer Mór × Rosenfeld Róza, b ~1856 d 29 octobre 1898 Budapest). Né vers 1856, il ne peut pas être le père de Netti (1865).
 
 ### 2.2. Mère : Brunn / Braun Jozefa
 

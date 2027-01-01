@@ -1,6 +1,6 @@
 # Famille Kramer Ármin × Brunn (Braun) Jozefa — découverte 25 avril 2026 (nuit)
 
-> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](notes-recherche/relecture-sources-primaires-2027-01-01.md)). La filiation Ármin × Brunn Jozefa est confirmée par les sept actes de naissance d'Ujlak. En revanche, l'idée d'un **second mariage d'Ármin avec Beck Nina**, présentée plus bas comme « hypothèse retenue », est **peu probable** : elle supposait Jozefa morte avant 1901, or Jozefa est morte le 10 novembre 1925 et fut inhumée comme « Kramer Árminné ». Beck Nina (Pécs, 1901) et Beck Nanetta (mère de Juliánna, 1896) sont plus vraisemblablement liées à un ou des homonymes.
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](notes-recherche/relecture-sources-primaires-2027-01-01.md)). La filiation Ármin × Brunn Jozefa est confirmée par les sept actes de naissance d'Ujlak. En revanche, l'idée d'un **second mariage d'Ármin avec Beck Nina**, présentée plus bas comme « hypothèse retenue », est **peu probable** : elle supposait Jozefa morte avant 1901, or l'[acte de mariage de son fils Sámuel](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) ne la dit pas *néhai* en octobre 1924, et elle est morte le 10 novembre 1925 et fut inhumée comme « Kramer Árminné ». Beck Nina (Pécs, 1901) et Beck Nanetta (mère de Juliánna, 1896) sont plus vraisemblablement liées à un ou des homonymes.
 
 ## Découverte centrale
 
@@ -32,7 +32,7 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 | Enfant | Naissance | Décès | Conjoint | ARK FS de l'acte |
 |---|---|---|---|---|
-| **Kramer Sámuel** | ? | ? | Göttler Fanni (mariage 5 oct 1924, Budapest, entry 1365) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
+| **Kramer Sámuel** | **13.2.1869, Nyitraújlak** | ? | 1) inconnue, divorcé ; 2) Göttler Fanni (5 oct 1924, Budapest, n° 1365, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md)) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
 | **Kramer Rozália / Krammer Róza** | ~1871 | 20 déc 1933 Budapest, entry 2349 | Perlhefter Fábián (mariage 3 nov 1920, Budapest, entry 1674) | [6CTK-GDR4](https://www.familysearch.org/ark:/61903/1:1:6CTK-GDR4) (mariage), [6ZZM-DPNL](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL) (décès) |
 | **Kramer Julia** | 1877 | 21 oct 1962 Budapest, certif. 1211 | Frank Mór | [6V1G-7KX8](https://www.familysearch.org/ark:/61903/1:1:6V1G-7KX8) |
 | **Kramer Zsigmond** (notre lignée) | 24.12.1871 | 16 mai 1928 Budapest, entry 785 | Beck Sarolta (mariage avant décembre 1898) | [6TFN-D6MW](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW) |

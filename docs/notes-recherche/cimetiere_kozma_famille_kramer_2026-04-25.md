@@ -74,7 +74,7 @@ L'endpoint `oper=moreinfo&id=ID` retourne les co-occupants de la même tombe (pa
 ## Pistes ouvertes après cette session
 
 1. **Kramer Ármin (notre)** : son cimetière de décès — à chercher en dehors de Budapest. Hypothèses : Komárom (cimetière israélite), Nyitra (Slovaquie aujourd'hui Nitra), ou d'autres villes hongroises.
-2. **Sámuel Kramer × Göttler Fanni 1924** : pas trouvé à Kozma — peut-être encore vivant après 1985 (born ~1880-1890, possible centenary), ou enterré ailleurs.
+2. **Sámuel Kramer × Göttler Fanni 1924** : pas trouvé à Kozma — né le 13.2.1869, donc enterré ailleurs, ou sous une graphie non testée.
 
 ## CORRECTION 25 avril 2026 (soir) — Stern Irén RÉFUTÉ
 
