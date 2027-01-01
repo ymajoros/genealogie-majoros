@@ -120,7 +120,7 @@ L'absence de sépulture commune avec Brunn Jozefa (parc.40/sor.66/sir.20, sépul
 
 ### Krammer Róza × Perlhefter Fábián †1933 : pas à Kozma non plus
 
-0 résultats pour Perlhäfter / Perlhefter / Perlheffer dans la base Kozma. Donc inhumés ailleurs (cimetière israélite Csörsz, ou autre).
+~~0 résultats pour Perlhäfter / Perlhefter / Perlheffer dans la base Kozma.~~ **Corrigé** : retrouvée ensuite à Kozma, parc. 38/B, sor 59, sir 7 (« Perlhefter Fábiánné Krámer Róza », n° 258834).
 
 ## Découverte additionnelle 25 avril 2026 (matin)
 
@@ -151,7 +151,7 @@ Incohérences ou faiblesses :
 |---|---|---|
 | Kramer Ármin (mari Brunn Jozefa) | NON | Komárom / Nyitra / Pozsony / autre cimetière israélite hongrois |
 | Sámuel Kramer × Göttler Fanni 1924 | NON | Salgótarjáni / Csörsz / autre |
-| Krammer Róza × Perlhefter Fábián †20.12.1933 | NON | Salgótarjáni / Csörsz / Rákoskeresztúr |
+| Krammer Róza × Perlhefter Fábián †20.12.1933 | OUI, parc. 38/B/59/7 (trouvée après cette note) | Kozma utca |
 | Krammer Juliánna née 10.5.1896 (parenté peu probable) | NON | À investiguer |
 | Mariska Kramer × Miklós Rosenthall (5e sibling présumé) | OUI parc.39/73/51 | Kozma utca (Budapest) |
 | Brunn Jozefa = Braun Jozefin (mère) | OUI parc.40/66/20 | Kozma utca |

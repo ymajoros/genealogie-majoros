@@ -21,7 +21,7 @@ cultivateur puis boulanger    ~1840 – 10.11.1925 Budapest    († avant 1937) 
         │                                   József Békési      Ignác Beck       Sarolta Beck
         │                                    1854-1918         1864-1934        Komárom ~1873 –
         │                                                                       Budapest 3.7.1937
-        ├── Netti 1865, Regi 1867, Sámuel 1869, Sali 1873,                            │
+        ├── Netti 1865, Regi 1867, Sámuel 1869, Sali (Róza) 1873,                     │
         │   Julie 1877, Isák 1878, Adolf 1881                                         │
         │                                                                             │
         └── Kramer Zsigmond (Nyitraújlak 24.12.1871 – Budapest 16.5.1928)  ⚭  ────────┘

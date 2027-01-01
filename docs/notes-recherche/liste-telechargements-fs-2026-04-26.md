@@ -38,7 +38,8 @@ Pour remonter d'une génération.
 ### D. Décès de chacun des 7 enfants (déjà connus pour certains)
 - ✓ **Zsigmond** : † 16 mai 1928 Budapest (acte civil OSZK + Kozma DB)
 - ✓ **Júlia** (Frank Mórné) : † 21 octobre 1962 Budapest (Kozma)
-- ❓ **Netti, Regi, Sali, Isák, Adolf** : décès inconnus
+- ✓ **Sali** (= Róza) : † 20 décembre 1933 Budapest (Kozma)
+- ❓ **Netti, Regi, Isák, Adolf** : décès inconnus
   - Recherche prioritaire : index FS Hungary Jewish VR pour décès Krámer ~1865-1945
   - Si décès à Budapest après 1895 : Kozma utca DB
 

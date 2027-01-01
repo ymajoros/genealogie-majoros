@@ -33,7 +33,7 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 | Enfant | Naissance | Décès | Conjoint | ARK FS de l'acte |
 |---|---|---|---|---|
 | **Kramer Sámuel** | **13.2.1869, Nyitraújlak** | ? | 1) inconnue, divorcé ; 2) Göttler Fanni (5 oct 1924, Budapest, n° 1365, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md)) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
-| **Kramer Rozália / Krammer Róza** | ~1871 | 20 déc 1933 Budapest, entry 2349 | Perlhefter Fábián (mariage 3 nov 1920, Budapest, entry 1674) | [6CTK-GDR4](https://www.familysearch.org/ark:/61903/1:1:6CTK-GDR4) (mariage), [6ZZM-DPNL](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL) (décès) |
+| **Kramer Rozália / Róza** (= **Sali**) | **15.7.1873, Ujlak** | 20 déc 1933 Budapest, entry 2349 | 1) inconnu, veuve ; 2) Perlhäfter Fábián (3 nov 1920, Budapest, n° 1674, [acte lu](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md)) | [6CTK-GDR4](https://www.familysearch.org/ark:/61903/1:1:6CTK-GDR4) (mariage), [6ZZM-DPNL](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL) (décès) |
 | **Kramer Julia** | 1877 | 21 oct 1962 Budapest, certif. 1211 | Frank Mór | [6V1G-7KX8](https://www.familysearch.org/ark:/61903/1:1:6V1G-7KX8) |
 | **Kramer Zsigmond** (notre lignée) | 24.12.1871 | 16 mai 1928 Budapest, entry 785 | Beck Sarolta (mariage avant décembre 1898) | [6TFN-D6MW](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW) |
 
@@ -81,7 +81,7 @@ La **vraie branche maternelle de Zsigmond** est désormais **Brunn**, à explore
 - **Mère Brunn Jozefa** (correction — précédemment indiqué « née Braun (prénom non lu) » avec hypothèse Beck Nina)
 - Beck Nina = belle-mère, pas grand-mère biologique
 
-Ajouter §3.x sur la fratrie de Zsigmond : Sámuel, Rozália/Róza (1871-1933), Julia (1877-1962).
+Ajouter §3.x sur la fratrie de Zsigmond : Sámuel, Rozália/Róza (1873-1933), Julia (1877-1962).
 
 Mettre à jour `docs/famille_kramer_zsigmond_arbre_2026-04-25.md` (annexe principale de la nuit).
 ## Mise à jour (suite recherches 25 avril 2026 02h)

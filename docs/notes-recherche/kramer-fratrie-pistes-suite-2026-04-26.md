@@ -75,7 +75,7 @@ Recherches parallèles sur :
 - Sœur cadette de Brunn Jozefa
 - Belle-sœur (sœur d'Ármin, donc tante paternelle)
 - Cousine germaine
-- ❌ Pas Regi (déjà = Perlhefter Fábiánné Krámer Róza †20.12.1933)
+- Regi reste possible (Róza, à qui on l'identifiait, est en fait Sali)
 
 **À vérifier** : acte décès civil 11/1925 Bp.
 
@@ -121,7 +121,7 @@ Source : **Dunainé Bognár Júlia – Kanyó Ferenc, „A második világhábor
 | Krámer Zsigmondné Beck Sarolta ✓ | 1873 | 3.7.1937 | parc.15 sor.31 sir.20 | notre ancêtre direct |
 | Brunn Jozefa ✓ | 1840 | 10.11.1925 | parc.40 sor.66 sir.20 | matriarche |
 | Frank Mórné Krámer Júlia ✓ | 1.1.1877 | 21.10.1962 | parc.38/D sor.33 sir.26 | fille (Júlia 1877) |
-| Perlhefter Fábiánné Krámer Róza ✓ | 1871 | 20.12.1933 | parc.38/B sor.59 sir.7 | enfant probable (= Regi 1867 ?) |
+| Perlhefter Fábiánné Krámer Róza ✓ | 1871 (en réalité 15.7.1873) | 20.12.1933 | parc.38/B sor.59 sir.7 | fille (= **Sali** 1873) |
 | Krämer Izsák (= Isák 1878 ?) | 1878 | 15.5.1957 | parc.30/B sor.27 sir.22 | enfant probable |
 | Fülöp Sándorné Krammer Rózsa | 1896 | 5.4.1962 | parc.40 sor.66 sir.62 | nièce/petite-cousine ? (parc/sor signature) |
 | Krámer Albert | 1891 | 2.5.1927 | parc.40 sor.52 sir.50 | parc.40 — autre branche ? |
@@ -133,14 +133,14 @@ Source : **Dunainé Bognár Júlia – Kanyó Ferenc, „A második világhábor
 | # | Enfant | Né | Devenir | Source |
 |---|---|---|---|---|
 | 1 | **Netti** | 7.5.1865 | **inconnu** (hypothèse faible Blumenfeld Árminné Krámer Janka 1866) | — |
-| 2 | **Regi** | 5.3.1867 | = Perlhefter Fábiánné Krámer Róza †20.12.1933 (Kozma 38/B 59 7) | Kozma 258834 |
+| 2 | **Regi** | 5.3.1867 | **inconnu** | — |
 | 3 | **Sigmund** ⭐ | 24.12.1871 | = Zsigmond †16.5.1928 (Kozma 15 31 20) | acte 1928 ✓ |
-| 4 | **Sali** | 15.7.1873 | **inconnu** | — |
+| 4 | **Sali** | 15.7.1873 | = Perlhefter Fábiánné Krámer Róza †20.12.1933 (Kozma 38/B 59 7) | acte de mariage 1920 ✓ |
 | 5 | **Julie** | 1.1.1877 | = Frank Mórné Krámer Júlia †21.10.1962 (Kozma 38/D 33 26) | Kozma + ADT ✓ |
 | 6 | **Isák** | 11.12.1878 | hypothèse forte = Krämer Izsák †15.5.1957 (Kozma 30/B 27 22) ép. Hoffmann | Kozma 242276 |
 | 7 | **Adolf** | 12.8.1881 | hypothèse forte = Krámer Ármin †17.8.1927 (Kozma 40 29 23) ép. Deutsch Kornélia | Kozma 89388 |
 
-→ ~~5 sur 7 enfants identifiés~~ : **2 sur 7** (Zsigmond, Júlia), Regi restant hypothétique.
+→ ~~5 sur 7 enfants identifiés~~ : **3 sur 7** (Zsigmond, Sali/Róza, Júlia), plus Sámuel, né en 1869 et absent de ce tableau.
 
 ## Pistes de validation prioritaires
 

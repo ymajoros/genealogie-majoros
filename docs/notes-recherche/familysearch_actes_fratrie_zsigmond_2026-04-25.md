@@ -12,7 +12,7 @@ Tous les actes ci-dessous portent **dans l'index FS** la mention :
 | **Kramer Zsigmond** | Décès | 16 mai 1928 | Budapest | `1:1:6TFN-D6M4` | Image `3:1:S3HT-D553-567` (déjà connu) |
 | **Frank Mórné Kramer Julia** | Décès | 21 octobre 1962 | Budapest | `1:1:6V1G-7KX4` | Image `3:1:33SQ-GPBX-9MFY` |
 | **Kramer Sámuel** (né le 13.2.1869) | Mariage × Göttler Fanni | 5 octobre 1924 | Budapest | `1:1:6YLX-X9RS` | Image `3:1:S3HY-6SP7-4LV`, [archivée et transcrite](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) |
-| **Krammer Róza** | Décès | 20 décembre 1933 | Budapest | (à récupérer) | Mari : Perlhefter Fábián ; née 1871 |
+| **Krammer Róza** | Décès | 20 décembre 1933 | Budapest | (à récupérer) | Mari : Perlhäfter Fábián ; née en réalité le 15.7.1873 (= Sali), voir son [mariage](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
 
 → **4 actes indépendants** confirment **Kramer Ármin × Brunn/Braun Jozefa** comme parents pour 4 enfants. Filiation établie de manière définitive, avec preuves FS.
 

@@ -2,7 +2,7 @@
 
 Les actes d'état civil, les registres de Nyitra, le diplôme, la fiche brésilienne et les fac-similés d'annuaires de la branche Majoros-Kramer ont été relus **sur image**, chiffre par chiffre, en comparant les graphies de chaque scribe. Les transcriptions d'avril et mai 2026 contenaient des erreurs qui s'étaient propagées dans une quinzaine de fichiers. Cette note liste les corrections, leur degré de certitude et ce qu'elles ouvrent. **En cas de contradiction avec une note plus ancienne, c'est elle qui fait foi.**
 
-Non accessibles pendant la relecture : FamilySearch, Hungaricana, Arcanum. Sauf l'acte de Sámuel (§1.7), ajouté ensuite, rien ne vient donc d'un nouveau document : ce sont les mêmes images, mieux lues. **Non relus** : l'acte de décès de Zsigmond (1928) et les actes de Júlia et Róza, dont le dépôt n'a pas l'image ; la décision 3304/1963 ; la branche Geelens-Smolski.
+Non accessibles pendant la relecture : FamilySearch, Hungaricana, Arcanum. Sauf les actes de Sámuel et de Róza (§1.7 et 1.8), ajoutés ensuite, rien ne vient donc d'un nouveau document : ce sont les mêmes images, mieux lues. **Non relus** : l'acte de décès de Zsigmond (1928) et les actes de décès de Júlia et de Róza, dont le dépôt n'a pas l'image ; la décision 3304/1963 ; la branche Geelens-Smolski.
 
 ## 1. Les découvertes
 
@@ -39,7 +39,11 @@ L'annuaire cité pour Ödön contient aussi « Majoros Ferenc dr. », même adre
 
 ### 1.7. Sámuel, huitième enfant d'Ármin et Jozefa
 
-Seul document nouveau, fourni par Yannick le 1er janvier 2027 : l'[acte de mariage de 1924](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md). Sámuel est né à Nyitraújlak le **13 février 1869**. Il n'est donc pas Isák. L'acte montre aussi que **Jozefa vivait encore en octobre 1924**, et que Sámuel était divorcé : son premier mariage ouvre une piste de cousins germains de Mária.
+Document nouveau, fourni par Yannick le 1er janvier 2027 : l'[acte de mariage de 1924](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md). Sámuel est né à Nyitraújlak le **13 février 1869**. Il n'est donc pas Isák. L'acte montre aussi que **Jozefa vivait encore en octobre 1924**, et que Sámuel était divorcé : son premier mariage ouvre une piste de cousins germains de Mária.
+
+### 1.8. Róza est Sali
+
+L'[acte de mariage de Kramer Rozália](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) (3 novembre 1920), aussi fourni par Yannick, la fait naître le **15 juillet 1873** de Kramer Ármin et Braun Jozefa : c'est la date de Sali au registre d'Ujlak. « Regi = Róza » est réfuté. Elle était **veuve** : son premier mariage est, avec celui de Sámuel, la meilleure piste de cousins germains de Mária. Quatre des huit enfants sont désormais suivis jusqu'à l'âge adulte.
 
 ## 2. Corrections, avant et après
 
@@ -85,7 +89,7 @@ Seul document nouveau, fourni par Yannick le 1er janvier 2027 : l'[acte de maria
 | László et Mária survivants à Szolnok | noms courants ; Mária était officiellement Majoros Ödönné | [?] |
 | Bokor Panni morte en 1944 | déduit du point précédent et d'une case vide | aucune preuve, sort inconnu |
 | Isák = Sámuel | Sámuel est né en 1869, Isák en 1878 | réfuté |
-| Regi = Krammer Róza | prénom et date de naissance différents | [?] |
+| Regi = Krammer Róza | Róza est née le 15.7.1873 : c'est Sali | réfuté |
 | Montag Henrik, frère ou demi-frère d'Ödön | même nom, même ville, rien d'autre | [?] |
 | Krämer Hermán « droguiste », « produits chimiques » | *vegyeskereskedő* = marchand de denrées mêlées ; un second Herman Kramer vivait à Pár | [?] |
 | Ödön dans *Hídverők* 1959 (RFA) | il vit et meurt à Budapest | homonyme probable |
@@ -99,7 +103,7 @@ Par ordre de rendement :
 2. **Naissance de László**, 20 avril 1903 : parcourir les naissances de Budapest **VI.**, puis VII. et V.
 3. **Re-télécharger deux pages Hungaricana** : [*Központi Értesítő* 1897, `pg=338`](https://library.hungaricana.hu/en/view/SZTNH_KozpontiErtesito_1897/?pg=338&layout=s) et Tolnay 1898, page imprimée 383.
 4. **Paroisse luthérienne de la place Deák** (*Deák téri evangélikus gyülekezet*, Budapest) : registre des conversions du 25 novembre 1938, n° 1543-1544. L'acte peut nommer les parents et les parrains. Ferenc, 15 ans, y est-il aussi ? Selon une étude de la revue [*Turul* (2012)](https://epa.hu/03600/03610/00013/pdf/EPA03610_turul_2012_1_008-010.pdf), vue seulement en extrait, la série complète des registres est restée à la paroisse. L'[USHMM](https://collections.ushmm.org/search/catalog/irn74197) conserve aussi des copies d'archives luthériennes hongroises.
-5. **Sámuel Kramer** : retrouver sa naissance (Ujlak, février 1869, Folder 004542024) et surtout son **premier mariage**, dissous avant 1924, avec ses enfants.
+5. **Premiers mariages de Sámuel et de Róza** (avant 1924 et avant 1920), avec leurs enfants. L'acte de décès de Róza (20.12.1933, n° 2349, `1:1:6ZZM-DPNL`) peut nommer son premier mari. Retrouver aussi la naissance de Sámuel (Ujlak, février 1869, Folder 004542024).
 6. **Naissance d'« Eliás Montag »**, Zenta, 3 avril 1884 : avec la date exacte, une demande aux archives de Senta devient simple. Demander aussi 1882 (Montag Henrik).
 7. **Hadtörténelmi Levéltár** (Budapest) : dossier du certificat n° 3328/1936.
 8. **Demander à Michel** ce qu'il sait de la conversion de 1938, du service d'Ödön pendant la guerre, et de la page de titre du livre édité au Brésil.
@@ -108,7 +112,7 @@ Par ordre de rendement :
 
 - Numéro de rue de Bajor Dezső ; jour exact de la mention de mai 1938.
 - Numéros 1543 et 1544 des certificats de conversion.
-- Nom hébreu de Zsigmond (*Azriel*, probable) et de Sali (non lu).
+- Nom hébreu de Zsigmond (*Azriel*, probable) et de Sali (illisible, sauf le ל final).
 - Employeur brésilien : *Peles* plutôt que *Peixes*.
 - Relation entre les deux Herman Kramer du registre de Nyitra (Ujlak et Pár).
 
