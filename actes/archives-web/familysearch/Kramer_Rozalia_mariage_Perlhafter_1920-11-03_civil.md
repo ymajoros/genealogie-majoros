@@ -28,11 +28,11 @@ La date de naissance de Rozália est nette. Le nom de la mère de Fábián est i
 ## Ce que l'acte établit
 
 1. **Róza est Sali.** Le registre juif de Nyitra inscrit **Sali Krámer, née le 15 juillet 1873 à Ujlak**, fille de Hermán Krámer et de Josefine Braun (entrée 295). Mêmes parents, même jour : c'est la même personne, sous un prénom hongrois. La seule autre explication serait une jumelle ; la recherche par parents n'en renvoie aucune.
-2. **« Regi = Róza » est donc réfuté.** Le destin de Regi (5.3.1867) redevient inconnu. La naissance « vers 1871 » venait des bases de décès et de cimetière, moins précises.
+2. **« Regi = Róza » est donc réfuté.** Le destin de Regi (5.3.1867) redevient inconnu. La naissance « vers 1871 » venait des 62 ans déclarés par un tiers à son [décès](Kramer_Roza_deces_1933-12-20_civil.md).
 3. **Il n'y a pas de neuvième enfant à chercher** de ce côté : la fratrie connue reste à huit.
 4. **Ármin est mort avant le 3 novembre 1920**, et Jozefa vivait encore.
 
 ## Pistes
 
 - **Premier mari de Róza**, mort avant 1920 : inconnu. C'est de ce mariage que viendraient d'éventuels enfants, cousins germains de Mária (Róza avait 47 ans en 1920, Fábián 69).
-- **Acte de décès de Róza**, 20.12.1933, n° 2349 : index [`1:1:6ZZM-DPNL`](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL). Il peut nommer le premier mari ou un enfant déclarant.
+- ~~Acte de décès de Róza~~ : [lu](Kramer_Roza_deces_1933-12-20_civil.md), il ne nomme ni premier mari ni enfant. Chercher un **mariage de Kramer Róza, Rozália ou Sali** entre 1891 et 1919.
