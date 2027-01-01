@@ -13,7 +13,7 @@
 
 **ARK lisible sur la capture : [`1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z).** Le dossier citait jusqu'ici `69VG-XPNZ`, qui n'est pas ce qui est écrit sur l'image ; le « 404 » et la « réindexation » supposés en mai 2026 s'expliquent par cette erreur de copie.
 
-**Testé par Yannick le 1er janvier 2027 : accès restreint.** FamilySearch répond « Nous ne pouvons pas vous montrer ce document. Ce document ne s'affiche que sur certains comptes », et non « page introuvable » comme pour l'ancien ARK. La notice existe donc vraisemblablement toujours, mais n'est plus visible avec un compte ordinaire. Elle l'était avec le compte de Daniel Binon quand la capture a été faite.
+**Testé par Yannick le 1er janvier 2027, connecté à son compte : accès restreint.** FamilySearch répond « Nous ne pouvons pas vous montrer ce document. Ce document ne s'affiche que sur certains comptes », et non « page introuvable » comme pour l'ancien ARK. La notice existe donc vraisemblablement toujours, mais n'est plus visible avec un compte ordinaire. Elle l'était avec le compte de Daniel Binon quand la capture a été faite.
 
 Cause probable : d'après un membre du [forum FamilySearch (septembre 2025)](https://community.familysearch.org/en/discussion/comment/615305), toutes les fiches d'immigration de São Paulo et de Rio ont été restreintes pour respecter la loi brésilienne sur les données personnelles. Ce n'est pas une annonce officielle, et le fil n'a été vu qu'en extrait. Cela expliquerait aussi les recherches sans résultat de mai 2026. L'index écrit par ailleurs le père « **Kramere Sigismond** », graphie à utiliser si l'accès revient.
 
