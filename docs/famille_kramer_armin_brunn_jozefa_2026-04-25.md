@@ -1,5 +1,7 @@
 # Famille Kramer Ármin × Brunn (Braun) Jozefa — découverte 25 avril 2026 (nuit)
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](notes-recherche/relecture-sources-primaires-2027-01-01.md)). La filiation Ármin × Brunn Jozefa est confirmée par les sept actes de naissance d'Ujlak. En revanche, l'idée d'un **second mariage d'Ármin avec Beck Nina**, présentée plus bas comme « hypothèse retenue », est **peu probable** : elle supposait Jozefa morte avant 1901, or l'[acte de mariage de son fils Sámuel](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) ne la dit pas *néhai* en octobre 1924, et elle est morte le 10 novembre 1925 et fut inhumée comme « Kramer Árminné ». Beck Nina (Pécs, 1901) et Beck Nanetta (mère de Juliánna, 1896) sont plus vraisemblablement liées à un ou des homonymes.
+
 ## Découverte centrale
 
 L'examen direct de l'**image originale** de l'acte civil n° 785 (FamilySearch, image 154 de la sub-volume Halottak 1928 jan, ARK [`S3HT-D553-567`](https://www.familysearch.org/ark:/61903/3:1:S3HT-D553-567?cc=1452460&lang=en)) — couplé à l'**Image Index** structuré, montre que les **parents de Kramer Zsigmond** (†16 mai 1928 Budapest) sont :
@@ -30,10 +32,10 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 | Enfant | Naissance | Décès | Conjoint | ARK FS de l'acte |
 |---|---|---|---|---|
-| **Kramer Sámuel** | ? | ? | Göttler Fanni (mariage 5 oct 1924, Budapest, entry 1365) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
-| **Kramer Rozália / Krammer Róza** | ~1871 | 20 déc 1933 Budapest, entry 2349 | Perlhefter Fábián (mariage 3 nov 1920, Budapest, entry 1674) | [6CTK-GDR4](https://www.familysearch.org/ark:/61903/1:1:6CTK-GDR4) (mariage), [6ZZM-DPNL](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL) (décès) |
-| **Kramer Julia** | 1877 | 21 oct 1962 Budapest, certif. 1211 | Frank Mór | [6V1G-7KX8](https://www.familysearch.org/ark:/61903/1:1:6V1G-7KX8) |
-| **Kramer Zsigmond** (notre lignée) | 1872 | 16 mai 1928 Budapest, entry 785 | Beck Sarolta (mariage 1918) | [6TFN-D6MW](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW) |
+| **Kramer Sámuel** | **13.2.1869, Nyitraújlak** | ? | 1) inconnue, divorcé ; 2) Göttler Fanni (5 oct 1924, Budapest, n° 1365, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md)) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
+| **Kramer Rozália / Róza** (= **Sali**) | **15.7.1873, Ujlak** | 20 déc 1933 Budapest, n° 2349 ([acte lu](../actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md)) | 1) inconnu, veuve ; 2) Perlhäfter Fábián (3 nov 1920, Budapest, n° 1674, [acte lu](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md)) | [6CTK-GDR4](https://www.familysearch.org/ark:/61903/1:1:6CTK-GDR4) (mariage), [6ZZM-DPNL](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL) (décès) |
+| **Kramer Júlia** | 1.1.1877, Ujlak | 21 oct 1962 Budapest, n° 1211 ([acte lu](../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md)) | Frank Mór (Budapest, 1900) | [6V1G-7KX8](https://www.familysearch.org/ark:/61903/1:1:6V1G-7KX8) |
+| **Kramer Zsigmond** (notre lignée) | 24.12.1871 | 16 mai 1928 Budapest, entry 785 | Beck Sarolta (mariage avant décembre 1898) | [6TFN-D6MW](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW) |
 
 → **4 enfants identifiés** du couple Kramer Ármin × Brunn Jozefa. D'autres frères/sœurs peuvent exister (recherche élargie à faire).
 
@@ -41,7 +43,7 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 **Révision majeure** : la mention « Beck Nina, férj. Kramer Árminné » dans le faire-part de Stern Józsefné Beck Gizella (OSZK 1901) ne signifie **PAS** que Beck Nina est la mère biologique de notre Zsigmond. Hypothèses :
 
-1. **Hypothèse retenue (probable)** : Kramer Ármin a eu **deux mariages successifs** :
+1. ~~**Hypothèse retenue (probable)**~~ *(abandonnée, voir l'avertissement en tête)* : Kramer Ármin a eu **deux mariages successifs** :
    - 1ère épouse : **Brunn Jozefa** (mère biologique des 4+ enfants Sámuel, Rozália, Zsigmond, Julia, etc.) — décédée avant 1901
    - 2ème épouse : **Beck Nina** (alliance ultérieure, sans descendance avérée chez nous) — vivante en 1901, signataire indirecte du faire-part de sa sœur Gizella
 
@@ -49,7 +51,7 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 3. **Hypothèse alternative à investiguer** : Beck Nina est une cousine ou une homonyme — peu probable étant donné le faire-part 1901 explicite.
 
-→ **Beck Nina** reste donc inscrite dans notre arbre comme **belle-mère** de Zsigmond (seconde épouse de Kramer Ármin), pas comme grand-mère biologique.
+→ ~~Beck Nina belle-mère de Zsigmond~~ : **elle ne figure plus dans notre arbre.**
 
 ## Conséquence sur la branche Beck
 
@@ -58,7 +60,6 @@ La filiation maternelle de Zsigmond passe désormais par **Brunn Jozefa**, dont 
 Recherches ouvertes :
 - Acte de décès de **Brunn Jozefa** (probablement antérieur à 1928 puisque seul Kramer Ármin est dit « néhai » mais pas elle dans l'acte 785 — hmm, à vérifier)
 - Acte de mariage **Kramer Ármin × Brunn Jozefa** (probablement 1860s-1870s, avant Zsigmond 1872)
-- Acte de mariage **Kramer Ármin × Beck Nina** (entre Brunn Jozefa † et 1901)
 - Origines géographiques de la famille Brunn (Nyitra ? Komárom ? Budapest ?)
 
 ## Recoupement avec souvenirs familiaux
@@ -80,7 +81,7 @@ La **vraie branche maternelle de Zsigmond** est désormais **Brunn**, à explore
 - **Mère Brunn Jozefa** (correction — précédemment indiqué « née Braun (prénom non lu) » avec hypothèse Beck Nina)
 - Beck Nina = belle-mère, pas grand-mère biologique
 
-Ajouter §3.x sur la fratrie de Zsigmond : Sámuel, Rozália/Róza (1871-1933), Julia (1877-1962).
+Ajouter §3.x sur la fratrie de Zsigmond : Sámuel, Rozália/Róza (1873-1933), Julia (1877-1962).
 
 Mettre à jour `docs/famille_kramer_zsigmond_arbre_2026-04-25.md` (annexe principale de la nuit).
 ## Mise à jour (suite recherches 25 avril 2026 02h)

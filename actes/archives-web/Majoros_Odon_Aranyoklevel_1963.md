@@ -9,7 +9,7 @@
 
 > **DÍSZOKLEVÉL**
 >
-> **Dr. Majoros Ödön** okleveles **jogász**-nak, aki a **Kolozsvári Ferencz József tudományegyetem (főiskolán) 1908. évi december hó 23. napján 943-1908/9. sz. számú oklevelet** kapott, ötven éven át kifejtett értékes szakmai tevékenységét elismerjük. Ennek bizonyságául állítottuk ki ezt az **ARANYOKLEVELET** melyet a **Szegedi József Attila tudományegyetem (főiskola)** pecsétjével és aláírásukkal hitelesítettünk.
+> **Dr. Majoros Ödön** okleveles **jogász**-nak, aki a **Kolozsvári Ferencz József tudományegyetem (főiskolán) 1908. évi december hó 23. napján 913-1908/9. et. számú oklevelet** kapott, ötven éven át kifejtett értékes szakmai tevékenységét elismerjük. Ennek bizonyságául állítottuk ki ezt az **ARANYOKLEVELET** melyet a **Szegedi József Attila tudományegyetem (főiskola)** pecsétjével és aláírásukkal hitelesítettünk.
 >
 > **Szeged, 1963. évi IX. hó 16.**
 >
@@ -17,23 +17,23 @@
 
 ## Traduction
 
-> **DIPLÔME D'HONNEUR.** À Dr. Majoros Ödön, juriste diplômé, qui a reçu de l'Université Ferenc József de Kolozsvár, le 23 décembre 1908, le diplôme n° 943-1908/9, en reconnaissance de cinquante années de précieuse activité professionnelle. En foi de quoi, nous avons délivré ce **DIPLÔME D'OR**, authentifié par le sceau et les signatures de l'Université József Attila de Szeged. **Szeged, le 16 septembre 1963.**
+> **DIPLÔME D'HONNEUR.** À Dr. Majoros Ödön, juriste diplômé, qui a reçu de l'Université Ferenc József de Kolozsvár, le 23 décembre 1908, le diplôme n° 913-1908/9, en reconnaissance de cinquante années de précieuse activité professionnelle. En foi de quoi, nous avons délivré ce **DIPLÔME D'OR**, authentifié par le sceau et les signatures de l'Université József Attila de Szeged. **Szeged, le 16 septembre 1963.**
 
 ## Apport pour la généalogie
 
 - **Université de fin d'études** : **Kolozsvári Magyar Királyi Ferencz József Tudományegyetem** (= Université royale hongroise Ferenc József de Kolozsvár / Cluj-Napoca).
 - **Date d'obtention du diplôme** : **23 décembre 1908**.
-- **Numéro du diplôme** : **943-1908/9** (943ᵉ diplôme délivré pour l'année académique 1908/1909).
+- **Numéro du diplôme** : **913-1908/9** (relu le 1er janvier 2027 ; la transcription de mai 2026 donnait 943). Numéro d'enregistrement pour l'année universitaire 1908/1909.
 - **Discipline** : *jogász* (juriste — droit).
-- **Implication sur la date de naissance d'Ödön** : à la date du diplôme (déc. 1908), Ödön a 24 ans (si né 1884) ou 20 ans (si né 1888) ou 14 ans (si né 1894 — exclu). **La date de naissance « 1894 » lue sur l'acte de mariage 1918 est donc incompatible avec le diplôme 1908** ; elle doit se relire « 1884 » ou « 1888 ».
-- **Inscription présumée à la faculté de droit** : 1904 (cursus juridique standard de 4 ans + thèse), pas 1902 comme l'évoquait Michel dans le mail (ce serait un cursus de 6 ans, atypique).
+- **Âge au diplôme** : 24 ans. Ödön est né le **3 avril 1884** à Zenta, date portée à la fois par l'acte de mariage de 1918 (relu) et par l'acte de décès de 1966. Les années 1888 et 1894 envisagées auparavant sont écartées.
+- **Début des études de droit** : au plus tard 1903, à **Budapest** (*Almanach* de l'Université 1903-1904, p. 144 : « Montág Ödön »), puis transfert à Kolozsvár. Un baccalauréat vers 1902, à 18 ans, comme le suggère la photo de classe, est cohérent avec la naissance en 1884.
 - **Sur la transmission de l'archive** : le diplôme original (1908) a été délivré par Kolozsvár, mais l'aranyoklevél (1963) est délivré par Szeged. Ce relais reflète le **déménagement de 1919-1921** : la *Magyar Királyi Ferencz József Tudományegyetem* hongroise quitte Kolozsvár (devenue roumaine après Trianon) pour Szeged en 1921, en emportant **une partie de ses archives**, dont les registres d'inscription d'élèves hongrois. C'est sur cette base archivistique que Szeged peut, en 1963, vérifier l'historique d'Ödön et lui décerner l'aranyoklevél.
 
 ## Pistes archivistiques ouvertes par cette pièce
 
 1. **Archives universitaires de Kolozsvár 1872-1919** :
    - Fonds principal *Universitatea Regele Ferdinand I (Kolozsvár / Cluj)* aux **Arhivele Naționale ale României, Direcția Județeană Cluj** (str. Bisericii Ortodoxe 4, Cluj-Napoca). Inventaires en ligne sur [arhivelenationale.ro](https://www.arhivelenationale.ro/).
-   - **Egyetemi Levéltár** du **Szegedi Tudományegyetem (SZTE)** — Dugonics tér 13, Szeged. Conserve la part des registres d'inscription rapatriée en 1919-1921. Contact : `leveltar@szte.hu`. C'est cette archive qui a pu vérifier le diplôme n° 943-1908/9 pour l'aranyoklevél 1963.
+   - **Egyetemi Levéltár** du **Szegedi Tudományegyetem (SZTE)** — Dugonics tér 13, Szeged. Conserve la part des registres d'inscription rapatriée en 1919-1921. Contact : `leveltar@szte.hu`. C'est cette archive qui a pu vérifier le diplôme n° 913-1908/9 pour l'aranyoklevél 1963.
 2. **Magyar Nemzeti Levéltár (MNL OL)** :
    - Fonds *Vallás- és Közoktatásügyi Minisztérium* (séries **K 636** et **K 802**) — listes de diplômés transmises au ministère hongrois des cultes et de l'instruction publique.
 3. **Hungaricana — collection *Egyetemi évkönyvek*** : annuaires universitaires de Kolozsvár 1900-1910, accessibles en ligne, contenant le matricule des étudiants. URL : <https://library.hungaricana.hu/en/collection/egyetemi_evkonyvek/>

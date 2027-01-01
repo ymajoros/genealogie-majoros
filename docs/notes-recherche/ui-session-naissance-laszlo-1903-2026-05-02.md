@@ -1,5 +1,7 @@
 # UI session — recherche acte naissance László Kramer 20.4.1903 Bp
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). La famille habitait le **VI. arrondissement** (Fóthi út 29) en décembre 1898, pas le VII. : parcourir d'abord les naissances **VI. 1903**, vers le 20-30 avril, puis VII. et V.
+
 ## Méthode
 
 URL bricolée **AVEC scope collection FS** :
@@ -33,12 +35,12 @@ https://www.familysearch.org/search/record/results?q.givenName=László&q.surnam
 
 ## Hypothèse
 
-L'index FS pour Bp 1903 birthRegisters est **partiel**. Notre Mária Kramer née 14.12.1898 Bp VII. (Erzsébetváros) est indexée (ARK `3:1:S3HY-DTHW-8L`, Image Group 004403180), mais László né 5 ans plus tard 20.4.1903 ne l'est pas.
+L'index FS pour Bp 1903 birthRegisters est **partiel**. Notre Mária Kramer née 14.12.1898 Bp VI. est indexée (ARK `3:1:S3HY-DTHW-8L`, Image Group 004403180), mais László né 5 ans plus tard 20.4.1903 ne l'est pas.
 
 ## Voie alternative — browse direct DGS
 
 Pour récupérer l'acte naissance László 20.4.1903 :
-1. Identifier le DGS BFL Bp Births 1903 (district VII. ou autre)
+1. Identifier le DGS BFL Bp Births 1903 (district VI., puis VII. et V.)
 2. Browse images directement : `https://www.familysearch.org/search/film/<DGS>?i=<image>`
 3. Localiser le folyószám ~20 avril 1903
 

@@ -1,5 +1,7 @@
 # Remontée au-dessus de Krámer Ármin — état des recherches 26 avril 2026
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). **László n'est pas un fils d'Ármin** mais son petit-fils (fils de Zsigmond). Fils attestés d'Ármin à Ujlak : Sigmund, Isák, Adolf. Les naissances d'avant 1850 ne sont pas numérisées sur FamilySearch ; les mariages 1851-1885 n'existent que sur film (DGS 4542027). Krammer Juliánna n'est probablement pas de la famille.
+
 **Question initiale** : peut-on remonter plus haut que **Krámer Ármin** (notre arrière-arrière-grand-père, ~1840-1900, mari de Brunn Jozefa) ? Existe-t-il un cousinage avéré avec les *szinóbányai Kramer* (anoblis 1906, blason armorié) ?
 
 ## 1. État de notre arbre côté Krámer
@@ -13,7 +15,7 @@ Brunn ?  ⚭  ? Brunn ?                Krámer Ármin   (~1840-1850 — †avant
                                               │
                   ┌───────────────┬───────────┴──────────┐
             Krámer Zsigmond     Krámer Júlia         Krámer Sámuel       Krámer Róza
-            (1872-1928)         (1877-1962)          (⚭ Göttler 1924)    (1871-1933, ⚭ Perlhefter)
+            (1872-1928)         (1877-1962)          (1869, ⚭ Göttler 1924)    (= Sali, 1873-1933, ⚭ Perlhäfter)
 ```
 
 **Ce qui est confirmé sur Ármin par 4 actes FS (Hungary CR)** :
@@ -127,7 +129,7 @@ Pas de confirmation à ce jour.
 
 Les szinóbányai utilisent les prénoms **Jakab, Rezső, Samu, József** + leurs descendants : Jakab → Tivadar, Hugó, Leó, Mór, Oszkár ; Rezső → Jenő, Henrik ; József → Felix, Ernő, Emil, Paula, Adél ; Samu → Henrik, Aranka.
 
-Notre Ármin nomme ses fils : **Zsigmond, László, Sámuel** + filles **Júlia, Róza**. **Zsigmond et László** ne figurent pas dans la lignée szinóbányai. **Sámuel** est commun (= Samu chez les anoblis). **Júlia** et **Róza** ne sont pas dans les szinóbányai.
+Notre Ármin nomme ses fils : **Sámuel, Zsigmond, Isák, Adolf** + filles **Netti, Regi, Sali (dite Róza), Júlia**. **Zsigmond** ne figure pas dans la lignée szinóbányai. **Sámuel** est commun (= Samu chez les anoblis). **Júlia** et **Róza** ne sont pas dans les szinóbányai.
 
 → Onomastique distincte, pas de transmission flagrante de prénoms.
 
@@ -149,7 +151,7 @@ Notre Ármin nomme ses fils : **Zsigmond, László, Sámuel** + filles **Júlia,
 
 - **Cimetière Komárom (juif)** : Ármin probablement inhumé là si décédé NW Hongrie.
 - **Faire-part Brunn Jozefa † 10.11.1925** : pas trouvé OSZK ni dans la presse — possiblement archivé localement à Budapest BFL ou cimetière Kozma (où elle est inhumée parc.40/sor.66/sir.20).
-- **Acte de naissance des 4 enfants confirmés** (Zsigmond 1872, Júlia 1877, Sámuel ?, Róza 1871) : ces actes nomment souvent les **grands-parents** des enfants si la famille y résidait depuis longtemps.
+- **Acte de naissance des 4 enfants confirmés** (Zsigmond 1872, Júlia 1877, Sámuel 1869, Róza = Sali 1873) : ces actes nomment souvent les **grands-parents** des enfants si la famille y résidait depuis longtemps.
 
 ### 5.4. Pistes secondaires
 

@@ -1,5 +1,7 @@
 # Analyse du lien entre Zsigmond Kramer et les *szinóbányai Kramer*
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](../notes-recherche/relecture-sources-primaires-2027-01-01.md)). La conclusion (pas de parenté) ne change pas. Mais le profil du §1 décrit un négociant en alcools dont **l'identité avec notre Zsigmond n'est pas prouvée** : actes de 1898 (épicier, VI. Fóthi út 29) et de 1928 (employé privé). La mention « czégvezető : Pánisz Sándor » est très probablement une fusion de deux lignes du tableau.
+
 **Objet** : cartographie systématique des points de contact documentés entre **Zsigmond Kramer** (Nyitra → Budapest, †16 mai 1928, grossiste en spiritueux) et la lignée des *szinóbányai Kramer* (anoblis de 1906).
 
 **Date de mise à jour** : 2026-04-23.
@@ -220,4 +222,4 @@ Chrome bloque les downloads programmatiques après le premier par session. Les f
 | Tolnay 1898 p.383 | — | Firme Kramer Zsigmond + Rezső pálinka |
 | [BPLAKCIMJEGYZEK 1928](https://library.hungaricana.hu/en/view/BPLAKCIMJEGYZEK_29_1928/) | 1 846 | Kramer Zsigmond VIII Tisza Kálmán tér 28 |
 
-Voir index complet des téléchargements à faire : [telechargements_manuels_hungaricana.md](telechargements_manuels_hungaricana.md).
+Voir index complet des téléchargements à faire : [telechargements_manuels_hungaricana.md](../notes-recherche/telechargements_manuels_hungaricana.md).

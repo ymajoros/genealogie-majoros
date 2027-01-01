@@ -1,51 +1,67 @@
-# Mariage civil — Dr. Majoros Ödön Eliás × Krámer Mária — 19 décembre 1918, Budapest
+# Mariage civil — Dr. Majoros Ödön (Eliás) × Kramer Mária — 10 décembre 1918, Budapest V.
 
-**Source** : registre civil hongrois (anyakönyv), district inconnu de Budapest (probablement V. ker.).
-**Folyószám** : 203
+> **Transcription refaite le 1er janvier 2027** sur les trois images. Elle remplace celle du 2 mai 2026, qui donnait à tort la date du 19 décembre, le n° 203 et l'année de naissance 1894, et qui laissait la colonne 9 non lue. Les fichiers images ont été renommés en conséquence.
+
+**Source** : registre civil hongrois des mariages, **second exemplaire** (*házassági anyakönyvi másodpéldány*), Budapest V. kerület. Le district est confirmé par l'acte de décès d'Ödön (1966) : « Budapest V., 1918 ».
+**Numéro d'acte (folyószám)** : **607**. Le « 203 » inscrit en haut à gauche est le **numéro de page** ; les actes suivants de la page sont 608 et 609.
 **Images** :
-- `actes/Mariage_Majoros_Kramer_1918-12-19_Budapest_acte203_p1.jpg` — colonne 8 (signatures) + colonne 9 (mentions marginales)
-- `actes/Mariage_Majoros_Kramer_1918-12-19_Budapest_acte203_p2.jpg` — vue de la double-page
-- `actes/Mariage_Majoros_Kramer_1918-12-19_Budapest_acte203_p3.jpg` — colonnes 1 à 7
+- `actes/Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p1.jpg` — colonne 8 (signatures) et colonne 9 (mentions marginales)
+- `actes/Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p2.jpg` — vue de la double page
+- `actes/Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p3.jpg` — colonnes 1 à 7
 
-**Provenance** : scans famille (Michel Majoros, e-mail du 2 mai 2026 à Yannick Majoros).
+**Provenance** : scans famille (Michel Majoros, 2 mai 2026).
 
-## Colonnes 1-7 (transcription)
+## Colonnes 1-7
 
 | Col. | Champ | Valeur |
 |---|---|---|
-| 1 | Folyószám | 203 |
-| 2 | A házasságkötés helye és ideje | Budapest, 1918. dec. 19 |
-| 3 | Vőlegény (époux) | **Dr. Majoros Ödön Eliás**, törvényszéki jegyző, izr., szül. 1894 (?) ápr. 3, lak. Budapest V. Lipót körút 11 |
-| 4 | Szülei (parents époux) | néhai (= feu) **Montag József** ; **Hudoska / Heiduska Zsófia** |
-| 5 | Menyasszony (épouse) | **Krámer Mária**, izr., szül. 1898 dec. 14, lak. Budapest V. Lipót körút 11 |
-| 6 | Szülei (parents épouse) | **Krámer Zsigmond** ; **Beck Sarolta** |
-| 7 | Tanúk (témoins) | Dr. **Bajor Dezső**, Budapest V. Pekk u. [n° illisible] ; Dr. **Fazekas Imre**, Budapest V. Akácfa u. 15 |
+| 1 | Folyószám | **607** |
+| 2 | Lieu et date | Budapest, **1918. decz. 10.** |
+| 3 | Vőlegény (époux) | **dr. Majoros Ödön (Eliás)**, törvényszéki jegyző, izr., **szül. 1884. ápr. 3.**, lak. Budapest V. Lipót körút 11 |
+| 4 | Ses parents | néhai (feu) **Montág József** ; **Heiduska Zsófia** |
+| 5 | Menyasszony (épouse) | **Kramer Mária**, izr., szül. 1898. dec. 14., lak. Budapest V. Lipót körút 11 |
+| 6 | Ses parents | **Kramer Zsigmond** ; **Beck Sarolta** |
+| 7 | Témoins | dr. **Bajor Dezső**, Budapest **VIII. Rökk Szilárd u.** (numéro incertain) ; dr. **Fazekas Imre**, Budapest **V. Alkotmány u. 15** |
 
-## Colonne 8 — Aláírások
+**Pourquoi 10 et non 19** : le « 0 » final a la même forme que les « 0 » de « 20. » et « 30. » écrits par le même scribe sur la page, alors que ses « 9 » ont une hampe descendante (voir « 1918 » juste au-dessus). Les trois actes de la page portent le même jour.
 
-- Anyakönyvvezető (officier d'état civil) : **Gozsi [prénom illisible]** akv. (signature)
-- Tanú (témoin) : **Dr. Bajor Dezső**
-- Tanú : **Dr. Fazekas Imre**
-- Férj (mari) : **Dr. Majoros Ödön**
-- Feleség (épouse) : **Krámer Mária**
+## Colonne 8 — signatures
 
-## Colonne 9 — Utólagos bejegyzések (mentions marginales)
+- Officier d'état civil : **Gazsi Benő**, *aktő* (anyakönyvvezető)
+- Témoins : Dr. Bajor Dezső, Dr. Fazekas Imre
+- Époux : Dr. Majoros Ödön, Kramer Mária
 
-Texte manuscrit en partie illisible. Visibles :
-- Référence à des dates 1939, 1958/1960.
-- Signature « **Sekulés (?) István sk akv.** ».
-- Mentions « Budapest, X. ker… vegyesanyak. » et chiffres apparentés à des numéros d'acte (« 33-X/1960 » ?).
+## Colonne 9 — mentions marginales (lues pour la première fois)
 
-À transcrire intégralement avec aide d'un paléographe ou d'un consultant **BFL**. Hypothèses :
+### 1. Ödön reconnu ancien combattant (mai 1938)
 
-1. **Décret de magyarisation Montag → Majoros** (probablement reporté ici si validé après le mariage).
-2. **Décès de l'un des deux époux** noté en marge du registre du mariage (pratique standard de l'État civil hongrois).
-3. **Divorce** — improbable.
+> *A budapesti 1 honvéd vegyesdandár parancsnokság által kiállított 3328/1936. sz. emléklap szerint a férj „tűzharcos". – 1938. máj. […] Schöberl István s.k. aktőh.*
 
-## Recoupements
+« Selon le certificat commémoratif n° 3328/1936 délivré par le commandement de la 1re brigade mixte de honvéd de Budapest, l'époux est « tűzharcos » [ancien combattant du front]. – Mai 1938 [jour coupé par la marge]. Schöberl István, officier d'état civil adjoint. »
 
-- **Date de naissance d'Ödön** : l'acte donne « 1894 (?) ápr. 3 ». L'acte de décès 1966 donne 1884. La tradition orale 3 nov. 1888. La graphie hongroise du « 8 » et du « 9 » dans les actes manuscrits de 1918 est ambiguë → **vérification haute résolution requise**. Le fait qu'Ödön ait reçu son diplôme de jogász en décembre 1908 (cf. *Aranyoklevél* 1963) **exclut 1894** comme année de naissance.
-- **Cohabitation pré-mariage** : Ödön et Mária résident **tous deux** au V. Lipót körút 11 dès la date du mariage (19 décembre 1918). Cela contredit l'hypothèse qu'Ödön n'aurait emménagé chez son beau-père Zsigmond Kramer qu'à partir de 1920 (cf. annuaire téléphonique mai 1920 / README §2.2). La cohabitation est donc **antérieure au mariage**, ou Ödön a au moins déclaré cette adresse comme son domicile principal au moment du mariage civil.
-- **Témoins** : Dr Bajor Dezső et Dr Fazekas Imre, juristes budapestois. Cohérent avec la fonction de *törvényszéki jegyző* d'Ödön. À investiguer dans Hungaricana / annuaires des avocats Budapesti Ügyvédi Kamara.
-- **Profession** : « **törvényszéki jegyző** » (greffier de tribunal de première instance) — étape postérieure à l'« **ügyvéd** » (avocat) annoncé dans *Az Est* du 30 avril 1918. Cohérent : passage de l'avocature au siège de la magistrature entre avril et décembre 1918.
-- **Confirmation du second prénom Eliás** : la lecture « Dr. Majoros Ödön **Eliás** » sur l'acte primaire **valide définitivement** la légende de l'album famille (« Elyas »). Hypothèse reconductible : *Eliás* (= Élie) était le prénom hébraïque traditionnel de l'enfant Montag, conservé en deuxième position lors de la magyarisation patronymique Montag → Majoros.
+La loi hongroise IV de 1938 définit le *tűzharcos* comme le citoyen titulaire homologué de la **croix de troupe du roi Charles** (*Károly-csapatkereszt*) pour service au front en 1914-1918. Ödön en était donc vraisemblablement titulaire. Le statut figurait parmi les motifs d'exemption des lois antijuives de 1938 et 1939, sous des conditions qui n'ont pas été vérifiées ici ; on ne peut pas affirmer quel bénéfice il en a tiré.
+
+### 2. Conversion au luthéranisme (25 novembre 1938)
+
+> *A Budapest Deák-téri ág. h. ev. lelkészi hivatal 1543 és 1544/1938 sz. bizonyítványa szerint úgy a férj mint a feleség 1938. nov. 25-én az „ág. h. ev." vallásra tért át. – 1938. dec. 12. Dr. Majoros Ödönné s.k. bejelentő. Schöberl István s.k. aktőh.*
+
+« Selon les certificats n° 1543 et 1544/1938 du bureau pastoral évangélique luthérien de la place Deák à Budapest, l'époux **et** l'épouse se sont convertis le **25 novembre 1938** à la religion évangélique de la Confession d'Augsbourg. – 12 décembre 1938. Déclarante : Mme Dr. Majoros Ödön. »
+
+Lecture sûre pour la paroisse, la date et les deux conjoints ; **numéros de certificat probables** seulement (1543 / 1544).
+
+### Hypothèses de 2026 abandonnées
+
+La signature « Sekulés István » est en fait **Schöberl István**. Il n'y a sur l'acte ni mention de magyarisation, ni décès, ni divorce, ni les dates 1939/1958/1960 ou le « 33-X/1960 » notés auparavant.
+
+## Ce que l'acte établit
+
+- **Naissance d'Ödön : 3 avril 1884.** L'acte de décès de 1966 donne la même date, avec le lieu (Zenta). Deux actes indépendants concordent ; le « 3 novembre 1888 » de la tradition orale est écarté. *Hypothèse* : il peut venir d'une lecture de l'acte voisin sur la même page (n° 608, époux né le 3 novembre 1889).
+- **Second prénom Eliás** : confirme la légende « Elyas » de l'album.
+- **Domicile commun** V. Lipót körút 11 dès le mariage, chez les parents de Mária.
+- **Profession** : *törvényszéki jegyző* (greffier de tribunal). La presse juridique relevée en 2026 le donne déjà greffier en 1914 et 1916 ; ce n'est donc pas un changement de carrière de 1918.
+- **Témoins** : les adresses relues (VIII. Rökk Szilárd u., V. Alkotmány u. 15) suppriment la contradiction de district relevée en 2026 (« Akácfa u. est dans le VII. »).
+
+## Pistes ouvertes
+
+1. **Paroisse luthérienne de la place Deák** (*Deák téri evangélikus gyülekezet*), registre des conversions, 25.11.1938, n° 1543-1544. Ferenc, alors âgé de 15 ans, a-t-il été converti en même temps ? Une étude de la revue *Turul* (2012) signale que la série complète des registres est restée à la paroisse : s'adresser d'abord à elle, puis à l'Evangélikus Országos Levéltár.
+2. **Hadtörténelmi Levéltár** (archives militaires, Budapest) : dossier du certificat 3328/1936.

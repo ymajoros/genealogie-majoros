@@ -1,5 +1,7 @@
 # Cousinage Krámer à Nyitra (Nitra) — état 26 avril 2026 soir
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Un élément nouveau : le registre de Nyitra atteste un second **Herman Kramer**, marchand de fer à Pár n° 8 (épouse née Weinberger, fille Netti née le 23.5.1867). Il est au moins aussi bon candidat que notre Ármin pour le « Krämer Herman, *vegyeskereskedő* » de 1887, le tribunal de Nyitra couvrant tout le comitat. Notre Ármin est dit *Handelsmann* en 1878, ce qui laisse la question ouverte. La mention « droguiste » est à oublier, et « Zsigmond grossiste en alcools » est ramené à [?].
+
 ## Contexte
 
 Notre famille **Krámer Ármin/Hermán × Brunn/Braun Jozefa** vit à **Ujlak / Nyitraújlak / Veľké Zálužie** (12 km sud-ouest de Nitra), où sont nés leurs 7 enfants 1865-1881. Trois autres lignées Krámer/Krämer/Kramer documentées à **Nyitra ville** au XIXe-XXe siècle pourraient être des branches cousines, à valider.

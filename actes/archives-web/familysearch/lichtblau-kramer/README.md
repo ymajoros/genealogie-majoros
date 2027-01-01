@@ -21,18 +21,25 @@ Cet acte de mariage du fils Lichtblau Ferenc en 1928 a été identifié pour vé
 
 | Rôle | Nom | Détails |
 |---|---|---|
-| Vőlegény (marié) | **Lichtblau Ferenc** | nyomdász (imprimeur) ; izr. ; né Pest vm., **7 octobre 1898** ; domicile Budapest VIII., Hörsing u. 4 |
+| Vőlegény (marié) | **Lichtblau Ferenc** | nyomdász (imprimeur) ; izr. ; **né à Nagyvárad (Bihar)**, aujourd'hui Oradea, le **7 octobre 1898** ; domicile Budapest VIII., **Vörösmarty u. 4** |
 | Père du marié | **néhai Lichtblau Jakab** | « néhai » = feu (décédé avant 1928) |
 | Mère du marié | **néhai Krámer Rozália** | « néhai » = feu (décédée avant 1928) |
-| Menyasszony (mariée) | **Müller Szeréna** | izr. ; née Budapest VII., 5 avril 1906 ; domicile Budapest VIII., Bezerédi u. 15 |
-| Père de la mariée | Müller Károly | (vivant ; ?) |
-| Mère de la mariée | néhai Godfried Mária | « néhai » (décédée) |
-| Témoins | Elbogen Gyula, Wintermitz Károly | + signatures (Hujber József ?, anyakönyvvezető) |
+| Menyasszony (mariée) | **Müller Szeréna** | izr. ; née Budapest, 5 avril 1906 ; domicile Budapest VIII., **Dugonics u. 15** |
+| Père de la mariée | Müller Károly | |
+| Mère de la mariée | Godfried Mária | **pas** de mention « néhai » : vivante en 1928 |
+| Témoins | Elbogen Gyula (VII. Király u. 67), Winternitz Károly (Rákospalota, Dembinszky u. 27) | officier d'état civil : Hujber József |
+| **Mention marginale** | 29 octobre 1953, Dr Hámori Lajos | le mari est **déclaré mort à la date du 15 août 1944** (registre des décès, Budapest I. ; numéro incertain) |
 
 ## Confirmations indirectes
 
 - ⭐ **« néhai Krámer Rozália »** : la mère du marié est explicitement notée comme décédée avant 25.11.1928. **Cohérent avec Kozma †22.11.1925**.
 - ⭐ **Couple Lichtblau Jakab × Krámer Rozália confirmé** comme parents de Lichtblau Ferenc 1898.
+
+## Sort de Lichtblau Ferenc
+
+Une date de décès fixée par jugement au 15 août 1944, pour un homme juif de 45 ans, désigne probablement une victime de la Shoah ou du service du travail (*munkaszolgálat*). L'acte ne précise pas les circonstances.
+
+> Transcription recontrôlée sur l'image le 1er janvier 2027 : lieu de naissance, adresses et mention marginale corrigés ou ajoutés.
 
 ## Limites
 
@@ -41,7 +48,7 @@ Cet acte de mariage du fils Lichtblau Ferenc en 1928 a été identifié pour vé
   1. Son acte de **décès civil** 22.11.1925 Budapest (à chercher BFL — folder 004403xxx série 1925)
   2. Son acte de **naissance** ~1868 (probablement Nyitra ou Pest, à chercher index FS Hungary Jewish VR)
   3. Son acte de **mariage** avec Lichtblau Jakab (~1890-1898, lieu inconnu)
-  4. L'acte de **naissance de Lichtblau Ferenc 7.10.1898** Pest (folder Hungary CR Births 1898) — donnerait âges et lieux de naissance des parents
+  4. L'acte de **naissance de Lichtblau Ferenc, 7.10.1898, à Nagyvárad** (et non à Pest) — donnerait âges et lieux de naissance des parents
 
 ## Sources
 

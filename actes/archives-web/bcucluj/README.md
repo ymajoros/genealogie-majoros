@@ -61,5 +61,5 @@ Utile pour :
 ## Liens
 
 - Section principale : [README.md §3.5 bis](../../../README.md)
-- Analyse et hypothèses : [docs/analyse_szinobanyai_kramer.md](../../../docs/analyse_szinobanyai_kramer.md)
-- Téléchargements manuels : [docs/telechargements_manuels_hungaricana.md](../../../docs/telechargements_manuels_hungaricana.md)
+- Analyse et hypothèses : [docs/analyse_szinobanyai_kramer.md](../../../docs/pistes-fermees/analyse_szinobanyai_kramer.md)
+- Téléchargements manuels : [docs/telechargements_manuels_hungaricana.md](../../../docs/notes-recherche/telechargements_manuels_hungaricana.md)

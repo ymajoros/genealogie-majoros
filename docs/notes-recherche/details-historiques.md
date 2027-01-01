@@ -12,14 +12,19 @@ L'index nominatif (p. 339-343) liste les Montag :
 
 | Patronyme | Pages dans Pejin 2003 |
 |---|---|
+| Montag / Montágh (première famille citée, recensement de 1783) | 21-22 |
+| Montág Ferenc | 31 (contribuable 1813-1814) |
+| **Montág József** | 31, 35 (contribuable 1813-1814 ; avec Prág Sájer, veut construire un pressoir à huile, refusé par la ville) |
 | Montág Lévi | 21, 31 |
 | Montág Lőrinc | 31 |
 | Montag Mór (*földbirtokos* — propriétaire foncier) | 84 |
 | Montág Mózes | 21, 31 |
 | Montág Nátán | 21, 31 |
 | Montág Neuman | 31 |
+| Montag Vilmos | 281 (liste relative à la Première Guerre mondiale, apparemment les morts) |
+| Montág Wilhelm | 41 (Juifs de Zenta n'ayant pas servi dans l'armée de 1848-1849) |
 
-(relevé direct via `pdftotext -layout` — commande reproductible.)
+(Relevé `pdftotext -layout`, **complété le 1er janvier 2027** par recherche plein texte dans le corps de l'ouvrage : l'index imprimé était incomplet. Le József Montág de 1813-1814 porte le même nom que le père d'Ödön, deux à trois générations plus tôt : c'est une piste d'ancêtre, rien de plus.)
 
 ### A.2. Montag Henrik (Zenta 1882 – Auschwitz 1944)
 
@@ -35,7 +40,7 @@ L'index nominatif (p. 339-343) liste les Montag :
 Montag        Henrik                            1882               Zenta (J)                          1944         Auschwitz
 ```
 
-**[◐]** Né deux ans avant la date de naissance portée sur l'acte de décès d'Ödön (1884), **Montag Henrik est un parent très proche d'Ödön** — frère ou demi-frère. La relation précise n'est pas établie ; les fragments de registres d'état civil de Zenta (Arhiv Vojvodine) seraient nécessaires.
+**[?]** Né deux ans avant Ödön (3 avril 1884), dans la même ville, **Montag Henrik peut être un frère, un cousin ou un simple porteur du même nom**. Aucun document consulté n'établit le lien ; les registres juifs de Zenta (années 1882 et 1884) le trancheraient en donnant les parents.
 
 ## B. Le clan Heiduska à Zenta
 
@@ -57,7 +62,7 @@ Montag        Henrik                            1882               Zenta (J)    
 |---|---|---|---|---|---|
 | Heiduska Miksa | 1874 | Topolya (J) | Mészáros (boucher) | 1944 | Auschwitz |
 | Heiduska Hermina | 1882 | — | — | 1944 | Auschwitz |
-| Heiduska Bella née Miksa | 1901 | Péterréve (J) | Háztartásbeli (ménagère) | 1944 | Auschwitz |
+| Heiduska Bella (fille de Miksa ? la colonne semble être le prénom du père) | 1901 | Péterréve (J) | Háztartásbeli (ménagère) | 1944 | Auschwitz |
 | Heiduska Mátyás | 1904 | Péterréve (J) | Mészáros (boucher) | 1944 | Auschwitz |
 | Heiduska Antónia née Funck | 1928 | Zenta (J) | Tanuló (élève) | 1944 | Auschwitz |
 | Heiduska Miklós | 1934 | — | — | 1944 | Auschwitz |
@@ -97,16 +102,21 @@ Hungaricana : [KulfBelfHirek_1945_08_1__001-123, page 124](https://library.hunga
 **[✓]** **Annuaire téléphonique Budapest, mars 1948, p. 197** — fichier annexé `actes/Annuaire-telephonique-Budapest-1948-03-p197-Majoros-Odon-tanacselnok.pdf` :
 
 ```
-Majoros Ödön dr. törvényszéki tanácselnök. V Pozsonyi-út 3          0120-284
+Majoros Ferenc dr., V. Pozsonyi-út 3.                              ○120-284
+Majoros Ödön dr. törvényszéki tanácselnök. V Pozsonyi-út 3          ⊗120-284
 ```
 
 Hungaricana : [FszekCimNevTarak_20_019_12, page 197](https://library.hungaricana.hu/en/view/FszekCimNevTarak_20_019_12/?pg=197&layout=s)
 
+Ferenc et Ödön ont chacun leur ligne, à la même adresse et avec le **même numéro** (120-284, précédé d'un symbole que l'OCR avait pris pour un zéro). Ferenc, 24 ans, vit donc encore chez ses parents quelques mois avant Varsovie.
+
 ![Annuaire téléphonique Budapest, mars 1948, p. 197 — Majoros Ödön dr. törvényszéki tanácselnök, V. Pozsonyi út 3](../../actes/extraits/Annuaire-telephonique-Budapest-1948-03-p197-Majoros-Odon-tanacselnok-1.jpg)
 
-## D. Activité commerciale de Zsigmond Kramer — sources Hungaricana
+## D. Un Kramer Zsigmond négociant en alcools : le nôtre ? — sources Hungaricana
 
-**[✓ *documenté*]** **Kramer Zsigmond est bien un grossiste en alcools à Budapest** — liqueurs, rhum, cognac et divers (*likőr, rum, cognac és különféle*). La consultation plein-texte de Hungaricana (session authentifiée, 19 avril 2026) confirme l'attribution sur **trois sources indépendantes** :
+> ⚠ **Attribution ramenée à [?] le 1er janvier 2027.** Les deux fac-similés archivés (D.1 et D.2) ne sont **pas les bonnes pages** : aucun Kramer Zsigmond n'y figure. Les extraits ci-dessous ne reposent donc que sur des lectures en ligne et de l'OCR d'avril 2026. Par ailleurs, les actes d'état civil donnent au nôtre d'autres métiers et d'autres adresses : **épicier** (*fűszerkereskedő*) à VI. Fóthi út 29 en 1898, **employé privé** (*magántisztviselő*) à V. Lipót körút 11 en 1928. Le nom n'était pas unique à Budapest (voir §F). L'identité reste plausible, non prouvée.
+
+**[?]** Un **Kramer Zsigmond, négociant en alcools à Budapest** — liqueurs, rhum, cognac et divers (*likőr, rum, cognac és különféle*) — apparaît dans trois publications (consultation Hungaricana du 19 avril 2026) :
 
 ### D.1. Tolnay 1898
 
@@ -115,16 +125,18 @@ Hungaricana : [FszekCimNevTarak_20_019_12, page 197](https://library.hungaricana
 
 **Adresse commerciale : VII. kerület, Százház utca 23** (quartier Erzsébetváros, Budapest).
 
-![Tolnay 1898, II. szakasz, p. 383 — Kramer Zsigmond VII Százház u. 23, likőr, rum, cognac és különféle](../../actes/extraits/Tolnay-Budapest-1898-p383-Kramer-Zsigmond-1.jpg)
+⚠ Le fichier `actes/Tolnay-Budapest-1898-p383-Kramer-Zsigmond.pdf` et son extrait montrent la **p. 313 imprimée** (sociétés, de Kriegner à Lasar), sans Kramer Zsigmond. La p. 383 est à re-télécharger.
 
 ### D.2. Központi Értesítő 1897 — enregistrement de société
 
 > …Kramer Zsig­mond, Pánisz Sándor fakereskedő Szent Endrei lakos. Főtelep Budapest. Kramer Zsigmond likőr, rum, cognac és különféle …
 > — *Központi Értesítő, 1897, n° 28 (4 avril 1897), p. 339*
 
-La société est déclarée avec Pánisz Sándor, négociant en bois résidant à Szentendre ; siège principal à Budapest.
+Lecture en ligne de l'inscription : n° **7938/1**, 12 mars 1897, *« Kramer Zsigmond, likőr, rum, cognac és különféle szeszes italok gyári raktára üzlettulajdonos, budapesti lakos »* (dépôt d'usine de liqueurs, rhum, cognac et autres spiritueux).
 
-![Központi Értesítő, 1897 n° 28 (4 avril 1897), p. 339 — enregistrement de la société Kramer Zsigmond](../../actes/extraits/KozpontiErtesito-1897-szam28-p339-Kramer-Zsigmond-1.jpg)
+⚠ **Association avec Pánisz Sándor : très probablement une erreur.** Sur la page voisine, seule visible ici, le tableau liste des entreprises individuelles, une par ligne. Pánisz Sándor, marchand de bois à Szentendre, a sa propre inscription (n° 7910/1) ; l'OCR a dû fondre deux lignes. À vérifier sur la p. 339.
+
+⚠ Le fichier `actes/KozpontiErtesito-1897-szam28-p339-Kramer-Zsigmond.pdf` et son extrait montrent la **p. 340 imprimée** (Ditrichstein Mór, Blau Dániel, Virág Kálmán…), sans Kramer Zsigmond. La bonne page est la précédente : [viewer `pg=338`](https://library.hungaricana.hu/en/view/SZTNH_KozpontiErtesito_1897/?pg=338&layout=s).
 
 ### D.3. Központi Értesítő 1898 — index annuel
 
@@ -146,9 +158,9 @@ La société est déclarée avec Pánisz Sándor, négociant en bois résidant �
 
 ### E.1. Autre adresse commerciale (1918, 1928)
 
-**[✓ *documenté*]** **Fővárosi Közlöny, 22 février 1918**, mentionne « *Kramer Zsigmond és neje VII Czobor u…* » — Kramer Zsigmond et son épouse à VII. Czobor utca (probablement une propriété foncière ou locative).
+**[?]** **Fővárosi Közlöny, 22 février 1918**, mentionne « *Kramer Zsigmond és neje VII Czobor u…* » — Kramer Zsigmond et son épouse à VII. Czobor utca. Identité non établie.
 
-**[✓ *documenté*]** **Budapesti Czim- és Lakásjegyzék, 1928** (section *F) Gyárosok, iparosok és kereskedők czímjegyzéke*, p. 1846) : « *Kramer Zsigmond VIII Tisza Kálmán tér 28* » — au moment de son décès, activité/propriété également au VIII. Tisza Kálmán tér 28 (aujourd'hui II. János Pál pápa tér).
+**[?]** **Budapesti Czim- és Lakásjegyzék, 1928** (section *F) Gyárosok, iparosok és kereskedők czímjegyzéke*, p. 1846) : « *Kramer Zsigmond VIII Tisza Kálmán tér 28* » (aujourd'hui II. János Pál pápa tér). L'acte de décès de mai 1928 dit notre Zsigmond employé privé, et non commerçant : homonymie possible.
 
 ## F. Homonymes Kramer Zsigmond à écarter
 
@@ -157,6 +169,8 @@ La recherche Hungaricana retourne plusieurs *Kramer Zsigmond* distincts qu'il ne
 - **Krámer Zsigmond de Nyír-Bogdány (comitat Szabolcs)** — vend des pommes de terre dans *Nyírvidék*, 1903 ; fiançailles avec Heller Róza annoncées *Nyírvidék* 1892 ; figure au registre d'élève du gymnase évangélique de Nyíregyháza en 1877. Autre individu.
 - **Kramer Zsigmond de Sopron** (registre des propriétaires de maisons du centre historique) — probable famille distincte, XVIIIᵉ-XIXᵉ.
 
-Notre Kramer Zsigmond est spécifiquement **celui de Budapest, VII. Százház u. 23 puis VIII. Tisza Kálmán tér 28 (commerce) / V. Lipót-körút 11 (domicile 1920, cohabitant avec Dr Majoros Ödön)**, marié à Beck Sarolta, beau-père de Dr. Majoros Ödön, décédé 16 mai 1928.
+- **Kramer Zsigmond × Berger Rozália**, à Budapest : noces d'argent le 20 mars 1923, *művezető* (chef d'atelier) de la visserie Kaszab (*Egyenlőség*, 1923). Ce n'est donc pas lui non plus le négociant en alcools, mais il montre que le nom n'était pas unique à Budapest.
+
+Notre Kramer Zsigmond est celui de **VI. Fóthi út 29 (1898), puis V. Lipót-körút 11 (1918-1928)**, né à Nyitraújlak le 24 décembre 1871, marié à Beck Sarolta, beau-père de Dr. Majoros Ödön, décédé le 16 mai 1928. Son identité avec le négociant de VII. Százház u. 23 et VIII. Tisza Kálmán tér 28 reste à démontrer.
 
 Analyse complète de la confusion avec les *szinóbányai Kramer* (homonymes anoblis) : voir [pistes-fermees/famille_szinobanyai_kramer_homonyme.md](../pistes-fermees/famille_szinobanyai_kramer_homonyme.md) et [pistes-fermees/analyse_lien_zsigmond_szinobanyai.md](../pistes-fermees/analyse_lien_zsigmond_szinobanyai.md).

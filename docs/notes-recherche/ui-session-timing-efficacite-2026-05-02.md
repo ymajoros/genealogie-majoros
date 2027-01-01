@@ -75,10 +75,10 @@ Après que les 3 agents curl ont rapporté ce qu'ils pouvaient (FS bloqué auth,
 
 ### B. ARK Kantor 1947 — RÉVISION
 
-- **L'ARK `1:1:69VG-XPNZ` du package Michel renvoie HTTP 404** aujourd'hui (« Page Not Found » depuis l'UI).
-- Sur le screenshot Michel daté du Fri Mar 08 2026 (capture FS), l'ARK `69VG-XPNZ` était valide ET indexait Ladislas Kantor avec le sexe **erroné « Female »** + autres détails (Sigismundo Kramer + Charlotte Beck).
+- **L'ARK `1:1:69VG-XPNZ` renvoie HTTP 404** (« Page Not Found » depuis l'UI). *Explication trouvée le 1.1.2027 : ce n'est pas l'ARK de la capture, qui porte `1:1:QVV9-GP6Z`.*
+- La capture transmise par Michel cite « Fri Mar 08 » (donc 2024, et non 2026) ; le « Female » qu'on y lit est le sexe de la mère, pas une erreur sur Ladislas. Le père y est indexé « Kramere Sigismond ».
 - La collection 2140223 est listée comme « partiellement indexée » : *Some of these records have been indexed and are searchable as part of this collection. Additional images and indexes will be published as they become available.*
-- **Hypothèse** : FS a re-indexé entre mars et mai 2026 — l'ARK ancien est obsolète, le nouvel ARK n'est pas immédiatement trouvable par recherche nominative.
+- ~~Hypothèse : FS a re-indexé entre mars et mai 2026~~ : sans objet.
 
 ### C. Hungaricana ADT — confirmation Almanach ELTE 1903-04
 

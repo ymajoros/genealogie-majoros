@@ -21,7 +21,7 @@
 |---|---|
 | Name | Majoros Ödön |
 | Sex | Férfi (homme) |
-| Birth Date | 1884 |
+| Birth Date | 1884 *(index ; l'image donne la date complète : **Zenta, 3 avril 1884**)* |
 | Death Date | 1966. augusztus 12. / 12 Aug 1966 |
 | Event Type | Death Registration |
 | Event Date | 1966. augusztus 15. / 15 Aug 1966 |
@@ -68,10 +68,29 @@
 - **Montag József** (père — lecture directe de l'image ; indexé « Majoros József » en ligne)
 - Kramer Majoros Mária (épouse)
 
+## Lecture complète de l'image (1er janvier 2027)
+
+| Champ | Valeur |
+|---|---|
+| Acte | n° **978**, p. 196, Budapest XIV. kerület, enregistré le 15 août 1966 (officier : Garda Endréné) |
+| Décès | **12 août 1966**, Budapest XIV, **Amerikai út 53** |
+| Défunt | Majoros Ödön, retraité (*nyugdíjas*), marié |
+| Naissance | **Zenta, 3 avril 1884** |
+| Domicile | **Budapest XIII, Pozsonyi út 3** |
+| Parents | **Montag József**, **Heiduska Zsófia** |
+| Épouse | **Kramer Mária**, mariage : **Budapest V., 1918** |
+| Cause | *szívelégtelenség* (insuffisance cardiaque) |
+
+- La date de naissance est identique à celle de l'acte de mariage de 1918 : deux actes indépendants, question close.
+- **Lieu du décès** : une photo de 1960 (collection Fortepan) localise l'hôpital de charité de la communauté juive (*MAZSIHISZ Szeretetkórház*) à Amerikai út 53-55. Ödön y est donc très probablement mort, bien que converti au luthéranisme en 1938. Source : [Fortepan / Hungaricana](https://gallery.hungaricana.hu/en/Fortepan/1131725).
+- Kramer Júlia, tante de Mária, était aussi domiciliée Pozsonyi út 3 à sa mort en 1962, et elle est morte à la même adresse, Amerikai út 53 : [acte](familysearch/Kramer_Julia_deces_1962-10-21_civil.md).
+- Pozsonyi út 3 est toujours la même adresse : le quartier était compté dans le V. arrondissement avant la réforme de 1950, dans le XIII. ensuite.
+
 ## Image intégrale localement archivée
 
 - `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg` (haute résolution 5973×4196 px)
 - `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978_preview.jpg` (aperçu basse résolution)
+- `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978-registre.jpg` : **copie identique** (même empreinte MD5) du premier fichier, et non une seconde source.
 
 ---
 

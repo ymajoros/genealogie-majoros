@@ -8,9 +8,11 @@
 - Date d'édition : 1901
 - Lieu : Pécs
 
-## Pourquoi ce faire-part nous concerne
+## Pourquoi ce faire-part est conservé
 
-C'est **l'unique résultat OSZK** quand on cherche `"Krámer Ármin"` (entre guillemets). Il établit la **filiation maternelle** de notre Zsigmond Kramer (†1928).
+> ⚠ **Interprétation abandonnée (1er janvier 2027).** Ce faire-part avait servi à donner « Beck Nina » pour mère à notre Zsigmond Kramer. Sa mère est **Brunn Jozefa** (acte de décès de 1928, registre de Nyitra), et elle vivait encore en 1901. Le « Kramer Ármin » cité ici est donc très probablement un **homonyme**.
+
+C'était l'unique résultat OSZK pour `"Krámer Ármin"`. Il reste archivé comme fausse piste documentée. La transcription ci-dessous a été recontrôlée sur l'image.
 
 ## Texte intégral (OCR corrigé)
 
@@ -36,34 +38,10 @@ C'est **l'unique résultat OSZK** quand on cherche `"Krámer Ármin"` (entre gui
 - **Kramer Ármin** — sógor (beau-frère)
 - **[Beck Márton, Beck Nina (férj. Kramer Árminné), Beck Zsigmond]** — testvérei (frères/sœurs)
 
-## Faits établis pour notre arbre
+## Ce qu'il établit, pour cette autre famille
 
-### Branche Beck (maternelle de Zsigmond Kramer)
-- **Beck János × Stein Rozália** = parents de Beck Gizella, donc **grands-parents maternels de notre Zsigmond Kramer**
-- Stein Rozália toujours vivante en 1901
-- Fratrie Beck (au moins 4 enfants) :
-  - **Beck Nina** ↔ mariée à **Kramer Ármin** = mère de notre Zsigmond
-  - Beck Márton
-  - Beck Zsigmond (oncle, probable parrain de prénom de notre Zsigmond)
-  - Beck Gizella (1872-1901), mariée à Stern József à Pécs
+- Beck János × Stein Rozália (vivante en 1901), parents de Gizella, Nina, Márton et Zsigmond Beck.
+- Beck Nina, épouse d'un Kramer Ármin vivant en janvier 1901.
+- Beck Gizella, née vers 1872, mariée vers 1893 à Stern József, morte à Pécs le 6 janvier 1901.
 
-### Branche Kramer (paternelle)
-- **Kramer Ármin** est confirmé comme *sógor* (beau-frère par alliance) de la fratrie Beck
-- Vivant en 1901
-
-## Dates et déductions
-
-- Beck Gizella née ~1872 (29 ans en 1901), mariée ~1893 (mariage de 8 ans)
-- Notre Zsigmond Kramer né en 1872 (cf. acte civil 1928)
-  → Si Zsigmond et sa tante Gizella sont contemporains, Beck Nina (mère) doit être l'aînée — née probablement 1850-1865
-
-## Tension à résoudre
-
-L'index FamilySearch de l'acte civil 1928 indique la mère « **née Braun** ». Le faire-part 1901 atteste « **Beck Nina mariée Kramer Árminné** ».
-
-Hypothèses pour expliquer la divergence :
-1. Erreur d'indexation FamilySearch (à vérifier sur l'image originale de l'acte 785)
-2. Ármin a eu deux épouses successives (mère biologique différente de la belle-mère)
-3. « Braun » serait le nom de jeune fille de **Stein Rozália** par erreur (mais le faire-part dit Stein) — donc improbable
-
-→ **Action** : capturer l'image de l'acte civil 785 sur FamilySearch pour lever l'ambiguïté.
+Aucun lien établi avec nos Kramer d'Ujlak, ni avec les Beck de Komárom (Lipót × Rauschnitz Mária, parents de Sarolta).

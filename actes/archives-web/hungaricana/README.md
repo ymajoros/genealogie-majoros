@@ -135,7 +135,7 @@
 
 ## À exporter
 
-Voir [../../docs/telechargements_manuels_hungaricana.md](../../docs/telechargements_manuels_hungaricana.md) pour la liste actualisée.
+Voir [../../docs/telechargements_manuels_hungaricana.md](../../../docs/notes-recherche/telechargements_manuels_hungaricana.md) pour la liste actualisée.
 
 Priorités :
 1. **BPSZKJ_1909 pages 1268-1271** — séance du 23 juin, fondation Jakab × Janka (actuellement on a pg=806 = table des matières, pas la séance elle-même).

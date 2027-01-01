@@ -1,5 +1,7 @@
 # Recoupement Hungaricana ADT des 3 pièces de Michel — 2 mai 2026 (soir)
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Mariage : **10 décembre 1918, n° 607**. Témoins : Bajor, **VIII. Rökk Szilárd u.** ; Fazekas, **V. Alkotmány u. 15** (il n'y a donc plus de contradiction de district). Kantor : passeport du **8.8.1946**, visa n° 2673 sans jour, cinq mois au plus entre Budapest et Rio. **Homonymes à retirer** : le *cégvezető* fêté en 1929 pour 30 ans de carrière (László est né en 1903) et le Zsigmond de 1876 (le nôtre avait 4 ans). **Identifications ramenées à [?]** : les survivants de Szolnok, le *Hídverők* de 1959, les mentions de commerce d'alcools et le domaine de 1 300 arpents à vendre en 1916.
+
 Méthode : ~45 requêtes ciblées via `https://adt.arcanum.com/hu/search/results/?list=<base64url>` + ouverture de pages SSR pour extraction de snippets. Aucun navigateur, tout en cURL parallèle. Toutes les références ci-dessous sont des hits ADT vérifiés.
 
 ## A. Annonce de mariage / fiançailles 1918
@@ -21,15 +23,14 @@ Multiples sources convergentes :
 - **1926** *Fővárosi Közlöny* : *Bajor Dezső Szül. 1886, izr., orvostudori oklevél, törvényszéki orvostani intézet díjtalan gyakornok*
 - **1929+** : V. Mária Valéria u. 12, **belgyógyász főorvos**, président de la *Lipótvárosi Orvosi Társaság* (1943, *Képes Családi Lapok*)
 
-→ Témoin du mariage 1918 = probablement **médecin de famille**, pas confrère juriste. La lecture « V. Pekk u. » sur l'acte est probablement OCR/paléographique douteuse (pas trace ADT de cette adresse).
+→ Témoin du mariage 1918 = probablement **médecin de famille**, pas confrère juriste. L'adresse de l'acte, relue, est **VIII. Rökk Szilárd u.**
 
 ### Dr Fazekas Imre = trop d'homonymes
 
 - avocat à Nagyvárad mort par suicide 1899 (*Szabadság*) — exclu
 - scénariste/écrivain années 1920s (*Az Est hármaskönyve* 1924) — possible
 - avocat budapestois actif années 1930 (*Bp Közlöny* 1934-01-03, 1947-11-09)
-- aucune trace d'un Fazekas Imre avocat à V. Akácfa u. 15 en 1916-1918
-- → **Akácfa u. 15 est en VII. ker (pas V.)** — quartier juif de Pest. Recherche à reprendre avec correction de district.
+- → l'adresse relue est **V. Alkotmány u. 15** : recherche à reprendre avec elle
 
 ## C. Diplôme Ödön — RÉVISION : Budapest d'abord, Kolozsvár ensuite
 
@@ -59,22 +60,22 @@ Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
 |---|---|---|
 | 1903 | inscription faculté droit Budapest comme « Montág Ödön » | ELTE_Almanach_1903 p.144 |
 | 1905-08-26 | magyarisation Montag → Majoros (Zenta) | Pesti Napló/Hírlap/Az Ujság/Magyarország 1905-08-26 |
-| 1908-12-23 | doctorat en droit (943-1908/9), Kolozsvár | pièce 2 (à vérifier ds annuaire 1907-08) |
+| 1908-12-23 | diplôme de droit (913-1908/9), Kolozsvár | pièce 2 (à vérifier ds annuaire 1907-08) |
 | 1910-03-26 | duel au sabre vs « Jenő, igazgatója a Művészház », ügyvédjelölt | Az Ujság 1910-03/2 |
 | 1913-04-15 | nomination par le ministre — ítélőtábla | Igazságügyi Közlöny 1913 |
 | 1914-06-25 | nommé jegyző au tribunal de commerce et change Bp | Pesti Hírlap, Pesti Napló, Bp Hírlap 1914-06-26 |
 | 1914-09-10 | mutation marosvásárhelyi ítélőtábla | Bp Közlöny 1914-09-10 ; Igazságügyi Közlöny 1914 |
 | 1916-04-26 | jegyző au 62e régiment d'infanterie, *hadbíró* | Bp Közlöny 1916-04-26 |
 | 1918-04-30 | fiançailles avec Krámer Mariska, *cs. és kir. tart. főhadnagy hadbíró* | Az Est, Pesti Hírlap |
-| 1918-12-19 | **mariage civil**, Bp 19.12.1918 acte 203 (pièce 1) | — |
+| 1918-12-10 | **mariage civil**, Bp V., acte 607, p. 203 (pièce 1) | — |
 | 1920-1939 | ügyvéd, V. Lipót körút 11 ; nombreuses missions de *vagyonfelügyelő / csődbiztos / tömeggondnok* | TisztiCimtar + Bp Közlöny |
 | 1942-43 | annuaire téléphonique Bp comme *ügyvéd*, V. Pozsonyi út | Postamuzeum_Telefonkonyv_1942/1943 |
 | 1945-08-05 | nommé **tanácselnök** au tribunal de Budapest | *Magyar Közlöny* 1945, *Népszava* 1945-08-05 |
 | 1946-10 | siège dans le tribunal d'épuration ; tensions avec avocat Galovits (causes Szennik György) | *Szabadság* 1946-10 |
 | 1950-07-31 | « budapesti polgári törvényszéki elnök » dans réorganisation judiciaire | Igazságügyi Közlöny 1950 |
-| 1959 | listé dans *Hídverők* 1959/10 (annuaire émigré juristes Pfaffenberg, RFA) | EML_Hidverok_1959 |
+| 1959 [?] | homonyme probable, listé dans *Hídverők* 1959/10 (annuaire émigré juristes Pfaffenberg, RFA) | EML_Hidverok_1959 |
 | 1963-09-16 | aranyoklevél Szeged (pièce 3) | — |
-| **1966-08-14/15** | **décès** (« nemes szíve megszűnt dobogni ») ; crémation 1966-08-17 au X. ker. új köztemető | *Magyar Nemzet* 1966-08-16, *Népszabadság* 1966-08-16 |
+| **1966-08-12** | **décès** (date de l'acte civil n° 978) (« nemes szíve megszűnt dobogni ») ; crémation 1966-08-17 au X. ker. új köztemető | *Magyar Nemzet* 1966-08-16, *Népszabadság* 1966-08-16 |
 | 1966-09-21 | sirkőavatás (pose de pierre tombale) | *Magyar Nemzet* 1966-09-21 |
 
 → Veuve : Dr Majoros Ödönné (= Krámer Mária) ; **fils unique : dr Majoros Ferenc** (confirmé par la nécrologie).
@@ -92,7 +93,7 @@ Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
 - **Né 1903 à Budapest, izr.**, élève au **Evangélikus Gimnázium de Budapest** 1913-1917 (5 années consécutives) — annuaires confirmés
 - **Okleveles vegyészmérnök** (ingénieur chimiste diplômé) — ⭐ confirme la profession brésilienne *técnico-químico*
 - **Brevet hongrois n° 95816 (déc. 1927)** = « Eljárás intenzív… » (procédé intensif). Source : *Bányászati és Kohászati Lapok* 1928, *Vegyi Ipar* 1928
-- **Cégvezető chez Klein és Fia Finom Vegyészeti Gyár**, fêté pour ses **30 ans de carrière en oct. 1929** (*Vegyi Ipar* 1929-10-18, *Az Illatszerész* 1929-11-15) — collègue de Sik Béla
+- ~~Cégvezető chez Klein és Fia Finom Vegyészeti Gyár~~ **(homonyme : László est né en 1903)**, fêté pour ses **30 ans de carrière en oct. 1929** (*Vegyi Ipar* 1929-10-18, *Az Illatszerész* 1929-11-15) — collègue de Sik Béla
 - Aussi activité de fabrication de savons (*Az Illatszerész* 1924-1925-1928 : Kramer László dans listes de souscriptions de savonneries)
 
 ### ⭐⭐ Mariage László × **Bokor Panni** — 16 décembre 1933
@@ -107,30 +108,27 @@ Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
 
 - **Annuaire téléphonique Bp 1943** : « **Kramer László dr, VII Vörösmarty u 7** » — adresse de leur ménage, pas chez les parents
 
-### ⭐⭐ Survie à la Shoah — SZOLNOK
+### [?] Deux survivants homonymes à Szolnok
 
 - ***Magyar Jövő* (NY) 1945-07-21** — liste de survivants : 
   > « Kramer László Szolnok Baross u 84 » + « Kramer Mária Szolnok Baross u 84 »
 
-→ **Le frère et la sœur ont survécu ensemble à Szolnok**, Baross u 84, pendant et après la guerre. Mária = Dr Majoros Ödönné (sa sœur). Donc :
-- Le couple Majoros Ödön × Mária ne fut pas à Budapest pendant 1944-45
-- László (sans Bokor Panni — son sort à elle reste à investiguer) était également à Szolnok
-- **Bokor Panni** : possiblement décédée pendant la Shoah (1944) ; à confirmer Yad Vashem
+→ Identification **non établie** : les deux noms sont courants et la sœur de László s'appelait officiellement Majoros Ödönné depuis 1918. On n'en tire rien sur la présence du couple Majoros à Budapest en 1944-1945, ni sur le sort de Bokor Panni.
 
 ### Émigration 1946
 
 - **Annonce indépendante 1946-10** (*Magyar Nép* Nyíregyháza, *Szabad Magyarország* Miskolc) : Krámer László figure dans des listes — peut-être homonyme
 - Pas d'annonce de départ trouvée
-- → La pièce 3 (DEE São Paulo 1947) confirme : passeport hongrois 8.3.1946, visa Paris 19.12.1946, débarquement Rio 10.1.1947
+- → La pièce 3 (DEE São Paulo 1947) confirme : passeport hongrois 8.8.1946, visa Paris n° 2673 (1946), débarquement Rio 10.1.1947
 
 ### ⭐ Trace au Brésil — *Új Kelet* 1965-07-08 (Tel-Aviv, Hongrois en diaspora)
 
-- « Kramer László Sao Paulo, R. Los Ingleses » → confirme l'émigration et donne **une adresse 1965 à São Paulo (Rua Los Ingleses)** — quartier à identifier
+- « Kramer László Sao Paulo, R. Los Ingleses » → confirme l'émigration et donne **une adresse 1965 à São Paulo** : Rua dos Ingleses, Morro dos Ingleses (Bela Vista), sous réserve d'homonymie
 
 ## H. Krámer Zsigmond — compléments
 
-- **1876** *Munkás-Heti-Krónika* : nombreuses contributions aux caisses d'usines (Erzsébet gőzmalom etc.) → soutien aux mouvements ouvriers très tôt
-- **1897-04-25** *Magyar Lloyd* : « Kramer Zsigmond, **szeszesitalok**, V Károly körút 26 » — première adresse commerciale connue
+- ~~1876~~ **(homonyme : Zsigmond avait 4 ans)** *Munkás-Heti-Krónika* : nombreuses contributions aux caisses d'usines (Erzsébet gőzmalom etc.) → soutien aux mouvements ouvriers très tôt
+- **[?] 1897-04-25** *Magyar Lloyd* : « Kramer Zsigmond, **szeszesitalok**, V Károly körút 26 » — première adresse commerciale connue
 - **1915-05-23** *Az Ujság* : Kramer Zsigmond souscrit **10 000 K** à un emprunt de guerre
 - **1916-07-30** *Pesti Hírlap* : annonce de vente d'un *birtok 1300 hold szeszgyárral* (domaine de **1300 arpents (~750 ha) avec distillerie**) — adresse propriétaire **V. Lipót körút 11** dès **avant 1916**
 - **1920** annuaire téléphonique : « Kramer Zsigmond lakása és Majoros Ödön dr, V Lipót körút 11 » — cohabitation gendre/beau-père dès la première édition d'après-guerre
@@ -160,16 +158,16 @@ Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
 4. **Adresse 1965 Sao Paulo, R. Los Ingleses** : Centro de Memória Museu Judaico SP
 5. **Brevet hongrois 95816** : Hivatal Iparvédelmi Központ, recherche complète
 6. **Klein és Fia Finom Vegyészeti Gyár** : composition en 1929-1944, devenir post-aryanisation 1944
-7. **Naissance László 1903 Budapest** : district probable VII. (cohérent avec adresse Vörösmarty 7 en 1943)
+7. **Naissance László 1903 Budapest** : district VI. d'abord (Fóthi út 29 en 1898), puis VII. et V.
 
 ## Rectifications à apporter
 
-1. ❌ « Pekk u. » comme adresse Bajor Dezső est probablement une erreur de lecture — le médecin Bajor Dezső est listé en V. Mária Valéria u. 12 dans les années 1929+, et en V. Arany János u. 33 en 1916.
+1. ✓ « Pekk u. » était une erreur de lecture : l'acte donne VIII. Rökk Szilárd u. Le médecin Bajor Dezső est listé en V. Mária Valéria u. 12 dans les années 1929+, et en V. Arany János u. 33 en 1916.
 2. ❌ « avocat » pour Bajor Dezső — c'est un **médecin** (orvos)
-3. ❌ « émigré au Brésil en 1946 » — départ Bp **8.3.1946**, débarquement Rio **10.1.1947** (10 mois en France, visa Paris 19.12.1946)
+3. ❌ « émigré au Brésil en 1946 » — passeport du **8.8.1946**, débarquement Rio **10.1.1947** (cinq mois au plus entre les deux)
 4. ❌ Le faire-part 1937 « dr. Kramer Lászlóné menye » désignait **Bokor Panni** (mariée à László depuis 1933)
 5. ✓ Magyarisation Montag → Majoros = **26 août 1905** (avant inconnue)
 6. ✓ Naissance d'Ödön après **août 1881** (mineur en 1905)
-7. ⭐ Frère et sœur Kramer ensemble à **Szolnok Baross u 84** 1944-1945
+7. ~~Frère et sœur Kramer ensemble à Szolnok Baross u 84 1944-1945~~ : non établi
 
 Aucune donnée inventée. Tous les hits ADT sont vérifiés en source SSR.

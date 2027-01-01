@@ -1,5 +1,7 @@
 # Krámer Ármin = Hermann Kramer ; origine **Ujlak (Nyitra)** confirmée — 26 avril 2026
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Les sept actes ont été lus sur image. **Regi et Adolf sont bien nés à Ujlak, registre de Nyitra** : le « Temes » est une erreur d'index. **Sali est une fille.** Le père est *Oeconom* (1865-1867), boulanger (dès 1871), *Handelsmann* (1878). L'autre Netti (23.5.1867) est la fille d'un **Herman Kramer, marchand de fer à Pár n° 8**, et de la née Weinberger : couple distinct, les hypothèses 2 et 3 plus bas sont closes. « Regi = Róza » est réfuté : **Róza est Sali** ([mariage de 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md)). Détail des sept entrées : [README du dossier](../../actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md).
+
 ## Découverte majeure
 
 L'index FS « Hungary, Jewish Vital Records Index, 1800-1945 » (collection **1857881**) contient une entrée :
@@ -38,11 +40,11 @@ Recherche FS `q.fatherGivenName=Herman + q.motherGivenName=Josefine + q.motherSu
 | Ord | Enfant (index FS) | Date naissance | Lieu (index) | Notes |
 |---|---|---|---|---|
 | 1 | **Kramer Netti** | 7 mai 1865 | Ujlak, **Nyitra** | aînée — destin inconnu |
-| 2 | **Kramer Regi(na)** | 5 mars 1867 | Ujlak, **Temes** ⚠️ | = probable Krammer Róza (1871-1933 Bp) — date différente |
+| 2 | **Kramer Regi(na)** | 5 mars 1867 | Ujlak, **Temes** ⚠️ | destin inconnu ; ce n'est pas Róza |
 | 3 | **Kramer Sigmund** | **24 décembre 1871** | Ujlak, **Nyitra** | ⭐ = notre Zsigmond — nouvelle date précise (Kozma DB disait 1872) |
-| 4 | **Krámer Sali** | 15 juillet 1873 | Ujlak, **Nyitra** | nouveau — destin inconnu |
+| 4 | **Krámer Sali** | 15 juillet 1873 | Ujlak, **Nyitra** | = **Róza / Rozália**, ⚭ Perlhäfter 1920, †1933 |
 | 5 | **Krámer Julie** | 1 janvier 1877 | Ujlak, **Nyitra** | = notre Júlia (Frank Mórné, †1962) |
-| 6 | **Krámer Isák** | 11 décembre 1878 | Ujlak, **Nyitra** | nouveau — possible = Sámuel (mariage 1924 Göttler Fanni) sous prénom hébreu Isák |
+| 6 | **Krámer Isák** | 11 décembre 1878 | Ujlak, **Nyitra** | destin inconnu ; **ce n'est pas Sámuel**, né en 1869 |
 | 7 | **Krámer Adolf** | 12 août 1881 | Ujlak, **Temes** ⚠️ | nouveau — destin inconnu |
 
 **Anomalie « Ujlak, Temes »** (Regi 1867 + Adolf 1881) : Temes est un comitat différent (Banat sud Hongrie, aujourd'hui Roumanie/Serbie). Plusieurs Ujlak existaient (Nyitraújlak, Pozsonyújlak, Vágújlak…). Hypothèses :
@@ -50,17 +52,17 @@ Recherche FS `q.fatherGivenName=Herman + q.motherGivenName=Josefine + q.motherSu
 - **Vraie résidence Temes** transitoire — improbable (la famille bouge entre Nyitra et Temes ? pas crédible)
 - **Autre couple Kramer Herman × Braun Josefine homonyme** dans le sud — improbable (mêmes parents exacts)
 
-Vérification à faire sur les images sources des actes 1867 et 1881.
+✓ Vérifié sur image le 1er janvier 2027 : les deux actes sont dans le registre de Nyitra, à Ujlak. Erreur d'indexation.
 
 **Découvertes-clés** :
 - ⭐ **Zsigmond né 24.12.1871** (et non 1872 comme estimé Kozma DB) — confirmé par index FS Hungary Jewish VR
 - ⭐ **3 enfants supplémentaires inconnus** auparavant : Sali (1873), Isák (1878), Adolf (1881)
 - ⭐ **Júlia 1877** confirmée parfaitement (date exacte 1.1.1877)
-- ⭐ **Regi 1867** = probable Krammer Róza (Regi = Regina = Rozália), avec date ajustée
+- ❌ **Regi 1867** = Krammer Róza : réfuté, Róza est Sali, née le 15.7.1873
 
-**Sámuel marié 1924** : probablement = **Isák 1878** (prénom hébreu Isák / civil Sámuel, usage juif courant), ou Sali si masculin (Sali peut être Salamon).
+**Sámuel marié en 1924** : tranché le 1er janvier 2027. Son [acte de mariage](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) le dit né à Nyitraújlak le **13 février 1869** : c'est un huitième enfant, que la recherche par parents n'avait pas renvoyé.
 
-→ **Notre lignée Kramer-Brunn Jozefa = 7 enfants confirmés par index FS**, tous nés à Ujlak (NW Hongrie, Nyitra) entre 1865 et 1881.
+→ **Notre lignée Kramer-Brunn Jozefa = 7 enfants confirmés par index FS, 8 avec Sámuel**, tous nés à Ujlak (NW Hongrie, Nyitra) entre 1865 et 1881.
 
 ### 3.bis. ARK FamilySearch des 7 actes de naissance — **TOUS TÉLÉCHARGÉS 26.4.2026**
 
@@ -126,7 +128,7 @@ Les szinóbányai Kramer (Ignácz Kramer 1789-1881) habitaient **Pest** (Nagy Ko
 1. **Image 64 de Item 6 folder 004542024** — fac-similé de la naissance de Netti 1865 (entrée 207, page 71)
 2. **Acte de mariage Ármin × Brunn Jozefa ~1862-1864** — chercher dans le même Item 6, sections mariages
 3. **Acte de naissance Krámer Zsigmond 1872 Nyitra** — devrait être dans le même registre, ~7 ans après Netti
-4. **Acte de naissance Krámer Júlia 1877 Nyitra**, **Krámer Sámuel** (date inconnue), **Krámer Róza ~1871** — idem
+4. **Acte de naissance Krámer Júlia 1877 Nyitra**, **Krámer Sámuel** (13.2.1869), **Krámer Róza** (= Sali, 15.7.1873, déjà archivé) — idem
 
 ### B. Recherches FS suggérées
 

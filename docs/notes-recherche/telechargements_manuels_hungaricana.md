@@ -1,5 +1,7 @@
 # Téléchargements manuels à effectuer
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). **Deux téléchargements sont à refaire** : A.7 *Központi Értesítő* 1897 (il faut le viewer `pg=338`, page imprimée 339 ; le fichier archivé est la p. 340) et Tolnay 1898 (page imprimée 383 ; le fichier archivé est la p. 313).
+
 **Objet** : pièces d'archives identifiées en ligne mais **non encore téléchargées en fac-similé**, à récupérer manuellement. Chaque entrée donne l'**URL exacte** du viewer Hungaricana (avec `pg=` pointé), la page imprimée visée, et un nom de fichier suggéré pour le dépôt dans `actes/archives-web/`.
 
 Dernière mise à jour : 2026-04-23.
