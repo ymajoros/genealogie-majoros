@@ -83,7 +83,8 @@
 
 - La date de naissance est identique à celle de l'acte de mariage de 1918 : deux actes indépendants, question close.
 - **Lieu du décès** : une photo de 1960 (collection Fortepan) localise l'hôpital de charité de la communauté juive (*MAZSIHISZ Szeretetkórház*) à Amerikai út 53-55. Ödön y est donc très probablement mort, bien que converti au luthéranisme en 1938. Source : [Fortepan / Hungaricana](https://gallery.hungaricana.hu/en/Fortepan/1131725).
-- Pozsonyi út 3 est toujours le même appartement : le quartier était compté dans le V. arrondissement avant la réforme de 1950, dans le XIII. ensuite.
+- Kramer Júlia, tante de Mária, était aussi domiciliée Pozsonyi út 3 à sa mort en 1962, et elle est morte à la même adresse, Amerikai út 53 : [acte](familysearch/Kramer_Julia_deces_1962-10-21_civil.md).
+- Pozsonyi út 3 est toujours la même adresse : le quartier était compté dans le V. arrondissement avant la réforme de 1950, dans le XIII. ensuite.
 
 ## Image intégrale localement archivée
 

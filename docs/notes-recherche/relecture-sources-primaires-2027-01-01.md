@@ -2,7 +2,7 @@
 
 Les actes d'état civil, les registres de Nyitra, le diplôme, la fiche brésilienne et les fac-similés d'annuaires de la branche Majoros-Kramer ont été relus **sur image**, chiffre par chiffre, en comparant les graphies de chaque scribe. Les transcriptions d'avril et mai 2026 contenaient des erreurs qui s'étaient propagées dans une quinzaine de fichiers. Cette note liste les corrections, leur degré de certitude et ce qu'elles ouvrent. **En cas de contradiction avec une note plus ancienne, c'est elle qui fait foi.**
 
-Non accessibles pendant la relecture : FamilySearch, Hungaricana, Arcanum. Sauf les actes de Sámuel et de Róza (§1.7 et 1.8), ajoutés ensuite, rien ne vient donc d'un nouveau document : ce sont les mêmes images, mieux lues. **Non relus** : l'acte de décès de Zsigmond (1928) et l'acte de décès de Júlia, dont le dépôt n'a pas l'image ; la décision 3304/1963 ; la branche Geelens-Smolski.
+Non accessibles pendant la relecture : FamilySearch, Hungaricana, Arcanum. Sauf les actes de Sámuel, Róza et Júlia (§1.7 à 1.9), ajoutés ensuite, rien ne vient donc d'un nouveau document : ce sont les mêmes images, mieux lues. **Non relus** : l'acte de décès de Zsigmond (1928), dont le dépôt n'a pas l'image ; la décision 3304/1963 ; la branche Geelens-Smolski.
 
 ## 1. Les découvertes
 
@@ -44,6 +44,10 @@ Document nouveau, fourni par Yannick le 1er janvier 2027 : l'[acte de mariage de
 ### 1.8. Róza est Sali
 
 L'[acte de mariage de Kramer Rozália](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) (3 novembre 1920), aussi fourni par Yannick, la fait naître le **15 juillet 1873** de Kramer Ármin et Braun Jozefa : c'est la date de Sali au registre d'Ujlak. « Regi = Róza » est réfuté. Elle était **veuve** : son premier mariage est, avec celui de Sámuel, la meilleure piste de cousins germains de Mária. Quatre des huit enfants sont désormais suivis jusqu'à l'âge adulte.
+
+### 1.9. Júlia vivait à Pozsonyi út 3
+
+L'[acte de décès de Júlia](../../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md) (21 octobre 1962) donne pour domicile **XIII. Pozsonyi út 3**, l'immeuble de sa nièce Mária et d'Ödön, et un mariage à **Budapest en 1900** avec Frank Mór. Elle est morte à Amerikai út 53, comme Ödön en 1966. Une fille Frank devient la candidate la mieux étayée pour Marishka, sans preuve à ce jour.
 
 ## 2. Corrections, avant et après
 
@@ -103,7 +107,7 @@ Par ordre de rendement :
 2. **Naissance de László**, 20 avril 1903 : parcourir les naissances de Budapest **VI.**, puis VII. et V.
 3. **Re-télécharger deux pages Hungaricana** : [*Központi Értesítő* 1897, `pg=338`](https://library.hungaricana.hu/en/view/SZTNH_KozpontiErtesito_1897/?pg=338&layout=s) et Tolnay 1898, page imprimée 383.
 4. **Paroisse luthérienne de la place Deák** (*Deák téri evangélikus gyülekezet*, Budapest) : registre des conversions du 25 novembre 1938, n° 1543-1544. L'acte peut nommer les parents et les parrains. Ferenc, 15 ans, y est-il aussi ? Selon une étude de la revue [*Turul* (2012)](https://epa.hu/03600/03610/00013/pdf/EPA03610_turul_2012_1_008-010.pdf), vue seulement en extrait, la série complète des registres est restée à la paroisse. L'[USHMM](https://collections.ushmm.org/search/catalog/irn74197) conserve aussi des copies d'archives luthériennes hongroises.
-5. **Premiers mariages de Sámuel et de Róza** (avant 1924 et avant 1920), avec leurs enfants. L'[acte de décès de Róza](../../actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md) n'en dit rien. Retrouver aussi la naissance de Sámuel (Ujlak, février 1869, Folder 004542024).
+5. **Cousins germains de Mária** : d'abord le mariage Frank Mór × Kramer Júlia (Budapest, 1900) et les naissances Frank qui ont suivi ; ensuite les premiers mariages de Sámuel (avant 1924) et de Róza (avant 1920), dont l'[acte de décès](../../actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md) ne dit rien. Retrouver aussi la naissance de Sámuel (Ujlak, février 1869, Folder 004542024).
 6. **Naissance d'« Eliás Montag »**, Zenta, 3 avril 1884 : avec la date exacte, une demande aux archives de Senta devient simple. Demander aussi 1882 (Montag Henrik).
 7. **Hadtörténelmi Levéltár** (Budapest) : dossier du certificat n° 3328/1936.
 8. **Demander à Michel** ce qu'il sait de la conversion de 1938, du service d'Ödön pendant la guerre, et de la page de titre du livre édité au Brésil.

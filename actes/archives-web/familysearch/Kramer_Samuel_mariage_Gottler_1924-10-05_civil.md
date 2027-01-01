@@ -31,7 +31,7 @@ Lecture sûre, sauf le jour de naissance de Sámuel : 13, le dernier chiffre est
 2. **Ármin = Hermán : nouvelle confirmation.** Un fils de Kramer Ármin × Braun Jozefa, acte de Budapest, est né à Nyitraújlak, comme les sept enfants de Hermán Kramer × Josefine Braun au registre juif.
 3. **Jozefa vivait encore en octobre 1924** : elle est la seule des quatre parents à ne pas être dite *néhai*. Cela s'accorde avec la tombe de « Kramer Árminné » à Kozma utca (†10.11.1925), et contredit l'hypothèse d'une seconde épouse Beck Nina dès 1901.
 4. **Ármin est mort avant le 5 octobre 1924.**
-5. **[◐] Frank Mór** porte le nom du mari de Júlia, sœur de Sámuel (« Frank Mórné Kramer Júlia », †1962). C'est très probablement lui, beau-frère et témoin. Première adresse connue du couple : V., Váci út 70.
+5. **[◐] Frank Mór** porte le nom du mari de Júlia, sœur de Sámuel, épousé à Budapest en 1900 ([décès de Júlia, 1962](Kramer_Julia_deces_1962-10-21_civil.md)). C'est très probablement lui, beau-frère et témoin. Adresse du couple en 1924 : V., Váci út 70.
 
 ## Pistes
 

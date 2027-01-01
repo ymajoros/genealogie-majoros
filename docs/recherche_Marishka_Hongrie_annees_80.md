@@ -32,7 +32,7 @@ Famille Majoros (côté paternel de Yannick) : début des années 1980, **juin 1
 
 ### Top 1 — Cousine germaine de Maria via Júlia / Sámuel / Róza Kramer ⭐⭐
 
-- **Frank Mórné Krámer Júlia** (1877 – 21.10.1962) = sœur de Zsigmond, tante de Maria. Si fille **Mária Frank** née ~1900-1910 → 70-80 ans en 1980. Cohérent.
+- ⭐⭐⭐ **Frank Mórné Kramer Júlia** (1.1.1877 – 21.10.1962), tante de Maria, **mariée à Budapest en 1900** et **domiciliée Pozsonyi út 3 en 1962**, l'immeuble de Maria ([acte](../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md)). Une fille Frank née vers 1900-1915 aurait eu 65 à 80 ans en 1980 et aurait fréquenté la maison. **Candidate la mieux étayée**, mais aucun enfant n'est encore attesté.
 - **Sámuel Kramer** (né le 13.2.1869) : Göttler Fanni, épousée en 1924, avait 53 ans, donc pas d'enfant de cette union. Mais Sámuel était **divorcé** : une fille de son **premier mariage**, née vers 1895-1910, aurait eu 70 à 85 ans en 1980. Cohérent ; première épouse à identifier. [Acte](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md).
 - **Kramer Róza** (née Sali, 15.7.1873 – 20.12.1933) : **veuve** quand elle épouse Perlhäfter Fábián en 1920, à 47 ans. Une fille viendrait donc de son **premier mariage**, entre 1893 et 1915 environ, et porterait le nom du premier mari, inconnu. 65 à 87 ans en 1980. Cohérent. [Acte](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md).
 
