@@ -1,5 +1,7 @@
 # Devenir des 5 enfants Kramer au sort inconnu — découvertes 26 avril 2026 (soir)
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). **Les identifications Adolf = Ármin †1927 et Isák = Izsák †1957 sont réfutées** : voir [CORRECTION](CORRECTION-devenir-enfants-kramer-2026-05-02.md). Autres erreurs de cette note : « vegy. kersk. » signifie *vegyeskereskedő* (marchand de denrées mêlées), **pas** « produits chimiques » ; le Krämer Hermán de 1887 peut être le nôtre ou l'homonyme marié à la née Weinberger, marchand de fer à Pár ; la conclusion « bourgeoisie économique de Nyitra » ne repose sur rien pour notre branche ; Lőwinger Paula est née Lőwinger à Nyitraújlak, ce qui n'atteste aucun Krämer dans ce village.
+
 ## Méthodes
 
 Recherches parallèles sur :
@@ -92,9 +94,9 @@ Société originelle **« Kramer Adolf és fia / Adolf Kramer Sohn »** enregist
 
 **1899 Neutraer Gewerbebank** : *« Krämer Adolf, Szirányi Géza ... igazgatóság »* — Adolf siège au conseil de la **banque artisanale de Nyitra** (Neutraer Gewerbebank). Position notable dans l'élite économique locale.
 
-**Krämer Hermán 1887** : Czégek Kézikönyve p.195 : *« Krämer Herman vegy. kersk czégv. Krämer Gyula »* — Krämer Hermán = commerçant en produits chimiques, dirigeant Krämer Gyula, au tribunal de Nyitra. **= probablement notre Ármin/Hermán** (même nom, même ville, même époque). Diversifié au-delà de la boulangerie.
+**Krämer Hermán 1887** : Czégek Kézikönyve p.195 : *« Krämer Herman vegy. kersk czégv. Krämer Gyula »* — Krämer Hermán = marchand de denrées mêlées (*vegyeskereskedő*), fondé de pouvoir Krämer Gyula, dans le ressort du tribunal de Nyitra. **[?]** Notre Ármin, ou son homonyme de Pár.
 
-→ **Notre famille = bourgeoisie économique de Nyitra**, pas simples artisans villageois. Cohérent avec la migration ultérieure de Zsigmond vers Budapest comme grossiste en alcools.
+→ ~~Notre famille = bourgeoisie économique de Nyitra~~ : non étayé. Les actes montrent un cultivateur, puis boulanger et marchand de village.
 
 ## Découverte Holocauste — Krämer Ignáczné Lőwinger Paula Jozefina
 
@@ -107,7 +109,7 @@ Source : **Dunainé Bognár Júlia – Kanyó Ferenc, „A második világhábor
 - **Déportée à Auschwitz et morte 1944** ; déclaration de décès officielle 15.8.1944
 - Connectée à Szeged (résidence post-mariage probablement)
 
-→ **Confirmation de la communauté juive Krämer à Nyitraújlak** au-delà de notre branche directe. Ignác est un prénom non observé chez les enfants directs d'Ármin (peut-être frère cadet né après 1881 ?).
+→ ~~Confirmation d'une communauté Krämer à Nyitraújlak~~ : c'est Paula, née Lőwinger, qui vient d'Ujlak. Ignác est un prénom non observé chez les enfants directs d'Ármin (peut-être frère cadet né après 1881 ?).
 
 ## Cousins/famille élargie à Kozma
 
@@ -138,7 +140,7 @@ Source : **Dunainé Bognár Júlia – Kanyó Ferenc, „A második világhábor
 | 6 | **Isák** | 11.12.1878 | hypothèse forte = Krämer Izsák †15.5.1957 (Kozma 30/B 27 22) ép. Hoffmann | Kozma 242276 |
 | 7 | **Adolf** | 12.8.1881 | hypothèse forte = Krámer Ármin †17.8.1927 (Kozma 40 29 23) ép. Deutsch Kornélia | Kozma 89388 |
 
-→ **5 sur 7 enfants identifiés** (Netti et Sali restent inconnus).
+→ ~~5 sur 7 enfants identifiés~~ : **2 sur 7** (Zsigmond, Júlia), Regi restant hypothétique.
 
 ## Pistes de validation prioritaires
 

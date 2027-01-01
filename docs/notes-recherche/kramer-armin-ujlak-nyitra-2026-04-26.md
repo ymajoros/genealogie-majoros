@@ -1,5 +1,7 @@
 # Krámer Ármin = Hermann Kramer ; origine **Ujlak (Nyitra)** confirmée — 26 avril 2026
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Les sept actes ont été lus sur image. **Regi et Adolf sont bien nés à Ujlak, registre de Nyitra** : le « Temes » est une erreur d'index. **Sali est une fille.** Le père est *Oeconom* (1865-1867), boulanger (dès 1871), *Handelsmann* (1878). L'autre Netti (23.5.1867) est la fille d'un **Herman Kramer, marchand de fer à Pár n° 8**, et de la née Weinberger : couple distinct, les hypothèses 2 et 3 plus bas sont closes. « Regi = Róza » n'est pas établi. Détail des sept entrées : [README du dossier](../../actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md).
+
 ## Découverte majeure
 
 L'index FS « Hungary, Jewish Vital Records Index, 1800-1945 » (collection **1857881**) contient une entrée :
@@ -50,15 +52,15 @@ Recherche FS `q.fatherGivenName=Herman + q.motherGivenName=Josefine + q.motherSu
 - **Vraie résidence Temes** transitoire — improbable (la famille bouge entre Nyitra et Temes ? pas crédible)
 - **Autre couple Kramer Herman × Braun Josefine homonyme** dans le sud — improbable (mêmes parents exacts)
 
-Vérification à faire sur les images sources des actes 1867 et 1881.
+✓ Vérifié sur image le 1er janvier 2027 : les deux actes sont dans le registre de Nyitra, à Ujlak. Erreur d'indexation.
 
 **Découvertes-clés** :
 - ⭐ **Zsigmond né 24.12.1871** (et non 1872 comme estimé Kozma DB) — confirmé par index FS Hungary Jewish VR
 - ⭐ **3 enfants supplémentaires inconnus** auparavant : Sali (1873), Isák (1878), Adolf (1881)
 - ⭐ **Júlia 1877** confirmée parfaitement (date exacte 1.1.1877)
-- ⭐ **Regi 1867** = probable Krammer Róza (Regi = Regina = Rozália), avec date ajustée
+- **[?]** **Regi 1867** = Krammer Róza ? Les prénoms diffèrent et Róza serait née vers 1871 : possible, non établi
 
-**Sámuel marié 1924** : probablement = **Isák 1878** (prénom hébreu Isák / civil Sámuel, usage juif courant), ou Sali si masculin (Sali peut être Salamon).
+**Sámuel marié 1924** : peut-être **Isák 1878** sous un autre prénom, ou un enfant supplémentaire. Sali est exclue (c'est une fille). L'acte de mariage de 1924 donnerait sa date de naissance.
 
 → **Notre lignée Kramer-Brunn Jozefa = 7 enfants confirmés par index FS**, tous nés à Ujlak (NW Hongrie, Nyitra) entre 1865 et 1881.
 

@@ -36,7 +36,7 @@ Pour remonter d'une génération.
 - État : non démarrée
 
 ### D. Décès de chacun des 7 enfants (déjà connus pour certains)
-- ✓ **Zsigmond** : † 24 mai 1928 Budapest (acte civil OSZK + Kozma DB)
+- ✓ **Zsigmond** : † 16 mai 1928 Budapest (acte civil OSZK + Kozma DB)
 - ✓ **Júlia** (Frank Mórné) : † 21 octobre 1962 Budapest (Kozma)
 - ❓ **Netti, Regi, Sali, Isák, Adolf** : décès inconnus
   - Recherche prioritaire : index FS Hungary Jewish VR pour décès Krámer ~1865-1945
@@ -46,7 +46,7 @@ Pour remonter d'une génération.
 
 ### E. Famille **Beck** (mère de Maria Kramer)
 - Maria Kramer née 1898 Budapest, parents Zsigmond Krámer × **Beck Sarolta**
-- Beck Sarolta († 4.7.1937 Budapest) ✓ acte civil archivé
+- Beck Sarolta († 3.7.1937 Budapest) ✓ acte civil archivé
 - Parents de Beck Sarolta = **Lipót Beck × Mária Rauschnitz** (mémoire `project_beck_sarolta_arbre.md`)
 - À chercher : actes naissance/mariage Lipót Beck × Mária Rauschnitz dans index FS Hungary Jewish VR
 
@@ -81,4 +81,4 @@ Pour remonter d'une génération.
 
 ## Vue d'ensemble
 
-Total acquis pour cette session : **7 actes de naissance**, soit la fratrie complète de notre **Zsigmond Krámer** (1871-1928) côté Hongrie. Reste à creuser : mariage des parents (Ármin × Jozefa), génération précédente, et décès des 5 enfants au sort inconnu.
+Total acquis pour cette session : **7 actes de naissance**, soit la fratrie complète de notre **Zsigmond Krámer** (1871-1928) côté Hongrie. Reste à creuser : mariage des parents (Ármin × Jozefa), génération précédente, et décès des enfants au sort inconnu.

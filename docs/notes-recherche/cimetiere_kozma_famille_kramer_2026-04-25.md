@@ -52,9 +52,9 @@ Recherches négatives (count=0) :
 - **Kramer Ármin (notre, mari de Brunn Jozefa)** : pas trouvé. Décès entre 1901 (signataire faire-part Beck Gizella) et 1925 (Brunn Jozefa veuve à son décès). Lieu d'inhumation autre (autre cimetière israélite hongrois ? Nyitra ? Komárom ?).
 - **Cantor** (László émigré Brésil 1946) : 0 résultats. Cohérent avec décès au Brésil.
 - ~~**Goldstein Lea**~~ : recherche faite sur l'hypothèse que Lea Krámer × Goldstein Jenő (1936) était notre tante — **hypothèse invalidée** 25.4.2026 nuit (mère = Keimovits Sarolta, ≠ Beck). Voir [pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/](../pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/).
-- **Beck Nina / Nanetta** (2e épouse de Kramer Ármin) : 0 résultats. Pas inhumée à Kozma.
+- **Beck Nina / Nanetta** (~~2e épouse de Kramer Ármin~~ : homonyme probable, cf. relecture du 1.1.2027) : 0 résultats. Pas inhumée à Kozma.
 - **Perlhefter** (mari de Krammer Róza) : 0 résultats.
-- **Krammer Juliánna 1896** (demi-sœur paternelle) : 0 résultats à Kozma.
+- **Krammer Juliánna 1896** (~~demi-sœur paternelle~~ : peu probable) : 0 résultats à Kozma.
 
 ## Méthodologie efficace
 
@@ -152,7 +152,7 @@ Incohérences ou faiblesses :
 | Kramer Ármin (mari Brunn Jozefa) | NON | Komárom / Nyitra / Pozsony / autre cimetière israélite hongrois |
 | Sámuel Kramer × Göttler Fanni 1924 | NON | Salgótarjáni / Csörsz / autre |
 | Krammer Róza × Perlhefter Fábián †20.12.1933 | NON | Salgótarjáni / Csörsz / Rákoskeresztúr |
-| Krammer Juliánna née 10.5.1896 (demi-sœur paternelle) | NON | À investiguer |
+| Krammer Juliánna née 10.5.1896 (parenté peu probable) | NON | À investiguer |
 | Mariska Kramer × Miklós Rosenthall (5e sibling présumé) | OUI parc.39/73/51 | Kozma utca (Budapest) |
 | Brunn Jozefa = Braun Jozefin (mère) | OUI parc.40/66/20 | Kozma utca |
 | Kramer Zsigmond | OUI parc.15/31/20 | Kozma utca |

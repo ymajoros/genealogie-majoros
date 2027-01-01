@@ -1,5 +1,7 @@
 # FS Tree GXXH-YFJ — corrections nécessaires (audit 2 mai 2026)
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). ARK Kantor : **`1:1:QVV9-GP6Z`** (`69VG-XPNZ` était mal recopié, d'où le 404 ; les zéros résultats viennent de la graphie « **Kramere** Sigismond » dans l'index). Ne pas rattacher Bokor Panni à « Anna Bokor née Elek » (invalidé), ni reprendre « cégvezető Klein és Fia » (homonyme). Naissance de László : chercher d'abord au VI. arrondissement.
+
 ## Constat
 
 URL : <https://www.familysearch.org/tree/person/details/GXXH-YFJ>
@@ -40,11 +42,11 @@ Le profil GXXH-YFJ a été créé avec le NOM erroné « Simon Kramer » mais av
 3. **Ajouter date naissance** : 24 décembre 1871 Ujlak, Nyitra (acte FS index `1:1:6DS2-Y632`, image `3:1:9398-9T96-SG`)
 4. **Détacher Lea Krámer GXXH-TDT** (relationship to delete) — pas fille de Zsigmond × Beck Sarolta
 5. **Créer profil László Krámer (1903-?)** :
-   - Naissance 20 avril 1903 (probablement Bp VII, à confirmer)
+   - Naissance 20 avril 1903 (lieu à confirmer, Bp VI. d'abord)
    - Décès São Paulo, date à établir
    - Émigré Brésil 1947 sous le nom **Ladislas Kantor**
-   - Marié 16 décembre 1933 Budapest avec **Bokor Panni** (= probable Anna Bokor née Elek, Yad Vashem item 5019833, *murdered Shoah*)
-   - Sources : fiche DEE São Paulo n° 226607 du 02.04.1947 + Hungaricana ADT (carrière vegyészmérnök, brevet 95816, cégvezető Klein és Fia)
+   - Marié 16 décembre 1933 Budapest avec **Bokor Panni** (identité civile et sort inconnus)
+   - Sources : fiche DEE São Paulo n° 226607 du 02.04.1947 + Hungaricana ADT (carrière vegyészmérnök, brevet 95816)
 6. **Ajouter parents** Krámer Ármin × Brunn Jozefa
 7. **Ajouter mariage** Sarolta Beck (date à confirmer)
 
@@ -56,7 +58,7 @@ Voir aussi mémoire `project_familysearch_tree_ids.md` à mettre à jour : GXXH-
 
 ## Recherche ARK Kantor 1947
 
-URL `1:1:69VG-XPNZ` retourne 404 aujourd'hui. Recherches dans collection FS *Brazil, São Paulo, Cartões de Imigração 1902-1980* (id 2140223) avec critères :
+URL `1:1:69VG-XPNZ` retourne 404 (ARK mal recopié, voir en tête). Recherches dans collection FS *Brazil, São Paulo, Cartões de Imigração 1902-1980* (id 2140223) avec critères :
 - Surname Kantor + birth 1903 → 0 résultats
 - Father « Sigismundo Kramer » + Mother « Charlotte Beck » → 0 résultats
 - Father « Zsigmond Kramer » + Mother surname Beck → 0 résultats
@@ -65,7 +67,7 @@ URL `1:1:69VG-XPNZ` retourne 404 aujourd'hui. Recherches dans collection FS *Bra
 → **Le record Kantor 1947 n'est PAS dans la portion publiée de l'index FS aujourd'hui**. La collection 2140223 indexe « Some of these records » seulement. Le record était indexé en mars 2026 (screenshot Michel) mais a été dé-indexé/réindexé entre-temps.
 
 **Voies pour récupérer le bon ARK** :
-1. Contacter le support FS (`https://www.familysearch.org/contact`) en citant l'ancien ARK 69VG-XPNZ + le ID Item 226607 + le screenshot Michel
+1. Ouvrir <https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z>
 2. APESP (Arquivo Público do Estado de São Paulo) accès direct à la fiche d'origine
 3. Browse direct des images de la collection : `https://www.familysearch.org/search/film/<DGS>` une fois le DGS Cartões 1947 identifié (à chercher via Catalog → Brazil → São Paulo)
 4. Reconnu : la screenshot familiale Michel reste la preuve primaire, l'ARK FS étant secondaire
@@ -77,6 +79,6 @@ URL `1:1:69VG-XPNZ` retourne 404 aujourd'hui. Recherches dans collection FS *Bra
 | Renommer GXXH-YFJ en Zsigmond | À faire | Haute |
 | Détacher Lea GXXH-TDT | À faire | Haute |
 | Créer profil László Kramer 1903 | À faire | Haute |
-| Trouver nouvel ARK Kantor 1947 | Inconcluant via UI | Reporter (support FS / APESP) |
+| Ouvrir l'ARK Kantor `1:1:QVV9-GP6Z` | À faire | Haute |
 | Ajouter parents Ármin × Jozefa | À faire | Moyenne |
 | Documenter dans README | ✓ ce document | Fait |

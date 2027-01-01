@@ -1,5 +1,7 @@
 # Recoupement FS des 3 pièces transmises par Michel Majoros — 2 mai 2026
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). L'acte de mariage porte le **n° 607** et la date du **10 décembre 1918** (203 est la page). La famille vivait au **VI. arrondissement** en 1898 : chercher la naissance de László **d'abord dans le VI.** L'ARK Kantor lisible sur la capture est **`1:1:QVV9-GP6Z`** ; `69VG-XPNZ` était une erreur de copie. Les recherches nominatives doivent utiliser la graphie de l'index, « **Kramere** Sigismond ».
+
 ## Constat technique
 
 FamilySearch refuse toute requête anonyme exploitable depuis curl/HTTP direct (mai 2026) :
@@ -11,7 +13,7 @@ FamilySearch refuse toute requête anonyme exploitable depuis curl/HTTP direct (
 
 → **Toutes les recherches doivent passer par l'UI navigateur authentifié**, conformément au feedback `feedback_familysearch_ui_vs_url.md`.
 
-## A. Mariage civil n° 203 — 19.12.1918 Budapest
+## A. Mariage civil n° 607 — 10.12.1918 Budapest
 
 ### À récupérer
 - ARK index `1:1:...` (entrée Majoros Ödön × Krámer Mária)
@@ -30,7 +32,7 @@ https://www.familysearch.org/search/record/results?q.surname=Majoros&q.givenName
 
 ### Fallback browse
 
-Si le formulaire UI échoue : **Hungary, Civil Registration → Budapest → V. kerület → Marriages 1918 → folyószám 203**
+Si le formulaire UI échoue : **Hungary, Civil Registration → Budapest → V. kerület → Marriages 1918 → page 203, folyószám 607**
 
 ## B. Naissance László Kramer — 20.4.1903 Budapest
 
@@ -41,8 +43,8 @@ Si le formulaire UI échoue : **Hungary, Civil Registration → Budapest → V. 
 - Numéro d'acte (folyószám) avril 1903
 
 ### District probable
-1. **VII. ker. (Erzsébetváros)** — district où Mária est née en 1898 (Föld u. 29)
-2. Sinon V. ou VI.
+1. **VI. ker.** — district où Mária est née en 1898 (Fóthi út 29)
+2. Sinon VII. ou V.
 
 ### URL UI à exécuter
 
@@ -52,11 +54,11 @@ https://www.familysearch.org/search/record/results?q.surname=Kramer&q.givenName=
 
 ### Fallback browse
 
-**Hungary CR → Budapest → VII. kerület → Births 1903 → avril, autour du 20**
+**Hungary CR → Budapest → VI. kerület → Births 1903 → avril, autour du 20**
 
-## C. ARK Kantor 1947 confirmé valide
+## C. ARK Kantor 1947
 
-`1:1:69VG-XPNZ` répond HTTP 200 sur le shell — l'ARK **existe et est valide**. Si l'ARK était erroné, FS renverrait 404.
+`1:1:69VG-XPNZ` répond HTTP 200 sur le shell, ce qui ne prouvait rien : le shell répond 200 à tout. L'UI renvoyait 404, et pour cause : **ARK mal recopié**. Le bon est `1:1:QVV9-GP6Z`.
 
 ### À vérifier en UI
 - Bloc *Source* en bas de la page persona — vérifier s'il y a un `Image` cliquable au format `3:1:...` (image originale du carteira DEE)
@@ -77,9 +79,8 @@ Note : les Cartões SP n'ont pas tous été imagés ; ceux qui le sont ont un AR
    - **G5QQ-JFY** (Sarolta)
 3. Frère/sœur de **G5QQ-7CG** (Mária)
 4. Sources à attacher :
-   - ARK index `1:1:69VG-XPNZ` (DEE São Paulo 1947) ✓ déjà identifié
+   - ARK index `1:1:QVV9-GP6Z` (DEE São Paulo 1947) ✓ déjà identifié
    - Acte de naissance 20.4.1903 Bp (à trouver — tâche B)
-   - Aranyoklevél 1908/1963 (privé, scan famille)
    - Faire-part *Pesti Hírlap* 17.5.1928 et *Pesti Napló* 4.7.1937
 
 ## E. Cousinage potentiel — Cartões SP 1946-1950
@@ -106,9 +107,9 @@ https://www.familysearch.org/search/record/results?q.surname=Kramer&q.birthLikeP
 
 | # | Action | Outil | ARK attendu format |
 |---|---|---|---|
-| A | Récupérer ARK mariage 203/1918 V.ker. | FS UI Browse | `3:1:S3HT-...` (image) + `1:1:...` (index) |
-| B | Récupérer ARK naissance László 20.4.1903 | FS UI Browse VII→V→VI | `3:1:S3HY-...` |
-| C | Capturer page persona `1:1:69VG-XPNZ` | FS UI | déjà connu, vérifier image associée |
+| A | Récupérer ARK mariage 607/1918 V.ker. | FS UI Browse | `3:1:S3HT-...` (image) + `1:1:...` (index) |
+| B | Récupérer ARK naissance László 20.4.1903 | FS UI Browse VI→VII→V | `3:1:S3HY-...` |
+| C | Capturer page persona `1:1:QVV9-GP6Z` | FS UI | déjà connu, vérifier image associée |
 | D | Créer profil Tree László sous GXXH-YFJ | FS Tree (compte Yannick5235) | nouveau GID |
 | E | Cribler Cartões SP 1946-50 Kantor/Kramer HU | FS UI + APESP | listes |
 

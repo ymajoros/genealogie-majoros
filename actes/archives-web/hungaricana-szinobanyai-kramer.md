@@ -143,7 +143,7 @@ Enregistrement légal : *« Kramer J, főtelep Budapest ; Kramer Lipót Leó ban
 
 ## Liens
 
-- Section README 3.5.bis : [../../../README.md](../../../README.md)
+- Section README 3.5.bis : [../../../README.md](../../README.md)
 - OSZK faire-part archivés : [oszk-gyaszjelentesek/README.md](oszk-gyaszjelentesek/README.md)
 - Anoblissement : [novanobilitas-Kramer_de_Szinobanya.md](novanobilitas-Kramer_de_Szinobanya.md)
 - Geni : [geni-Kramer_de_Szinobanya.md](geni-Kramer_de_Szinobanya.md)

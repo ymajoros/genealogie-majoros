@@ -148,7 +148,7 @@ Un *Kramer Zsigmond* **distinct de notre aïeul** est documenté à Budapest :
 
 - **Kramer Zsigmond × Berger Rozália** — noces d'argent fêtées le 20 mars 1923 (mariage ≈ mars 1898). Profession : *művezetője* (directeur d'atelier) de la **SA Kaszab csavar- és vasárugyár** (visserie et quincaillerie Kaszab). Source : *Egyenlőség*, XLII/12, 24 mars 1923, rubrique *Hymen* — archive locale : [actes/archives-web/bcucluj/XLII-12-19230324.pdf](../../actes/archives-web/bcucluj/XLII-12-19230324.pdf), analyse : [actes/archives-web/bcucluj/README.md](../../actes/archives-web/bcucluj/README.md).
 
-**Notre Zsigmond** est marié à **Sarolta Beck** (pas Berger Rozália), grossiste en alcools (pas directeur Kaszab), domicilié VIII Tisza Kálmán tér / VI Bajza u. 2 (pas d'adresse Kaszab). **Sans parenté établie** entre les deux homonymes.
+**Notre Zsigmond** est marié à **Sarolta Beck** (pas Berger Rozália), épicier puis employé privé (pas directeur Kaszab), domicilié VIII Tisza Kálmán tér / VI Bajza u. 2 (pas d'adresse Kaszab). **Sans parenté établie** entre les deux homonymes.
 
 ## 5. Autres questions ouvertes
 
@@ -158,7 +158,7 @@ Un *Kramer Zsigmond* **distinct de notre aïeul** est documenté à Budapest :
 - **Kramer Ottilia** (fille de Tivadar) — aucun autre indice post-1916. Survivante de la Shoah ? Yad Vashem à tester.
 - **Kramer Ágnes dr** (annuaire 1939, « Kramer Józsefnél IV Petőfi Sándor u 16 ») — quelle génération ? Fille de Felix ? Nièce de Paula ?
 
-Voir [telechargements_manuels_hungaricana.md](telechargements_manuels_hungaricana.md) pour les pièces à exporter manuellement de Hungaricana afin d'instruire ces questions.
+Voir [telechargements_manuels_hungaricana.md](../notes-recherche/telechargements_manuels_hungaricana.md) pour les pièces à exporter manuellement de Hungaricana afin d'instruire ces questions.
 
 ---
 

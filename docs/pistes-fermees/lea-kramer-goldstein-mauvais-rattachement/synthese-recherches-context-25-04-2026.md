@@ -10,7 +10,7 @@ Document de synthèse après recherches automatisées intensives sur la famille 
 |---|---|---|
 | Acte naissance Mária Kramer 14.12.1898 | FS ARK [3:1:S3HY-DTHW-8L](https://www.familysearch.org/ark:/61903/3:1:S3HY-DTHW-8L?view=index) (img 836/861, BFL) | `actes/archives-web/familysearch/Kramer_Maria_naissance_1898_civil.{pdf,md}` |
 | Acte mariage Lea Krámer × Goldstein Jenő 28.8.1936 | FS ARK [3:1:S3HY-6S23-BSF](https://www.familysearch.org/ark:/61903/3:1:S3HY-6S23-BSF?view=index) (img 426/855, folyószám 1504, BFL) | `actes/archives-web/familysearch/Kramer_Lea_mariage_Goldstein_Jeno_1936-08-28_civil.{pdf,md}` |
-| Acte décès Beck Sarolta 4.7.1937 V. Pozsonyi út 3 | FS ARK [3:1:S3HT-6L6S-PV4](https://www.familysearch.org/ark:/61903/3:1:S3HT-6L6S-PV4?view=index) (img 589/808, BFL) | `actes/archives-web/familysearch/Beck_Sarolta_deces_1937-07-04_civil.{pdf,md}` |
+| Acte décès Beck Sarolta 3.7.1937 V. Pozsonyi út 3 | FS ARK [3:1:S3HT-6L6S-PV4](https://www.familysearch.org/ark:/61903/3:1:S3HT-6L6S-PV4?view=index) (img 589/808, BFL) | `actes/archives-web/familysearch/Beck_Sarolta_deces_1937-07-03_civil.{pdf,md}` |
 | Acte décès Krámer Zsigmond 16.5.1928 | FS ARK [1:1:6TFN-D6MW](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW) | `actes/archives-web/familysearch/Kramer_Zsigmond_dec_1928_civil.md` |
 | Acte décès Majoros Ödön 12.8.1966 Bp XIV | FS ARK 1:1:6V1G-YBG3 | `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg` |
 

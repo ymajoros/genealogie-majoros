@@ -1,5 +1,7 @@
 # Récap du travail de la nuit (2026-04-22 → 2026-04-23)
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Le commerce d'alcools de Zsigmond, donné plus bas comme établi, est ramené à **[?]** : les fac-similés archivés ne montrent pas son nom, et les actes d'état civil le disent épicier (1898) puis employé privé (1928).
+
 Bonjour ! Voilà ce qui a été fait pendant que tu dormais.
 
 ## Ce qui était demandé
@@ -68,7 +70,7 @@ Cinq sources primaires indépendantes le lient à la famille *szinóbányai Kram
 4. Registre du commerce 1892 (*Központi Értesítő*) — associé fondateur succursale Szinóbánya.
 5. Profils Geni (Wolf-Erich Eckstein, Itai Hermelin) — fils aîné de Jakab × Johanna Janka Hirsch.
 
-Détail dans [docs/analyse_szinobanyai_kramer.md §3](analyse_szinobanyai_kramer.md#3-consolidation-du-lien-tivadar--famille-szinóbányai-preuves-primaires).
+Détail dans [docs/analyse_szinobanyai_kramer.md §3](../pistes-fermees/analyse_szinobanyai_kramer.md#3-consolidation-du-lien-tivadar--famille-szinóbányai-preuves-primaires).
 
 ### Sur Leó szinóbányai — élite
 
@@ -94,8 +96,8 @@ Rapport annuel du *Magyar Királyi Tanárképző Gyakorló Főgimnázium* 1916 :
 
 ### Nouveaux fichiers annexes (discussions et analyses)
 
-- [`docs/analyse_szinobanyai_kramer.md`](analyse_szinobanyai_kramer.md) — questions ouvertes, arbitrages méthodologiques, pistes d'archives
-- [`docs/analyse_lien_zsigmond_szinobanyai.md`](analyse_lien_zsigmond_szinobanyai.md) — analyse systématique du lien Zsigmond ↔ szinóbányai (18 hits Hungaricana dépouillés)
+- [`docs/analyse_szinobanyai_kramer.md`](../pistes-fermees/analyse_szinobanyai_kramer.md) — questions ouvertes, arbitrages méthodologiques, pistes d'archives
+- [`docs/analyse_lien_zsigmond_szinobanyai.md`](../pistes-fermees/analyse_lien_zsigmond_szinobanyai.md) — analyse systématique du lien Zsigmond ↔ szinóbányai (18 hits Hungaricana dépouillés)
 - [`docs/telechargements_manuels_hungaricana.md`](telechargements_manuels_hungaricana.md) — catalogue des pièces à exporter manuellement (Hungaricana, OSZK, FamilySearch, Arcanum)
 
 ### Nouveaux dossiers d'archive
@@ -116,7 +118,7 @@ Rapport annuel du *Magyar Királyi Tanárképző Gyakorló Főgimnázium* 1916 :
 
 Le §3.5.bis a été complètement réécrit :
 - **Avant** : mélange de faits confirmés, hypothèses et mises en garde entrelacés.
-- **Après** : narratif factuel uniquement (anoblissement 1906, génération –1, composition familiale, descendance étendue, engagement civique). Les discussions, hypothèses et pistes d'archives sont déportées dans [`docs/analyse_szinobanyai_kramer.md`](analyse_szinobanyai_kramer.md) et [`docs/analyse_lien_zsigmond_szinobanyai.md`](analyse_lien_zsigmond_szinobanyai.md), pointées en bas de section.
+- **Après** : narratif factuel uniquement (anoblissement 1906, génération –1, composition familiale, descendance étendue, engagement civique). Les discussions, hypothèses et pistes d'archives sont déportées dans [`docs/analyse_szinobanyai_kramer.md`](../pistes-fermees/analyse_szinobanyai_kramer.md) et [`docs/analyse_lien_zsigmond_szinobanyai.md`](../pistes-fermees/analyse_lien_zsigmond_szinobanyai.md), pointées en bas de section.
 
 ## Corrections appliquées au narratif principal
 

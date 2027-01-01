@@ -39,21 +39,14 @@
 ## Recoupements
 
 - Date de décès **16 mai 1928** correspond exactement à la date connue
-- Âge 56 / né 1872 → **né en 1872 (probablement à Nyitra)**, cohérent avec son installation à Budapest
+- Âge 56 ans : cohérent avec la naissance du 24 décembre 1871 à Nyitraújlak
 - Lieu Budapest — cohérent avec adresse 1920 V., Lipót-körút 11
 - Sépulture confirmée : **Cimetière israélite de Kozma utca, Budapest** (cf. fichier `Kramer_Zsigmond_dec_1928_findagrave.md`)
 
-## Tension à résoudre — nom de la mère
+## Nom de la mère — résolu
 
-Le faire-part **Stern Józsefné Beck Gizella (OSZK 1901)** mentionne :
-> *Kramer Ármin sógor. [Beck Márton, Beck Nina, férj. Kramer Árminné, Beck Zsigmond testvérei.*
+La lecture de l'image de l'acte (ARK [`S3HT-D553-567`](https://www.familysearch.org/ark:/61903/3:1:S3HT-D553-567?cc=1452460&lang=en)) donne **Brunn Jozefa**. L'index l'avait coupée en deux personnes, « Braun » et « Jozefa ». Les actes de naissance de Nyitra confirment (« Josefine Braun »).
 
-→ Beck Nina serait l'épouse de Kramer Ármin, et donc la mère de Zsigmond.
+La « Beck Nina, férj. Kramer Árminné » du faire-part Stern Józsefné (Pécs, 1901) n'est donc pas la mère de Zsigmond ; elle était très probablement mariée à un homonyme.
 
-Mais FamilySearch dit que la mère est née **Braun**. Hypothèses :
-1. Erreur d'indexation FamilySearch (à vérifier sur l'image)
-2. Kramer Ármin a eu deux épouses successives (Beck Nina puis Braun, ou Braun puis Beck Nina)
-3. Il existe deux Kramer Ármin distincts à Budapest à cette époque
-4. Braun = nom de jeune fille (Mädchenname) de la mère de Beck Nina (donc grand-mère maternelle)
-
-À résoudre par lecture directe de l'image de l'acte 785 du registre civil 1928 Budapest.
+L'image donne aussi la profession, *magántisztviselő* (employé privé), et le domicile, V. Lipót-körút 11. Zsigmond est né à Nyitraújlak le **24 décembre 1871** : il avait 56 ans, et l'année 1872 de l'index n'est qu'un calcul.

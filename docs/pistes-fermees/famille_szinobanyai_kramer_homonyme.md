@@ -129,7 +129,7 @@ Entre 1895 et 1924, Jakab et Rudolf sortent du registre ; Félix et Jenő y entr
 
 - [analyse_szinobanyai_kramer.md](analyse_szinobanyai_kramer.md) — discussions, hypothèses méthodologiques, arbitrage « Ignácz = György ? », alliance Tivadar × Schmidl, homonymes Zsigmond
 - [analyse_lien_zsigmond_szinobanyai.md](analyse_lien_zsigmond_szinobanyai.md) — démonstration détaillée que Zsigmond n'est pas szinóbányai
-- [telechargements_manuels_hungaricana.md](telechargements_manuels_hungaricana.md) — catalogue des pièces à exporter manuellement
+- [telechargements_manuels_hungaricana.md](../notes-recherche/telechargements_manuels_hungaricana.md) — catalogue des pièces à exporter manuellement
 - Dépouillement Hungaricana (84 hits « Kramer szinóbányai ») : [actes/archives-web/hungaricana-szinobanyai-kramer.md](../../actes/archives-web/hungaricana-szinobanyai-kramer.md)
 
 ## 8. Profils Geni

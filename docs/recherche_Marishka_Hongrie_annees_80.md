@@ -20,22 +20,29 @@ Famille Majoros (côté paternel de Yannick) : début des années 1980, **juin 1
 
 ## Candidates plausibles (révisées 25 avril 2026 nuit)
 
-### Top 1 — Krammer Juliánna 1896 (demi-sœur paternelle hypothétique) ⭐⭐⭐
+### Rétrogradée — Krammer Juliánna 1896
+
+> ⚠ **1er janvier 2027** : hypothèse devenue peu probable. Jozefa, épouse d'Ármin, a vécu jusqu'en 1925 ; le père de Juliánna (« Krammer Armin × Beck Nanetta ») est très vraisemblablement un homonyme. Voir la [relecture des sources](notes-recherche/relecture-sources-primaires-2027-01-01.md).
+
 
 - Née 10.5.1896 Budapest, parents Krammer Armin × **Beck Nanetta** (= 2e mariage ou liaison hypothétique de Kramer Ármin — à confirmer)
 - 84 ans en 1980 — cohérent avec âge apparent
 - Tante (par demi-sang) de Maria, donc rang générationnel cohérent
 - Reste à expliquer pourquoi appelée Marishka et non Juliánna
 
-### Top 2 — Cousine germaine de Maria via Júlia / Sámuel / Róza Kramer ⭐⭐
+### Top 1 — Cousine germaine de Maria via Júlia / Sámuel / Róza Kramer ⭐⭐
 
 - **Frank Mórné Krámer Júlia** (1877 – 21.10.1962) = sœur de Zsigmond, tante de Maria. Si fille **Mária Frank** née ~1900-1910 → 70-80 ans en 1980. Cohérent.
 - **Sámuel Kramer × Göttler Fanni** (mariés 5.10.1924 Bp). Si fille **Mária Kramer** née 1925-1928 → 52-55 ans en 1980. Mais Marishka apparaît plus âgée que ça.
 - **Krammer Róza × Perlhefter Fábián** (~1871 – 20.12.1933 Bp). Si fille **Mária Perlhefter** née ~1898-1910 → 70-82 ans en 1980. Cohérent.
 
-### Top 3 — autre tante non identifiée (Krammer József ou Krammer Mór côté Ármin)
+### Top 2 — autre tante non identifiée (Krammer József ou Krammer Mór côté Ármin)
 
 À ce stade, la fratrie complète d'Ármin × Brunn Jozefa n'est pas établie. Si d'autres frères/sœurs de Zsigmond existaient, leurs filles pourraient être candidates.
+
+### Piste non explorée — côté Beck
+
+Une nièce de Sarolta, donc cousine germaine de Mária : enfants de **József Békési** (1854-1918, × Ehrenfeld Mária) ou d'**Ignác Beck** (1864-1934), tous deux à Budapest. Jusqu'ici, seules les parentes Kramer avaient été envisagées.
 
 ### ❌ Hypothèses éliminées
 

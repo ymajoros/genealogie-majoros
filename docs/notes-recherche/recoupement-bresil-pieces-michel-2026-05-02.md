@@ -1,5 +1,7 @@
 # Recoupement sources brésiliennes — pièce São Paulo Kantor 1947 — 2 mai 2026
 
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Passeport n° 7344 du **8 août 1946** ; visa **n° 2673**, Paris, 1946, **sans jour** ; ARK **`1:1:QVV9-GP6Z`** ; une cinquième adresse à São Paulo (Rua Emilio de Menezes 67, 12.8.1947). L'identification des « Kramer László / Kramer Mária » de Szolnok avec nos aïeux n'est pas établie : elle ne permet **pas** de conclure à la mort de Bokor Panni. Transcription à jour : [Kantor_Ladislas_DEE_1947.md](../../actes/archives-web/Kantor_Ladislas_DEE_1947.md).
+
 Méthode : WebSearch + WebFetch sur WorldCat (403), DNB Portal, Wikipedia DE, KVK, catalogues USP/BN brésiliens, Google Books.
 
 ## A. Localisation de l'ouvrage *Convenções internacionais no campo do direito internacional privado*
@@ -71,14 +73,14 @@ Catalogues à reconsulter en navigateur :
 - <https://sian.an.gov.br/> : captcha (impossible via fetch)
 - Listes de passagers de Rio 1947 conservées au fonds **Memorial do Imigrante (Ilha das Flores)** + **Polícia Marítima (Rio)** au Arquivo Nacional, indexées sur **Dibrarq** (<https://dibrarq.arquivonacional.gov.br/>)
 
-**Recommandation** : demande à `consultas.permanentes@arquivonacional.gov.br` avec coordonnées (entrée Rio 10.1.1947, passeport hongrois 7344, visa Paris 19.12.1946) pour identifier le navire — candidats *Campana* (Marseille-Rio des Chargeurs Réunis), *Provence*, *Désirade*. Rechercher ensuite la liste sur FamilySearch (collection 1932363 *Brasil, Cartões de Imigração 1900-1980*) — Kantor déjà confirmé `1:1:69VG-XPNZ`.
+**Recommandation** : demande à `consultas.permanentes@arquivonacional.gov.br` avec coordonnées (entrée Rio 10.1.1947, passeport hongrois 7344 du 8.8.1946, visa Paris n° 2673, 1946) pour identifier le navire — candidats *Campana* (Marseille-Rio des Chargeurs Réunis), *Provence*, *Désirade*. Rechercher ensuite la liste sur FamilySearch (collection 1932363 *Brasil, Cartões de Imigração 1900-1980*) — Kantor : `1:1:QVV9-GP6Z`.
 
 ## G. Museu Judaico de São Paulo
 
 - <https://museujudaicosp.org.br/> : pas de base de données en ligne identifiée
 - Musée principalement d'exposition (ouvert 2021)
 
-**Recommandation** : signalement par formulaire de contact — utile pour transmettre le dossier (Ladislas Kantor / László Kramer 1903-?, chimiste, 4 adresses 1947-1951) et solliciter un appel à témoins / vérification d'archives privées.
+**Recommandation** : signalement par formulaire de contact — utile pour transmettre le dossier (Ladislas Kantor / László Kramer 1903-?, chimiste, 5 adresses 1947-1951) et solliciter un appel à témoins / vérification d'archives privées.
 
 ## H. Yad Vashem — épouse Kramer Lászlóné = **Bokor Panni**
 
@@ -93,9 +95,9 @@ Catalogues à reconsulter en navigateur :
 - Si elle a survécu et émigré avec László : fiche DEE séparée São Paulo 1947 (ARK FS distinct dans collection Cartões de Imigração)
 - Si elle a péri 1944 : Page of Testimony probable (ou Liste des Hongrois déportés Auschwitz)
 
-⚠ **Indice** : sur la fiche DEE 1947, État civil de Ladislas est **vide** → **veuf** (épouse non émigrée, possible victime Shoah 1944) ou **divorcé**. Le faire-part 1937 mentionnait « dr. Kramer Lászlóné menye » → mariage encore intact en 1937. Donc disparition entre 1937 et 1947.
+⚠ **Indice** : sur la fiche DEE 1947, État civil de Ladislas est **vide** → on ne peut rien en conclure (case non remplie). Le faire-part 1937 mentionnait « dr. Kramer Lászlóné menye » → mariage encore intact en 1937. Donc disparition entre 1937 et 1947.
 
-⭐ **Survie attestée** dans *Magyar Jövő* NY 1945-07-21 : « Kramer László Szolnok Baross u 84 » + « Kramer Mária Szolnok Baross u 84 » — **Bokor Panni n'apparaît PAS dans cette liste**. Forte présomption que **Bokor Panni est morte pendant la Shoah** (vraisemblablement 1944, déportation depuis Szolnok ou à Budapest).
+**[?]** Mention possible, non identifiée avec certitude, dans *Magyar Jövő* NY 1945-07-21 : « Kramer László Szolnok Baross u 84 » + « Kramer Mária Szolnok Baross u 84 » — Noms courants, et Mária s'appelait officiellement Majoros Ödönné. L'absence de Bokor Panni dans cette liste ne prouve donc rien : **son sort est inconnu**.
 
 **Action prioritaire** : Yad Vashem Names DB en navigateur : *Bokor* + variantes.
 
