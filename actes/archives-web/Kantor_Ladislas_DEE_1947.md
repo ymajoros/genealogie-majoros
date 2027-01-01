@@ -54,8 +54,8 @@ La durée du passage en France n'est pas documentée : au plus **cinq mois** ent
 
 ## Apport
 
-- **Nom** : Kramer → **Kantor**, avec K. Le changement est antérieur à la fiche de 1947 ; sa date et sa procédure sont inconnues.
-- **Filiation** : les deux parents (Zsigmond Kramer, Sarolta Beck) identifient sans ambiguïté le László des faire-part de 1928 et 1937.
+- **Nom** : Kramer → **Kantor**, avec K. Le changement date de **septembre 1945** : la décision du ministère de l'Intérieur n° 219/1945. II. est portée en marge de son [acte de naissance](familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md), trouvé le 2 janvier 2027.
+- **Filiation** : les deux parents (Zsigmond Kramer, Sarolta Beck) identifient sans ambiguïté le László des faire-part de 1928 et 1937. L'acte de naissance de Budapest VII. le confirme.
 - **Profession** : chimiste. Le « dr. » de 1937 est compatible avec un doctorat technique, non retrouvé.
 - **État civil vide** : ne permet de conclure ni au veuvage ni au divorce.
 
