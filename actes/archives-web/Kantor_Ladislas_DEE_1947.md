@@ -11,7 +11,11 @@
 
 **Provenance** : scans famille (Michel Majoros, 2 mai 2026). Série « Cartões de Imigração » de l'**Arquivo Público do Estado de São Paulo (APESP)**, indexée par FamilySearch (*Brasil, São Paulo, Cartões de Imigração, 1902-1980*).
 
-**ARK lisible sur la capture : [`1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z).** Le dossier citait jusqu'ici `69VG-XPNZ`, qui n'est pas ce qui est écrit sur l'image ; le « 404 » et la « réindexation » supposés en mai 2026 s'expliquent par cette erreur de copie. **Le bon ARK n'a pas encore été ouvert** (FamilySearch inaccessible lors de la relecture). La capture montre une vignette et un bouton « Afficher le document original » : une image est donc rattachée à la notice. L'index écrit le père « **Kramere Sigismond** » ; c'est cette graphie qu'il faut chercher, les essais avec « Sigismundo Kramer » n'ayant rien donné.
+**ARK lisible sur la capture : [`1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z).** Le dossier citait jusqu'ici `69VG-XPNZ`, qui n'est pas ce qui est écrit sur l'image ; le « 404 » et la « réindexation » supposés en mai 2026 s'expliquent par cette erreur de copie.
+
+**Testé par Yannick le 1er janvier 2027 : accès restreint.** FamilySearch répond « Nous ne pouvons pas vous montrer ce document. Ce document ne s'affiche que sur certains comptes », et non « page introuvable » comme pour l'ancien ARK. La notice existe donc vraisemblablement toujours, mais n'est plus visible avec un compte ordinaire. Elle l'était avec le compte de Daniel Binon quand la capture a été faite.
+
+Cause probable : d'après un membre du [forum FamilySearch (septembre 2025)](https://community.familysearch.org/en/discussion/comment/615305), toutes les fiches d'immigration de São Paulo et de Rio ont été restreintes pour respecter la loi brésilienne sur les données personnelles. Ce n'est pas une annonce officielle, et le fil n'a été vu qu'en extrait. Cela expliquerait aussi les recherches sans résultat de mai 2026. L'index écrit par ailleurs le père « **Kramere Sigismond** », graphie à utiliser si l'accès revient.
 
 ## Recto
 
@@ -57,8 +61,8 @@ La durée du passage en France n'est pas documentée : au plus **cinq mois** ent
 
 ## Pistes pour la suite et la descendance
 
-1. **FamilySearch** : ouvrir l'ARK `1:1:QVV9-GP6Z`, récupérer l'image d'origine et parcourir les fiches voisines, où pourrait se trouver celle d'une épouse.
-2. **APESP** ([arquivoestado.sp.gov.br](https://www.arquivoestado.sp.gov.br/)) : original de la fiche, et une éventuelle fiche d'épouse.
+1. ⭐ **APESP** : l'archive délivre des *certidões* à partir des fiches de la *Delegacia Especializada de Estrangeiros* (1939-1984), avec recherche par nom, nationalité ou **filiation** ([FAQ](https://www.arquivoestado.sp.gov.br/apesp/canais_comunicacao/perguntas-frequentes-faq)). Demander **deux choses** : la fiche de Ladislas Kantor (registre 226.607, né le 20.4.1903) et toute fiche d'une **épouse Kantor** arrivée vers 1947. Service payant ; conditions à vérifier sur le site.
+2. **FamilySearch** : accès restreint (voir plus haut). Réessayer avec le compte de Daniel Binon ou dans un centre FamilySearch, sans garantie.
 3. **Arquivo Nacional** ([sian.an.gov.br](https://sian.an.gov.br/)) : liste de passagers, Rio, 10 janvier 1947 ; navire à identifier. Dossier de la carteira 226.607, délivrée à Rio.
 4. **Cartórios de São Paulo** ([registrocivil.org.br](https://registrocivil.org.br/)) : mariage et enfants après 1947 ; premiers quartiers à cibler : Santa Cecília, Jardins, Itaim Bibi.
 5. **JUCESP** : sociétés employeuses aux adresses Rua Barão de Duprat 529 et Rua Miguel Carlos 57/67 (quartier du Mercado).

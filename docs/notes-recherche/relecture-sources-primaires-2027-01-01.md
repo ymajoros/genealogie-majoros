@@ -56,7 +56,7 @@ L'annuaire cité pour Ödön contient aussi « Majoros Ferenc dr. », même adre
 | Décès d'Ödön 1966 | lieu précis | non relevé | **Amerikai út 53** (hôpital de charité juif) | sûre pour l'adresse, très probable pour l'hôpital |
 | | « seconde source » | fichier `-registre` | **copie du même fichier** | sûre (MD5) |
 | Diplôme 1908 | numéro | 943 | **913** | bonne |
-| Fiche Kantor 1947 | ARK | `69VG-XPNZ` | **`QVV9-GP6Z`** | sûre pour la lecture ; lien non testé |
+| Fiche Kantor 1947 | ARK | `69VG-XPNZ` | **`QVV9-GP6Z`** | sûre ; lien testé le 1.1.2027 : accès restreint, pas « introuvable » |
 | | carteira | São Paulo, 10.9.1947 | **Rio, 10.2.1947** | sûre |
 | | passeport | 8.3.1946 | **8.8.1946** | sûre |
 | | visa | n° 5670, 19.12.1946 | **n° 2673, 1946 sans jour** | sûre |
@@ -90,7 +90,7 @@ L'annuaire cité pour Ödön contient aussi « Majoros Ferenc dr. », même adre
 
 Par ordre de rendement :
 
-1. **Ouvrir <https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z>** (session connectée), télécharger l'image et regarder les fiches voisines : une épouse Kantor arrivée avec Ladislas aurait la sienne. Pour chercher par nom, le père est indexé « **Kramere** Sigismond ».
+1. **Demander à l'APESP** (archives de l'État de São Paulo) la fiche de Ladislas Kantor, registre 226.607, **et celle d'une éventuelle épouse Kantor**. L'APESP délivre des certificats à partir de ces fiches et les cherche aussi par filiation. FamilySearch n'est plus une option : l'ARK `QVV9-GP6Z`, testé par Yannick le 1er janvier 2027, est en **accès restreint**. Détails : [Kantor_Ladislas_DEE_1947.md](../../actes/archives-web/Kantor_Ladislas_DEE_1947.md).
 2. **Naissance de László**, 20 avril 1903 : parcourir les naissances de Budapest **VI.**, puis VII. et V.
 3. **Re-télécharger deux pages Hungaricana** : [*Központi Értesítő* 1897, `pg=338`](https://library.hungaricana.hu/en/view/SZTNH_KozpontiErtesito_1897/?pg=338&layout=s) et Tolnay 1898, page imprimée 383.
 4. **Paroisse luthérienne de la place Deák** (*Deák téri evangélikus gyülekezet*, Budapest) : registre des conversions du 25 novembre 1938, n° 1543-1544. L'acte peut nommer les parents et les parrains. Ferenc, 15 ans, y est-il aussi ? Selon une étude de la revue [*Turul* (2012)](https://epa.hu/03600/03610/00013/pdf/EPA03610_turul_2012_1_008-010.pdf), vue seulement en extrait, la série complète des registres est restée à la paroisse. L'[USHMM](https://collections.ushmm.org/search/catalog/irn74197) conserve aussi des copies d'archives luthériennes hongroises.

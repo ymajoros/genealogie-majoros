@@ -1,6 +1,6 @@
 # FS Tree GXXH-YFJ — corrections nécessaires (audit 2 mai 2026)
 
-> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). ARK Kantor : **`1:1:QVV9-GP6Z`** (`69VG-XPNZ` était mal recopié, d'où le 404 ; les zéros résultats viennent de la graphie « **Kramere** Sigismond » dans l'index). Ne pas rattacher Bokor Panni à « Anna Bokor née Elek » (invalidé), ni reprendre « cégvezető Klein és Fia » (homonyme). Naissance de László : chercher d'abord au VI. arrondissement.
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). ARK Kantor : **`1:1:QVV9-GP6Z`** (`69VG-XPNZ` était mal recopié, d'où le 404 ; le bon ARK est en **accès restreint**, ce qui explique sans doute aussi les recherches sans résultat). Ne pas rattacher Bokor Panni à « Anna Bokor née Elek » (invalidé), ni reprendre « cégvezető Klein és Fia » (homonyme). Naissance de László : chercher d'abord au VI. arrondissement.
 
 ## Constat
 
@@ -67,7 +67,7 @@ URL `1:1:69VG-XPNZ` retourne 404 (ARK mal recopié, voir en tête). Recherches d
 → **Le record Kantor 1947 n'est PAS dans la portion publiée de l'index FS aujourd'hui**. La collection 2140223 indexe « Some of these records » seulement. Le record était indexé en mars 2026 (screenshot Michel) mais a été dé-indexé/réindexé entre-temps.
 
 **Voies pour récupérer le bon ARK** :
-1. Ouvrir <https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z>
+1. ~~Ouvrir <https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z>~~ : testé le 1.1.2027, accès restreint
 2. APESP (Arquivo Público do Estado de São Paulo) accès direct à la fiche d'origine
 3. Browse direct des images de la collection : `https://www.familysearch.org/search/film/<DGS>` une fois le DGS Cartões 1947 identifié (à chercher via Catalog → Brazil → São Paulo)
 4. Reconnu : la screenshot familiale Michel reste la preuve primaire, l'ARK FS étant secondaire
@@ -79,6 +79,6 @@ URL `1:1:69VG-XPNZ` retourne 404 (ARK mal recopié, voir en tête). Recherches d
 | Renommer GXXH-YFJ en Zsigmond | À faire | Haute |
 | Détacher Lea GXXH-TDT | À faire | Haute |
 | Créer profil László Kramer 1903 | À faire | Haute |
-| Ouvrir l'ARK Kantor `1:1:QVV9-GP6Z` | À faire | Haute |
+| Ouvrir l'ARK Kantor `1:1:QVV9-GP6Z` | Testé le 1.1.2027 : accès restreint. Passer par l'APESP | Haute |
 | Ajouter parents Ármin × Jozefa | À faire | Moyenne |
 | Documenter dans README | ✓ ce document | Fait |

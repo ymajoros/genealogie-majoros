@@ -221,7 +221,7 @@ Sarolta est inhumée au cimetière israélite de Rákoskeresztúr (= Kozma utca)
 ![László Kramer](docs/grand%20oncle%20possible%20Laszlo%20Kramer.JPG)
 *Photographie identifiée par Michel Majoros comme probable László Kramer*
 
-**[✓ source primaire image]** **László Kramer = Ladislas KANTOR** (et non *Cantor*), **né le 20 avril 1903**, fils de Kramer Zsigmond (« Sigismond Kramere », *sic*) et de Beck Sarolta (« Charlotte Beck »). **Profession à l'enregistrement : *técnico-químico* (chimiste)** — pas juriste ni médecin. Source : fiche de la *Delegacia Especializada de Estrangeiros*, São Paulo, **2 avril 1947** ; carteira n° **226 607** délivrée à **Rio de Janeiro le 10 février 1947**. ARK lisible sur la capture FamilySearch : [`1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z) (à ouvrir ; le `69VG-XPNZ` cité auparavant était une erreur de copie). Image et transcription : [actes/archives-web/Kantor_Ladislas_DEE_1947.md](actes/archives-web/Kantor_Ladislas_DEE_1947.md).
+**[✓ source primaire image]** **László Kramer = Ladislas KANTOR** (et non *Cantor*), **né le 20 avril 1903**, fils de Kramer Zsigmond (« Sigismond Kramere », *sic*) et de Beck Sarolta (« Charlotte Beck »). **Profession à l'enregistrement : *técnico-químico* (chimiste)** — pas juriste ni médecin. Source : fiche de la *Delegacia Especializada de Estrangeiros*, São Paulo, **2 avril 1947** ; carteira n° **226 607** délivrée à **Rio de Janeiro le 10 février 1947**. ARK lisible sur la capture FamilySearch : [`1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z) (**accès restreint**, testé le 1.1.2027 ; le `69VG-XPNZ` cité auparavant était une erreur de copie). Image et transcription : [actes/archives-web/Kantor_Ladislas_DEE_1947.md](actes/archives-web/Kantor_Ladislas_DEE_1947.md).
 
 **[◐ presse et annuaires, Hungaricana/Arcanum 2.5.2026]** **En Hongrie avant l'émigration** (« Kramer László » est un nom courant : chaque élément reste à rattacher avec certitude) :
 - **Évangélique Gimnázium de Budapest** 1913-1917 (5 années consécutives, annuaires confirmés)
@@ -381,7 +381,7 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 | `Majoros_Odon_Aranyoklevel_1963-09-16_Szeged_diplome-1908-Kolozsvar.jpg` | Scan famille (Michel Majoros, mai 2026) | Diplôme original SZTE Szeged, 16.9.1963 |
 | `Kantor_Ladislas_DEE_226607_1947_recto.png` | Scan famille (Michel Majoros, mai 2026) | Carteira 226.607, DEE São Paulo, 02.04.1947 |
 | `Kantor_Ladislas_DEE_226607_1947_verso.png` | Scan famille (Michel Majoros, mai 2026) | idem (verso) |
-| `Kantor_Ladislas_FamilySearch_immigration_1947.png` | Capture FamilySearch (citation datée d'un vendredi 8 mars, donc 2024) | [ARK `1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z), lu sur l'image ; non encore ouvert |
+| `Kantor_Ladislas_FamilySearch_immigration_1947.png` | Capture FamilySearch (citation datée d'un vendredi 8 mars, donc 2024) | [ARK `1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z), lu sur l'image ; **accès restreint** (1.1.2027) |
 | `archives-web/familysearch/Kramer_Maria_naissance_1898_civil.pdf` | FamilySearch (BFL) | [ARK `3:1:S3HY-DTHW-8L`](https://www.familysearch.org/ark:/61903/3:1:S3HY-DTHW-8L?view=index) — img 836/861, Image Group 004403180 |
 | `archives-web/familysearch/Beck_Sarolta_deces_1937-07-03_civil.pdf` | FamilySearch (BFL) | [ARK `3:1:S3HT-6L6S-PV4`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6L6S-PV4?view=index) — img 589/808, Image Group 004403191 |
 | `archives-web/hungaricana/FszekCimNevTarak_20_00_1920__pages324-324.pdf` et `…pages375-375.pdf` | Hungaricana | [FszekCimNevTarak_20_00_1920](https://library.hungaricana.hu/en/view/FszekCimNevTarak_20_00_1920/?pg=301&layout=s) : Kramer Zsigmond et Majoros Ödön, même ligne 178-64 |
@@ -409,7 +409,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 | URL publique | Personne | Apport | Archive locale |
 |---|---|---|---|
 | [FS `6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3) | Ödön, Mária, József, Zsófia | Acte de décès 1966 | [`familysearch-Majoros-Odon-1966.md`](actes/archives-web/familysearch-Majoros-Odon-1966.md) |
-| [FS `QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z) (à ouvrir) | Ladislas Kantor | Cartão imigração SP 1947 | [`Kantor_Ladislas_DEE_1947.md`](actes/archives-web/Kantor_Ladislas_DEE_1947.md) |
+| [FS `QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z) (accès restreint) | Ladislas Kantor | Cartão imigração SP 1947 | [`Kantor_Ladislas_DEE_1947.md`](actes/archives-web/Kantor_Ladislas_DEE_1947.md) |
 | [Geneanet `fgssoc`](https://gw.geneanet.org/fgssoc) | Branche maternelle Yannick | Arbre 4 391 ind. (10.5.2026) | [`geneanet-fgssoc-Yannick-Majoros.md`](actes/archives-web/geneanet-fgssoc-Yannick-Majoros.md) |
 | [Geneanet `michelmajoros`](https://gw.geneanet.org/michelmajoros) | Lignée Majoros | Arbre 31 ind, sources Jurjita Smolski | (consulté en ligne) |
 | [Geneanet `pbaudon`](https://gw.geneanet.org/pbaudon) | Stembert-Parisis-Francotte | 13 772 individus, sourcé acte par acte | (consulté en ligne) |
@@ -502,6 +502,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 ### 9.2. Branches à poursuivre
 
 1. **Ladislas Kantor (= László Kramer) à São Paulo, et descendance** — direction § 3.5 :
+   (0) ⭐ **APESP** : demander une certidão des fiches de la *Delegacia Especializada de Estrangeiros* (1939-1984) au nom de Ladislas Kantor (n° 226.607) **et d'une éventuelle épouse Kantor** ; FamilySearch n'y donne plus accès ;
    (a) liste de passagers Rio 10.1.1947, Arquivo Nacional ([SIAN](https://sian.an.gov.br/)) ;
    (b) cartórios de mariage São Paulo capitale post-1947 (registrocivil.org.br) ;
    (c) JUCESP — éventuelles sociétés d'un *técnico-químico* ;

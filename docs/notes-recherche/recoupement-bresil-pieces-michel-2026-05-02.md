@@ -1,6 +1,6 @@
 # Recoupement sources brésiliennes — pièce São Paulo Kantor 1947 — 2 mai 2026
 
-> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Passeport n° 7344 du **8 août 1946** ; visa **n° 2673**, Paris, 1946, **sans jour** ; ARK **`1:1:QVV9-GP6Z`** ; une cinquième adresse à São Paulo (Rua Emilio de Menezes 67, 12.8.1947). L'identification des « Kramer László / Kramer Mária » de Szolnok avec nos aïeux n'est pas établie : elle ne permet **pas** de conclure à la mort de Bokor Panni. Transcription à jour : [Kantor_Ladislas_DEE_1947.md](../../actes/archives-web/Kantor_Ladislas_DEE_1947.md).
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Passeport n° 7344 du **8 août 1946** ; visa **n° 2673**, Paris, 1946, **sans jour** ; ARK **`1:1:QVV9-GP6Z`** (accès restreint, testé le 1.1.2027 : demander la fiche à l'APESP) ; une cinquième adresse à São Paulo (Rua Emilio de Menezes 67, 12.8.1947). L'identification des « Kramer László / Kramer Mária » de Szolnok avec nos aïeux n'est pas établie : elle ne permet **pas** de conclure à la mort de Bokor Panni. Transcription à jour : [Kantor_Ladislas_DEE_1947.md](../../actes/archives-web/Kantor_Ladislas_DEE_1947.md).
 
 Méthode : WebSearch + WebFetch sur WorldCat (403), DNB Portal, Wikipedia DE, KVK, catalogues USP/BN brésiliens, Google Books.
 

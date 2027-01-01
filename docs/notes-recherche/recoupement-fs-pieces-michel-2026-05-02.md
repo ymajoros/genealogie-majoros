@@ -1,6 +1,6 @@
 # Recoupement FS des 3 pièces transmises par Michel Majoros — 2 mai 2026
 
-> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). L'acte de mariage porte le **n° 607** et la date du **10 décembre 1918** (203 est la page). La famille vivait au **VI. arrondissement** en 1898 : chercher la naissance de László **d'abord dans le VI.** L'ARK Kantor lisible sur la capture est **`1:1:QVV9-GP6Z`** ; `69VG-XPNZ` était une erreur de copie. Les recherches nominatives doivent utiliser la graphie de l'index, « **Kramere** Sigismond ».
+> ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). L'acte de mariage porte le **n° 607** et la date du **10 décembre 1918** (203 est la page). La famille vivait au **VI. arrondissement** en 1898 : chercher la naissance de László **d'abord dans le VI.** L'ARK Kantor lisible sur la capture est **`1:1:QVV9-GP6Z`** ; `69VG-XPNZ` était une erreur de copie. Testé le 1.1.2027, le bon ARK est en **accès restreint** : passer par l'APESP.
 
 ## Constat technique
 
@@ -109,7 +109,7 @@ https://www.familysearch.org/search/record/results?q.surname=Kramer&q.birthLikeP
 |---|---|---|---|
 | A | Récupérer ARK mariage 607/1918 V.ker. | FS UI Browse | `3:1:S3HT-...` (image) + `1:1:...` (index) |
 | B | Récupérer ARK naissance László 20.4.1903 | FS UI Browse VI→VII→V | `3:1:S3HY-...` |
-| C | Capturer page persona `1:1:QVV9-GP6Z` | FS UI | déjà connu, vérifier image associée |
+| C | Capturer page persona `1:1:QVV9-GP6Z` | FS UI | accès restreint (1.1.2027) ; demander la fiche à l'APESP |
 | D | Créer profil Tree László sous GXXH-YFJ | FS Tree (compte Yannick5235) | nouveau GID |
 | E | Cribler Cartões SP 1946-50 Kantor/Kramer HU | FS UI + APESP | listes |
 
