@@ -379,7 +379,7 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 | `Mariage_Kramer_Gottler_1924-10-05_Budapest_acte1365.jpg` | FamilySearch `3:1:S3HY-6SP7-4LV` (Yannick, 1.1.2027) | Mariage de Kramer Sámuel, frère de Zsigmond, acte n° 1365, p. 459 |
 | `Mariage_Perlhafter_Kramer_Rozalia_1920-11-03_Budapest_acte1674.pdf` | FamilySearch `3:1:S3HT-DT73-GZB` (Yannick, 1.1.2027) | Mariage de Kramer Rozália (= Sali), sœur de Zsigmond, acte n° 1674, p. 358 |
 | `Deces_Kramer_Roza_Perlhefter_1933-12-20_Budapest_acte2349.pdf` | FamilySearch `3:1:S3HY-X49S-CZ3` (Yannick, 1.1.2027) | Décès de Kramer Róza (= Sali), sœur de Zsigmond, acte n° 2349, p. 392 |
-| `Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.jpg` | FamilySearch `3:1:33SQ-GPBX-9MFY` (Yannick, 1.1.2027) | Décès de Kramer Júlia, sœur de Zsigmond, acte n° 1211, p. 243 |
+| `Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.pdf` | FamilySearch `3:1:33SQ-GPBX-9MFY` (Yannick, 1.1.2027) | Décès de Kramer Júlia, sœur de Zsigmond, acte n° 1211, p. 243 |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p1.jpg` | Scan famille (Michel Majoros, mai 2026) | Acte civil n° 607, p. 203, Budapest V. (signatures, mentions marginales) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p2.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (vue de page) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p3.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (col. 1-7) |

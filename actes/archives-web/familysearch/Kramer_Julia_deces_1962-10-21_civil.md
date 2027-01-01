@@ -1,9 +1,9 @@
 # Acte de décès civil — Frank Mórné, née Kramer Júlia, 21 octobre 1962, Budapest
 
-- **Image** : [`actes/Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.jpg`](../../Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.jpg), 1er acte de la page
-- **FamilySearch** : image [`3:1:33SQ-GPBX-9MFY`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPBX-9MFY) ; index `1:1:6V1G-7KX4` et `1:1:6V1G-7KX8`
+- **Image** : [`actes/Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.pdf`](../../Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.pdf), 1er acte de la page
+- **FamilySearch** : image [`3:1:33SQ-GPBX-9MFY`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPBX-9MFY), groupe d'images 004855524, image 534 sur 602 ; index `1:1:6V1G-7KX4` et `1:1:6V1G-7KX8`
 - **Registre** : duplicata (*halotti anyakönyvi másodpéldány*), page 243, acte n° **1211**
-- Image fournie par Yannick et transcrite le 1er janvier 2027.
+- PDF fourni par Yannick et transcrit le 1er janvier 2027, relu en haute définition (6168 × 4400).
 
 ## Transcription
 
