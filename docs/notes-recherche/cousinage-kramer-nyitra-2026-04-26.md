@@ -103,7 +103,7 @@ Sur la même page (CSOM_Tan_23 p.305) apparaissent :
 ⚠️ **Inconcluant** :
 - Le **côté maternel** (Lőwinger) est de Nyitraújlak — donc cousins de la communauté juive Lőwinger d'Ujlak, pas nécessairement Krámer
 - Le **mari Krämer Ignác** : origine non documentée. Possible parent éloigné de notre Ármin.
-- ⚠️ Notre Isák Krámer 1878 (Kozma id 242276) ≠ Krammer Izsák Szeged 1878 (épouse Hoffmann Mindel ≠ Lőwinger Zsófia) — distincts.
+- ~~Notre Isák Krámer 1878 (Kozma id 242276) ≠ Krammer Izsák Szeged 1878~~ : **objection retirée le 2 janvier 2027**. Elle supposait que notre Isák était l'époux de Hoffmann Mindel, ce qui est réfuté. Le Krammer Izsák de Szeged redevient un candidat sérieux, non prouvé : voir [la piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md).
 
 ### Action
 

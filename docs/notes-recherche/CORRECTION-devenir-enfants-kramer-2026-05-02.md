@@ -80,7 +80,7 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 | 3 | **Sigmund/Zsigmond** ⭐ | 24.12.1871 | = notre Zsigmond †16.5.1928 (Kozma 15/31/20) | ✅ acte civil 1928 |
 | 4 | **Sali** | 15.7.1873 | = Perlhäfter Fábiánné Kramer Róza / Rozália †20.12.1933 (Kozma 38/B/59/7) | ✅ [acte de mariage 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
 | 5 | **Julie** | 1.1.1877 | = Frank Mórné Krámer Júlia †21.10.1962 (Kozma 38/D/33/26) | ✅ Kozma + faire-part |
-| 6 | **Isák** | 11.12.1878 | inconnu (NON = Krämer Izsák Hoffmann †1957) | ❌ hypothèse réfutée |
+| 6 | **Isák** | 11.12.1878 | inconnu (NON = Krämer Izsák Hoffmann †1957) ; **piste : Krammer Izsák de Szeged**, déporté en 1944 | ❓ [non prouvé](isak-kramer-szeged-piste-2027-01-02.md) |
 | 7 | **Adolf** | 12.8.1881 | inconnu (NON = Krámer Ármin Deutsch †1927) | ❌ hypothèse réfutée par acte civil |
 
 → **État au 1er janvier 2027 : 4 enfants sur 8 identifiés à l'âge adulte** : Sámuel (né en 1869, absent de ce tableau), Zsigmond, Róza/Sali, Júlia. Netti, Regi, Isák et Adolf restent inconnus.
@@ -106,6 +106,7 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 
 ### Pour Isák 1878 Ujlak
 
+- ⭐ **2 janvier 2027** : [Krammer Izsák (1878) × Lőwinger Zsófia, à Szeged](isak-kramer-szeged-piste-2027-01-02.md)
 - Mêmes sources que pour Adolf
 - ~~Isák = Sámuel~~ : réfuté le 1.1.2027, Sámuel est né le 13.2.1869 ([acte de mariage](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md))
 

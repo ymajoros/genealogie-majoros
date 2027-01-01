@@ -28,7 +28,7 @@ cultivateur puis boulanger    ~1840 – 10.11.1925 Budapest    († avant 1937) 
                                         │
                   ┌─────────────────────┴─────────────────────┐
         Kramer Mária                                 Kramer László = Ladislas Kantor
-        Budapest VI. 14.12.1898 – ≈1983              20.4.1903 – São Paulo ?
+        Budapest VI. 14.12.1898 – ≈1983              Budapest VII. 20.4.1903 – São Paulo ?
         ⚭ Budapest V. 10.12.1918                     ⚭ 16.12.1933 Bokor Panni
         Majoros Ödön (3.4.1884 – 12.8.1966)          arrivé au Brésil le 10.1.1947
                   │
@@ -78,7 +78,7 @@ Sources convergentes (Pesti Hírlap 17.5.1928, Pesti Napló 4.7.1937, acte déc�
 | Prénom | Naissance | Décès | Conjoint | Sources |
 |---|---|---|---|---|
 | **Mária Kramer** (Mariska) | 14 décembre 1898 Budapest **VI.**, Fóthi út 29 | ≈1983 Budapest | Dr. Majoros Ödön (3.4.1884 – 12.8.1966), ⚭ 10.12.1918 | Acte civil naissance 1898 (FS ARK 3:1:S3HY-DTHW-8L) ; *Az Est* 30.4.1918 (fiançailles) ; acte de mariage n° 607 ; FS [G5QQ-7CG](https://www.familysearch.org/tree/person/details/G5QQ-7CG) ; acte décès Majoros Ödön ARK [6V1G-YBGH](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGH) |
-| **Dr. Kramer László** = Ladislas Kantor | 20 avril 1903 | ?, Brésil (arrivé le 10.1.1947) | Bokor Panni, ⚭ 16.12.1933 | Fiche DEE São Paulo 1947 ; Pesti Hírlap 1928.05.17 ; Pesti Napló 1937.07.04 ; déclarant acte décès Sarolta 1937 ; témoignage Michel Majoros |
+| **Dr. Kramer László** = Ladislas Kantor | 20 avril 1903 Budapest **VII.**, Aréna út 70 | ?, Brésil (arrivé le 10.1.1947) | Bokor Panni, ⚭ 16.12.1933 | [Acte de naissance n° 1237](../actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md), avec le changement de nom en Kántor (1945) ; fiche DEE São Paulo 1947 ; Pesti Hírlap 1928.05.17 ; Pesti Napló 1937.07.04 ; déclarant acte décès Sarolta 1937 ; témoignage Michel Majoros |
 
 > **Note** : la fiche FS [GXXH-TDT](https://www.familysearch.org/tree/person/details/GXXH-TDT) « Lea Kramér 1902 » avait été initialement supposée 3ᵉ enfant. **Hypothèse invalidée** par vérification haute-résolution de l'acte mariage 1936 (mère = Keimovits Sarolta ≠ Beck) — voir [pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/](pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/).
 

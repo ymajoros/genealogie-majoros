@@ -37,5 +37,9 @@ Lecture sûre.
 ## Pistes
 
 - **Mariage Frank Mór × Kramer Júlia**, Budapest, 1900 : acte à retrouver. Il donnera les parents de Frank Mór et les témoins. Recherche FamilySearch du 1er janvier 2027 (collection 1452460, « Frank Mór » avec conjointe « Kramer Júlia », 51 résultats, page 1 sur 3 vue) : **pas de mariage**, seul le présent acte de décès réunit les deux noms.
-- **Enfants Frank**, nés vers 1900-1920 : cousins germains de Mária. Voir [la recherche sur Marishka](../../../docs/recherche_Marishka_Hongrie_annees_80.md). La même recherche montre trois enfants d'un Frank Mór, sans mère, date ni lieu affichés : **Miksa** ([`6JBM-7MC7`](https://www.familysearch.org/ark:/61903/1:1:6JBM-7MC7)), **Netti** ([`6JBM-7YDL`](https://www.familysearch.org/ark:/61903/1:1:6JBM-7YDL), père relié au profil `PCR7-JS4` de l'arbre FamilySearch) et **Szerén** ([`Q2HV-C684`](https://www.familysearch.org/ark:/61903/1:1:Q2HV-C684)). À ouvrir pour lire le nom de la mère : un homonyme est possible, aucun n'est rattaché à Júlia.
+- **Son mari** : très probablement **Frank Móricz**, mort le 1er octobre 1933 à Pestszenterzsébet, époux d'une Kramer Júlia qui signe « Frank Mórné ». Voir [son acte de décès](Frank_Moricz_deces_1933-10-01_civil.md).
+- **Enfants Frank**, nés vers 1900-1920 : cousins germains de Mária. Voir [la recherche sur Marishka](../../../docs/recherche_Marishka_Hongrie_annees_80.md). **Aucun n'est connu.** Les trois enfants Frank repérés le 1er janvier sont **écartés** (fiches ouvertes le 2 janvier 2027) : ils sont trop âgés pour être ceux de Júlia, née en 1877.
+  - **Miksa**, né vers 1875, mort le 1er juillet 1944, époux de Schwarcz Irma ;
+  - **Netti**, née vers 1837, morte le 23 juin 1909, épouse de Haufmán Ede ;
+  - **Szerén**, née vers 1872, morte le 7 juillet 1901 à Miskolc, épouse de Schvarcz Ede.
 - **Témoignage** : Michel a-t-il entendu parler d'une « tante Júlia » ou d'une famille Frank à Pozsonyi út ?
