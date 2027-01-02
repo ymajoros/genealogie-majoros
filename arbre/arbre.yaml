@@ -778,6 +778,7 @@ personnes:
     notes:
       - {texte: "Son nom de jeune fille vient seulement des fiches de ses fils à Yad Vashem ; la feuille de 1930 le laisse vide.", source: [adolf-note, recens-1930], score: D 3/5}
       - {texte: "Karász est sans doute Nyírkarász, dans le comitat de Szabolcs.", source: recens-1930, score: C 2/5}
+      - {texte: "Ses parents seraient Izsák Elefánt et Lina Lichtman, de Nyírkarász.", source: recens-1930, score: C 1/5, pourquoi: "âge et village proches de ceux de leur fille Máli, née en 1888 ; aucun acte"}
   - {id: kramer-olga-1909, nom: Kramer, prenom: Olga, sexe: F, parents: [{qui: [kramer-adolf-1881, elefant-johanna-1890], source: [recens-1930, adolf-note], score: A 5/5, pourquoi: "feuilles de 1930 lues sur l'image : cinq enfants déclarés, les cinq sont là"}], faits: [{type: naissance, date: 1909-05-01, lieu: Hadušovce, source: recens-1930, score: A 5/5}, {type: metier, date: 1930, lieu: Poprad, valeur: aide dans un salon de coiffure, source: recens-1930, score: A 5/5}, {type: deportation, date: 1942-03, valeur: déportée de Poprad, source: [adolf-note, recens-1930], score: C 4/5, pourquoi: "date de naissance exacte ; nom du village déformé"}]}
   - {id: kramer-ladislaus-1912, nom: Kramer, prenom: Ladislav, sexe: M, autres_noms: [Kramer Ladislaus], parents: [{qui: [kramer-adolf-1881, elefant-johanna-1890], source: [recens-1930, adolf-note], score: A 5/5, pourquoi: "feuilles de 1930 lues sur l'image : cinq enfants déclarés, les cinq sont là"}], faits: [{type: naissance, date: 1912-01-21, lieu: Markušovce, source: recens-1930, score: A 5/5}, {type: metier, date: 1930, lieu: Poprad, valeur: "ferblantier, sans emploi", source: recens-1930, score: A 5/5}, {type: deces, date: 1942-07-17, lieu: Auschwitz, source: adolf-note, score: C 4/5}]}
   - {id: kramer-alzbeta-1913, nom: Kramer, prenom: Alžbeta, sexe: F, parents: [{qui: [kramer-adolf-1881, elefant-johanna-1890], source: [recens-1930, adolf-note], score: A 5/5, pourquoi: "feuilles de 1930 lues sur l'image : cinq enfants déclarés, les cinq sont là"}], faits: [{type: naissance, date: 1913-07-05, lieu: Doľany, source: recens-1930, score: A 5/5}], notes: ["Son sort après 1930 est inconnu."]}
@@ -1618,6 +1619,11 @@ contradictions:
     versions: ["29.5.1942, vers Izbica", "28.5.1942, vers Lublin"]
     retenu: "Le 29 mai, vers Izbica, la version du README et de la note."
     source: [adolf-note, recens-1930]
+  - sujet: "Score des parents supposés de Johanna Elefant"
+    personnes: [elefant-johanna-1890]
+    versions: ["2/5 : texte de la fiche du recensement de 1930, § 5", "1/5 : tableau des scores de la même fiche"]
+    retenu: "1/5, le tableau. C'est une note, pas une branche."
+    source: recens-1930
   - sujet: "Aranka Altmann, fille de Netti ?"
     personnes: [altmann-aranka-1892]
     versions: ["« peut-être une troisième fille » : texte du README, § 3.1", "leur fille, née le 3.11.1892 : index JewishGen, même paragraphe et fiches"]
