@@ -12,7 +12,7 @@
 //!   - {id: paul, prenom: Paul, nom: A}              # absent des deux arbres : ajouté
 //! unions:                        # les personnes du 2e arbre portent le préfixe « 2: »
 //!   - {epoux: [vivant-1, "2:vivant-1"], enfants: [paul]}
-//! depart: {nom: Les deux familles, personne: paul}  # où la page s'ouvre
+//! depart: {nom: Les deux familles, personnes: [paul]}   # où la page s'ouvre : des frères et sœurs, montrés ensemble
 //! ```
 
 use crate::dessins::Dessins;
@@ -53,10 +53,18 @@ pub fn fusionner(plan: &Path, dessins: &Dessins, lire: impl Fn(&Path, Option<&Pa
         unir(u, &mut tout)?;
     }
     if let Some(d) = n.get("depart") {
-        let qui = d.mot("personne").unwrap_or_default();
-        connue(&tout, &qui)?;
-        tout.insert("commun".into(), json!({"nom": d.mot("nom").ok_or("plan : un départ sans nom")?, "depart": qui}));
-        tout.insert("depart".into(), qui.into());
+        let tous = d.mots("personnes");
+        for i in &tous {
+            connue(&tout, i)?;
+        }
+        let premier = tous.first().ok_or("plan : un départ sans personnes")?;
+        let parents = |i: &String| tout["personnes"][i.as_str()]["par"].clone();
+        if tous.iter().any(|i| parents(i) != parents(premier)) {
+            return Err("plan : les personnes du départ doivent avoir les mêmes parents".into());
+        }
+        let (commun, depart) = (json!({"nom": d.mot("nom").ok_or("plan : un départ sans nom")?, "depart": premier, "ensemble": tous}), premier.as_str().into());
+        tout.insert("commun".into(), commun);
+        tout.insert("depart".into(), depart);
     }
     tout.insert("titre".into(), n.mot("titre").ok_or("plan : pas de titre")?.into());
     tout.insert("familles".into(), familles.into());

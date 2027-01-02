@@ -263,7 +263,7 @@ $("z-tout").addEventListener("click", () => cadrer(true));
 addEventListener("keydown", e => { if (e.key === "Escape" && !panneau.hidden && document.activeElement !== champ) fermer(); });
 addEventListener("popstate", ouvrirAdresse);
 addEventListener("resize", () => etat.choix ? montrer(etat.choix) : cadrer());
-$("departs").append(...(D.familles ? [D.commun, ...D.familles].filter(Boolean) : [{ depart: D.depart }]).map(f => h("button", { type: "button", title: `Revenir à ${nom(f.depart)}`, onclick: () => { fermer(); aller(f.depart, "asc", false); } }, D.familles ? f.nom : selon("Revenir au départ", "Départ"))));
+$("departs").append(...(D.familles ? [D.commun, ...D.familles].filter(Boolean) : [{ depart: D.depart }]).map(f => h("button", { type: "button", title: `Revenir à ${f.ensemble ? "l'arbre commun" : nom(f.depart)}`, onclick: () => { fermer(); aller(f.depart, "asc", false); } }, D.familles ? f.nom : selon("Revenir au départ", "Départ"))));
 function ouvrirAdresse() {
   lireAdresse(); etat.plis.clear();
   if (etat.ecran === "carte") return fermer(), versCarte();

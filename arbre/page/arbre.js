@@ -95,6 +95,10 @@ function aller(p, vue = etat.vue, ouvrir = true) {
 let cartes = [], traits = [], ronds = [], parChemin = new Map(), taille = { l: 0, h: 0 };
 const ouvert = (chemin, gen) => etat.plis.has(chemin) ? etat.plis.get(chemin) : gen < etat.gen;
 
+/** Les frères et sœurs du départ commun, montrés ensemble à gauche de leurs parents. */
+const fratrie = () => etat.vue === "asc" && D.commun?.ensemble.includes(etat.p) ? D.commun.ensemble : [];
+const NOEUD = 34;  // de leurs cases au point où leurs traits se rejoignent
+
 /** Ascendance : chaque parent à droite de son enfant ; renvoie la hauteur prise. */
 function placerAsc(i, gen, y0, chemin) {
   const ps = parents(i), deplie = ps.length && ouvert(chemin, gen);
@@ -106,10 +110,18 @@ function placerAsc(i, gen, y0, chemin) {
   }
   const haut = Math.max(y - y0, HAUT + ECART_Y);
   const milieu = noeuds.length ? (noeuds[0][0].y + noeuds.at(-1)[0].y) / 2 : y0;
-  const carte = { i, x: gen * (LARGE + ECART_X), y: milieu, chemin, gen };
+  const tous = fratrie(), ensemble = tous.length > 1, sortie = ensemble && !gen ? NOEUD : 0;
+  const carte = { i, x: gen * (LARGE + ECART_X) + (gen && ensemble ? NOEUD : 0), y: milieu, chemin, gen };
   cartes.push(carte); parChemin.set(chemin, carte);
-  for (const [n, f] of noeuds) traits.push({ x1: carte.x + LARGE, y1: carte.y + HAUT / 2, x2: n.x, y2: n.y + HAUT / 2, c: f.s ? cert(f.s) : 0 });
-  if (ps.length) ronds.push({ x: carte.x + LARGE, y: carte.y + HAUT / 2, chemin, deplie, n: compter(i, q => parents(q).map(x => x.q)) });
+  if (sortie) {
+    const pas = HAUT + 14, place = k => milieu + (k - (tous.length - 1) / 2) * pas;
+    tous.forEach((j, k) => {
+      if (j === i) carte.y = place(k); else cartes.push({ i: j, x: carte.x, y: place(k), chemin: "~" + j, gen });
+      traits.push({ x1: carte.x + LARGE, y1: place(k) + HAUT / 2, x2: carte.x + LARGE + sortie, y2: milieu + HAUT / 2, c: 0, court: true });
+    });
+  }
+  for (const [n, f] of noeuds) traits.push({ x1: carte.x + LARGE + sortie, y1: milieu + HAUT / 2, x2: n.x, y2: n.y + HAUT / 2, c: f.s ? cert(f.s) : 0 });
+  if (ps.length) ronds.push({ x: carte.x + LARGE + sortie, y: milieu + HAUT / 2, chemin, deplie, n: compter(i, q => parents(q).map(x => x.q)) });
   return [carte, haut];
 }
 /** Descendance : la personne, ses conjoints dessous, leurs enfants à droite. */
@@ -161,6 +173,7 @@ function etiquetteCert(x, y, c) {
   return s("g", { class: `cert c${c}` }, s("rect", { x: x - l / 2, y: y - 9, width: l, height: 18, rx: 3 }), Object.assign(s("text", { x, y: y + 4 }), { textContent: texte }));
 }
 function courbe(t) {
+  if (t.court) return `M${t.x1} ${t.y1} C${t.x1 + 22} ${t.y1} ${t.x2 - 16} ${t.y2} ${t.x2} ${t.y2}`;
   const m = t.x1 + (t.x2 - t.x1) * .42;
   return `M${t.x1} ${t.y1} C${m} ${t.y1} ${m - 8} ${t.y2} ${t.x2 - 46} ${t.y2} H${t.x2}`;
 }
@@ -175,7 +188,7 @@ function carteHtml(c) {
   const doute = u && certUnion(u) != null && certUnion(u) <= 3 ? `union ? ${certUnion(u)}/5` : "";
   const piste = pistes(c.i).length ? `piste ${Math.max(...pistes(c.i).map(n => cert(n.s)))}/5` : "";
   return h("button", {
-    type: "button", class: ["carte", u && "conjoint", p.vivant && "vivant", c.chemin === etat.p && "racine", c.i === etat.choix && "choisie"].filter(Boolean).join(" "),
+    type: "button", class: ["carte", u && "conjoint", p.vivant && "vivant", (c.chemin === etat.p || c.chemin[0] === "~") && "racine", c.i === etat.choix && "choisie"].filter(Boolean).join(" "),
     style: `left:${c.x}px;top:${c.y}px;${couleur(c.i)}`, "data-i": c.i, title: nom(c.i),
   }, medaillon(c.i), h("span", { class: "texte" }, h("span", { class: "qui" }, p.vivant && !p.n ? "Vivant" : [p.p === "?" ? "(prénom inconnu)" : p.p, " ", h("b", {}, p.n === "?" ? "(nom inconnu)" : p.n)]),
      h("span", { class: "vie" }, ligne)), (doute || piste) && h("span", { class: "piste" }, doute || piste));
@@ -217,7 +230,7 @@ function cadrer(tout = false) {
   const l = toile.clientWidth - 2 * marge.g, haut = toile.clientHeight - marge.h - marge.b;
   const z = Math.min(1, l / taille.l, haut / taille.h);
   etat.z = tout ? Math.max(.12, z) : Math.max(innerWidth < 760 ? .8 : .85, z);
-  const centre = parChemin.get(etat.p);
+  const tete = cartes.filter(c => c.gen === 0), centre = { x: tete[0].x, y: (Math.min(...tete.map(c => c.y)) + Math.max(...tete.map(c => c.y))) / 2 };
   const libre = (dispo, t) => Math.max(0, (dispo - t * etat.z) / 2);
   etat.x = marge.g + Math.min(libre(l, taille.l), 60) - (taille.l * etat.z > l ? centre.x * etat.z : 0);
   etat.y = taille.h * etat.z <= haut ? marge.h + libre(haut, taille.h) : marge.h + haut / 2 - (centre.y + HAUT / 2) * etat.z;
