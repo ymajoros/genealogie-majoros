@@ -41,13 +41,13 @@ L'acte ne nomme ni son mari, ni ses enfants.
 
 ![Décès de Babett Kramer, n° 43 de 1877](../../Deces_Kramer_Babett_1877-10-16_Sopornya_acte43.jpg)
 
-Son mariage avec Amalie Gerstl n'est ni à Szered, ni dans l'index des mariages du Burgenland : il nommerait peut-être ses parents.
+Son mariage avec Amalie Gerstl nommerait sans doute ses parents. Il n'est ni à Szered, ni à **Nyitra** (1856-1873, lu en entier le 2 janvier 2027, sauf 1866 qui manque), ni dans l'index des mariages du Burgenland.
 
 **[✗] Simon Kramer**, 28 ans, de « Tót Lengyel », épouse Resi Grünzweig à Szered le 30 janvier 1865 ([`939F-YXSD-NT`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-NT)). Petit marchand, il meurt à Szered le 5 avril 1870, et l'acte le dit né à **Kanizsa** ([`939F-YXSJ-Q3`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-Q3)). Ce n'est pas la même famille.
 
 ## Pistes
 
-- **Son mari**, mort avant la fin de 1869, serait **Israel Kramer, de Paczolaj** [◐ A · 3/5] : voir la ligne sur 1828. **Il n'est pas aux décès de Szered** : listes de 1840 à 1846, puis registres de 1851 à 1882 (pour certaines pages de 1866 à 1877, l'index seul a été consulté). Il n'est pas non plus aux **décès juifs de Nyitra** de 1856 à 1882, parcourus page à page : aucun homme adulte Kramer (1866 manque au film, et un nom mal écrit a pu échapper). Restent, à Szered, les années 1847-1850, sans liste de noms, et celles d'avant 1840, puis les autres communautés.
+- **Son mari**, mort avant la fin de 1869, serait **Israel Kramer, de Paczolaj** [◐ A · 3/5] : voir la ligne sur 1828. **Il n'est pas aux décès de Szered** : listes de 1840 à 1846, puis registres de 1851 à 1882 (pour certaines pages de 1866 à 1877, l'index seul a été consulté). Il n'est pas non plus aux **décès juifs de Nyitra** de 1856 à 1882, parcourus page à page : aucun homme adulte Kramer (1866 manque au film, et un nom mal écrit a pu échapper). Il n'est pas davantage dans les registres de village de Vicsáp, d'Üzbég, d'Assakürt (qui comprend Nemeskürt) et de **Horné Obdokovce, la commune de Paczolaj**, lus le 2 janvier 2027. Restent, à Szered, les années 1847-1850, sans liste de noms, et celles d'avant 1840, puis les autres communautés.
 - **La naissance d'Ármin**, vers 1837 : Szered n'a pas gardé de registre de naissances entre 1834 et 1839. De 1840 à 1846, aucun enfant Kramer, et Sopornya n'apparaît pas encore dans les listes : le village dépendait peut-être d'une autre communauté.
 - **Son mariage et sa naissance**, vers 1795 à Pereszlény : avant les registres conservés.
 - **Le [recensement de 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md)** : aucun Kramer à Sopornya, où deux des trois foyers juifs s'appellent Weisz. La famille y est donc venue après 1828. Trois Juifs nommés Kramer vivent alors dans le comitat : **Philipp** à Sárfő, **Israel** à Paczolaj et **Joachim** à Vozokány. Le [recensement de 1869](Recensement_1869_Kramer_Ujlak_Sopornya.md) les départage : Móricz est né à **Paczolaj**, et les descendants des deux autres villages forment d'autres foyers. Reste **Israel** [◐ A · 3/5].
