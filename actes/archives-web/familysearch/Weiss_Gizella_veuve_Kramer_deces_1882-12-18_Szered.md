@@ -46,6 +46,7 @@ Son mariage avec Amalie Gerstl n'est pas à Szered : il nommerait peut-être ses
 
 ## Pistes
 
-- **Son mari**, mort avant décembre 1882. **Il n'est pas aux décès de Szered** : listes de 1840 à 1846, puis registres de 1851 à 1882 (pour certaines pages de 1866 à 1877, l'index seul a été consulté). Restent les années 1847-1850, sans liste de noms, celles d'avant 1840, et les autres communautés.
+- **Son mari**, mort avant décembre 1882. **Il n'est pas aux décès de Szered** : listes de 1840 à 1846, puis registres de 1851 à 1882 (pour certaines pages de 1866 à 1877, l'index seul a été consulté). Il n'est pas non plus aux **décès juifs de Nyitra** de 1856 à 1882, parcourus page à page : aucun homme adulte Kramer (1866 manque au film, et un nom mal écrit a pu échapper). Restent, à Szered, les années 1847-1850, sans liste de noms, et celles d'avant 1840, puis les autres communautés.
 - **La naissance d'Ármin**, vers 1837 : Szered n'a pas gardé de registre de naissances entre 1834 et 1839. De 1840 à 1846, aucun enfant Kramer, et Sopornya n'apparaît pas encore dans les listes : le village dépendait peut-être d'une autre communauté.
 - **Son mariage et sa naissance**, vers 1795 à Pereszlény : avant les registres conservés.
+- **Le [recensement de 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md)** : aucun Kramer à Sopornya, où deux des trois foyers juifs s'appellent Weisz. La famille y serait donc venue après 1828. Trois Juifs nommés Kramer vivent alors dans le comitat : **Philipp** à Sárfő, **Israel** à Paczolaj et **Joachim** à Vozokány. Le mari de Gizella pourrait être l'un d'eux [?].
