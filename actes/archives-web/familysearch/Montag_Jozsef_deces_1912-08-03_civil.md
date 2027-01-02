@@ -1,13 +1,13 @@
 # Décès de József Montag, Budapest VIII., 3 août 1912
 
-**Statut : [◐] c'est très probablement le père d'Ödön**, avec une erreur dans l'acte : l'épouse et la mère semblent interverties.
+**Statut : [✓] c'est le père d'Ödön.** L'adresse du défunt est celle d'Ödön. L'acte contient sans doute une erreur : l'épouse et la mère semblent interverties **[◐]**.
 
 | Champ | Lecture sur l'image |
 |---|---|
 | Acte | Budapest VIII., décès 1912, n° **2144**, inscrit le 4 août 1912 |
 | Mort | **3 août 1912**, 6 heures du matin, VIII. Gyöngytyúk u. 2 (hôpital) |
 | Défunt | **Montag József**, israélite, **51 ans** (né vers 1861) |
-| Domicile | Budapest **V. Falk Miksa u. 19** (ou 17) |
+| Domicile | Budapest **V. Falk Miksa u. 19** |
 | Conjoint | **Klein Róza** |
 | Parents | feu **Montag Lajos**, feue **Hajduska Zsófia** |
 | Cause | *agyvérzés* (hémorragie cérébrale) |
@@ -23,8 +23,9 @@ FamilySearch : index [`1:1:HTN9-BGW2`](https://www.familysearch.org/ark:/61903/1
 
 1. **Les deux noms.** L'acte réunit « Montag József » et « Hajduska Zsófia ». Le [testament de 1900](../zenta/Montag_Jozsef_testament_1900-05-15.md) et l'acte de mariage d'Ödön (1918) donnent ce couple.
 2. **La date.** Le testament est publié à Zenta le **22 octobre 1912**, onze semaines plus tard.
-3. **L'adresse.** Annuaire de Budapest 1912 : « Montag **József**, *magánzó*, **IV. Károly körút 18** » ([pg=1904](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_24_1912/?pg=1904&layout=s)) et « Majoros **Ödön**, *ügyvédjelölt* (avocat stagiaire), **IV. Károly körút 18** » ([pg=1851](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_24_1912/?pg=1851&layout=s)). Le père vivait donc à Budapest avec son fils.
-4. **La veuve.** Annuaire 1914 : « Montag **Józsefné**, *özv.* (veuve), *magánzó*, **V. Lipót körút 11** » ([pg=2049](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_26_1914/?pg=2049&layout=s)). C'est l'adresse d'Ödön à son mariage en 1918.
+3. **L'adresse, preuve la plus forte.** Annuaire de 1914 : « Majoros **Ödön**, dr., *ügyvédj.*, **V. Falk Miksa u. 19** » ([pg=1991](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_26_1914/?pg=1991&layout=s)). C'est le domicile du défunt de 1912.
+4. **L'adresse précédente, commune elle aussi.** Annuaires de 1911 ([Montag](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_23_1911/?pg=1799&layout=s), [Majoros](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_23_1911/?pg=1749&layout=s)) et 1912 : « Montag **József**, *magánzó*, **IV. Károly körút 18** » ([pg=1904](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_24_1912/?pg=1904&layout=s)) et « Majoros **Ödön**, *ügyvédjelölt* (avocat stagiaire), **IV. Károly körút 18** » ([pg=1851](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_24_1912/?pg=1851&layout=s)). Le père vivait donc à Budapest avec son fils.
+5. **La veuve.** Annuaire 1914 : « Montag **Józsefné**, *özv.* (veuve), *magánzó*, **V. Lipót körút 11** » ([pg=2049](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_26_1914/?pg=2049&layout=s)). C'est l'adresse d'Ödön à son mariage en 1918.
 
 ## Pourquoi l'acte se trompe sans doute
 

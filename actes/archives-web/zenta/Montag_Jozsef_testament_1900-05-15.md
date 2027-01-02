@@ -22,7 +22,7 @@
 ## Ce que cela apporte
 
 1. **[✓]** **Filiation d'Ödön prouvée** par un acte de son père, et non plus par l'acte de décès de 1966.
-2. **[✓]** **József est mort avant le 22 octobre 1912.** On savait seulement : avant décembre 1918. Son [acte de décès](../familysearch/Montag_Jozsef_deces_1912-08-03_civil.md) est très probablement celui du **3 août 1912, à Budapest**.
+2. **[✓]** **József est mort avant le 22 octobre 1912.** On savait seulement : avant décembre 1918. Son [acte de décès](../familysearch/Montag_Jozsef_deces_1912-08-03_civil.md) date du **3 août 1912, à Budapest**.
 3. **[✓]** **Métier** : propriétaire terrien. Il était inconnu.
 4. **[✓]** **Zsófia vivait en mai 1900.** Son nom s'écrit ici **Hajduska**. C'est sous cette graphie qu'il faut la chercher.
 5. **[◐]** **Ödön était sans doute enfant unique**, ou le seul enfant vivant : aucun autre n'est nommé, même pour être écarté. **Montag Henrik** (Zenta 1882 – Auschwitz 1944) n'était donc probablement pas son frère.
