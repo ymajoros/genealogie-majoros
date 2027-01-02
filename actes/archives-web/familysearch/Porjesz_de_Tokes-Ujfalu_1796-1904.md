@@ -82,6 +82,47 @@ C'est très probablement le couple que l'index de JewishGen fait mourir à Krasz
 
 **Pepi est donc née vers 1816-1822, et non vers 1810 [◐ A et C · 3/5].** Elle a un fils en 1863, et son fils Jakab est né vers 1838. Les 92 ans de son acte de décès sont sans doute exagérés.
 
+## Les Porjesz d'Emőke, présents dès 1799 environ
+
+![Katharina en 1848, Wilhelm en 1855, et le décès de Regi Hirschler née « Porjus » en 1883](../../Porjesz_d_Emoke_naissances_1848_1855_deces_1883.jpg)
+
+*De haut en bas : deux naissances, puis un décès, avec l'en-tête de chaque page.*
+
+Nagyemőke (Janíkovce) touche Nyitra, à une trentaine de kilomètres de Tőkés-Ujfalu. Son registre juif (Inv. 2088, film 004542024, images 549 à 574) est lu en entier : naissances de 1843 à 1885, mariages de 1877 à 1885, décès de 1860 à 1885.
+
+| Date | Personne | Ce que dit l'acte | Image |
+|---|---|---|---|
+| vers 1799 | **Regi**, femme Hirschler | † 15 février 1883, 84 ans, **née à Gross-Emőke** et morte là, n° 87 ; « *geb. Porjus* » | 572, [`3:1:9398-9TS7-F7`](https://www.familysearch.org/ark:/61903/3:1:9398-9TS7-F7) |
+| vers 1808 | **Jeanette**, femme d'Izrael Richter | née à Emőke, d'après le relevé de JewishGen cité plus bas | — |
+| 14 décembre 1848 | **Katharina** | fille d'« **Abrah. Löbl** » et de **Marie Munk** | 551, [`3:1:9398-9TS7-F1`](https://www.familysearch.org/ark:/61903/3:1:9398-9TS7-F1) |
+| 2 juin 1853 | **Simon** | fils d'**Abraham Lebl**, épicier (*Greißler*), et de **Juliana Fuchs** ; registre de Nyitra, Inv. 2090, lettre P, n° 14 | film 4542025, 580, [`3:1:9398-9T9K-W6`](https://www.familysearch.org/ark:/61903/3:1:9398-9T9K-W6) |
+| 22 août 1855 | **Wilhelm** | fils d'« **Abraham Löbl** » et de **Gizella Fuchs** ; témoin : Jos. Schwartz | 552, [`3:1:9398-9TSW-Z5`](https://www.familysearch.org/ark:/61903/3:1:9398-9TSW-Z5) |
+
+**La famille est encore là en 1869.** Recensement de Nagyemőke, maison 33, film 005509926, image 59, [`3:1:3QS7-L99V-J8Y`](https://www.familysearch.org/ark:/61903/3:1:3QS7-L99V-J8Y). Tous sont israélites et nés à Nagyemőke :
+
+![Ábrahám Pories, sa femme et deux enfants, Nagyemőke, maison 33, 1869](../../Recensement_1869_Nagyemoke_33_Porjesz_Abraham.jpg)
+
+*En haut, la page de gauche ; en bas, la page de droite, mêmes lignes.*
+
+| Ligne | Nom | Né(e) en | État | Remarque |
+|---|---|---|---|---|
+| 1 | **« Pories Abraham »** | **1809** | marié | marchand (*kereskedő*) ; sait lire et écrire |
+| 2 | sa femme, **Borbála Fuchs** | 1818 | mariée | ni lire ni écrire |
+| 3 | sa fille **Katalin** | 1841 | célibataire | vit chez ses parents |
+| 4 | son fils **Farkas** | 1865 | enfant | |
+
+- **C'est l'Abraham Löbl des naissances [◐ A et B · 4/5].** Le nom, le village, le métier et une femme née Fuchs concordent.
+- **Ce n'est pas l'Ábrahám de Tőkés-Ujfalu [✗ A · 0/5].** Le même recensement les compte tous les deux : l'un est né en 1809 à Nagyemőke et marié, l'autre en 1796 à Tőkés-Ujfalu et veuf.
+- **Juliana, Gizella et Borbála Fuchs sont sans doute une seule femme [◐ A et B · 3/5].** Le même registre appelle « Regina » Fuchs la femme de Bernhard Braun, que le recensement nomme « Teréz » (maison 116, image 238, [`3:1:3QSQ-G99V-NTK2`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99V-NTK2)). Les prénoms des femmes y sont donc peu sûrs.
+- **Il s'est peut-être marié deux fois [? A et B · 2/5]**, d'abord avec Marie Munk, mère de Katharina en 1848. Mais une erreur de nom dans la liste refaite est aussi possible.
+- **Katalin est peut-être Katharina, et Farkas est peut-être Wilhelm [◐ A et B · 3/5].** Farkas et Wilhelm traduisent tous deux l'allemand Wolf. Les années diffèrent de sept et de dix ans, mais Borbála aurait eu 47 ans en 1865, contre 37 en 1855.
+- **Regi, Jeanette et Ábrahám peuvent être frère et sœurs [◐ A et C · 3/5]** : même nom rare, même village de naissance, nés vers 1799, 1808 et 1809. Aucun acte ne nomme leurs parents.
+- **Le lien entre Emőke et Tőkés-Ujfalu n'est pas prouvé [? A et C · 2/5].** Le nom est rare, et Jeanette a épousé un mercier de Bossány, à 2 km de Tőkés-Ujfalu.
+
+**En 1828, aucun Porjesz n'est chef de foyer à Nagyemőke.** Vingt-trois foyers juifs y sont comptés, nos 79 à 100 et 102, tous logés chez des nobles ([page 8](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/EBB3A9895A0643B0CCF004E6302D5379/), [page 10](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/8D4CB97D80694694C4CFD48BD130F352/), [page 12](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/9A49ADFB142F4533D89F240D4482ACF5/)). Trois sont des Fuchs : Moyses, Jacob et Isac. Ábrahám avait alors 19 ans ; ses parents étaient peut-être morts, ou logés chez un autre.
+
+**Ce registre est moins sûr que les autres.** Une note de Ludwig Engel, datée d'Emőke, 20 février 1878 (image 550, [`3:1:9398-9TS7-X9`](https://www.familysearch.org/ark:/61903/3:1:9398-9TS7-X9)), dit que l'original a brûlé en 1873 et que la liste a été refaite avec ce qui en restait. Elle a des trous : Simon, né en 1853, n'y est pas. Elle a aussi des dates fausses : Moritz Braun et Theresia Dukesz y ont deux filles à moins de cinq mois d'écart, le 19 novembre 1858 et le 7 avril 1859 (image 553). Les naissances antérieures à 1873 valent donc B, et non A. L'absence d'un décès d'Abraham Löbl ne prouve rien.
+
 ## Ce que l'index de JewishGen ajoute [C · 3/5 au plus]
 
 Ces actes d'état civil sont aux Archives d'État slovaques et ne sont pas en ligne. Nous n'avons lu que le [relevé de JewishGen](https://www.jewishgen.org/databases/hungary/), consulté le 2 janvier 2027. **Ils restent à vérifier sur l'original.**
@@ -97,12 +138,11 @@ Ces actes d'état civil sont aux Archives d'État slovaques et ne sont pas en li
 | **Kálmán Poris** | épicier à Nagybossány, mari de Róza Wohlstein ; père de Bernard, né le 20 janvier 1866 | Selmecbánya, mariages, vol. 2, 1901, n° 39 |
 | **Mór Porges** | marchand à Nagytapolcsány, né à Nagybossány vers 1856, mari de Betti Richter | relevé, actes de ses enfants |
 
-Quatre rapprochements, tous à vérifier :
+Trois rapprochements, tous à vérifier :
 
 - **Alajos est sans doute le Lazar de 1828 [◐ A et C · 3/5]** : même village, et Lazar y est le seul Juif de ce nom. Le prénom aurait été magyarisé.
 - **Jozefin peut être une nièce ou une jeune sœur de Julie [? A et C · 2/5].** Elle a dix à dix-neuf ans de moins. Si elle est sa nièce, Alajos est un frère de Julie ; si elle est sa sœur, Alajos et Katalin Schlesinger sont aussi les parents de Julie. Aucun acte ne tranche.
-- **Betti serait une fille d'Ábrahám [? A et C · 2/5]** : le prénom du père et l'âge conviennent, le village n'est pas dit.
-- **Une famille Porjes vit à Emőke sur deux générations.** Jeanette y est née vers 1808. **Simon** y naît le **2 juin 1853**, fils d'**Abraham Lebl Porjes**, épicier (*Greißler*), et de **Juliana Fuchs** (registre de Nyitra, Inv. 2090, lettre P, n° 14, film 4542025, image 580, [`3:1:9398-9T9K-W6`](https://www.familysearch.org/ark:/61903/3:1:9398-9T9K-W6)). Cet Abraham n'est sans doute pas celui de 1869, qui aurait alors 57 ans **[? A · 1/5]**.
+- **Betti serait une fille d'Ábrahám, celui de Tőkés-Ujfalu [? A et C · 2/5]** : le prénom du père et l'âge conviennent, et elle meurt dans la même région. Mais le village n'est pas dit, et l'Ábrahám d'Emőke convient aussi.
 
 **Une coïncidence à garder en tête.** Le mari de Jozefin vient de **Pereszlény**, le village de naissance de [Gizella Weiss](Recensement_1869_Kramer_Ujlak_Sopornya.md), mère d'Ármin Kramer. Les familles des deux grands-parents vivaient donc dans la même région, celle de Topoľčany.
 
@@ -138,8 +178,20 @@ Quatre rapprochements, tous à vérifier :
 | Jozefin est une nièce ou une jeune sœur de Julie | les mêmes ; recensements de 1828 et de 1869 | A et C | **2/5** | nom rare et villages voisins ; aucune parenté écrite |
 | Alajos Porjesz et Katalin Schlesinger sont les parents de Julie | les mêmes | A et C | **1/5** | possible seulement si Jozefin est sa sœur, et l'écart d'âge va de dix à dix-neuf ans |
 | Simon Porjes naît à Emőke en 1853, d'Abraham Lebl et de Juliana Fuchs | naissance n° 14 de la lettre P, Inv. 2090 | A | **5/5** | lu sur l'image |
-| Cet Abraham Lebl est l'Ábrahám de 1869 | le même acte ; recensement | A | **1/5** | même prénom, mais courant ; il aurait 57 ans, et rien ne relie les deux villages |
-| Betti Poris est fille de l'Ábrahám de 1869 | relevé JewishGen ; recensement | A et C | **2/5** | prénom et âge ; lieu non dit |
+| Katharina (1848) et Wilhelm (1855) sont aussi enfants d'Abraham Löbl | Inv. 2088, naissances | B | **4/5** | lu sur l'image, mais la liste a été refaite après l'incendie de 1873 |
+| Ils sont nés exactement le 14 décembre 1848 et le 22 août 1855 | les mêmes | B | **3/5** | la même liste contient des dates impossibles |
+| Ábrahám Porjesz, marchand, marié à Borbála Fuchs, vit à Nagyemőke en 1869 et y est né | recensement de 1869, maison 33 | A | **5/5** | lu sur l'image |
+| Il est né en 1809 | le même | A | **3/5** | une seule source, et les âges de ce recensement sont souvent approchés |
+| Il est l'Abraham Löbl des trois naissances | recensement ; Inv. 2088 et 2090 | A et B | **4/5** | nom, village, métier et femme née Fuchs ; « Löbl » n'est pas au recensement |
+| Juliana, Gizella et Borbála Fuchs sont une seule femme | les mêmes | A et B | **3/5** | trois prénoms, mais ce registre varie aussi pour la femme de Bernhard Braun |
+| Il a d'abord épousé Marie Munk | naissance de Katharina, 1848 | B | **2/5** | un seul acte, dans une liste refaite ; aucun mariage ni décès retrouvé |
+| Katalin est Katharina, Farkas est Wilhelm | recensement ; Inv. 2088 | A et B | **3/5** | prénoms équivalents, mais sept et dix ans d'écart |
+| Regi, Jeanette et Ábrahám sont frère et sœurs | décès de 1883 ; recensement ; relevé JewishGen | A et C | **3/5** | nom rare, même village, âges proches ; aucun parent nommé |
+| Aucun Porjesz n'est chef de foyer à Nagyemőke en 1828 | recensement de 1828, nos 79 à 103 | A | **4/5** | les 23 foyers juifs sont lus sur l'image ; les nos 1 à 78 ne sont connus que par le relevé de JewishGen |
+| Regi Hirschler, née « Porjus », est née à Emőke vers 1799 | décès du 15 février 1883, Inv. 2088 | A | **4/5** | lu sur l'image ; l'âge et le lieu viennent des survivants |
+| Les Porjesz d'Emőke et ceux de Tőkés-Ujfalu sont une seule famille | les mêmes ; relevé JewishGen pour Jeanette | A et C | **2/5** | nom rare, et un mariage à Bossány ; aucune parenté écrite |
+| Cet Abraham Löbl est l'Ábrahám né à Tőkés-Ujfalu en 1796 | recensement de 1869, deux villages | A | **0/5** | écarté : les deux hommes sont recensés la même année, nés en des lieux différents |
+| Betti Poris est fille de l'Ábrahám né à Tőkés-Ujfalu | relevé JewishGen ; recensement | A et C | **2/5** | prénom et âge ; lieu non dit, et l'Ábrahám d'Emőke convient aussi |
 | Herman Weiss, mari de Rahel, épouse ensuite Hani Süsz | mariages de 1874 et de 1877 | A | **2/5** | même nom et même lieu, mais le nom est très courant |
 | Kolos est Klíž, Kolos-Hradist est Klížske Hradište | Wikipédia en slovaque et en hongrois | D | **3/5** | source de seconde main ; les villages voisins concordent |
 
@@ -147,19 +199,21 @@ Quatre rapprochements, tous à vérifier :
 
 **Recherches sans résultat.**
 
-- **Recensement de 1869.** Les 75 Juifs de Tőkés-Ujfalu sont tous lus dans le relevé de JewishGen : aucun Porjesz. Aucun non plus à Nagybossány ni à Kisbossány.
+- **Recensement de 1869.** Les 75 Juifs de Tőkés-Ujfalu sont tous lus dans le relevé de JewishGen : aucun Porjesz, même sous un nom déformé. Aucun non plus à Nagybossány ni à Kisbossány. Ce relevé se trompe parfois : il donne « Gorics? » pour le foyer Porjesz de Nagyemőke, et une recherche par nom ne le trouve donc pas.
 - **Recensement de 1828.** Jeskófalu (dossier 147) : 16 foyers, aucun Juif ; ce n'est peut-être pas le village voisin de Kolos. Hradist (137) : seules les dernières pages sont lues. « Hradistye ad Szkacsán » (138) : foyers 21 à 47 lus. Aucun Juif, et ce sont d'autres villages. Aucun dossier propre à Kolos-Hradist n'a été repéré.
 - **Recensement des Juifs de 1848**, relevé de JewishGen : personne de cette famille dans le comitat.
 - **Pierres tombales.** Sur cemetery.sk, aucun « Porges », et un seul « Porjesz » (József, Košice, 1942), sans lien. Sur cintoriny.sk, rien à Bošany, Klátova Nová Ves, Klížske Hradište, Topoľčany ni Partizánske.
 - **Mariages juifs de Nyitra de 1874 à 1881**, lus sur l'image : aucune autre Porjes.
 - **Index slovaque de FamilySearch**, environ 400 mentions de Porges, Porjesz et de leurs variantes : aucun des décès civils cités plus haut, et aucun Porjesz né à Tőkés-Ujfalu. La collection n'a pas de registre juif de Topoľčany, de Partizánske ni de Hlohovec.
-- **Naissances juives de Nyitra de 1850 à 1870** (Inv. 2090, lettre P, images 580 à 582), lues sur l'image : Simon est le seul Porjes.
+- **Naissances juives de Nyitra de 1850 à 1870** (Inv. 2090, lettre P, images 580 à 582), lues sur l'image : Simon est le seul Porjes **de ce registre**. Corrigé le 2 janvier 2027 : nous en avions conclu trop vite qu'il était le seul à Emőke, dont le registre propre (Inv. 2088) en a deux autres.
+- **Décès juifs de Nyitra de 1883 à 1885** (Inv. 2119, film 4542028, images 508 à 540), lus sur l'image : aucun Porjesz parmi les défunts.
+- **Registre juif de Koniarovce, Jelšovce et villages voisins, 1874-1885** (Inv. 2120, film 4542028, images 650 à 676), lu en entier sur l'image : aucun Porjesz.
 
-**Écartés.** Betty « Poresz », femme de Samuel Löff, vient de Holleschau, en Moravie. Farkas « Puriesz », né vers 1800, vit à Szentes. Eduard Porjes, à Nyitra-Párutca en 1875, est de la famille de Bösing. Un Lazar Porges, mari de July, a deux filles à Nové Mesto nad Váhom en 1839 et 1841 (Inv. 1613, film 004528736, images [631](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y396-DGH) et [642](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y396-DPX)) : même prénom que le Lazar de Kolos, mais une autre ville **[? A · 1/5]**. Resi Porges, mariée en 1867 à Trencsén-Teplitz, est fille de Pinkus Porges, de Gbellan, près de Žilina (registre de Bánovce, image 499, [`3:1:33S7-811T-93C4`](https://www.familysearch.org/ark:/61903/3:1:33S7-811T-93C4)). Abraham Porjes, mort en 1868 à 102 ans, est de Szenc (index seulement).
+**Écartés.** **Sofie Porgesz**, femme de Béla Faith, marchand de grains à Nyitra, perd un nouveau-né le 18 février 1884 (Inv. 2119, n° 793, image 520, [`3:1:9398-9TPC-J`](https://www.familysearch.org/ark:/61903/3:1:9398-9TPC-J)) : ses parents ne sont pas dits. Betty « Poresz », femme de Samuel Löff, vient de Holleschau, en Moravie. Farkas « Puriesz », né vers 1800, vit à Szentes. Eduard Porjes, à Nyitra-Párutca en 1875, est de la famille de Bösing. Un Lazar Porges, mari de July, a deux filles à Nové Mesto nad Váhom en 1839 et 1841 (Inv. 1613, film 004528736, images [631](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y396-DGH) et [642](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y396-DPX)) : même prénom que le Lazar de Kolos, mais une autre ville **[? A · 1/5]**. Resi Porges, mariée en 1867 à Trencsén-Teplitz, est fille de Pinkus Porges, de Gbellan, près de Žilina (registre de Bánovce, image 499, [`3:1:33S7-811T-93C4`](https://www.familysearch.org/ark:/61903/3:1:33S7-811T-93C4)). Abraham Porjes, mort en 1868 à 102 ans, est de Szenc (index seulement).
 
 ## Pistes
 
 - **Les registres juifs et civils de Topoľčany, de Bošany et de Tőkésújfalu**, aux Archives d'État slovaques : les actes de 1902 et de 1904 cités plus haut nomment des parents.
-- **Les naissances d'Emőke avant 1850.** Le relevé de JewishGen place celles des enfants d'Abraham Lebl entre 1848 et 1855. Seule celle de 1853 est vérifiée : le registre qui commence en 1850 n'en a pas d'autre.
+- **Le décès d'Ábrahám Löbl Porjesz**, d'Emőke, vivant en 1869 : il pourrait nommer ses parents. Il n'est ni au registre d'Emőke (1860-1885, lacunaire) ni à celui de Nyitra de 1856 à 1885 (1866 manque). Les décès de 1886 à 1903 (Inv. 2118) n'ont pas été relus pour ce nom.
 - **Les naissances juives de Prievidza, de 1852 à 1892**, en ligne et non lues.
 - **Avant 1800.** Un « Isaac Puriz », juif, vit à Bán, dans le comitat de Trencsén, en 1808 ; des « Pories » à Illava et à Pruzsina de 1800 à 1836 ; un Lebl Porjesz est boucher à Ozor en 1795 (relevés de JewishGen). Origine possible de la famille **[? C · 1/5]**.
