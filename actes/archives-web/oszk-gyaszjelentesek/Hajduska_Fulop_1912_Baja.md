@@ -34,7 +34,7 @@ L'adresse est celle de l'[acte de décès](../familysearch/Hajduska_Fulop_deces_
 
 1. **[✓ B · 5/5] Zsófia est la fille de Fülöp.** Jusqu'ici, on le déduisait de sa parenté avec Berta et Arthur.
 2. **[✓ A · 5/5] József vivait encore en avril 1912**, quatre mois avant sa mort.
-3. **[◐ B · 4/5] Cinq enfants**, les mêmes que dans l'arbre FamilySearch. Deux mariages sont nouveaux : **Cilli** avec Baron Herman, mort avant 1912, et **Béla** avec Korn Róza.
+3. **[◐ B · 4/5] Cinq enfants**, les mêmes que dans l'arbre FamilySearch. Deux mariages sont nouveaux : **Cilli** avec Baron Herman, mort avant 1912, et **Béla** avec Korn Róza. Les [actes de naissance des enfants de Cilli](../familysearch/Baron_Armin_naissance_1891-03-28_Szabadka.md), à Szabadka, le confirment et la disent née à **Topolya**.
 4. **[◐ B · 4/5] Fülöp avait une sœur, Katalin**, veuve Rosenberg, et un frère, **Mór [◐ A · 4/5]**, mort à Baja le 26 mars 1910 ([acte](../familysearch/Hajduska_Mor_deces_1910-03-26_civil.md)).
 5. **Le « René » et le Lefkovits du faire-part de 1917 ne sont pas ici.** « René » est peut-être une mauvaise lecture automatique de « Béla » [?].
 
@@ -48,7 +48,7 @@ L'adresse est celle de l'[acte de décès](../familysearch/Hajduska_Fulop_deces_
 |---|---|---|---|---|
 | Zsófia, femme de József Montag, est la fille de Fülöp | faire-part de 1912, OSZK 261964, lu sur l'image ; faire-part d'Arthur, 1917 (extrait) ; actes d'Arthur et de Berta | B, A | **5/5** | la famille la nomme elle-même ; les autres documents concordent |
 | József Montag vivait encore le 10.4.1912 | le même faire-part ; acte de décès du 3.8.1912 | B, A | **5/5** | l'acte de décès suffit à le prouver |
-| Fülöp a cinq enfants vivants en 1912 | le même faire-part ; arbre FamilySearch | B, E | **4/5** | liste donnée par la famille ; aucun acte lu pour Cilli ni pour Béla |
+| Fülöp a cinq enfants vivants en 1912 | le même faire-part ; arbre FamilySearch | B, E | **4/5** | liste donnée par la famille ; actes lus pour tous sauf Béla |
 | Katalin, veuve Rosenberg, est sa sœur aînée | le même faire-part | B | **4/5** | dit par la famille, dans un seul document |
 | Mór Hajduska est son frère | le même faire-part ; acte de Mór, 1910 | B, A | **4/5** | sa veuve est dite belle-sœur ; même père, même adresse |
 | Jozefa Beer est la mère de Zsófia | acte de décès de Berta, 1949 | A | **3/5** | le faire-part ne nomme pas les mères |
