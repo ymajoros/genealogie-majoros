@@ -9,24 +9,30 @@
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
 1 LANG French
-1 NOTE Fichier produit par arbre/construire.py à partir de arbre/arbre.yaml. Qualité des sources de A à E, certitude de 0/5 à 5/5. Les personnes vivantes n'y sont pas nommées.
+1 NOTE Fichier produit par arbre/construire.py à partir de arbre/arbre.yaml. Qualité des sources de A à E, certitude de 0/5 à 5/5. Les personnes vivantes n'ont ni date ni lieu.
 0 @U1@ SUBM
 1 NAME Dépôt genealogie-majoros
 1 WWW https://github.com/ymajoros/genealogie-majoros
 0 @I1@ INDI
 1 RESN privacy
-1 NAME Vivant
+1 NAME Yannick /Majoros/
+2 GIVN Yannick
+2 SURN Majoros
 1 SEX U
 1 FAMC @F105@
 0 @I2@ INDI
 1 RESN privacy
-1 NAME Vivant
+1 NAME Michel /Majoros/
+2 GIVN Michel
+2 SURN Majoros
 1 SEX M
 1 FAMC @F1@
 1 FAMS @F105@
 0 @I3@ INDI
 1 RESN privacy
-1 NAME Vivant
+1 NAME Françoise /Gueur/
+2 GIVN Françoise
+2 SURN Gueur
 1 SEX F
 1 FAMC @F72@
 1 FAMS @F105@

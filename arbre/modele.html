@@ -219,12 +219,12 @@ const sansAccents = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").repl
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 function nom(i) {
   const p = P[i];
-  if (p.vivant) return "Vivant";
+  if (p.vivant && !p.n) return "Vivant";
   return [p.p === "?" ? "(prénom inconnu)" : p.p, p.n === "?" ? "(nom inconnu)" : p.n].join(" ");
 }
 function vie(i) {
   const p = P[i];
-  if (p.vivant) return i === D.depart ? "départ de l'arbre" : "non nommé, dépôt public";
+  if (p.vivant) return i === D.depart ? "départ de l'arbre" : "en vie";
   if (p.ne && p.mort && p.mort !== "?") return `${p.ne} – ${p.mort}`;
   return [p.ne && `° ${p.ne}`, p.mort && (p.mort === "?" ? "†" : `† ${p.mort}`)].filter(Boolean).join(" ");
 }
@@ -337,8 +337,8 @@ function carteHtml(c) {
   const piste = pistes(c.i).length ? `piste ${Math.max(...pistes(c.i).map(n => cert(n.s)))}/5` : "";
   return h("button", {
     type: "button", class: ["carte", u && "conjoint", p.vivant && "vivant", c.chemin === etat.p && "racine", c.i === etat.choix && "choisie"].filter(Boolean).join(" "),
-    style: `left:${c.x}px;top:${c.y}px;${couleur(c.i)}`, "data-i": c.i, title: p.vivant ? "Personne vivante" : nom(c.i),
-  }, h("span", { class: "qui" }, p.vivant ? "Vivant" : [p.p === "?" ? "(prénom inconnu)" : p.p, " ", h("b", {}, p.n === "?" ? "(nom inconnu)" : p.n)]),
+    style: `left:${c.x}px;top:${c.y}px;${couleur(c.i)}`, "data-i": c.i, title: nom(c.i),
+  }, h("span", { class: "qui" }, p.vivant && !p.n ? "Vivant" : [p.p === "?" ? "(prénom inconnu)" : p.p, " ", h("b", {}, p.n === "?" ? "(nom inconnu)" : p.n)]),
      h("span", { class: "vie" }, ligne), (doute || piste) && h("span", { class: "piste" }, doute || piste));
 }
 function dessiner() {
@@ -496,7 +496,7 @@ function fiche(i) {
   const c = [];
   if (!p.vivant) c.push(h("p", { class: "sous" }, vie(i) || "Aucune date connue."));
   c.push(h("p", { class: "sous" }, p.b != null && [h("span", { class: "marque", style: couleur(i) }), D.branches[p.b], ". "], parente(i)));
-  if (p.vivant) c.push(h("p", {}, "Cette personne est en vie. Le dépôt est public : elle n'a ici ni nom, ni date, ni lieu."));
+  if (p.vivant) c.push(h("p", {}, "Cette personne est en vie. Le dépôt est public : ni date ni lieu ici."));
   c.push(h("div", { class: "actions" }, h("button", { type: "button", onclick: () => aller(i, "asc") }, "Ses ancêtres"),
     h("button", { type: "button", onclick: () => aller(i, "desc") }, "Ses descendants")));
   if (p.an) c.push(h("p", {}, h("span", { class: "sous" }, "Aussi écrit : "), p.an.join(", ")));
@@ -578,7 +578,7 @@ basculer("b-legende", () => {
 
 // ---------- recherche
 const champ = $("recherche"), sortie = $("resultats");
-const index = Object.keys(P).filter(i => !P[i].vivant).map(i => {
+const index = Object.keys(P).filter(i => P[i].n).map(i => {
   const p = P[i];
   return { i, nom: sansAccents([p.p, p.n, ...(p.an || [])].join(" ")), tout: sansAccents([p.p, p.n, ...(p.an || []), ...(p.f || []).flatMap(f => [f.l, f.d, f.v])].filter(Boolean).join(" ")) };
 });
