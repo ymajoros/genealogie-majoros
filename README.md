@@ -53,7 +53,7 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
                                                 ⚭ Budapest 26.7.1948                          │
                                                                        ┌──────────────────────┘
                                                                        │
-                                             Jurgita / Georgette Smolski (Verviers 1920 – Namur 2012)
+                                             Jurgita / Georgette Smolski (Verviers 1920 – Bruxelles 2012)
                                              historienne, journaliste *Drapeau Rouge*,
                                              résistante PCB (« Carine »), professeure Decroly
                                                      │
@@ -399,11 +399,11 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 **[✓]** **Carrière universitaire en RFA (arrivée fin 1963 au plus tôt — le « ab 1962 » de Wikipédia DE est contredit par la mission de Tokyo 1963)** : Université de Cologne 1967-1988, habilitation Würzburg 1982, Privatdozent 1983, professeur associé 1987. Rédacteur en chef de *Die Friedens-Warte* dès 1985. Ouvrages : *Le droit international privé* (PUF, 1975), *Bayern und die Magyaren* (avec B. Rill, 1991), *Geschichte des Osmanenreichs 1300-1922* (1994), *Geschichte Ungarns* (réédition 2008).
 
-## 6. Jurgita / Georgette Smolski (Verviers 1920 – Namur 2012)
+## 6. Jurgita / Georgette Smolski (Verviers 1920 – Bruxelles 2012)
 
 Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_smolski_jurgita.pdf)** (5 boîtes, déposées 2012-2013 par Michel Majoros) et **[Maitron — SMOLSKI Georgette dite Jurgita](https://maitron.fr/spip.php?article242204)**.
 
-**[✓ A · 5/5]** Née 8.2.1920 Verviers, après la mort de son père ([acte n° 82](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)), † 15.1.2012 **[◐ D · 3/5]** ([Maitron](actes/archives-web/maitron-Smolski-Georgette.md)). Père Jurgis Smalstys, mère Germaine Geelens. Son mariage lui avait fait perdre la nationalité belge : elle déclare la garder à Varsovie, le 20 novembre 1948, et la recouvre en 1961.
+**[✓ A · 5/5]** Née 8.2.1920 Verviers, après la mort de son père ([acte n° 82](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)), † **Bruxelles** 15.1.2012 **[◐ D · 3/5]** ([Maitron](actes/archives-web/maitron-Smolski-Georgette.md)). Père Jurgis Smalstys, mère Germaine Geelens. Son mariage lui avait fait perdre la nationalité belge : elle déclare la garder à Varsovie, le 20 novembre 1948, et la recouvre en 1961.
 
 **[✓]** **Études** : ULB dès 1937 (histoire), Étudiants socialistes unifiés ; aide à l'Espagne républicaine (CArCoB PP 23).
 
