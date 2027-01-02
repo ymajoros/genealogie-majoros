@@ -20,11 +20,13 @@ Le recensement fiscal hongrois de 1828 (*Az 1828. évi országos összeírás*, 
 
 Abraham et Bernard comptent aussi : Salamon est **enterré à Nemeskürt**, et un József Braun y est né vers 1797. Un fils d'Abraham épouse une **Porjes** en 1857 : voir [les Braun de Sempte](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md).
 
-À **Szered**, les foyers juifs lus (pages 18 à 22) ne comptent ni Braun ni Kramer.
+À **Szered**, la liste des foyers (pages 2 à 22) ne compte ni Braun ni Kramer parmi les Juifs.
 
 ## Le côté Kramer et Weisz
 
 **À Sopornya, aucun Kramer.** Trois foyers juifs seulement ferment la liste : n° 347 **Simon Weisz**, n° 348 **Samuel Weisz**, n° 349 Isac Svarcz. Chacun compte 2 personnes et loge dans une maison du seigneur ([page 36](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/D2682AC2B8284A0A534C72CA6CA226F9/), [page 37](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/E4753A89A6414DB2B169DBA06C045D49/)). Les parents d'Ármin y seraient donc arrivés après 1828. Weisz est le nom de jeune fille de Gizella, sa mère probable : elle y avait peut-être de la famille [?].
+
+**À Ujlak** (Nyitraújlak), où la famille vivra de 1865 à 1891 au moins, aucun Kramer non plus parmi les pages lues. Deux foyers juifs ferment la liste : n° 187 Mendl Majdl, 10 personnes dont 4 valets, et n° 188 Jacob Vinter ([page 20](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/3FA33CDE78834D23923EBC7616A92A0D/)). Pages 16, 18 et 20 lues ; les précédentes, non.
 
 **À Pereszlény**, où Gizella est née vers 1795, cinq foyers juifs sont repérés, dont **Isac Weisz**, n° 58, avec 2 vaches ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/CB35307680D242873C610C0F5FC8B5E7/), [page 7](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/B0BFB06C98724574C57C66304FE5B6B9/)). Aucun Kramer.
 
@@ -38,8 +40,27 @@ Abraham et Bernard comptent aussi : Salamon est **enterré à Nemeskürt**, et u
 
 Sárfő est dans la région de Topoľčany, comme Pereszlény. L'emplacement exact de Paczolaj et de Vozokány reste à vérifier : plusieurs villages ont porté ces noms. Joseph Krammer, à Alsó-Behintz, n'est pas marqué comme juif.
 
+## Le nom Porész
+
+*Porész* est le nom de la mère de Jozefa dans l'acte de 1925. La recherche trouve deux « Poresz » dans le comitat : **Andreas** (n° 39) et **Josephus** (n° 42), à **Tőkés-Ujfalu** ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/)). Ils ne sont pas marqués comme juifs : **écartés**. Aucun Porges ni Porjes dans les pages lues de Bazin et de Czajla. Les Porjes que donne la lecture automatique sont à Varin et à Hunsdorf, loin de là ; leurs pages n'ont pas été lues.
+
 ## Suites possibles
 
 - Les **registres juifs de la région de Topoľčany** : chercher un fils Herman ou Moritz, vers 1837-1838, de Philipp, Israel ou Joachim Kramer. L'index de FamilySearch ne donne rien.
 - Les listes fiscales des Juifs du comitat (*taxa tolerantialis*, avant 1846), aux Archives d'État de Nitra : elles nomment les chefs de famille, parfois chaque année.
 - Le **cimetière juif de Zemianske Sady** (Nemeskürt), où Salamon Braun est enterré. Une pierre tombale donne d'ordinaire le prénom du père. [Le relevé de l'ESJF](https://www.esjf-cemeteries.org/survey/zemianske-sady-jewish-cemetery/) compte 8 à 10 pierres visibles, datées de 1865 à 1925, sur un terrain envahi par la végétation. Celle de Salamon (1861) n'est donc pas repérée.
+
+## Sources et certitude
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Toutes les lignes viennent du même recensement (MNL OL, N 26), consulté le 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Les foyers cités existent en 1828, aux numéros donnés | pages lues sur l'image | A | **5/5** | liste officielle d'époque |
+| Aucun Kramer juif à Sopornya en 1828 | recherche par nom, et fin de la liste lue | A et C | **4/5** | les Juifs y sont groupés en fin de liste ; un nom mal lu plus haut reste possible |
+| Aucun Kramer juif à Ujlak en 1828 | pages 16, 18 et 20 lues, recherche par nom | A et C | **4/5** | même raison |
+| La famille d'Ármin est arrivée à Sopornya après 1828 | absence au recensement | A | **3/5** | une absence n'est qu'un indice |
+| Isac Braun est un proche de Salamon Braun | même village, même milieu | A | **2/5** | aucune parenté écrite |
+| Le mari de Gizella est Philipp, Israel ou Joachim Kramer | nom et comitat | A | **1/5** | simple liste de candidats |
+| Le prénom de Joachim Kramer, à Vozokány | page 6 | A | **3/5** | l'image et la lecture automatique diffèrent (« Josephus ») |
+| Les Poresz de Tőkés-Ujfalu sont parents de Jozefa | page 6 | A | **0/5** | foyers non juifs |
