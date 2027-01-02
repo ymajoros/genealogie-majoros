@@ -21,7 +21,9 @@ Zsófia Hajduska était bien **sa femme**, et elle lui a survécu vingt ans. L'a
 
 ## Sa fratrie
 
-**[✓] Zsófia est la sœur de Berta et d'Arthur.** Trois indices se recoupent :
+**[✓] La preuve directe : le [faire-part de leur père](../../actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md), Baja, 10 avril 1912**, lu sur l'image. Il nomme cinq enfants : **Cilli, Berta, Zsófia, Béla et Artur**, et Montag József parmi les gendres.
+
+Trois indices, trouvés avant lui, disent la même chose :
 
 1. **Un faire-part du *Pesti Hírlap*, 6 octobre 1917** (extrait Arcanum, lecture automatique) range parmi les frères et sœurs (*testvérek*) Hajduska Bertha, « Montag Józsefné née Hajduska Zsófia » et Hajduska René. Il cite ensuite Schattelesz Fülöp et un Lefkovits, sans doute les beaux-frères. La veuve du défunt est Pollatschek Irma.
 2. **Le défunt est Hajduska Arthur**, marchand de chaussures, † 4 octobre 1917 à Budapest : son acte nomme la même épouse ([`1:1:6Z2V-QJRZ`](https://www.familysearch.org/ark:/61903/1:1:6Z2V-QJRZ)).
@@ -32,9 +34,14 @@ Zsófia Hajduska était bien **sa femme**, et elle lui a survécu vingt ans. L'a
 | **Berta**, ép. Schattelesz Fülöp | vers 1859 | Budapest, 26.7.1949, n° 684 ([`1:1:6V9P-FYV8`](https://www.familysearch.org/ark:/61903/1:1:6V9P-FYV8)) | **Beer Jozefa** |
 | **Zsófia**, ép. Montag József | vers 1860 | Budapest, 3.2.1933 | acte non trouvé |
 | **Arthur**, ép. Pollatschek Irma | vers 1873-1875 | Budapest, 4.10.1917 | **Weinberger Nóra** |
-| **Béla**, **Cilli** | ? | ? | d'après l'arbre FamilySearch seulement |
-| **René** [?] | ? | après 1917 | extrait de 1917 seulement ; lecture incertaine |
-| une sœur, ép. Lefkovits [?] | ? | ? | peut-être Cilli |
+| **Cilli**, ép. **Baron Herman** (mort avant avril 1912) | ? | après avril 1912 | acte non trouvé |
+| **Béla**, ép. **Korn Róza** | ? | après avril 1912 | acte non trouvé |
+
+**[✗] « René » et l'épouse Lefkovits** ne sont pas dans le faire-part de 1912, qui nomme cinq enfants. « René », lu automatiquement dans l'extrait de 1917, est peut-être une déformation de « Béla » [?]. Le Lefkovits de 1917 reste inexpliqué : Cilli s'est peut-être remariée [?].
+
+**Cilli à Szabadka [◐]** : en septembre 1905, Baron Sárika, de Szabadka, se fiance à Keller Ferenc, commerçant de Budapest (*Bácskai Hírlap* et *Bácsmegyei Napló*, 19.9.1905, extraits).
+
+**La génération du père [✓]** : le même faire-part nomme la sœur aînée de Fülöp, **Katalin**, veuve Rosenberg, et sa belle-sœur **Pollatsek Jetti**, veuve de **Hajduska Mór**, très probablement leur frère **[◐]**.
 
 ## Son père : Hajduska Fülöp, marchand de grains à Baja [✓]
 
@@ -50,9 +57,9 @@ Les actes de Berta et d'Arthur nomment tous deux **Hajduska Fülöp**. Son propr
 
 - Le *Bajai Független Ujság* du 12 avril 1912 annonce la mort de ce **citoyen de Baja**. Le même journal, le 29 juillet 1910, rapporte que sa femme s'est jetée dans la Sugovica, un bras du Danube.
 - L'**arbre FamilySearch**, construit par un tiers en mars 2025, donne à Fülöp ([`P9DY-R2Z`](https://www.familysearch.org/tree/person/details/P9DY-R2Z)) cinq enfants : Artur, **Berta**, Béla, Cilli et **Zsófia** ([`P9DY-1X2`](https://www.familysearch.org/tree/person/details/P9DY-1X2)). Ni date, ni mari, ni source pour Zsófia : l'auteur ne savait pas qu'elle avait épousé József Montag. Il situe l'enterrement de Fülöp à Baja, le 11 avril 1912.
-- Cet arbre est indépendant de nos recherches et donne la même fratrie. Il manque un acte qui nomme les parents de Zsófia elle-même.
+- Cet arbre est indépendant de nos recherches et donne la même fratrie. **Le faire-part de 1912 le confirme [✓]** : il nomme Zsófia, femme de József Montag, parmi les enfants de Fülöp.
 
-**Sa mère : Beer Jozefa [◐].** L'arbre attribue les cinq enfants à Leonóra Weinberger. Mais l'acte de Berta, 90 ans en juillet 1949, donc née vers 1859, nomme **Beer Jozefa**. Seul celui d'Arthur, né vers 1875, nomme Weinberger Nóra. Zsófia, née vers 1860, est donc probablement du premier lit.
+**Sa mère : Beer Jozefa [◐].** L'arbre attribue les cinq enfants à Leonóra Weinberger. Mais l'acte de Berta, 90 ans en juillet 1949, donc née vers 1859, nomme **Beer Jozefa**. Seul celui d'Arthur, né vers 1875, nomme Weinberger Nóra. Zsófia, née vers 1860, est donc probablement du premier lit. Le faire-part de 1912 ne nomme pas les mères.
 
 **Avant Baja : Kula, puis Újvidék ? [?]** Un Hajduska Fülöp est marchand à Kula en mai 1870 (*Budapesti Közlöny*, 18.6.1870). Un autre article dit « d'Újvidék » un Hajduska Fülöp de passage à Baja en novembre 1901. Schattelesz Fülöp, le gendre, vendait de la farine à Újvidék (registre du commerce, 1902), et plusieurs Schattelesz sont nés à Kula. Rien ne prouve encore que ce soit le même Fülöp.
 
@@ -73,8 +80,10 @@ C'est donc très probablement **elle, et non Zsófia, la gagnante du gros lot de
 
 1. **Registres israélites de Baja, 1853-1895, filmés par FamilySearch** ([catalogue 243455](https://www.familysearch.org/search/catalog/243455)), lus en partie le 2 janvier 2027 :
    - **Mariages 1881, 1882 et 1883, lus en entier, et 1884 nos 1 à 10 : Montag × Hajduska n'y est pas** (film 007951738, images 285 à 300).
-   - **Naissances 1859, nos 7 à 67, et janvier 1860, nos 1 à 6 : Zsófia n'y est pas** (film 004432574, images 234 à 244).
-   - Le 18 juin 1859 (n° 34, image 238), la mère d'un enfant est **Katharina née Hajduska**, femme d'Ignatz Joseph Deutsch : une parente possible, déjà à Baja.
-   - Restent, pour les naissances : 1858 (221 à 232), 1859 nos 1 à 6 (233) et 1860 à partir de l'image 245 ; pour les mariages, les années d'avant 1881.
-2. **Archives de Voïvodine, Novi Sad, F.402**, piste désormais la plus probable : Kula, Újvidék et Zenta, dans une seule demande, avec la naissance d'Ödön (3 avril 1884).
+   - **Naissances 1858 (nos 7 à 65), 1859 et 1860 (en entier) et 1861 (nos 1 à 6) : ni Zsófia ni Berta n'y sont** (film 004432574, images 222 à 254). Les nos 1 à 6 de 1858 (image 221) restent à lire. Les deux sœurs sont donc très probablement **nées ailleurs**, ce qui va avec l'hypothèse de Kula.
+   - Une **Katharina née Hajduska**, femme d'Ignatz Joseph Deutsch, a trois enfants à Baja : Ester le 20 avril 1858 (n° 18), un enfant le 18 juin 1859 (n° 34), Josef le 31 janvier 1861 (1861, n° 5). Une parente possible. Ce n'est pas Katalin, la sœur de Fülöp, veuve **Rosenberg** en 1912, sauf remariage.
+   - Restent : les mariages d'avant 1881 et, en 1884, après le n° 10, et les naissances après 1861, pour Béla et Arthur.
+2. **Archives de Voïvodine, Novi Sad, F.402**, piste désormais la plus probable : Kula, Újvidék et Zenta, dans une seule demande, avec la naissance d'Ödön (3 avril 1884). **[Brouillon prêt](archives-voivodine-demande-brouillon-2027-01-02.md), non envoyé.**
 3. **Faire-part entier de 1917** : l'extrait est haché. La page complète (*Pesti Hírlap*, 6 octobre 1917, abonnement Arcanum) donnerait toute la famille.
+4. **FamilySearch, recherches par nom sans résultat** : décès ou enfants de Cilli (Baron Hermanné), de Béla × Korn Róza, du couple Schattelesz, et des enfants de Lajos Montag et de Klein Róza. Une seule page de résultats a été lue par recherche.
+5. **À lire** : Radovan Sremac, *Jevreji centralne Bačke tokom prve polovine 19. veka* (Novi Sad, 2020), sur 196 familles juives de Kula, Vrbas et environs, 1763-1865 ([notice](https://www.jevrejskadigitalnabiblioteka.rs/handle/123456789/1384)). Les Hajduska de Kula peuvent y être.

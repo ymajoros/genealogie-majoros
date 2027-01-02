@@ -26,7 +26,7 @@
 - **Numéro du diplôme** : **913-1908/9** (relu le 1er janvier 2027 ; la transcription de mai 2026 donnait 943). Numéro d'enregistrement pour l'année universitaire 1908/1909.
 - **Discipline** : *jogász* (juriste — droit).
 - **Âge au diplôme** : 24 ans. Ödön est né le **3 avril 1884** à Zenta, date portée à la fois par l'acte de mariage de 1918 (relu) et par l'acte de décès de 1966. Les années 1888 et 1894 envisagées auparavant sont écartées.
-- **Début des études de droit** : au plus tard 1903, à **Budapest** (*Almanach* de l'Université 1903-1904, p. 144 : « Montág Ödön »), puis transfert à Kolozsvár. Un baccalauréat vers 1902, à 18 ans, comme le suggère la photo de classe, est cohérent avec la naissance en 1884.
+- **Début des études de droit** : au plus tard 1903, à **Budapest** (*Almanach* de l'Université 1903-1904, p. 144 : « Montág Ödön »), puis transfert à Kolozsvár **à l'automne 1906** (almanach de Kolozsvár 1907-1908, p. 80 ; [note](../../docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md)). Baccalauréat à Zenta en **1902**, à 18 ans, d'après l'annuaire du lycée.
 - **Sur la transmission de l'archive** : le diplôme original (1908) a été délivré par Kolozsvár, mais l'aranyoklevél (1963) est délivré par Szeged. Ce relais reflète le **déménagement de 1919-1921** : la *Magyar Királyi Ferencz József Tudományegyetem* hongroise quitte Kolozsvár (devenue roumaine après Trianon) pour Szeged en 1921, en emportant **une partie de ses archives**, dont les registres d'inscription d'élèves hongrois. C'est sur cette base archivistique que Szeged peut, en 1963, vérifier l'historique d'Ödön et lui décerner l'aranyoklevél.
 
 ## Pistes archivistiques ouvertes par cette pièce
@@ -36,7 +36,7 @@
    - **Egyetemi Levéltár** du **Szegedi Tudományegyetem (SZTE)** — Dugonics tér 13, Szeged. Conserve la part des registres d'inscription rapatriée en 1919-1921. Contact : `leveltar@szte.hu`. C'est cette archive qui a pu vérifier le diplôme n° 913-1908/9 pour l'aranyoklevél 1963.
 2. **Magyar Nemzeti Levéltár (MNL OL)** :
    - Fonds *Vallás- és Közoktatásügyi Minisztérium* (séries **K 636** et **K 802**) — listes de diplômés transmises au ministère hongrois des cultes et de l'instruction publique.
-3. **Hungaricana — collection *Egyetemi évkönyvek*** : annuaires universitaires de Kolozsvár 1900-1910, accessibles en ligne, contenant le matricule des étudiants. URL : <https://library.hungaricana.hu/en/collection/egyetemi_evkonyvek/>
+3. **Almanachs de l'université de Kolozsvár**, en ligne à la bibliothèque de Szeged ([univ.bibl.u-szeged.hu](https://univ.bibl.u-szeged.hu/)) : listes nominatives des étudiants. 1907-1908, 1er semestre : Ödön y est, p. 80. Restent 1904-1905 II, 1905-1906, 1906-1907 et 1907-1908 II.
 4. **Budapesti Ügyvédi Kamara** : registre d'inscription d'Ödön comme avocat (post-1908), donne souvent date et lieu de naissance précis.
 
 ## Note historique sur l'identité linguistique de l'université

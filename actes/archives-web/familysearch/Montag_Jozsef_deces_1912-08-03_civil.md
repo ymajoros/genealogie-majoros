@@ -21,6 +21,8 @@ FamilySearch : index [`1:1:HTN9-BGW2`](https://www.familysearch.org/ark:/61903/1
 
 ## Pourquoi c'est lui
 
+**[✓] La preuve directe** : une ordonnance du tribunal du Ve arrondissement de Budapest, jointe au [testament de Zenta](../zenta/Montag_Jozsef_testament_1900-05-15.md) (page 3), dit le testateur « mort à Budapest le 3 août 1912 ». Les indices suivants avaient mené au même résultat.
+
 1. **Les deux noms.** L'acte réunit « Montag József » et « Hajduska Zsófia ». Le [testament de 1900](../zenta/Montag_Jozsef_testament_1900-05-15.md) et l'acte de mariage d'Ödön (1918) donnent ce couple.
 2. **La date.** Le testament est publié à Zenta le **22 octobre 1912**, onze semaines plus tard.
 3. **L'adresse, preuve la plus forte.** Annuaire de 1914 : « Majoros **Ödön**, dr., *ügyvédj.*, **V. Falk Miksa u. 19** » ([pg=1991](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_26_1914/?pg=1991&layout=s)). C'est le domicile du défunt de 1912.
@@ -35,4 +37,4 @@ L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament l
 
 **Les parents de József seraient donc Montag Lajos et Klein Róza. [◐]** L'autre lecture, un remariage avec une Klein Róza, suppose la mort ou le divorce de Zsófia avant 1912. L'acte de 1918 et l'annuaire de 1914 vont contre.
 
-**Ce qui trancherait** : l'acte de mariage de József et Zsófia (Zenta ou environs, vers 1883), ou la naissance de József (vers 1861).
+**Ce qui trancherait** : l'acte de mariage de József et Zsófia (Zenta ou environs, vers 1883), la naissance de József (vers 1861), ou son dossier de succession (Budapest, Ve arrondissement, n° 1912. Pv. V. 569).
