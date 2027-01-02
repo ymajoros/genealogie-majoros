@@ -32,9 +32,9 @@
 
 ## Ce qui reste incertain
 
-- **[◐ A · 3/5] Le nom « Porész ».** Il est lisible, mais rare. Ce peut être une déformation de *Porges* ou *Porgesz*, nom juif attesté dans les registres slovaques. Les recherches dans l'index avec ces deux formes n'ont donné aucune Juliánna mariée à un Braun Sámuel. Le nom ne se trouve pas non plus dans les registres de Galánta, lus page à page.
-- **[◐ A · 3/5] « Sámuel » serait Salamon.** À Sempte, le couple s'appelle **Salamon et Julie Braun**. Voir [les Braun de Sempte](Braun_de_Schintau_Sempte_1825-1893.md).
-- **[?] Les prénoms.** Sámuel (né en 1869) et Júlia (née en 1877) portent ceux de ces grands-parents. Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort : Braun Sámuel serait alors mort avant 1869 et Juliánna avant 1877. Or Salamon Braun meurt en 1861 et Julie en décembre 1873.
+- **[◐ A · 3/5] Le nom « Porész ».** Il est lisible, mais rare. Ce peut être une déformation de *Porges* ou *Porgesz*, nom juif attesté dans les registres slovaques. Les recherches dans l'index avec ces deux formes n'ont donné aucune Juliánna mariée à un Braun Sámuel. Le nom ne se trouve pas non plus dans les registres de Galánta, lus page à page. Un indice nouveau : au [recensement de 1869](Braun_de_Schintau_Sempte_1825-1893.md), Julia est née à **Ujfalu**, dans le comitat de Nyitra, et le seul village du comitat où l'on trouve des « Poresz » en 1828 est **Tőkés-Ujfalu**.
+- **[◐ A · 4/5] « Sámuel » est Salamon.** À Sempte, le couple s'appelle **Salamon et Julie Braun** ([leur fiche](Braun_de_Schintau_Sempte_1825-1893.md)). Et le [recensement de 1869](Recensement_1869_Kramer_Ujlak_Sopornya.md) inscrit sous le nom de **Salamon** le fils de Jozefa que tous les autres actes appellent **Sámuel**.
+- **Les prénoms vont dans le même sens.** Sámuel (né en 1869) et Júlia (née en 1877) portent ceux de ces grands-parents. Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort : or Salamon Braun meurt en 1861 et Julie en décembre 1873.
 
 ## Piste
 
@@ -50,5 +50,5 @@
 | Kramer Árminné, née Braun Jozefin, meurt à Budapest IX. le 10.11.1925, à 85 ans | état civil, acte n° 3651, lu sur l'image | A | **5/5** | acte direct, déclaré par sa fille |
 | C'est la femme de notre Ármin | même acte ; tombe de Kozma utca 40/66/20 | A | **5/5** | la déclarante est sa fille Róza ; la date et l'âge sont ceux de la tombe |
 | Sa mère se prénommait Juliánna | même acte ; « Julie » à Sempte | A | **4/5** | dit par une petite-fille, mais concordant avec les registres |
-| Son père se prénommait Sámuel | même acte | A | **3/5** | dit par une petite-fille, 64 ans après la mort probable de ce père ; les registres disent *Salamon* |
+| Son père se prénommait Salamon, dit Sámuel | même acte ; registres de Szered ; recensement de 1869 | A | **4/5** | la famille emploie les deux prénoms pour la même personne ; aucun acte ne relie Jozefa à ce père |
 | Sa mère était née « Porész » | même acte | A | **3/5** | lisible, mais un seul acte le dit, et la graphie n'est retrouvée nulle part ailleurs chez des Juifs |
