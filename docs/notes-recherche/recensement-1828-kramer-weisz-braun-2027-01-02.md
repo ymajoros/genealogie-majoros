@@ -42,7 +42,16 @@ Les trois villages sont dans la région de Topoľčany, comme Pereszlény. **Pac
 
 ## Le nom Porész
 
-*Porész* est le nom de la mère de Jozefa dans l'acte de 1925. La recherche trouve deux « Poresz » dans le comitat : **Andreas** (n° 39) et **Josephus** (n° 42), à **Tőkés-Ujfalu** ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/)). Ils ne sont pas marqués comme juifs : **écartés** comme parents. Mais le village compte : le [recensement de 1869](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) dit **Julie née à « Ujfalu », dans le comitat de Nyitra**. Or Tőkés-Ujfalu avait huit foyers juifs en 1828, nos 64 à 71 : Abr. Haszterman, Jakob Kozsu, Marc. « Pribaus » (lecture incertaine), Jacob Bernad, Samuel Bock, Jos. Veisz, Samuel Juk et Casp. Levi ([page 8](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/22322AAC0A144576178C2C11BBB68437/), [page 9](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/612763D1D29E4606B90B5A1196BB814D/)). Tous logent dans des maisons du seigneur. Julie pourrait venir de l'un d'eux **[? A · 2/5]**.
+*Porész* est le nom de la mère de Jozefa dans l'acte de 1925. La recherche trouve deux « Poresz » dans le comitat : **Andreas** (n° 39) et **Josephus** (n° 42), à **Tőkés-Ujfalu** ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/)). Ils ne sont pas marqués comme juifs : **écartés** comme parents. Mais le village compte : le [recensement de 1869](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) dit **Julie née à « Ujfalu », dans le comitat de Nyitra**. Or Tőkés-Ujfalu avait huit foyers juifs en 1828, nos 64 à 71 : Abr. Haszterman, Jakob Kozsu, Marc. « Pribais » (le « b » est net : ce n'est pas un Porjesz), Jacob Bernad, Samuel Bock, Jos. Veisz, Samuel Juk et Casp. Levi ([page 8](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/22322AAC0A144576178C2C11BBB68437/), [page 9](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/612763D1D29E4606B90B5A1196BB814D/)). Tous logent dans des maisons du seigneur.
+
+**Le nom existe chez des Juifs, dans deux villages voisins.** La lecture automatique les avait manqués ; les deux lignes sont lues sur l'image :
+
+| Foyer | Ce que dit la page |
+|---|---|
+| **Kolos** (« Koloss », Klíž), n° 129, **« Judæus Laz. Puresz »** | 2 personnes, locataire ; avec le boucher Sam. Aron (n° 137), seul Juif sur 141 foyers. [page 14](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/DED2C4499E774E161B98A9FC5B65053F/), [page 15](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/D287F5A448CD40AB5772F2043C4C5230/) |
+| **Nagybossány** (« Nagy-Bozsáry », Bošany), n° 47, **« Jacob: Puriesz Judæus »** | 2 personnes, logé chez autrui ; sept foyers juifs, nos 45 à 51. [page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0C3EC4FF407A42CD8C285D0CA810D9BF/) |
+
+Un **Ábrahám Porjesz** est né à Tőkés-Ujfalu en 1796, et les trois autres Ujfalu du comitat, lus en entier, n'ont aucun Juif de ce nom. Julie vient donc très probablement de cette famille **[◐ A · 4/5]** : voir [les Porjesz de Tőkés-Ujfalu](../../actes/archives-web/familysearch/Porjesz_de_Tokes-Ujfalu_1796-1904.md).
 
 **À Czajla, les Porjes s'appellent « Paris ».** Une première lecture les avait manqués, faute de chercher cette graphie. Deux foyers juifs, et deux seulement, portent ce nom dans le village :
 
@@ -76,7 +85,7 @@ Deux prénoms, le village, la religion et le métier concordent : le même nom s
 | Isac Braun est un proche de Salamon Braun | même village, même milieu | A | **2/5** | aucune parenté écrite |
 | Le mari de Gizella est Israel Kramer, de Paczolaj | page 2 ; [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) | A | **3/5** | seul Kramer juif du village, et le fils de Gizella y naît vers 1839 ; aucun acte ne le nomme |
 | Ce mari est Philipp ou Joachim | mêmes sources | A | **1/5** | leurs villages ont d'autres descendants, suivis en 1869 |
-| Julie Braun vient d'une des familles juives de Tőkés-Ujfalu | pages 8 et 9 ; recensement de 1869, Sempte | A | **2/5** | elle est née à « un » Ujfalu du comitat ; trois autres villages portent ce nom |
+| Julie Braun est une Porjesz de Tőkés-Ujfalu | Kolos n° 129, Nagybossány n° 47 ; recensement de 1869, Sempte et Kolos-Hradist ; acte de 1925 | A | **4/5** | nom, village et époque concordent ; aucun Juif de ce nom dans les trois autres Ujfalu ; aucun acte ne nomme ses parents |
 | Le prénom de Joachim Kramer, à Vozokány | page 6 | A | **3/5** | l'image et la lecture automatique diffèrent (« Josephus ») |
 | « Paris Isac », n° 194 de Czajla, est Isak Porjes | pages 20 et 21 ; [décès de 1860](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) | A | **4/5** | prénom, village, religion et métier concordent ; le nom est écrit autrement |
 | « Paris Filip », n° 229 de Czajla, est Philip Porjes | pages 24 et 25 ; mariage de sa fille en 1857, décès de 1878 | A | **4/5** | mêmes raisons |

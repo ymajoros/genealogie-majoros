@@ -41,7 +41,7 @@ L'acte ne nomme ni son mari, ni ses enfants.
 
 ![Décès de Babett Kramer, n° 43 de 1877](../../Deces_Kramer_Babett_1877-10-16_Sopornya_acte43.jpg)
 
-Son mariage avec Amalie Gerstl nommerait sans doute ses parents. Il n'est ni à Szered, ni à **Nyitra** (1856-1873, lu en entier le 2 janvier 2027, sauf 1866 qui manque), ni dans l'index des mariages du Burgenland.
+Son mariage avec Amalie Gerstl nommerait sans doute ses parents. Il n'est ni à Szered, ni à **Nyitra** (1856-1885, lus le 2 janvier 2027, sauf 1866 qui manque), ni dans l'index des mariages du Burgenland.
 
 **[✗] Simon Kramer**, 28 ans, de « Tót Lengyel », épouse Resi Grünzweig à Szered le 30 janvier 1865 ([`939F-YXSD-NT`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-NT)). Petit marchand, il meurt à Szered le 5 avril 1870, et l'acte le dit né à **Kanizsa** ([`939F-YXSJ-Q3`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-Q3)). Ce n'est pas la même famille.
 

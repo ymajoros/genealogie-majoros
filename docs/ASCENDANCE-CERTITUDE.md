@@ -49,4 +49,4 @@ Le tableau commence à Ferenc et Jurgita : les actes des personnes vivantes ne s
 
 1. **Naissance de Ferenc, Budapest, 8 septembre 1923.** C'est le document le plus utile : il porterait à 5/5 le lien dont dépend **toute la branche hongroise**. Les actes de naissance hongrois s'ouvrent après 90 ans. Nous ne l'avons pas trouvé en ligne : les films de naissances [relevés sur FamilySearch](notes-recherche/catalogue-microfilms-budapest-2027-01-02.md), du Ve au VIIIe arrondissement, s'arrêtent entre 1910 et 1920 ; les autres arrondissements n'ont pas été relevés. L'acte est sinon à demander à Budapest.
 2. **Mariage de József Montag et Zsófia Hajduska**, vers 1883. Il nommerait les quatre parents.
-3. **Un acte qui nomme les parents d'Ármin Kramer**, né à Rippény entre 1833 et 1837, et un autre pour Julie Braun, née à Ujfalu (comitat de Nyitra) vers 1803-1806.
+3. **Un acte qui nomme les parents d'Ármin Kramer**, né à Rippény entre 1833 et 1837, et un autre pour Julie Braun, née à Ujfalu (comitat de Nyitra, très probablement Tőkés-Ujfalu) vers 1803-1806, sans doute dans la [famille Porjesz](../actes/archives-web/familysearch/Porjesz_de_Tokes-Ujfalu_1796-1904.md).

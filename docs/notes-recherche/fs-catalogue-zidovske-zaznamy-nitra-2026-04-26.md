@@ -2,7 +2,7 @@
 
 > ✅ **Corrigé le 2 janvier 2027 : les cinq films se lisent en ligne**, avec un compte FamilySearch. Les films 4542027 (mariages) et 4542028 (décès), notés « physique seulement » plus bas, aussi. L'index ne couvre presque rien de ces deux films : il faut les lire page à page.
 >
-> **Mariages de Nyitra, film 4542027** : images 303-348 (1856-1873), 400-423 (1882-1885) et 563-633 (1886-1904), lues en entier. Trouvés : [Netti en 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) et [Sámuel en 1894](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Aucun mariage de Regi, de Zsigmond, de Sali, de Júlia, d'Isák ou d'Adolf.
+> **Mariages de Nyitra, film 4542027** : images 303-423 (1856-1885) et 563-633 (1886-1904), lues en entier. Trouvés : [Netti en 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) et [Sámuel en 1894](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Aucun mariage de Regi, de Zsigmond, de Sali, de Júlia, d'Isák ou d'Adolf.
 >
 > **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320. Les décès de 1886 à juin 1903 sont lus en entier : Ármin n'y est pas, ni les parents de Jozefa. Le second volume va en fait au-delà de 1875, jusqu'en 1883 au moins. Ses décès de **1856 à 1882** (images 322-507) ont été parcourus page à page, pour les noms, les dates et les lieux de naissance : **aucun homme adulte Kramer**, aucun Porges, aucun Kramer né à Sopornya ou à Ujlak. L'année 1866 manque ; 1883-1885 n'est pas lu. Kramer relevées, sans lien connu avec nous : Johana, 28 ans, †28.11.1874 (`3:1:9398-9TRZ-P`) ; Róza, 52 ans, femme d'un marchand, †14.9.1880 (`3:1:9398-9TRZ-5`) ; Sidonia, enfant née à Nyitra, †8.1.1881 (`3:1:9398-9T5D-5`) ; Fanni, épouse Ehrnfeld, 33 ans, †29.1.1883 (`3:1:9398-9T5W-3`).
 >
@@ -30,7 +30,7 @@ Relevé des étiquettes et lecture sur l'image, 2 janvier 2027. Les volumes s'ou
 | 2095 | 4542025, 700-741 | Dražovce, Zbehy (Üzbég), Holotka, Čakajovce, Lužianky, Čechynce | N 1851-85, M 1852-84, D 1853-85 | M 1853-78 et D 1852-73 : aucun Kramer de notre famille |
 | 2096 | 4542025, 742-771 | Malé et Veľké Chyndice, Čeľadice, Klasov, Babindol | N 1853-84, M 1854-63, D 1854-72 | M |
 | 2097 | 4542026, 4-20 | Horné et Dolné Lefantovce (Elefánt) | N 1853-75, M 1856-74 | M |
-| **2112** | 4542027, 300-468 env. | ville de Nitra et tout le district, dont **Veľké Zálužie (Ujlak)** et Horné Obdokovce | M 1856-1895 (1866 manque) ; quelques N et D | **M 1856-1873 et 1882-1885 en entier** ; 1874-1881 non lus |
+| **2112** | 4542027, 300-468 env. | ville de Nitra et tout le district, dont **Veľké Zálužie (Ujlak)** et Horné Obdokovce | M 1856-1895 (1866 manque) ; quelques N et D | **M 1856-1885 en entier** (1874-1881 : colonnes des noms) |
 | **2113** | 4542027, 470-490 | communauté d'**Assakürt (Nové Sady)** : Zemianske Sady (**Nemeskürt**), Čab, Lukáčovce, Žirany… | M 1861-85, D 1857-85 | **en entier, sauf les mariages nos 1 à 14, absents** |
 | **2118** | 4542028, 20-317 | Nitra, Výčapy-Opatovce, **Veľké Zálužie (Ujlak)**, Kolíňany… | D 1886-1903 | **en entier : Ármin n'y est pas** |
 | **2119** | 4542028, 320-650 env. | Nitra et villages, dont **Veľké Zálužie (Ujlak)** | D 1856-1895 (1866 manque), M 1869-70 (copie), N 1871-72 | D 1856-1882 ; M en entier |
@@ -50,11 +50,23 @@ Près de 500 actes, lus un par un (images 303 à 348). **Aucun mariage de Móric
 
 À Assakürt : **Philip Kramer**, 26 ans, de Csáb, fils de Katy Kramer, épouse Hany Schön en mai 1867 (n° 28, [`3:1:9398-95R5-Q`](https://www.familysearch.org/ark:/61903/3:1:9398-95R5-Q)) ; **Katy Reitman, née Kramer**, 27 ans, meurt à Csáb en juin 1871 ; **Jakob Kramer**, 2 ans et 9 mois, meurt à Kis-Vicsáp le 21 juin 1872. Sans lien connu.
 
+### Ce que les mariages de 1874 à 1881 donnent
+
+Images 349 à 399, noms des mariés et de leurs parents lus le 2 janvier 2027. **Toujours aucun mariage de Móricz Kramer et d'Amalie Gerstl.** À retenir :
+
+| Date | Acte | Remarque |
+|---|---|---|
+| 6 octobre 1874 | n° 17 : Leopold Blum × Rosi Weiss, née à Bossány, fille d'Herman et de **Rahel Porjes** ([`3:1:9398-95BZ-5`](https://www.familysearch.org/ark:/61903/3:1:9398-95BZ-5), image 352) | le nom de Julie Braun, près de son village : voir [les Porjesz de Tőkés-Ujfalu](../../actes/archives-web/familysearch/Porjesz_de_Tokes-Ujfalu_1796-1904.md) |
+| 1875 | **Adolf Kramer**, 28 ans, veuf, de Kis-Rippény n° 15, fils de **Wilhelm et de Marie Freund** × Jetti Frischer ([`3:1:9398-95R1-B`](https://www.familysearch.org/ark:/61903/3:1:9398-95R1-B), image 357) | Rippény est le village natal d'Ármin ; aucun lien connu |
+| 1881 | n° 23 : Philipp Schwarz, de Nagysurány × **Cäcilia Kramer**, née à Nyitra, fille d'**Herman et de Rosalie Weinberger** ([`3:1:9398-95T4-2`](https://www.familysearch.org/ark:/61903/3:1:9398-95T4-2), image 391) | le couple homonyme de Pár, [déjà connu](cousinage-kramer-nyitra-2026-04-26.md) |
+
+Des Braun s'y marient aussi, tous d'autres parents que Salamon et Julie, ou que Samú : Bernhard, fils d'Emanuel et de Marie Reitman (1874, n° 19) ; Max (1875, n° 1) et Antonie (1878, n° 22), dont la mère est Betti Michel et le père Wilhelm ou Wolf ; Bertha, fille de Philip et Katti (1875, n° 2) ; Marie, née à Beczkó, fille de Daniel et Netti (image 397).
+
 ### Sources et certitude
 
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
-| Móricz Kramer et Amalie Gerstl ne se marient pas au registre de Nyitra entre 1856 et 1873 | Inv. 2112, lu sur l'image | A | **4/5** | chaque acte est lu, mais 1866 manque et l'acte d'un village a pu ne pas remonter |
+| Móricz Kramer et Amalie Gerstl ne se marient pas au registre de Nyitra entre 1856 et 1885 | Inv. 2112, lu sur l'image | A | **4/5** | chaque acte est lu, mais 1866 manque et l'acte d'un village a pu ne pas remonter |
 | Les Kramer de la ville de Nyitra sont une seule famille, celle d'Herman et Rosi | mariage de 1870 ; décès de 1883 ; recensement de 1869 (index) | A et C | **4/5** | prénoms, quartier et âges concordent ; Johana († 1874) et Sidonia († 1881) ne sont pas rattachées |
 | Aucun Israel Kramer ne meurt à Horné Obdokovce entre 1851 et 1870 | Inv. 2092, 41 décès lus | A | **3/5** | le registre est lu en entier, mais rien ne dit qu'il couvre bien le hameau de Paczolaj |
 
