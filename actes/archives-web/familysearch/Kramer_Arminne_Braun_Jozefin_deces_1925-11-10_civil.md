@@ -25,14 +25,14 @@
 
 ## Ce que l'acte établit
 
-1. **[◐ A · 3/5] Les parents de Jozefa : Braun Sámuel et Porész Juliánna** (« Braun » et « Juliánna » valent 4/5, « Sámuel » et « Porész » 3/5), tous deux morts avant le 11 novembre 1925. C'est une génération de plus, et la première fois que nous remontons au-dessus du couple Ármin × Jozefa.
+1. **[◐ A · 3/5] Les parents de Jozefa : Braun Sámuel et Porész Juliánna** (« Braun » et « Juliánna » valent 4/5, « Sámuel » 3/5, « Porész » 4/5), tous deux morts avant le 11 novembre 1925. C'est une génération de plus, et la première fois que nous remontons au-dessus du couple Ármin × Jozefa.
 2. **[✓ A · 5/5] C'est bien notre Jozefa.** La déclarante signe « Perlhefterné » : c'est sa fille Róza (Sali), [remariée en 1920 à Perlhäfter Fábián](Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md). La date et l'âge sont ceux de la tombe de Kozma utca (40/66/20).
 3. **Braun, et non Brunn.** L'acte écrit Braun, comme les sept naissances d'Ujlak et les actes de mariage de ses enfants. « Brunn » ne vient que de notre lecture de l'[acte de décès de Zsigmond](Kramer_Zsigmond_dec_1928_civil.md).
 4. **Née vers 1840**, d'après l'âge déclaré. L'acte ne dit pas où ; son [mariage de 1863](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md) la dit de **Sempte** (Schintau).
 
 ## Ce qui reste incertain
 
-- **[◐ A · 3/5] Le nom « Porész ».** Il est lisible, mais rare. Ce peut être une déformation de *Porges* ou *Porgesz*, nom juif attesté dans les registres slovaques. Les recherches dans l'index avec ces deux formes n'ont donné aucune Juliánna mariée à un Braun Sámuel. Le nom ne se trouve pas non plus dans les registres de Galánta, lus page à page. Un indice nouveau : au [recensement de 1869](Braun_de_Schintau_Sempte_1825-1893.md), Julia est née à **Ujfalu**, dans le comitat de Nyitra, et le seul village du comitat où l'on trouve des « Poresz » en 1828 est **Tőkés-Ujfalu**.
+- **[◐ A · 4/5] Le nom « Porész »** est très probablement *Porjesz*, ou *Porges*. Au [recensement de 1869](Braun_de_Schintau_Sempte_1825-1893.md), Julia est née à **Ujfalu**, dans le comitat de Nyitra. Or une famille juive Porjesz vient de **Tőkés-Ujfalu**, et un Lazar « Puresz » vit tout près en 1828 : voir [les Porjesz de Tőkés-Ujfalu](Porjesz_de_Tokes-Ujfalu_1796-1904.md). Aucun acte ne montre pour autant une Juliánna Porjesz mariée à un Braun, ni l'index, ni les registres de Galánta, lus page à page.
 - **[◐ A · 4/5] « Sámuel » est Salamon.** À Sempte, le couple s'appelle **Salamon et Julie Braun** ([leur fiche](Braun_de_Schintau_Sempte_1825-1893.md)). Et le [recensement de 1869](Recensement_1869_Kramer_Ujlak_Sopornya.md) inscrit sous le nom de **Salamon** le fils de Jozefa que tous les autres actes appellent **Sámuel**.
 - **Les prénoms vont dans le même sens.** Sámuel (né en 1869) et Júlia (née en 1877) portent ceux de ces grands-parents. Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort : or Salamon Braun meurt en 1861 et Julie en décembre 1873.
 
@@ -51,4 +51,4 @@
 | C'est la femme de notre Ármin | même acte ; tombe de Kozma utca 40/66/20 | A | **5/5** | la déclarante est sa fille Róza ; la date et l'âge sont ceux de la tombe |
 | Sa mère se prénommait Juliánna | même acte ; « Julie » à Sempte | A | **4/5** | dit par une petite-fille, mais concordant avec les registres |
 | Son père se prénommait Salamon, dit Sámuel | même acte ; registres de Szered ; recensement de 1869 | A | **4/5** | la famille emploie les deux prénoms pour la même personne ; aucun acte ne relie Jozefa à ce père |
-| Sa mère était née « Porész » | même acte | A | **3/5** | lisible, mais un seul acte le dit, et la graphie n'est retrouvée nulle part ailleurs chez des Juifs |
+| Sa mère était née « Porész » | même acte | A | **4/5** | lisible, mais un seul acte le dit ; le nom existe, écrit Puresz ou Porjesz, chez les Juifs de la région où Julie est née |
