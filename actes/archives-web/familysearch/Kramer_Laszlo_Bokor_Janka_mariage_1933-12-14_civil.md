@@ -1,6 +1,6 @@
 # Acte de mariage civil — Dr. Kramer László × Bokor Janka Anna (« Panni »), 14 décembre 1933, Budapest V.
 
-- **Image** : [`actes/Mariage_Kramer_Laszlo_Bokor_1933-12-14_Budapest_V_acte927.jpg`](../../Mariage_Kramer_Laszlo_Bokor_1933-12-14_Budapest_V_acte927.jpg). C'est une **capture d'écran agrandie** du lecteur FamilySearch, à remplacer par le fichier complet.
+- **Image** : [`actes/Mariage_Kramer_Laszlo_Bokor_1933-12-14_Budapest_V_acte927.jpg`](../../Mariage_Kramer_Laszlo_Bokor_1933-12-14_Budapest_V_acte927.jpg). Page complète ; c'est le 3ᵉ acte.
 - **FamilySearch** : image [`3:1:S3HT-6LF9-4VM`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6LF9-4VM), film 004430018 (mariages, Budapest V.), image 678 du film, **316 sur 339** dans le volume « Marriages 1933 (jan) », 3ᵉ acte de la page. Film sans index.
 - **Registre** : duplicata (*házassági anyakönyvi másodpéldány*), page 308, acte n° **927**.
 - Trouvé et lu sur l'image le 2 janvier 2027.

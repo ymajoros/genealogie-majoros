@@ -4,7 +4,7 @@
 
 - **Registre** : communauté israélite de Nyitra, mariages, page 32a, acte n° **14** de 1894
 - **FamilySearch** : image [`3:1:9398-9599-4T`](https://www.familysearch.org/ark:/61903/3:1:9398-9599-4T), film 004542027, image 594 sur 756. Trouvé en lisant le registre page à page.
-- Lu sur l'image le 2 janvier 2027. L'image ci-dessus réunit deux captures (page de gauche, page de droite) ; à remplacer par la page complète.
+- Lu sur l'image le 2 janvier 2027. C'est le 3ᵉ acte de la page.
 
 ## Transcription
 
