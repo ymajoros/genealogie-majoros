@@ -80,4 +80,4 @@ Une nièce de Sarolta, donc cousine germaine de Mária : enfants de **József B�
 
 - **Identification** : non confirmée ; première hypothèse, Mária Margit Lermer, veuve Timár
 - **Documents disponibles** : 2 photos juin 1980 (déjà archivées)
-- **Action attendue** : demander à Michel si « Timár » ou « Lermer » lui disent quelque chose ; puis recherche fratrie Ármin × Brunn Jozefa pour identifier les tantes possibles
+- **Action attendue** : question à Michel (« Timár », « Lermer ») **en attente**, rien à demander pour l'instant ; recherche fratrie Ármin × Brunn Jozefa pour identifier les tantes possibles

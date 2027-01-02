@@ -78,7 +78,7 @@ Mariage n° 1495, **11 décembre 1932** ([`3:1:S3HT-DT37-YMM`](https://www.famil
 
 ## Pistes
 
-- **Mária, veuve Timár** : demander à Michel si « Timár », « Lermer » ou « Berényi » lui disent quelque chose. Chercher son décès (après 1953) et son premier mariage (avant 1933).
+- **Mária, veuve Timár** : question à Michel (« Timár », « Lermer », « Berényi ») **en attente**, rien à demander pour l'instant. Chercher son décès (après 1953) et son premier mariage (avant 1933).
 - **Imre Berényi**, né le 15 octobre 1905 : mariage, enfants, décès.
 - **Lenke**, née en 1901 : mariage ou décès.
 - **Salamon** : acte de décès, Budapest, avril 1916.

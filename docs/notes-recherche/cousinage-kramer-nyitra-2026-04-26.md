@@ -98,7 +98,7 @@ Sur la même page (CSOM_Tan_23 p.305) apparaissent :
 
 → **Lőwinger Zsófia** (probable sœur de Paula) × **Krammer Izsák** : 2 sœurs Lőwinger ont épousé 2 Krämer/Krammer à Szeged.
 
-> **Mise à jour du 2 janvier 2027.** L'[acte de décès de György](../../actes/archives-web/familysearch/Kramer_Gyorgy_deces_1924-01-22_Szeged_civil.md) (Szeged, 1924), fils de Kramer **Izsák**, nomme sa mère Lőwinger **Paula**. Les deux couples n'en font donc probablement qu'un : « Ignác » serait Izsák. Voir la [piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md).
+> **Mise à jour du 2 janvier 2027.** L'[acte de décès de György](../../actes/archives-web/familysearch/Kramer_Gyorgy_deces_1924-01-22_Szeged_civil.md) (Szeged, 1924), fils de Kramer **Izsák**, nomme sa mère Lőwinger **Paula**. La liste de déportation de Szeged donne 1886 à la femme d'Izsák, l'année de naissance de Paula, et ne cite aucun Ignác. Les deux couples n'en font donc presque certainement qu'un : « Ignác » est Izsák. Voir la [piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md).
 
 ### Lien avec notre famille ?
 
