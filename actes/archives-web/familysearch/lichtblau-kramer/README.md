@@ -2,6 +2,8 @@
 
 ## Pourquoi ce dossier
 
+> ⚠ **2 janvier 2027 : l'indice de départ ne vaut rien.** À Kozma, la rangée 40/66 s'est remplie dans l'ordre des décès de l'automne 1925 ([relevé](../../../../docs/notes-recherche/cimetiere_kozma_famille_kramer_2026-04-25.md)). Le voisinage des deux tombes ne suggère donc aucune parenté.
+
 Notre famille Krámer pourrait avoir une **tante par alliance** (sœur d'Ármin/Hermán) prénommée Krámer Rozália, mariée à un Lichtblau Jakab. Cette hypothèse vient de la **co-localisation funéraire** : Lichtblau Jakabné Krámer Róza est inhumée Kozma utca **parc.40 sor.66 sir.34** — même rangée et à 12 jours d'intervalle de notre matriarche Brunn Jozefa (parc.40 sor.66 sir.20, †10.11.1925). Cette signature funéraire suggère un lien familial direct (sœur d'Ármin ou sœur de Brunn Jozefa).
 
 Cet acte de mariage du fils Lichtblau Ferenc en 1928 a été identifié pour vérifier son existence et obtenir éventuellement les parents de Krámer Rozália.

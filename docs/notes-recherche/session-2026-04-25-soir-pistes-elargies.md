@@ -72,7 +72,7 @@ Confirme la fratrie szinóbányai (Jakab, Rezső, József + Cecília) en 1906. N
 | Question | État | Prochaine action |
 |---|---|---|
 | Parents de Kramer Ármin (notre, ~1840-1850) | Inconnus. (fgssoc indique « Jozsef Kramer » mais c'est une donnée dérivée de notre propre dépôt via Yannick/Michel — pas une source indépendante) | Acte de naissance Ármin (Slovaquie/Komárno/Nitra registres juifs avant 1895) |
-| Brunn Jozefa origine (~1840) | Inconnue. Sépulture Kozma 1925 seule source | Slovak Jewish records, base Macse, JewishGen |
+| Brunn Jozefa origine (~1840) | Lieu inconnu. Parents **Braun Sámuel × Porész Juliánna** ([acte de 1925](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md), 2.1.2027) | Slovak Jewish records, base Macse, JewishGen |
 | Lien Ármin × szinóbányai | Pas attesté. Hypothèse de cousinage éloigné via un frère cadet d'Ignácz patriarche | Recherche acte de naissance d'Ignácz 1789 (Slovaquie) → identifier sa fratrie complète |
 | Marishka 1980 | Non identifiée. Hypothèse « fille de Lea × Goldstein » **invalidée** 25.4.2026 nuit (Lea pas notre famille) ; pistes restantes : cousine via Júlia/Sámuel/Róza, Krammer Juliánna 1896, autre tante | Témoignage Michel Majoros + photos famille |
 | Descendance László Kramer-Cantor (Brésil) | Inconnue post-1946 | Arquivo Nacional Rio, APESP, Memorial do Imigrante SP |

@@ -1,5 +1,7 @@
 # Devenir des 5 enfants Kramer au sort inconnu — découvertes 26 avril 2026 (soir)
 
+> ⚠ **Corrigé le 2 janvier 2027.** La « signature funéraire » (même parcelle, même rangée à Kozma) **n'a pas de valeur** : la rangée 40/66 s'est remplie dans l'ordre des décès de l'automne 1925 ([relevé](cimetiere_kozma_famille_kramer_2026-04-25.md)). L'[acte de décès de Jozefa](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) est trouvé et nomme ses parents.
+>
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). **Les identifications Adolf = Ármin †1927 et Isák = Izsák †1957 sont réfutées** : voir [CORRECTION](CORRECTION-devenir-enfants-kramer-2026-05-02.md). Autres erreurs de cette note : « vegy. kersk. » signifie *vegyeskereskedő* (marchand de denrées mêlées), **pas** « produits chimiques » ; le Krämer Hermán de 1887 peut être le nôtre ou l'homonyme marié à la née Weinberger, marchand de fer à Pár ; la conclusion « bourgeoisie économique de Nyitra » ne repose sur rien pour notre branche ; Lőwinger Paula est née Lőwinger à Nyitraújlak, ce qui n'atteste aucun Krämer dans ce village.
 
 ## Méthodes
@@ -45,7 +47,7 @@ Recherches parallèles sur :
 
 **Argumentation** : 
 - Naissance 1881 ✓ exacte
-- Sépulture parc.**40** = même parc que sa mère Brunn Jozefa (parc.40 sor.66 sir.20). Signature familiale forte.
+- Sépulture parc.**40** = même parc que sa mère Brunn Jozefa (parc.40 sor.66 sir.20). ~~Signature familiale forte.~~
 - Interchangeabilité **Adolf / Ármin / Áron** en milieu juif hongrois est attestée — son propre père **Ármin/Hermán** est lui-même indexé sous *Hermán* / *Ármin*. Le prénom civil de naissance Adolf 1881 a probablement été remplacé par Ármin à l'âge adulte (en hommage au père, ou par usage).
 
 **À vérifier** : acte de décès civil Bp 1927 (probable BFL `004403191` ou `004403180`) avec mention parents Ármin Krámer × Brunn Jozefa.
@@ -62,7 +64,7 @@ Recherches parallèles sur :
 
 **À vérifier** : acte de décès civil Bp 1957 + acte mariage avec Hoffmann.
 
-### ⭐ Cousine très probable — Lichtblau Jakabné Krámer Róza — Kozma id **91891**
+### ~~Cousine très probable~~ Sans lien connu — Lichtblau Jakabné Krámer Róza — Kozma id **91891**
 
 | Champ | Valeur |
 |---|---|
@@ -71,7 +73,7 @@ Recherches parallèles sur :
 | Décès | **22 novembre 1925** Budapest, **12 jours après Jozefa** |
 | Sépulture | parc.**40** sor.**66** sir.**34** — **MÊME parc et MÊME sor que Brunn Jozefa** |
 
-**Distance dans la même rangée** : 14 emplacements (sir.20 vs sir.34). Co-localisation parc.40 sor.66 = signature funéraire familiale très forte. Hypothèses :
+**Distance dans la même rangée** : 14 emplacements (sir.20 vs sir.34). ~~Co-localisation parc.40 sor.66 = signature funéraire familiale très forte.~~ Simple ordre des décès. Hypothèses d'avril 2026, désormais sans appui :
 - Sœur cadette de Brunn Jozefa
 - Belle-sœur (sœur d'Ármin, donc tante paternelle)
 - Cousine germaine

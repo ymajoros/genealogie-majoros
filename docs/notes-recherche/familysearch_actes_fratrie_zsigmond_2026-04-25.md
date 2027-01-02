@@ -35,7 +35,7 @@ Pas creusée cette session. Reste candidate pour une 2e épouse Beck Nanetta (d�
 Recherche FS Hungary CR collection 1452460, **30 hits filtrés**, aucun = notre Braun Jozefin.
 - Tous les hits sont des Brunn József (homme) ou Braum/Brna/Brenák
 - Find a Grave seul : Jozefin Braun Kramer Burial 1925 Budapest Birth 1840 ✓ (notre Kozma)
-- → **Acte de décès non indexé** dans FS Hungary CR. Source unique = Kozma cemetery DB ID 91876.
+- → **Acte de décès non indexé** dans FS Hungary CR. ✅ **Trouvé par la date le 2 janvier 2027** : Budapest IX., n° 3651 ([transcription](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)).
 
 ### Kramer Ármin (notre)
 

@@ -2,6 +2,8 @@
 
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). **László n'est pas un fils d'Ármin** mais son petit-fils (fils de Zsigmond). Fils attestés d'Ármin à Ujlak : Sigmund, Isák, Adolf. Les naissances d'avant 1850 ne sont pas numérisées sur FamilySearch ; les mariages 1851-1885 n'existent que sur film (DGS 4542027). Krammer Juliánna n'est probablement pas de la famille.
 
+> ✅ **2 janvier 2027.** Côté Jozefa, une génération de plus : ses parents sont **Braun Sámuel et Porész Juliánna** ([acte de décès de 1925](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)). Les parents d'Ármin restent inconnus.
+
 **Question initiale** : peut-on remonter plus haut que **Krámer Ármin** (notre arrière-arrière-grand-père, ~1840-1900, mari de Brunn Jozefa) ? Existe-t-il un cousinage avéré avec les *szinóbányai Kramer* (anoblis 1906, blason armorié) ?
 
 ## 1. État de notre arbre côté Krámer
@@ -9,7 +11,7 @@
 ```
                                     ?  Kramer ?  ⚭  ?  (parents inconnus)
                                               │
-Brunn ?  ⚭  ? Brunn ?                Krámer Ármin   (~1840-1850 — †avant 1925, hors Bp)
+Braun Sámuel ⚭ Porész Juliánna       Krámer Ármin   (~1840-1850 — †avant 1925, hors Bp)
        │                                      │
    Brunn Jozefa  (1840 † 10.11.1925 Bp)  ⚭  ───┘
                                               │
