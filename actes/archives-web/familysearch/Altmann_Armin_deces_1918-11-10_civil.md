@@ -32,3 +32,15 @@
 ## Question ouverte
 
 **[?] Aranka Altmann.** L'acte ne dit pas son lien avec le mort. Ce peut être une troisième fille, née avant octobre 1895 et donc inscrite dans un registre juif d'Óbuda ou de Pest, hors de l'index. Une autre parente reste possible. L'index FamilySearch ne donne pas d'autre enfant du couple que Róza et Gizella.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Altmann Ármin meurt le 10 novembre 1918, Budapest V. | acte civil n° 672, image `3:1:S3HY-6MZS-TGB` lue | A | 5/5 | acte direct, lu sur l'image |
+| C'est le mari de Netti Kramer | le même acte : épouse Kramer Netti, parents Altmann Ignácz et Spitzer Régi | A | 5/5 | les trois noms sont ceux du [mariage de 1891](Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) |
+| Il repose à Kozma utca, 43/51/9 | base du cimetière de Budapest | B | 4/5 | la base l'appelle Hermann et date du 11 novembre, jour de l'enregistrement ; l'âge concorde |
+| Il est né vers 1852 | le même acte (66 ans) | A | 3/5 | âge de seconde main ; en 1891 il s'en déclarait 38, ce qui donnerait 1853 |
+| Aranka Altmann est sa fille | le même acte (déclarante, lien non dit) | A | 2/5 | le lien n'est pas écrit ; une autre parente reste possible |

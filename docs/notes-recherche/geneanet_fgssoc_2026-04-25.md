@@ -17,7 +17,6 @@
 ## Identification du compte fgssoc
 
 - **Profil Geneanet** : `fgssoc` = **Françoise GUEUR** (Premium member)
-- **Adresse** : Rue Général de Gaulle 268, 6180 Courcelles, Belgique
 - **Volume** : 4 184 individus, 1 638 noms de famille (mise à jour 25.4.2026)
 - **Lien familial** : ⭐ **Ex-épouse divorcée de Michel Majoros**, **mère biologique de Yannick, Nathanaël et Karim Majoros** (les trois fils de Michel × Françoise Gueur)
 

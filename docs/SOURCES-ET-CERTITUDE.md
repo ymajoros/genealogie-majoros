@@ -43,7 +43,7 @@ Ces scores sont des **jugements, pas des probabilités calculées**. La raison d
 
 1. **Index seul : 3/5 au plus.** Il faut voir l'image pour aller au-delà.
 2. **Aucun acte ne dit la filiation : 4/5 au plus**, et 3/5 si un autre candidat reste possible.
-3. **Une source E seule : 2/5 au plus.**
+3. **Une source seule plafonne selon sa qualité** : B, 4/5 ; C et D, 3/5 ; E, 2/5. Un extrait officiel qui n'est pas le registre compte pour B.
 4. **Deux copies ne font pas deux sources.** Un index et son image, deux doubles d'un registre, deux arbres qui se recopient comptent pour une.
 5. **Une lignée vaut son maillon le plus faible.** Si A est fils de B à 3/5, tout ce qui est au-dessus de B ne vaut pas plus de 3/5 pour nous.
 6. **Une contradiction se note**, même résolue, et elle retire au moins un point tant qu'elle n'est pas expliquée.

@@ -51,3 +51,16 @@ Trouvé et lu sur l'image le 2 janvier 2027. L'acte n'est pas indexé sur Family
 | VII., film 4429921 | 2 janvier - 3 avril 1898, actes 1 à 308 | rien sur lui, mais le [premier mariage de sa sœur Róza](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md), n° 10 |
 | VI., film 4429775 | 22 novembre - 30 décembre 1897, actes 1050 à 1160 | rien |
 | VI., film 4429775 | 2 janvier - 17 avril 1898, actes 1 à 304 | **acte 259** |
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Zsigmond épouse Beck Sarolta le 29 mars 1898, Budapest VI. | acte n° 259, film 4429775 image 115, lu sur l'image | A | 5/5 | acte direct ; registre non indexé, trouvé en lisant les pages |
+| Zsigmond est né à Nyitraújlak le 24 décembre 1871, fils d'Ármin et de Braun Jozefa | le même acte, déclaré par lui | A | 5/5 | de première main, et conforme au registre de Nyitra |
+| Ármin et Jozefa vivaient encore le 29 mars 1898 | le même acte : *néhai* n'est écrit que pour les parents de l'épouse | A | 5/5 | absence de mention, mais systématique dans ce registre, et vérifiée ligne à ligne |
+| Sarolta est née à Komárom en 1874 | le même acte (année seule) | A | 3/5 | de seconde main ; son acte de décès de 1937 et le registre de Komárom donnent plutôt 1868 — contradiction non résolue |
+| Zsigmond est le cabaretier de la Százház utca | annuaires de Budapest 1898, lus sur l'image | B | 3/5 | même rue, même année, numéro différent ; aucun acte ne les relie |
+| Les signatures sont autographes | second exemplaire du registre, recopié vers 1950 | A | 0/5 | les signatures y sont des copies (*s. k.*) |

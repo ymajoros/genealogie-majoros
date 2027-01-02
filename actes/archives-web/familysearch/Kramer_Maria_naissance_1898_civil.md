@@ -33,3 +33,16 @@ Une note précise que le nom mis entre parenthèses dans la colonne 9 (« Kramer
 - Aucune mention marginale de décès.
 
 Source attachée sur FamilySearch aux fiches [GXXH-YFJ](https://www.familysearch.org/tree/person/details/GXXH-YFJ) (Zsigmond) et [G5QQ-7CG](https://www.familysearch.org/tree/person/details/G5QQ-7CG) (Mária) par Katalin Demeter, mars 2024.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Kramer Mária naît le 14 décembre 1898, Budapest VI. | acte n° 3407, image `3:1:S3HY-DTHW-8L` lue | A | 5/5 | acte direct, lu sur l'image |
+| Ses parents sont Kramer Zsigmond et Beck Sarolta | le même acte | A | 5/5 | acte direct, huit mois et demi après leur [mariage](Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) |
+| Zsigmond est né à Nyitraújlak et avait 27 ans | le même acte | A | 5/5 | seconde source indépendante du registre juif de Nyitra |
+| Il était épicier (*fűszerkereskedő*) en décembre 1898 | le même acte | A | 5/5 | même métier qu'à son mariage, neuf mois plus tôt |
+| Sarolta avait 24 ans, née à Komárom | le même acte | A | 2/5 | âge de seconde main, incompatible avec la seule Beck de Komárom possible (1868) |
+| Le père a signé l'acte | colonne 9 du duplicata | A | 0/5 | une note dit que cette mention est une erreur absente du premier exemplaire |

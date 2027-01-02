@@ -59,3 +59,16 @@ L'index de cette collection est partiel pour Budapest : ce silence ne prouve pas
 
 - **Mariage de 1900**, Budapest : introuvable dans les registres de 1899, 1900 et 1901 du V, du VI, du VII et du IX. Restent deux arrondissements hors ligne (l'ancien IV et le X), ou un mariage hors de Budapest. Voir le [catalogue des microfilms de Budapest](../../../docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md).
 - **Registres de Pestszenterzsébet** (catalogue FamilySearch 1572989) : enfants nés ou mariés sur place.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Frank Móricz meurt le 1er octobre 1933 à Pestszenterzsébet | acte n° 387, image `3:1:33S7-9PBZ-NX5` lue | A | 5/5 | acte direct, lu sur l'image |
+| Sa femme s'appelle Kramer Júlia et elle est vivante | le même acte ; elle signe « Frank Mórné » | A | 5/5 | signature de sa main |
+| C'est le mari de notre Júlia | le même acte et l'[acte de décès de Júlia](Kramer_Julia_deces_1962-10-21_civil.md), qui la dit veuve de Frank Mór, mariée en 1900 | A | 4/5 | prénom, religion, âge et chronologie concordent, et aucun autre couple de ce nom dans la collection ; mais l'acte ne donne ni parents ni âge de l'épouse |
+| Ses parents sont Frank Simon et Steiner Anna | le même acte | A | 5/5 | acte direct |
+| Ignácz Izidor et Eszty sont ses frère et sœur | actes de mariage de 1898, index et une image | A et C | 3/5 | mêmes parents, mais un des deux actes n'est vu que dans l'index |
+| Le profil « Móricz Frank » de l'arbre FamilySearch est le nôtre | arbre collaboratif `G2XJ-JQQ` | E | 2/5 | sans source ; il ne donne ni épouse ni enfant |

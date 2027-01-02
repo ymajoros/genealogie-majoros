@@ -48,3 +48,17 @@ Lecture sûre, sauf le nom du dernier officier et le mot qui suit chaque signatu
 - **Dossier de changement de nom n° 219/1945. II. BM** (Archives nationales hongroises, ministère de l'Intérieur) : ces demandes donnent en général l'adresse, le métier, la situation de famille et un motif. Il dirait si Bokor Panni vivait encore en 1945.
 - **Registre de baptême de Rákospalota-MÁV-telep, n° 221/1940** : parrains, adresse, et peut-être l'épouse baptisée avec lui.
 - ~~**Mariage avec Bokor Panni**~~ : ✅ **trouvé le 2 janvier 2027**, Budapest V., 14 décembre 1933, n° 927 ([acte](Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Il confirme que l'épouse a été baptisée avec lui (n° 222/1940).
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Kramer László naît le 20 avril 1903, Budapest VII., de Zsigmond et de Beck Sarolta | acte n° 1237, image `3:1:S3HY-DB19-4LB` lue | A | 5/5 | acte direct, déclaré par le père ; registre non indexé, trouvé page à page |
+| Il devient « Kántor » par décision ministérielle 219/1945. II. | mention marginale du 28 septembre 1945, et celle du 14 août 1945 sur son [acte de mariage](Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) | A | 5/5 | deux mentions officielles concordantes |
+| Il est donc le Ladislas Kantor de [São Paulo](../Kantor_Ladislas_DEE_1947.md) | la mention de nom, plus la fiche brésilienne (né le 20.4.1903, fils de « Sigismond Kramere » et de « Charlotte Beck ») | A et B | 5/5 | deux documents indépendants : le changement de nom d'un côté, la date et les deux parents de l'autre |
+| Il s'est converti au catholicisme le 23 novembre 1940 | mention marginale citant le certificat de baptême 221/1940 | A | 5/5 | mention officielle datée, portée le 30 novembre 1940 |
+| Zsigmond était magasinier (*raktárnok*) en 1903 | le même acte | A | 5/5 | métier déclaré par lui-même |
+| Sarolta avait 29 ans | le même acte | A | 2/5 | âge de seconde main ; incompatible avec la Beck de Komárom née en 1868 |
+| Le registre ne porte ni mariage ni décès, donc rien n'est arrivé | duplicata recopié après 1945, signatures *s. h.* | A | 0/5 | ces reports n'étaient pas systématiques : le silence ne prouve rien |

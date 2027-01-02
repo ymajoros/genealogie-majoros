@@ -80,3 +80,20 @@ Relevés dans les extraits publics d'Arcanum, sans les pages entières.
 - **Dossier n° 219/1945. II. B.M.** : il dirait si elle vivait encore et portait le nom de Kántor.
 - **APESP (São Paulo)** : demander une fiche au nom de **Kantor, Janka / Joana / Anna / Ana, née le 8 juin 1912 à Budapest, fille d'Ernő (Ernesto) Bokor et de Katalin (Catarina) Schmidl**. La demande peut désormais être précise.
 - **Yad Vashem** : « Bokor Janka » donne deux victimes (nées en 1881 et 1892), aucune n'est elle. À refaire sous Kramer et Kántor avec l'année 1912.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Dr. Kramer László épouse Bokor Janka Anna le 14 décembre 1933, Budapest V. | acte n° 927, image `3:1:S3HT-6LF9-4VM` lue | A | 5/5 | acte direct, lu sur l'image ; film sans index |
+| « Bokor Panni » est Bokor Janka Anna, née à Budapest le 8 juin 1912 | le même acte | A | 5/5 | acte direct ; *Panni* est un diminutif d'Anna |
+| Anna Elek (1909) et Bokor Magdolna (1914) sont écartées | le même acte | A | 0/5 | ni la date ni la filiation ne correspondent |
+| Ses parents sont Bokor Ernő et Schmidl Katalin | le même acte | A | 5/5 | acte direct |
+| Elle vivait et était mariée à László fin novembre 1940 | mention marginale des deux baptêmes (221 et 222/1940), signée le 27 novembre | A | 5/5 | mention officielle qui la nomme comme épouse |
+| Le « Kramer László dr » des annuaires de 1939 à 1943 est le nôtre | annuaires téléphoniques et professionnels, extraits Arcanum | B | 4/5 | même titre, même métier d'ingénieur chimiste, adresse de ses beaux-parents ; source non officielle |
+| Bokor Ernő est le directeur du Vásárpénztár poursuivi après la faillite | *Compass* de Vienne et presse | B | 3/5 | même nom, même adresse, même fonction générale ; aucun document ne dit que c'est le même homme |
+| Le mariage religieux a eu lieu le 16 décembre | journaux du 17 décembre 1933 | B | 2/5 | les annonces donnent le 16 sans dire de quelle cérémonie il s'agit |
+| Le baptême à la paroisse des cheminots vient de l'oncle Schmidl Sándor, ingénieur du MÁV | rapprochement entre l'acte de 1931 et la paroisse de 1940 | A | 1/5 | simple coïncidence de milieu, aucun lien établi |
+| Aucun divorce, aucun décès reporté | le même acte, colonne 9 | A | 0/5 | ce report n'était pas systématique |
