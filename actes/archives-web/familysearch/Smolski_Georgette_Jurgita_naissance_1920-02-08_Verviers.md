@@ -26,7 +26,7 @@
 2. **[✓ A · 5/5] Le mariage avec Ferenc a eu lieu à Budapest, le 26 juillet 1948.** Le dépôt hésitait entre Varsovie et Budapest ; une note disait Verviers.
 3. **[✓ A · 5/5] Elle était à Varsovie le 20 novembre 1948**, où Ferenc était attaché de légation.
 4. **[✓ A · 5/5] Son grand-père Mathieu Joseph Geelens vivait encore** : même âge, même signature qu'à son [mariage](Geelens_Parisis_mariage_1886-08-24_Verviers.md).
-5. **La mort de Jurgis est datée du 5 juillet 1919**, et non du 6 comme partout ailleurs. L'acte rapporte une nouvelle venue de loin, sept mois après : il ne suffit pas à corriger la date.
+5. **La mort de Jurgis est datée du 5 juillet 1919**, et non du 6 comme partout ailleurs. L'acte rapporte une nouvelle venue de loin, sept mois après : il ne suffit pas à corriger la date. L'explication vient de Germaine elle-même, qui écrit en 1919 « dans la nuit du 5 au 6 » ([sources d'époque](../Smolskis_Jurgis_sources_d_epoque.md#la-mort-juillet-1919)).
 
 ## Piste
 

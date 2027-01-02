@@ -150,7 +150,7 @@ Note : si confirmé, **6 générations Geelens** seraient documentées (jusqu'à
 - Décédé **6 juillet 1919 Pakriaunis** (38 ans)
 - Profession : « Homme politique. Parti Social Démocrate lituanien »
 - **Parents** : **Juozapas SMALSTYS × Karolyna GRIZAITE** ⭐ (nouveau : ses parents)
-- Note décès fgssoc : *« Fusillé par les "Russes blancs" »* — ⚠️ **divergence** avec [*Mémoire Balte*](http://fle.paixactive.org/memoire-balte/) qui parle de nationalistes lituaniens (régiment Glovackis). À recouper.
+- Note décès fgssoc : *« Fusillé par les "Russes blancs" »* — ⚠️ **divergence** avec [*Mémoire Balte*](http://fle.paixactive.org/memoire-balte/) qui parle de nationalistes lituaniens (régiment Glovackis). **Tranché le 2 janvier 2027** : c'est l'armée nationale lituanienne, selon sa veuve en 1919 et selon le colonel lui-même ([fiche](../../actes/archives-web/Smolskis_Jurgis_sources_d_epoque.md#la-mort-juillet-1919)).
 
 ## Branche Majoros-Kramer (Hongrie) — vue selon fgssoc
 
