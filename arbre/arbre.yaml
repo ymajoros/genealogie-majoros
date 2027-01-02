@@ -85,6 +85,9 @@ lieux:
   Denée: Denée, Belgique
   Dinant: Dinant, Belgique
   Dison: Dison, Belgique
+  Ensival: Ensival, Belgique
+  Herve: Herve, Belgique
+  Heusy: Heusy (commune de Stembert en 1797), Belgique
   Ermeton-sur-Biert: Ermeton-sur-Biert, Belgique
   Fontaine-l'Évêque: Fontaine-l'Évêque, Belgique
   Forchies-la-Marche: Forchies-la-Marche, Belgique
@@ -106,6 +109,7 @@ lieux:
   Saint-Gérard: Saint-Gérard, Belgique
   Sommière: Sommière, Belgique
   Stembert: Stembert, Belgique
+  Simpelveld: Simpelveld, Pays-Bas
   Teuven: Teuven, Belgique
   Thimister: Thimister, Belgique
   Tignée: Tignée (paroisse de Melen), Belgique
@@ -215,7 +219,8 @@ sources:
   geelens-fryns-aubel: {titre: "Mathias Geelens et Anne Marie Fryns, Aubel, 1823-1842", fiche: actes/archives-web/familysearch/Geelens_Fryns_Aubel_1823-1842.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939J-53BZ-B"}
   nokin-guyot: {titre: "Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872", fiche: actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-DJS4-LB"}
   parisis-gustin: {titre: "Jean Joseph Parisis et Anne Barbe Gustin, Thimister et Verviers, 1819-1866", fiche: actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md, lien: "https://www.familysearch.org/ark:/61903/3:1:33S7-95FG-KSG"}
-  stembert-francotte: {titre: "Mariage Stembert × Francotte, Verviers, 31.5.1815, n° 69, et décès liés", fiche: actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-DX9W-4B"}
+  ascendants-geelens: {titre: "Ascendants de Germaine Geelens au-delà des arrière-grands-parents, 1736-1847", fiche: actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSZV-6S4P-K"}
+  stembert-francotte: {titre: "Stembert et Francotte, Verviers : mariage du 31.5.1815, naissances et décès", fiche: actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-DX9W-4B"}
   # --- Gueur, Pillorget, François, Delacharlerie ---
   famille-gueur: {titre: "Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes", fiche: docs/famille_gueur.md, lien: "https://gw.geneanet.org/fgssoc"}
   gueur-pillorget: {titre: "Camille Gueur × Jeanne Pillorget : naissances et mariage, 1890-1918", fiche: actes/archives-web/familysearch/Gueur_Pillorget_1890-1918.md, lien: "https://archives.bordeaux-metropole.fr/ark:/75241/vta8e4f6c90d87aa878/daoloc/0/161"}
@@ -1043,22 +1048,22 @@ personnes:
     prenom: Mathias (Mathy)
     sexe: M
     autres_noms: [Gelens Mathy]
-    parents: [{qui: [gelens-mathy, delflys-marie-catherine], source: geelens-fryns-aubel, score: A 4/5, pourquoi: "deux actes les nomment, mais après leur mort"}]
+    parents: [{qui: [gelens-mathy, delflys-marie-catherine], source: geelens-fryns-aubel, score: A 5/5, pourquoi: "nommés à son baptême ; deux actes concordent"}]
     faits:
-      - {type: naissance, date: 1753-06-08, lieu: Aubel, source: geelens-fryns-aubel, score: A 4/5, pourquoi: "registre paroissial cité au mariage ; l'âge au décès concorde"}
+      - {type: bapteme, date: 1753-06-08, lieu: Aubel, source: geelens-fryns-aubel, score: A 5/5, pourquoi: "baptême lu ; le mariage de 1823 dit ce jour pour la naissance"}
       - {type: metier, date: 1823, lieu: Aubel, valeur: tisserand en toiles, source: geelens-fryns-aubel, score: A 5/5}
       - {type: deces, date: 1833-03-17, lieu: Aubel, precision: section Berg, source: geelens-fryns-aubel, score: A 5/5}
     notes:
-      - {texte: "Il a 69 ans à son troisième mariage et 73 à la naissance de son fils Mathias. Les actes le disent, ce n'est pas une erreur de saisie.", source: geelens-fryns-aubel, score: A 4/5}
+      - {texte: "Il a 69 ans à son troisième mariage et 73 à la naissance de son fils Mathias. Les actes le disent, ce n'est pas une erreur de saisie.", source: geelens-fryns-aubel, score: A 5/5}
   - id: fryns-anne-marie-1790
     nom: Fryns
     prenom: Anne (Jeanne) Marie
     sexe: F
     parents:
-      - {qui: [fryns-jacques-1752], source: geelens-fryns-aubel, score: A 5/5, pourquoi: présent au mariage}
-      - {qui: [baltus-marie-joseph], source: geelens-fryns-aubel, score: A 4/5, pourquoi: "deux actes la nomment, mais après sa mort"}
+      - {qui: [fryns-jacques-1752], source: geelens-fryns-aubel, score: A 5/5, pourquoi: "nommé au baptême, présent au mariage"}
+      - {qui: [baltus-marie-joseph], source: geelens-fryns-aubel, score: A 5/5, pourquoi: "nommée au baptême ; deux actes concordent"}
     faits:
-      - {type: naissance, date: 1790-12-26, lieu: Teuven, source: geelens-fryns-aubel, score: A 4/5, pourquoi: "citée au mariage ; baptême non lu"}
+      - {type: naissance, date: 1790-12-26, lieu: Teuven, precision: Reymersdal, source: geelens-fryns-aubel, score: A 5/5, pourquoi: "baptême du même jour"}
       - {type: metier, date: 1823, lieu: Hombourg, valeur: servante à gages, source: geelens-fryns-aubel, score: A 5/5}
       - {type: deces, date: 1842-04-17, lieu: Aubel, source: geelens-fryns-aubel, score: A 5/5}
   - {id: ahn-anne-marie, nom: Ahn, prenom: Anne Marie, sexe: F, faits: [{type: deces, date: 1795-10-27, source: geelens-fryns-aubel, score: A 4/5, pourquoi: "citée au mariage de 1823"}]}
@@ -1076,31 +1081,40 @@ personnes:
     prenom: Joseph
     sexe: M
     parents:
-      - {qui: [nokin-jean-joseph-pere], source: nokin-guyot, score: A 4/5, pourquoi: "deux actes le nomment, mais après sa mort"}
-      - {qui: [bairin-catherine-1745], source: nokin-guyot, score: A 5/5, pourquoi: présente au mariage}
+      - {qui: [nokin-jean-joseph-pere], source: nokin-guyot, score: A 5/5, pourquoi: "nommé au baptême ; les mariages concordent"}
+      - {qui: [bairin-catherine-1752], source: nokin-guyot, score: A 5/5, pourquoi: "nommée au baptême, présente au mariage"}
     faits:
-      - {type: naissance, date: 1790-11-10, lieu: Verviers, source: nokin-guyot, score: A 4/5, pourquoi: "citée au mariage ; l'âge au décès tombe juste au jour près"}
+      - {type: naissance, date: 1790-11-10, lieu: Verviers, source: nokin-guyot, score: A 5/5, pourquoi: "baptême du même jour ; l'âge au décès tombe juste"}
       - {type: metier, lieu: Verviers, valeur: tisserand, source: nokin-guyot, score: A 5/5}
       - {type: deces, date: 1861-08-29, lieu: Verviers, source: nokin-guyot, score: A 5/5}
   - id: guyot-jeanneton-1803
     nom: Guyot
     prenom: Jeanneton
     sexe: F
-    parents: [{qui: [guyot-jean-francois-1775, polis-marie-joseph-1776], source: nokin-guyot, score: A 5/5, pourquoi: présents au mariage}]
+    parents: [{qui: [guyot-jean-francois-1773, polis-marie-joseph-1774], source: nokin-guyot, score: A 5/5, pourquoi: "nommés à la naissance, présents au mariage"}]
     faits:
-      - {type: naissance, date: 1803-02-07, lieu: Dison, source: nokin-guyot, score: A 4/5, pourquoi: "citée au mariage ; acte non lu"}
+      - {type: naissance, date: 1803-02-17, lieu: Dison, source: nokin-guyot, score: A 5/5, pourquoi: "acte de naissance lu ; le mariage dit le 7 par erreur"}
       - {type: metier, date: 1823, valeur: journalière, source: nokin-guyot, score: A 5/5}
       - {type: deces, date: 1872-10-15, lieu: Verviers, source: nokin-guyot, score: A 5/5}
   - {id: remy-marie-barbe, nom: Remy, prenom: Marie Barbe Joséphine, sexe: F, faits: [{type: deces, date: 1821-08-15, lieu: Verviers, source: nokin-guyot, score: A 4/5, pourquoi: "cité au mariage de 1823"}]}
-  - {id: nokin-jean-joseph-1817, nom: Nokin, prenom: Jean Joseph (fils), sexe: M, parents: [{qui: [nokin-joseph-1790], source: [geelens-nokin-1854, nokin-guyot], score: A 4/5, pourquoi: "dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant le second mariage, sa mère n'est pas nommée"}], faits: [{type: naissance, date: vers 1817, source: geelens-nokin-1854, score: A 3/5, pourquoi: "37 ans en 1854"}, {type: metier, date: 1854, lieu: Hodimont, valeur: négociant, source: geelens-nokin-1854, score: A 5/5}]}
+  - {id: nokin-jean-joseph-1817, nom: Nokin, prenom: Jean Joseph (fils), sexe: M, parents: [{qui: [nokin-joseph-1790], source: [geelens-nokin-1854, nokin-guyot], score: A 4/5, pourquoi: "dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant les deux mariages connus du père, sa mère n'est pas nommée"}], faits: [{type: naissance, date: vers 1817, source: geelens-nokin-1854, score: A 3/5, pourquoi: "37 ans en 1854"}, {type: metier, date: 1854, lieu: Hodimont, valeur: négociant, source: geelens-nokin-1854, score: A 5/5}]}
   - {id: nokin-catherine-1825, nom: Nokin, prenom: Catherine, sexe: F, parents: [{qui: [nokin-joseph-1790, guyot-jeanneton-1803], source: nokin-guyot, score: A 5/5}], faits: [{type: naissance, date: 1825-07-15, lieu: Verviers, source: nokin-guyot, score: A 5/5}]}
   - {id: deby-albert-joseph, nom: Deby, prenom: Albert Joseph, sexe: M}
   - {id: nokin-joseph-1830, nom: Nokin, prenom: Joseph (fils), sexe: M, parents: [{qui: [nokin-joseph-1790, guyot-jeanneton-1803], source: nokin-guyot, score: A 5/5, pourquoi: décès déclaré par son frère}], faits: [{type: naissance, date: vers 1830, lieu: Verviers, source: nokin-guyot, score: A 3/5, pourquoi: "38 ans à son décès"}, {type: metier, date: 1868, lieu: Liège, valeur: comptable, source: nokin-guyot, score: A 5/5}, {type: deces, date: 1868-11-02, lieu: Liège, source: nokin-guyot, score: A 5/5}]}
   - {id: nokin-renier-1842, nom: Nokin, prenom: Renier, sexe: M, parents: [{qui: [nokin-joseph-1790, guyot-jeanneton-1803], source: nokin-guyot, score: A 4/5, pourquoi: "dit frère de Joseph en 1868"}], faits: [{type: naissance, date: vers 1842, source: nokin-guyot, score: A 3/5, pourquoi: "26 ans en 1868"}, {type: metier, date: 1868, valeur: comptable, source: nokin-guyot, score: A 5/5}]}
-  - {id: nokin-jean-joseph-pere, nom: Nokin, prenom: Jean Joseph (père), sexe: M, faits: [{type: metier, lieu: Verviers, valeur: tisserand, source: nokin-guyot, score: A 4/5}, {type: deces, date: 1795-10-03, lieu: Verviers, source: nokin-guyot, score: A 4/5, pourquoi: "cité au mariage de 1823"}]}
-  - {id: bairin-catherine-1745, nom: Bairin, prenom: Catherine Joseph, sexe: F, faits: [{type: naissance, date: vers 1745, source: nokin-guyot, score: A 3/5, pourquoi: "78 ans en 1823 ; Geneanet dit 1752"}]}
-  - {id: guyot-jean-francois-1775, nom: Guyot, prenom: Jean François, sexe: M, faits: [{type: naissance, date: vers 1775, source: nokin-guyot, score: A 3/5, pourquoi: "48 ans en 1823 ; Geneanet dit 1780"}, {type: metier, date: 1823, valeur: tisserand, source: nokin-guyot, score: A 5/5}]}
-  - {id: polis-marie-joseph-1776, nom: Polis, prenom: Marie Joseph, sexe: F, faits: [{type: naissance, date: vers 1776, source: nokin-guyot, score: A 3/5, pourquoi: "47 ans en 1823"}]}
+  - {id: nokin-jean-joseph-pere, nom: Nokin, prenom: Jean Joseph (père), sexe: M, parents: [{qui: [nokin-joseph-1717, le-muse-angeline], source: ascendants-geelens, score: A 3/5, pourquoi: "nommés au baptême de 1747, mais aucun acte ne relie l'enfant au mari de Catherine Bairin"}], faits: [{type: bapteme, date: 1747-05-14, lieu: Verviers, source: ascendants-geelens, score: A 3/5, pourquoi: "baptême lu ; un homonyme reste possible"}, {type: metier, lieu: Verviers, valeur: "tisserand", source: nokin-guyot, score: A 4/5}, {type: deces, date: 1795-10-03, lieu: Verviers, source: nokin-guyot, score: A 4/5, pourquoi: "cité aux mariages de 1820 et de 1823"}]}
+  - {id: nokin-joseph-1717, nom: Nokin, prenom: Joseph (grand-père), sexe: M, notes: [{texte: "Peut-être le Joseph Nokin baptisé à Verviers le 15 février 1717, fils de Joseph et d'Elisabeth Collette : vu dans la table seulement.", source: ascendants-geelens, score: C 2/5}]}
+  - {id: le-muse-angeline, nom: Le Muse, prenom: Angéline, sexe: F, autres_noms: [Lemuse]}
+  - {id: bairin-catherine-1752, nom: Bairin, prenom: Catherine Joseph, sexe: F, parents: [{qui: [bairin-gerard, delvaux-elisabeth], source: ascendants-geelens, score: A 4/5, pourquoi: "nommés au baptême de 1752 ; aucun acte ne relie l'enfant à l'épouse, mais pas d'autre candidate"}], faits: [{type: bapteme, date: 1752-08-03, lieu: Verviers, source: ascendants-geelens, score: A 4/5, pourquoi: "le parrain de son fils porte le nom de son frère ; 78 ans en 1823 selon l'acte, mais elle en avait 71"}, {type: deces, date: après 1823-08-20, source: nokin-guyot, score: A 4/5, pourquoi: "présente au mariage de son fils"}]}
+  - {id: bairin-gerard, nom: Bairin, prenom: Gérard, sexe: M}
+  - {id: delvaux-elisabeth, nom: Delvaux, prenom: Elisabeth, sexe: F}
+  - {id: guyot-jean-francois-1773, nom: Guyot, prenom: Jean François, sexe: M, parents: [{qui: [guyot-jean-pierre, coumont-jeanne], source: ascendants-geelens, score: A 5/5, pourquoi: "trois actes concordent, dont un en présence de sa mère"}], faits: [{type: naissance, date: entre 1771 et 1777, lieu: Dison, precision: "Mont", source: ascendants-geelens, score: A 3/5, pourquoi: "42 ans en 1815, 48 en 1823 et en 1825, 68 en 1839 ; Geneanet dit 1780"}, {type: metier, date: 1823, valeur: "tisserand", source: nokin-guyot, score: A 5/5}, {type: deces, date: 1839-10-07, lieu: Verviers, source: ascendants-geelens, score: A 5/5}]}
+  - {id: guyot-jean-pierre, nom: Guyot, prenom: Jean Pierre, sexe: M, faits: [{type: deces, date: avant 1803-02-17, lieu: Dison, source: ascendants-geelens, score: A 5/5, pourquoi: "sa femme est dite veuve à la naissance de Jeanneton"}]}
+  - {id: coumont-jeanne, nom: Coumont, prenom: Jeanne (Geniton), sexe: F, faits: [{type: naissance, date: entre 1730 et 1738, lieu: Dison, source: ascendants-geelens, score: A 3/5, pourquoi: "65 ans en 1803, 85 ans en 1815"}, {type: deces, date: 1815-04-06, lieu: Dison, source: ascendants-geelens, score: A 5/5}]}
+  - {id: minon-jean-francois, nom: Minon, prenom: Jean François, sexe: M, faits: [{type: deces, date: avant 1803-02-17, source: ascendants-geelens, score: A 4/5, pourquoi: "sa veuve était déjà remariée et veuve de nouveau en 1803"}]}
+  - {id: polis-marie-joseph-1774, nom: Polis, prenom: Marie Joseph, sexe: F, parents: [{qui: [polis-jacques, bertholomy-marie-joseph], source: ascendants-geelens, score: A 4/5, pourquoi: "un seul acte, déclaré par un gendre"}], faits: [{type: naissance, date: entre 1774 et 1776, lieu: Herve, source: ascendants-geelens, score: A 3/5, pourquoi: "47 ans en 1823, 73 en 1847"}, {type: deces, date: 1847-05-12, lieu: Verviers, source: ascendants-geelens, score: A 5/5}]}
+  - {id: polis-jacques, nom: Polis, prenom: Jacques, sexe: M}
+  - {id: bertholomy-marie-joseph, nom: Bertholomy, prenom: Marie Joseph, sexe: F, autres_noms: [Bertholome]}
   # --- Parisis, Gustin ---
   - id: parisis-jean-joseph-1792
     nom: Parisis
@@ -1108,20 +1122,26 @@ personnes:
     sexe: M
     parents: [{qui: [parisis-dieudonne, fransen-marie-therese], source: parisis-gustin, score: A 5/5, pourquoi: présents au mariage}]
     faits:
-      - {type: naissance, date: 1792-02-08, lieu: Bolland, source: parisis-gustin, score: A 4/5, pourquoi: "citée au mariage ; acte non lu"}
+      - {type: naissance, date: 1792-02-08, lieu: Bolland, source: parisis-gustin, score: A 5/5, pourquoi: baptême du lendemain}
       - {type: metier, valeur: "teinturier (1819), cabaretier (1821), tisserand (1823), boulanger (1862)", source: parisis-gustin, score: A 5/5}
       - {type: deces, date: 1862-12-23, lieu: Verviers, source: parisis-gustin, score: A 5/5}
     notes:
       - {texte: "Chevalier de la Légion d'honneur : les actes de 1850 et de 1862 le disent.", source: [parisis-stembert-1850, parisis-gustin], score: A 5/5}
       - {texte: "Voltigeur au 8e régiment de la Garde impériale, décoré le 14 septembre 1813.", source: parisis-gustin, score: D 3/5}
-  - {id: gustin-anne-barbe-1796, nom: Gustin, prenom: Anne Barbe, sexe: F, parents: [{qui: [gustin-antoine, mignot-anne-marie], source: parisis-gustin, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: 1796-12-03, lieu: Thimister, source: parisis-gustin, score: A 4/5, pourquoi: "citée au mariage ; acte non lu"}, {type: deces, date: 1866-05-20, lieu: Verviers, source: parisis-gustin, score: B 4/5, pourquoi: extrait officiel de 1883}]}
+  - {id: gustin-anne-barbe-1796, nom: Gustin, prenom: Anne Barbe, sexe: F, parents: [{qui: [gustin-antoine, mignot-anne-marie], source: parisis-gustin, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: 1796-12-03, lieu: Thimister, source: parisis-gustin, score: A 5/5}, {type: deces, date: 1866-05-20, lieu: Verviers, source: parisis-gustin, score: A 5/5}]}
   - {id: parisis-anne-marie-1819, nom: Parisis, prenom: Anne Marie Thérèse Jeanne, sexe: F, parents: [{qui: [parisis-jean-joseph-1792, gustin-anne-barbe-1796], source: parisis-gustin, score: A 5/5}], faits: [{type: naissance, date: 1819-11-06, lieu: Thimister, source: parisis-gustin, score: A 5/5}]}
   - {id: parisis-adrien-1823, nom: Parisis, prenom: Adrien Joseph, sexe: M, parents: [{qui: [parisis-jean-joseph-1792, gustin-anne-barbe-1796], source: parisis-gustin, score: A 5/5}], faits: [{type: naissance, date: 1823-02-15, lieu: Thimister, source: parisis-gustin, score: A 5/5}]}
   - {id: parisis-mathieu-1825, nom: Parisis, prenom: Mathieu Jean Joseph, sexe: M, parents: [{qui: [parisis-jean-joseph-1792, gustin-anne-barbe-1796], source: parisis-gustin, score: A 5/5}], faits: [{type: naissance, date: 1825-03-28, lieu: Thimister, source: parisis-gustin, score: A 5/5}, {type: metier, date: 1850, lieu: Verviers, valeur: directeur de filature, source: parisis-stembert-1850, score: A 4/5, pourquoi: "témoin du mariage de son frère ; un prénom diffère un peu"}]}
-  - {id: parisis-dieudonne, nom: Parisis, prenom: Dieudonné Ferdinand, sexe: M, faits: [{type: metier, date: 1819, lieu: Verviers, valeur: journalier, source: parisis-gustin, score: A 5/5}]}
-  - {id: fransen-marie-therese, nom: Fransen, prenom: Marie Thérèse, sexe: F, autres_noms: [Frantzen]}
-  - {id: gustin-antoine, nom: Gustin, prenom: Antoine, sexe: M, faits: [{type: metier, date: 1819, lieu: Thimister, valeur: négociant, source: parisis-gustin, score: A 5/5}]}
-  - {id: mignot-anne-marie, nom: Mignot, prenom: Anne Marie, sexe: F}
+  - {id: parisis-dieudonne, nom: Parisis, prenom: Dieudonné Ferdinand, sexe: M, parents: [{qui: [parisis-arnold], source: ascendants-geelens, score: A 4/5, pourquoi: "un seul acte, de seconde main ; le nom de la mère est inconnu des déclarants"}], faits: [{type: naissance, date: vers 1749, lieu: Bolland, source: ascendants-geelens, score: A 3/5, pourquoi: "72 ans en 1821, 77 ans en janvier 1826"}, {type: domicile, date: 1792, lieu: Bolland, precision: "la brasserie banale", source: parisis-gustin, score: A 5/5}, {type: metier, date: 1819, lieu: Verviers, valeur: "journalier", source: parisis-gustin, score: A 5/5}, {type: deces, date: 1826-01-08, lieu: Verviers, source: ascendants-geelens, score: A 5/5}]}
+  - {id: parisis-arnold, nom: Parisis, prenom: Arnold, sexe: M}
+  - {id: puissant-marie-therese, nom: Puissant, prenom: Marie Thérèse, sexe: F, faits: [{type: deces, date: avant 1819-08-14, lieu: Bolland, source: ascendants-geelens, score: A 4/5, pourquoi: "citée au décès de 1826"}]}
+  - {id: fransen-marie-therese, nom: Fransen, prenom: Marie Thérèse, sexe: F, autres_noms: [Frantzen, Fransenne], parents: [{qui: [fransenne-lambert], source: ascendants-geelens, score: A 4/5, pourquoi: "un seul acte, déclaré par son mari"}, {qui: [van-denachet-marie], source: ascendants-geelens, score: A 3/5, pourquoi: "le même acte ; nom difficile à lire"}], faits: [{type: naissance, date: vers 1761, lieu: Simpelveld, source: ascendants-geelens, score: A 3/5, pourquoi: "60 ans en 1821"}, {type: metier, date: 1821, lieu: Verviers, valeur: "éplucheuse", source: ascendants-geelens, score: A 5/5}, {type: deces, date: 1821-12-25, lieu: Verviers, source: ascendants-geelens, score: A 5/5}]}
+  - {id: fransenne-lambert, nom: Fransenne, prenom: Lambert, sexe: M}
+  - {id: van-denachet-marie, nom: Van Denachet, prenom: Marie, sexe: F}
+  - {id: gustin-antoine, nom: Gustin, prenom: Antoine Joseph, sexe: M, parents: [{qui: [gustin-mathieu, doudelet-anne-barbe], source: ascendants-geelens, score: A 4/5, pourquoi: "un seul acte, après leur mort"}], faits: [{type: naissance, date: vers 1771, lieu: Thimister, source: ascendants-geelens, score: A 3/5, pourquoi: "62 ans et demi en 1834"}, {type: metier, date: 1819, lieu: Thimister, valeur: "négociant", source: parisis-gustin, score: A 5/5}, {type: deces, date: 1834-04-28, lieu: Thimister, source: ascendants-geelens, score: A 5/5}]}
+  - {id: gustin-mathieu, nom: Gustin, prenom: Mathieu, sexe: M}
+  - {id: doudelet-anne-barbe, nom: Doudelet, prenom: Anne Barbe, sexe: F}
+  - {id: mignot-anne-marie, nom: Mignot, prenom: Anne Marie, sexe: F, faits: [{type: naissance, date: vers 1776, source: parisis-gustin, score: A 3/5, pourquoi: "20 ans en 1796"}]}
   # --- Stembert, Francotte ---
   - id: stembert-mathieu-1795
     nom: Stembert
@@ -1129,10 +1149,10 @@ personnes:
     sexe: M
     parents: [{qui: [stembert-guillaume-1764, bouillard-marie-catherine], source: stembert-francotte, score: A 5/5, pourquoi: présents au mariage}]
     faits:
-      - {type: naissance, date: 1795-06-01, lieu: Verviers, source: stembert-francotte, score: A 4/5, pourquoi: "citée au mariage ; l'âge au décès tombe juste au jour près"}
+      - {type: naissance, date: 1795-06-01, lieu: Verviers, source: stembert-francotte, score: A 5/5, pourquoi: "baptême du même jour ; l'âge au décès tombe juste"}
       - {type: metier, lieu: Verviers, valeur: tisserand, source: stembert-francotte, score: A 5/5}
       - {type: deces, date: 1861-06-03, lieu: Verviers, precision: "rue des Raines 43", source: stembert-francotte, score: A 5/5}
-  - {id: francotte-marie-jeanne-1797, nom: Francotte, prenom: Marie Jeanne Joseph, sexe: F, parents: [{qui: [francotte-toussaint, gilson-jeanne-hubertine], source: stembert-francotte, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: 1797-05-18, lieu: Stembert, source: stembert-francotte, score: A 4/5, pourquoi: "citée au mariage ; acte non lu"}, {type: metier, date: 1815, valeur: tisserande, source: stembert-francotte, score: A 5/5}, {type: deces, date: 1852-08-30, lieu: Verviers, source: stembert-francotte, score: B 4/5, pourquoi: extrait officiel de 1860}]}
+  - {id: francotte-marie-jeanne-1797, nom: Francotte, prenom: Marie Jeanne Joseph, sexe: F, parents: [{qui: [francotte-toussaint, gilson-jeanne-hubertine], source: stembert-francotte, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: 1797-05-18, lieu: Heusy, source: stembert-francotte, score: A 5/5, pourquoi: "extrait officiel de 1815 ; l'âge au décès tombe juste"}, {type: metier, date: 1815, valeur: tisserande, source: stembert-francotte, score: A 5/5}, {type: deces, date: 1852-08-30, lieu: Verviers, source: stembert-francotte, score: A 5/5}]}
   - {id: stembert-guillaume-joseph-1816, nom: Stembert, prenom: Guillaume Joseph, sexe: M, parents: [{qui: [stembert-mathieu-1795, francotte-marie-jeanne-1797], source: stembert-francotte, score: C 3/5, pourquoi: index seul}], faits: [{type: naissance, date: 1816, source: stembert-francotte, score: C 3/5}]}
   - {id: stembert-jeanne-hubertine-1819, nom: Stembert, prenom: Jeanne Hubertine, sexe: F, parents: [{qui: [stembert-mathieu-1795, francotte-marie-jeanne-1797], source: stembert-francotte, score: C 3/5, pourquoi: index seul}], faits: [{type: naissance, date: 1819, source: stembert-francotte, score: C 3/5}]}
   - {id: stembert-mathieu-1821, nom: Stembert, prenom: Mathieu Joseph (fils), sexe: M, parents: [{qui: [stembert-mathieu-1795, francotte-marie-jeanne-1797], source: stembert-francotte, score: C 3/5, pourquoi: index seul}], faits: [{type: naissance, date: 1821, source: stembert-francotte, score: C 3/5}]}
@@ -1144,19 +1164,29 @@ personnes:
     prenom: Guillaume Paschal Joseph
     sexe: M
     parents:
-      - {qui: [stembert-martin-joseph, fairon-gertrude], source: stembert-francotte, score: A 4/5, pourquoi: "l'acte de décès les nomme, longtemps après leur mort ; le prénom de la mère vaut 3/5"}
+      - {qui: [stembert-martin-joseph, fairon-petronille], source: stembert-francotte, score: A 5/5, pourquoi: "son baptême, celui de son frère et le décès de ce frère concordent"}
     faits:
-      - {type: naissance, date: vers 1764-04, source: stembert-francotte, score: A 3/5, pourquoi: "72 ans et 13 jours à son décès"}
+      - {type: bapteme, date: 1764-04-21, lieu: Verviers, source: stembert-francotte, score: A 5/5, pourquoi: "l'âge au décès, 72 ans et 13 jours, tombe juste"}
       - {type: metier, date: 1836, lieu: Verviers, valeur: tisserand, source: stembert-francotte, score: A 5/5}
       - {type: deces, date: 1836-05-04, lieu: Verviers, source: stembert-francotte, score: A 5/5}
-    notes:
-      - {texte: "Un ou deux Martin Joseph Stembert, nés vers 1793, signent autour de lui : un frère « utérin », un oncle, ou un seul homme mal décrit.", source: stembert-francotte, score: A 2/5}
-  - {id: bouillard-marie-catherine, nom: Bouillard, prenom: Marie Catherine, sexe: F, faits: [{type: deces, date: avant 1836-05-04, source: stembert-francotte, score: A 4/5, pourquoi: "son mari est dit veuf ; Geneanet dit 1828"}]}
+  - {id: bouillard-marie-catherine, nom: Bouillard, prenom: Marie Catherine, sexe: F, parents: [{qui: [bouillard-mathieu, hertay-catherine], source: ascendants-geelens, score: A 5/5, pourquoi: "nommés au baptême ; deux décès concordent"}], faits: [{type: bapteme, date: 1771-01-23, lieu: Verviers, source: ascendants-geelens, score: A 5/5, pourquoi: "l'âge au décès tombe juste au jour près"}, {type: deces, date: 1828-04-01, lieu: Verviers, source: ascendants-geelens, score: A 5/5}]}
+  - {id: bouillard-mathieu, nom: Bouillard, prenom: Mathieu, sexe: M, faits: [{type: metier, date: 1797, lieu: Verviers, valeur: "marchand", source: ascendants-geelens, score: A 5/5}]}
+  - {id: hertay-catherine, nom: Hertay, prenom: Marie Catherine, sexe: F, autres_noms: [Hertait, Hertai], faits: [{type: naissance, date: vers 1744, source: ascendants-geelens, score: A 3/5, pourquoi: "53 ans en 1797"}, {type: deces, date: 1797-05-03, lieu: Verviers, source: ascendants-geelens, score: A 5/5}]}
   - {id: jaspar-anne-barbe, nom: Jaspar, prenom: Anne Barbe, sexe: F}
-  - {id: stembert-martin-joseph, nom: Stembert, prenom: Martin Joseph, sexe: M, faits: [{type: deces, date: avant 1836-05-04, lieu: Verviers, source: stembert-francotte, score: A 4/5}]}
-  - {id: fairon-gertrude, nom: Fairon, prenom: Gertrude, sexe: F, autres_noms: [Fairon Pétronille (Geneanet)], faits: [{type: deces, date: avant 1836-05-04, lieu: Verviers, source: stembert-francotte, score: A 4/5}]}
-  - {id: francotte-toussaint, nom: Francotte, prenom: Toussaint Joseph, sexe: M}
-  - {id: gilson-jeanne-hubertine, nom: Gilson, prenom: Jeanne Hubertine, sexe: F, autres_noms: [Gilsen]}
+  - {id: stembert-martin-joseph, nom: Stembert, prenom: Martin Joseph, sexe: M, parents: [{qui: [stembert-jean-francois, aldenhove-marie-isabelle], source: ascendants-geelens, score: A 4/5, pourquoi: "nommés au baptême de 1736 ; aucun acte ne relie l'enfant au père de Guillaume"}], faits: [{type: bapteme, date: 1736-01-20, lieu: Verviers, source: ascendants-geelens, score: A 4/5, pourquoi: "seul candidat de la table des baptêmes ; la marraine de Guillaume est une Aldenhoff"}, {type: deces, date: avant 1812-09-17, source: stembert-francotte, score: A 4/5, pourquoi: "feu au mariage de son fils"}]}
+  - {id: stembert-jean-francois, nom: Stembert, prenom: Jean François, sexe: M}
+  - {id: aldenhove-marie-isabelle, nom: Aldenhove, prenom: Marie Isabelle, sexe: F, autres_noms: [Aldenhof]}
+  - {id: herset-marie-judith, nom: Herset, prenom: Marie Judith, sexe: F}
+  - {id: stembert-martin-1766, nom: Stembert, prenom: Martin Joseph (1766), sexe: M, parents: [{qui: [stembert-martin-joseph, fairon-petronille], source: stembert-francotte, score: A 5/5, pourquoi: "nommés au baptême et au décès"}], faits: [{type: bapteme, date: 1766-09-01, lieu: Verviers, source: stembert-francotte, score: A 5/5}, {type: deces, date: 1835-12-21, lieu: Verviers, source: stembert-francotte, score: A 5/5}]}
+  - {id: stembert-martin-1791, nom: Stembert, prenom: Martin Joseph (1791), sexe: M, parents: [{qui: [stembert-martin-joseph, herset-marie-judith], source: stembert-francotte, score: A 5/5, pourquoi: "mariage de 1812, où ses deux demi-frères sont témoins ; le décès concorde"}], faits: [{type: naissance, date: 1791-01-22, lieu: Verviers, source: stembert-francotte, score: A 4/5, pourquoi: "citée au mariage de 1812 ; l'âge au décès tombe juste"}, {type: metier, date: 1812, lieu: Verviers, valeur: "tisserand", source: stembert-francotte, score: A 5/5}, {type: deces, date: 1868-12-20, lieu: Verviers, source: stembert-francotte, score: A 5/5}]}
+  - {id: stembert-martin-1793, nom: Stembert, prenom: Martin Joseph (1793), sexe: M, parents: [{qui: [stembert-guillaume-1764, bouillard-marie-catherine], source: stembert-francotte, score: A 5/5, pourquoi: "mariage de 1813 ; témoin et frère du marié en 1815"}], faits: [{type: naissance, date: 1793-03-03, lieu: Verviers, source: stembert-francotte, score: A 4/5, pourquoi: "citée au mariage de 1813"}, {type: deces, date: 1849-09-16, source: stembert-francotte, score: B 4/5, pourquoi: "extrait officiel de 1866"}]}
+  - {id: fairon-petronille, nom: Fairon, prenom: Pétronille, sexe: F, faits: [{type: deces, date: avant 1836-05-04, lieu: Verviers, source: stembert-francotte, score: A 4/5}], notes: [{texte: "Le décès de son fils, en 1836, l'appelle Gertrude : erreur du déclarant.", source: stembert-francotte, score: A 5/5}]}
+  - {id: francotte-toussaint, nom: Francotte, prenom: Toussaint Joseph, sexe: M, parents: [{qui: [francotte-pierre], source: ascendants-geelens, score: A 4/5, pourquoi: "un seul acte, de seconde main"}, {qui: [pirard-jeanne], source: ascendants-geelens, score: A 5/5, pourquoi: "témoin à la naissance de 1797 et nommée au décès de 1846"}], faits: [{type: naissance, date: vers 1771, lieu: Stembert, source: ascendants-geelens, score: A 3/5, pourquoi: "25 ans en 1797, 75 ans en 1846"}, {type: metier, date: 1797, lieu: Heusy, valeur: "tisserand", source: stembert-francotte, score: B 4/5}, {type: deces, date: 1846-10-17, lieu: Ensival, source: ascendants-geelens, score: A 5/5}]}
+  - {id: francotte-pierre, nom: Francotte, prenom: Pierre, sexe: M}
+  - {id: pirard-jeanne, nom: Pirard, prenom: Jeanne Joseph, sexe: F, faits: [{type: naissance, date: vers 1747, source: stembert-francotte, score: B 3/5, pourquoi: "50 ans en 1797"}]}
+  - {id: gilson-jeanne-hubertine, nom: Gilson, prenom: Jeanne Hubertine, sexe: F, autres_noms: [Gilsen], parents: [{qui: [gilson-nicolas], source: ascendants-geelens, score: A 5/5, pourquoi: "témoin et dit beau-père en 1797 ; nommé au décès de 1843"}, {qui: [collette-marguerite], source: ascendants-geelens, score: A 4/5, pourquoi: "nommée au décès de 1843 et au mariage d'une autre fille de Nicolas"}], faits: [{type: naissance, date: vers 1779, lieu: Verviers, source: ascendants-geelens, score: A 3/5, pourquoi: "64 ans en 1843"}, {type: deces, date: 1843-03-15, lieu: Verviers, source: ascendants-geelens, score: A 5/5}]}
+  - {id: gilson-nicolas, nom: Gilson, prenom: Nicolas Joseph, sexe: M, faits: [{type: naissance, date: vers 1751, source: stembert-francotte, score: B 3/5, pourquoi: "46 ans en 1797"}, {type: metier, lieu: Verviers, valeur: "charretier", source: ascendants-geelens, score: A 4/5}]}
+  - {id: collette-marguerite, nom: Collette, prenom: Marguerite, sexe: F}
 
   # ===================== Gueur =====================
   - id: gueur-lucien-1922
@@ -1487,12 +1517,14 @@ unions:
   - {id: u-geelens-ahn, epoux: [geelens-mathias-1753, ahn-anne-marie], source: geelens-fryns-aubel, score: A 5/5, pourquoi: "dit au mariage de 1823 et au décès de 1833"}
   - {id: u-geelens-mohr, epoux: [geelens-mathias-1753, mohr-marie-catherine], source: geelens-fryns-aubel, score: A 5/5, pourquoi: "dit au mariage de 1823 et au décès de 1833"}
   - {id: u-geelens-fryns, epoux: [geelens-mathias-1753, fryns-anne-marie-1790], faits: [{type: mariage, date: 1823-05-06, lieu: Aubel, source: geelens-fryns-aubel, score: A 5/5}]}
-  - {id: u-nokin-remy, epoux: [nokin-joseph-1790, remy-marie-barbe], source: nokin-guyot, score: A 5/5, pourquoi: "dit au mariage de 1823 et au décès de 1861"}
+  - {id: u-nokin-remy, epoux: [nokin-joseph-1790, remy-marie-barbe], faits: [{type: mariage, date: 1820-04-12, lieu: Verviers, source: nokin-guyot, score: A 5/5}]}
   - {id: u-nokin-guyot, epoux: [nokin-joseph-1790, guyot-jeanneton-1803], faits: [{type: mariage, date: 1823-08-20, lieu: Verviers, source: nokin-guyot, score: A 5/5}]}
   - {id: u-deby-nokin, epoux: [deby-albert-joseph, nokin-catherine-1825], faits: [{type: mariage, date: 1849, source: nokin-guyot, score: C 3/5, pourquoi: index seul}]}
   - {id: u-parisis-gustin, epoux: [parisis-jean-joseph-1792, gustin-anne-barbe-1796], faits: [{type: mariage, date: 1819-08-14, lieu: Thimister, source: parisis-gustin, score: A 5/5}]}
   - {id: u-stembert-francotte, epoux: [stembert-mathieu-1795, francotte-marie-jeanne-1797], faits: [{type: mariage, date: 1815-05-31, lieu: Verviers, source: stembert-francotte, score: A 5/5}]}
   - {id: u-stembert-jaspar, epoux: [stembert-guillaume-1764, jaspar-anne-barbe], faits: [{type: mariage, date: avant 1836-05-04, source: stembert-francotte, score: A 4/5, pourquoi: "il est dit veuf d'elle à son décès"}]}
+  - {id: u-minon-coumont, epoux: [minon-jean-francois, coumont-jeanne], source: ascendants-geelens, score: A 5/5, pourquoi: "dit au décès de 1815"}
+  - {id: u-parisis-puissant, epoux: [parisis-dieudonne, puissant-marie-therese], source: ascendants-geelens, score: A 5/5, pourquoi: "dit au décès de 1826, déclaré par son fils"}
   # --- Gueur, Deulin ---
   - {id: u-gueur-francois, epoux: [gueur-lucien-1922, francois-janine-1925], faits: [{type: mariage, date: 1947, source: famille-gueur, score: E 2/5, pourquoi: "acte trop récent pour être en ligne"}]}
   - {id: u-gueur-pillorget, epoux: [gueur-camille-1890, pillorget-jeanne-1897], faits: [{type: mariage, date: 1918-08-27, lieu: Bordeaux, source: gueur-pillorget, score: A 5/5}]}
@@ -1682,15 +1714,25 @@ contradictions:
     retenu: "Seul le père est affiché. Demi-frère, ou âge faux : rien ne le dit. Écart trouvé en construisant l'arbre."
     source: geelens-fryns-aubel
   - sujet: "Mère de Guillaume Paschal Joseph Stembert"
-    personnes: [stembert-guillaume-1764, fairon-gertrude]
-    versions: ["Gertrude Fairon : acte de décès de 1836", "Pétronille Fairon : Geneanet"]
-    retenu: "Gertrude, l'acte ; le prénom vaut 3/5."
+    personnes: [stembert-guillaume-1764, fairon-petronille]
+    versions: ["Gertrude Fairon : acte de décès de 1836", "Pétronille Fairon : baptêmes de 1764 et de 1766, décès de son frère en 1835, Geneanet"]
+    retenu: "Pétronille. Le déclarant de 1836 s'est trompé."
     source: stembert-francotte
   - sujet: "Âges de Catherine Bairin et de Jean François Guyot"
-    personnes: [bairin-catherine-1745, guyot-jean-francois-1775]
-    versions: ["78 et 48 ans en 1823 : acte", "nés en 1752 et 1780 : Geneanet"]
-    retenu: "L'acte : vers 1745 et vers 1775."
+    personnes: [bairin-catherine-1752, guyot-jean-francois-1773]
+    versions: ["78 et 48 ans en 1823 : acte de mariage", "nés en 1752 et 1780 : Geneanet", "baptême du 3.8.1752 pour elle ; 42 ans en 1815 et 68 en 1839 pour lui"]
+    retenu: "Elle, 1752, à 4/5. Lui, entre 1771 et 1777."
+    source: [nokin-guyot, ascendants-geelens]
+  - sujet: "Jour de naissance de Jeanneton Guyot"
+    personnes: [guyot-jeanneton-1803]
+    versions: ["17.2.1803 : acte de naissance (28 pluviôse an XI) et extrait de 1823", "7.2.1803 : mariage de 1823"]
+    retenu: "Le 17. Le mariage a mal recopié l'extrait."
     source: nokin-guyot
+  - sujet: "Âge de Jeanne Coumont"
+    personnes: [coumont-jeanne]
+    versions: ["65 ans en février 1803", "85 ans en avril 1815"]
+    retenu: "Entre 1730 et 1738 : rien ne départage."
+    source: ascendants-geelens
   - sujet: "Mort de Marie Nokin"
     personnes: [nokin-marie-1827]
     versions: ["19.4.1897 : acte", "19.4.1892 : arbre fgssoc"]

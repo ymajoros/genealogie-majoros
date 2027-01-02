@@ -1,6 +1,13 @@
 # Mathias Geelens (1753-1833) et Anne Marie Fryns (1790-1842), d'Aubel
 
-Arrière-grands-parents de Germaine Geelens. Les trois actes viennent de l'état civil d'Aubel et ont été lus sur l'image le 2 janvier 2027.
+Arrière-grands-parents de Germaine Geelens. Les actes viennent des registres paroissiaux d'Aubel et de Teuven et de l'état civil d'Aubel. Ils ont été lus sur l'image le 2 janvier 2027.
+
+## Leurs baptêmes
+
+| Acte | Contenu | Image |
+|---|---|---|
+| **Mathias**, Aubel, **8 juin 1753** | « matthiam, filium legitimum matthiæ Gelens et mariæ Cath. Delflies » ; parrain Hubert Delflies, marraine Monica Beckers | [`3:1:3Q9M-CSZV-6411`](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSZV-6411) (film 007943622, 312/490) |
+| **Anne Marie**, Teuven, **26 décembre 1790** | née le même jour, vers midi et demi, à **Reymersdal** (Remersdaal) ; fille de Jacques « Frins », absent, et de **Marie Joseph Baltus**, de Reymersdal ; parrain Chrétien Frins, de Hombourg, marraine Anna Heusschen ; tous deux signent d'une croix | [`3:1:3Q9M-CS1Q-X49V-4`](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS1Q-X49V-4) (film 008410825, 47/464) ; signatures : [`3:1:3Q9M-CS1Q-X49N-R`](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS1Q-X49N-R) |
 
 ## Mariage, 6 mai 1823, n° 7
 
@@ -24,14 +31,14 @@ Images [`3:1:939J-53BZ-B`](https://www.familysearch.org/ark:/61903/3:1:939J-53BZ
 
 ## Ce que les actes établissent
 
-1. **[◐ A · 4/5] Mathias est né en 1753, pas vers 1764.** L'acte de décès dit 79 ans, ce qui concorde avec le 8 juin 1753. L'index de FamilySearch a lu 69, d'où sans doute le « ~1764 » de Geneanet.
-2. **[◐ A · 4/5] Il avait 69 ans à son troisième mariage, et 73 à la naissance de [Mathias](Geelens_Nokin_naissances_deces_1827-1897.md).** Sa femme avait 37 ans de moins que lui.
-3. **[◐ A · 4/5] Une génération de plus** : Mathy Gelens × Marie Catherine Delflys, et Jacques Fryns × Marie Joseph Baltus. Geneanet ne donnait pas les parents Fryns.
+1. **[✓ A · 5/5] Mathias est né en 1753, pas vers 1764.** Son baptême est du 8 juin 1753, et l'acte de décès dit 79 ans. L'index de FamilySearch a lu 69, d'où sans doute le « ~1764 » de Geneanet.
+2. **[✓ A · 5/5] Il avait 69 ans à son troisième mariage, et 73 à la naissance de [Mathias](Geelens_Nokin_naissances_deces_1827-1897.md).** Sa femme avait 37 ans de moins que lui.
+3. **[✓ A · 5/5] Une génération de plus** : Mathy Gelens × Marie Catherine Delflys, et Jacques Fryns × Marie Joseph Baltus. Les baptêmes les nomment. Geneanet ne donnait pas les parents Fryns.
 4. **[✓ A · 5/5] Il avait des enfants des lits précédents** : Jean Geelens, 50 ans, déclare son décès, avec un beau-fils, Laurent Joseph Gilissen, fossoyeur.
 
 ## Pistes
 
-- **Baptême du 8 juin 1753** et mariage Gelens × Delflys : registres paroissiaux d'Aubel (Archives de l'État).
+- **Mariage Gelens × Delflys** : registres paroissiaux d'Aubel, film 007943622 (mariages 1718-1778).
 - **Fryns et Baltus** : Teuven et Hombourg.
 - **Laurent Joseph Geelens**, frère de Mathias fils, né vers 1824, marié à Aubel le 17 avril 1852 et mort à Hombourg en 1853 : vu dans l'index seulement.
 
@@ -42,12 +49,12 @@ Images [`3:1:939J-53BZ-B`](https://www.familysearch.org/ark:/61903/3:1:939J-53BZ
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
 | Mathias Geelens épouse Anne Marie Fryns le 6.5.1823 | mariage n° 7 de 1823 | A | **5/5** | acte direct, lu sur l'image |
-| Mathias est né le 8.6.1753 | le même acte, qui cite le registre paroissial ; décès de 1833 | A | **4/5** | l'âge au décès concorde ; le baptême n'a pas été lu |
-| Ses parents sont Mathy Gelens et Marie Catherine Delflys | mariage de 1823 et décès de 1833 | A | **4/5** | deux actes les nomment, mais après leur mort |
+| Mathias est baptisé le 8.6.1753 | baptême d'Aubel ; mariage de 1823 ; décès de 1833 | A | **5/5** | acte direct, et l'âge au décès concorde |
+| Ses parents sont Mathy Gelens et Marie Catherine Delflys | baptême de 1753 ; mariage de 1823 et décès de 1833 | A | **5/5** | le baptême les nomme, les deux autres actes concordent |
 | Sa mère est morte en 1795 | mariage de 1823 | A | **3/5** | année peu nette sur l'image |
-| Anne Marie est née à Teuven le 26.12.1790 | mariage de 1823 ; décès de 1842 | A | **4/5** | l'âge au décès concorde ; le baptême n'a pas été lu |
-| Son père est Jacques Fryns | mariage de 1823 | A | **5/5** | il est présent |
-| Sa mère est Marie Joseph Baltus | mariage de 1823 et décès de 1842 | A | **4/5** | deux actes la nomment, mais après sa mort |
+| Anne Marie est née à Reymersdal, paroisse de Teuven, le 26.12.1790 | baptême du même jour ; mariage de 1823 | A | **5/5** | acte direct, et les deux dates concordent |
+| Son père est Jacques Fryns | baptême de 1790 ; mariage de 1823 | A | **5/5** | il est présent au mariage |
+| Sa mère est Marie Joseph Baltus | baptême de 1790 ; mariage de 1823 et décès de 1842 | A | **5/5** | le baptême la nomme, les deux autres actes concordent |
 | Mathias meurt le 17.3.1833, Anne Marie le 17.4.1842 | décès n° 14 de 1833 et n° 28 de 1842 | A | **5/5** | actes directs, rappelés au mariage de leur fils en 1854 |
 | Jean Geelens est un fils d'un lit précédent | décès de 1833 | A | **5/5** | il se déclare fils, et il a 50 ans |
 | Laurent Joseph Geelens est un autre fils | index FamilySearch | C | **3/5** | index seul |

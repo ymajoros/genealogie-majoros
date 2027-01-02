@@ -1,6 +1,13 @@
 # Jean Joseph Parisis (1792-1862), légionnaire de Napoléon, et Anne Barbe Gustin
 
-Arrière-grands-parents de Germaine Geelens. Les actes ont été lus sur l'image le 2 janvier 2027. La carrière militaire vient de deux relevés modernes, pas d'un document d'époque.
+Arrière-grands-parents de Germaine Geelens. Les actes ont été lus sur l'image le 2 janvier 2027. La carrière militaire vient de deux relevés modernes, pas d'un document d'époque. Leurs parents ont [leur fiche](Ascendants_Germaine_Geelens_1736-1847.md#parisis-et-fransen).
+
+## Leurs naissances
+
+| Acte | Contenu | Image |
+|---|---|---|
+| Baptême de **Jean Joseph**, Bolland, 9 février 1792 | né la veille, le **8 février 1792** ; fils du sieur **Dieudonné Ferdinand Parisis** et de **Marie Thérèse Fransen**, qui habitent la « Brassine Bannale de Bolland » ; parrain le sieur Jean Joseph Parisis, échevin du Trembleur ; marraine Jeanne Catherine Demoulin ; le père signe | [`3:1:3Q9M-CSBY-WSQ2-G`](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSBY-WSQ2-G) (film 008402819, 377/646) |
+| Naissance d'**Anne Barbe**, Thimister, 14 frimaire an V | née la veille, le **3 décembre 1796**, vers 10 heures du soir ; fille d'**Antoine Gustin**, ouvrier à la laine, et d'**Anne Marie Mignot**, 20 ans | [`3:1:3QS7-L9LK-CLL1`](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9LK-CLL1) (film 100696763, 12/601) |
 
 ## Mariage, Thimister, 14 août 1819, n° 102
 
@@ -21,9 +28,9 @@ Il meurt le **23 décembre 1862** vers 10 heures du soir, rue de Heusy (lecture)
 
 ## Décès d'Anne Barbe, Verviers, n° 366 de 1866
 
-Image [`3:1:3QSQ-G9SJ-YBJX`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9SJ-YBJX), film 005597848, image 883 sur 1568 : extrait délivré le 21 juillet 1883.
+Image [`3:1:939F-DHF6-6`](https://www.familysearch.org/ark:/61903/3:1:939F-DHF6-6), film 004620946, image 359 sur 803. Un extrait de 1883 dit la même chose ([`3:1:3QSQ-G9SJ-YBJX`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9SJ-YBJX)).
 
-Elle meurt le **20 mai 1866**, à 69 ans, sans profession, née à Thimister, veuve de Jean Joseph Parisis, fille d'Antoine Gustin et d'Anne Marie Mignot.
+Elle meurt le **20 mai 1866**, à 7 heures et demie du matin, rue de Heusy (lecture), à 69 ans, 5 mois et 17 jours : c'est exactement son âge depuis le 3 décembre 1796. Elle est née à Thimister, veuve de Jean Joseph Parisis, fille d'Antoine Gustin et d'Anne Marie Mignot. Son fils Dieudonné Antoine Joseph, boulanger, 45 ans, déclare le décès.
 
 ## Leurs enfants, nés à Thimister
 
@@ -38,7 +45,7 @@ Adrien Joseph et Mathieu Joseph sont les deux oncles témoins au [mariage d'Eug�
 
 ## Ce que les actes établissent
 
-1. **[✓ A · 5/5] La filiation.** Ses parents sont nommés deux fois, à quarante-trois ans d'écart. Sa date de naissance vient de l'acte de mariage **[◐ A · 4/5]**.
+1. **[✓ A · 5/5] La filiation.** Ses parents sont nommés trois fois : à son baptême, à son mariage et à son décès.
 2. **[✓ A · 5/5] Il était chevalier de la Légion d'honneur** : deux actes le disent, en [1850](Parisis_Stembert_mariage_1850-08-29_Verviers.md) et en 1862.
 3. **[✓ A · 5/5] Ses métiers** : teinturier en 1819, cabaretier en [1821](Parisis_Stembert_naissances_deces_1821-1899.md), tisserand en 1823 et 1825, boulanger en 1862.
 
@@ -75,12 +82,12 @@ Adrien Joseph et Mathieu Joseph sont les deux oncles témoins au [mariage d'Eug�
 |---|---|---|---|---|
 | Jean Joseph Parisis épouse Anne Barbe Gustin le 14.8.1819 | mariage n° 102 de 1819 | A | **5/5** | acte direct, lu sur l'image |
 | Leurs parents à tous deux | le même acte | A | **5/5** | les quatre parents sont présents |
-| Il est né le 8.2.1792, elle le 3.12.1796 | le même acte | A | **4/5** | les actes de naissance n'ont pas été lus |
+| Il est né le 8.2.1792, elle le 3.12.1796 | baptême de 1792, naissance de l'an V | A | **5/5** | actes directs, que le mariage confirme |
 | Il meurt le 23.12.1862 | décès n° 783 de 1862 | A | **5/5** | acte direct |
-| Elle meurt le 20.5.1866 | extrait de 1883 du décès n° 366 | B | **4/5** | copie officielle, dix-sept ans après ; l'acte d'origine n'a pas été lu |
+| Elle meurt le 20.5.1866 | décès n° 366 de 1866 | A | **5/5** | acte direct, déclaré par son fils |
 | Leurs quatre enfants nés à Thimister | naissances de 1819, 1821, 1823 et 1825 | A | **5/5** | actes directs, déclarés par le père |
 | Deux d'entre eux sont les oncles témoins de 1886 | naissances et mariage de 1886 | A | **4/5** | les âges tombent juste ; un prénom n'est pas tout à fait le même |
 | Il est chevalier de la Légion d'honneur | mariage de 1850, décès de 1862 | A | **5/5** | deux actes le disent, le premier en sa présence |
-| Il est le voltigeur des deux relevés | relevés comparés aux actes | D | **4/5** | nom, lieu et jour de naissance et parents concordent ; le dossier n'a pas été vu |
+| Il est le voltigeur des deux relevés | baptême, mariage et décès, comparés aux relevés | A | **4/5** | nom, lieu et jour de naissance et parents concordent ; le dossier n'a pas été vu |
 | 8ᵉ voltigeurs de la Garde, croix du 14.9.1813 | les deux relevés | D | **3/5** | ils peuvent dépendre du même livre de 1945 |
 | Dresde, la blessure de Leipzig | le premier relevé | D | **2/5** | un seul récit, qui a l'allure d'une légende de famille |
