@@ -105,7 +105,7 @@ Le cimetière de Kozma n'a aucun Kramer Adolf né vers 1881. La naissance de **S
 | 4 | **Sali** | 15.7.1873 | = Perlhäfter Fábiánné Kramer Róza / Rozália †20.12.1933 (Kozma 38/B/59/7) | ✅ [premier mariage, 1898](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md) ; [acte de mariage 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
 | 5 | **Julie** | 1.1.1877 | = Frank Mórné Krámer Júlia †21.10.1962 (Kozma 38/D/33/26) | ✅ Kozma + faire-part |
 | 6 | **Isák** | 11.12.1878 | inconnu (NON = Krämer Izsák Hoffmann †1957) ; **presque certainement Krammer Izsák de Szeged**, déporté en 1944 | ◐ [presque certain](isak-kramer-szeged-piste-2027-01-02.md) |
-| 7 | **Adolf** | 12.8.1881 | **[◐] très probablement l'Adolf Kramer né en 1881 à Nyitraújlak, de Levoča**, marié à Johanna Elefant, déporté le 29.5.1942 ; trois fils morts à Auschwitz (NON = Krámer Ármin Deutsch †1927) | ◐ [note du 2.1.2027](adolf-kramer-levoca-2027-01-02.md) |
+| 7 | **Adolf** | 12.8.1881 | **[◐ 4/5]** retrouvé : le recensement tchécoslovaque de 1930 le donne **né le 12 août 1881 à Nitraujlak**, sous-locataire à **Kežmarok** ; sa femme **Johanna** (mariage du 12.9.1908) et leurs **cinq enfants** sont à **Poprad** ; déporté vers Izbica le 29.5.1942, trois fils morts à Auschwitz (NON = Krámer Ármin Deutsch †1927) | ◐ [note](adolf-kramer-levoca-2027-01-02.md), [JewishGen](jewishgen-recensement-1930-2027-01-02.md) |
 
 → **État au 2 janvier 2027, en fin de journée : 5 enfants sur 8 prouvés à l'âge adulte** — Netti, Sámuel (né en 1869, absent de ce tableau), Zsigmond, Róza/Sali, Júlia — **et 2 de plus très probables** : Isák, à Szeged, et Adolf, à Levoča. **Seule Regi reste inconnue.**
 

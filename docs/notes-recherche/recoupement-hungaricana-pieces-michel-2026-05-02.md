@@ -175,3 +175,31 @@ Décret publié le **26 août 1905** dans 5 journaux (~~et *Budapesti Közlöny*
 7. ~~Frère et sœur Kramer ensemble à Szolnok Baross u 84 1944-1945~~ : non établi
 
 Aucune donnée inventée. Tous les hits ADT sont vérifiés en source SSR.
+
+## Sources et certitude
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ödön et Mária Kramer se fiancent le 30.4.1918 | *Az Est* et *Pesti Hírlap* (extraits) | C | **4/5** | deux journaux du même jour, suivis du mariage de décembre ; sans doute le même avis payé |
+| Le témoin Bajor Dezső est le médecin né en 1886 | acte de 1918, lu sur l'image ; annuaires et journaux (extraits) | C | **3/5** | nom rare et titre de docteur ; aucune adresse commune avec l'acte |
+| Le témoin Fazekas Imre est l'avocat de Budapest | *Budapesti Közlöny*, 1934 et 1947 (extraits) | C | **1/5** | nom courant, plusieurs homonymes |
+| Ödön étudie le droit à Budapest en 1903 | almanach de l'université, p. 144 (extrait) | C | **3/5** | lecture automatique seule |
+| Il devient Majoros à la fin d'août 1905 | cinq journaux du 26.8.1905 (extraits) | C | **4/5** | même avis partout ; détail dans la [note sur Ödön](odon-etudes-carriere-guerre-2027-01-02.md) |
+| Son tuteur ou son père l'a demandé | les mêmes avis : « kk. », mineur | C | **3/5** | un mineur ne pouvait pas le demander seul ; aucun document ne nomme le demandeur |
+| Il est l'avocat stagiaire du duel de 1910 | *Az Ujság*, mars 1910 (extrait) | C | **2/5** | même nom et même métier ; rien d'autre |
+| Il devient président de chambre (*tanácselnök*) à Budapest le 5.8.1945 | *Népszava* et *Magyar Közlöny*, 1945 (extraits) ; annuaire de 1948, avis de décès de 1966 | C, B | **4/5** | fonction confirmée par les documents suivants ; date connue par extraits seulement |
+| Il meurt à Budapest le 12.8.1966 | acte civil n° 978, lu sur l'image | A | **5/5** | acte direct |
+| Ferenc est son fils unique | avis de décès, *Magyar Nemzet* et *Népszabadság*, 16.8.1966 (extraits, relus le 2.1.2027) : « egyetlen fia dr Majoros Ferenc » | C | **4/5** | la famille le dit elle-même ; deux journaux, sans doute le même texte ; images réservées aux abonnés |
+| László Kramer épouse Janka (Panni) Bokor le 14.12.1933 | [acte de mariage de László](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) | A | **5/5** | acte lu sur l'image ; les journaux annonçaient le 16 |
+| Il est ingénieur chimiste diplômé | le même acte | A | **5/5** | profession déclarée devant l'officier |
+| Le brevet n° 95816 de 1927 est à lui | *Bányászati és Kohászati Lapok*, 1928 (extrait) | C | **3/5** | même nom et même métier, à 24 ans ; brevet non lu |
+| Il est le *cégvezető* fêté en 1929 | *Vegyi Ipar*, 18.10.1929 (extrait) | C | **0/5** | trente ans de carrière, alors que László est né en 1903 |
+| László et Mária sont les survivants de Szolnok, 1945 | *Magyar Jövő*, 21.7.1945 (extrait) | C | **1/5** | noms courants ; Mária s'appelait Majoros depuis 1918 |
+| Il habite Rua dos Ingleses, São Paulo, en 1965 | *Új Kelet*, 8.7.1965 (extrait) | C | **2/5** | même nom et même ville, mais il s'appelait alors Kantor |
+| Ödön est le juriste du *Hídverők* de 1959 | *Hídverők*, 1959 (extrait) | C | **1/5** | liste d'émigrés, alors qu'Ödön vivait à Budapest |
+| Zsigmond Kramer meurt le 16.5.1928 | *Pesti Hírlap*, 17.5.1928 (extrait) ; acte civil | A | **5/5** | deux sources concordent |
+| Il vend des alcools en 1897 | *Magyar Lloyd*, 25.4.1897 (extrait) | C | **2/5** | même nom ; il est épicier en 1898, et des homonymes existent |
+| Il vend un domaine de 1 300 arpents en 1916 | *Pesti Hírlap*, 30.7.1916 (extrait) | C | **2/5** | même immeuble, mais l'annonce ne dit pas s'il est vendeur ou intermédiaire |
+| Il donne aux caisses ouvrières en 1876 | *Munkás-Heti-Krónika*, 1876 (extrait) | C | **0/5** | il avait quatre ans |

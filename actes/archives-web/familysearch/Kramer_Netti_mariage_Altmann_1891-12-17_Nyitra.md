@@ -34,7 +34,23 @@
 
 ![Naissance de Róza Altmann, n° 566](../../Naissance_Altmann_Roza_1895-11-24_Budapest_II_acte566.jpg)
 
-Les deux actes ont été lus sur l'image. D'autres enfants sont possibles, peut-être une **Aranka** : l'index ne montre que ces deux-là, et les naissances d'avant octobre 1895 sont dans les registres juifs d'Óbuda ou de Pest. Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
+### Deux aînés, retrouvés le 2 janvier 2027 dans l'index JewishGen
+
+Les registres **juifs de Pest** (microfilms LDS 642972), relevés par JewishGen, donnent deux
+enfants de plus, nés avant l'état civil :
+
+| Enfant | Naissance | Acte | Ce que dit l'index |
+|---|---|---|---|
+| **Aranka** | **3 novembre 1892**, Budapest | vol. 22, n° 37-12 | père **Herman**, né à **Vágvecse** ; mère **Kramer Netti**, née à **Nyitraújlak** |
+| **Zsigmond** | **14 novembre 1893**, Budapest | vol. 23, n° 49-07 | père **Ármin**, de **Vágvecse** ; mère **Kramer Netti**, de **Nyitraújlak** |
+
+Les deux lieux de naissance des parents sont ceux de l'acte de mariage ci-dessus : c'est bien notre
+couple. **Aranka est donc la fille qui déclare le décès de son père en 1918**, à 26 ans, et
+**Zsigmond**, prénommé comme son oncle, est un neveu jusqu'ici inconnu de Mária et de László.
+Le couple a au moins **quatre enfants**. Ces deux actes n'ont pas été vus sur l'image.
+Voir [la note JewishGen](../../../docs/notes-recherche/jewishgen-recensement-1930-2027-01-02.md).
+
+Les deux actes ont été lus sur l'image. Les naissances d'avant octobre 1895 sont dans les registres juifs de Pest : elles ont livré Aranka et Zsigmond (ci-dessous). Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
 
 ## Netti est « Altmann Árminné Kramer Anna », morte le 27 février 1924 [✓]
 
@@ -59,5 +75,6 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
 | Elle est la fille d'Ármin Kramer et de Braun Jozefin, née à Ujlak vers 1865 | le même acte (parents nommés, 26 ans, née à Ny. Ujlak) | A | 5/5 | parents identiques à ceux de Zsigmond, âge conforme à sa naissance du 7 mai 1865 |
 | Ármin et Jozefa vivaient à Ujlak en décembre 1891 et sont témoins | le même acte : *a szülők* | A | 5/5 | mention directe |
 | Róza (1895) et Gizella (1902) sont leurs filles | actes de naissance de Budapest II., images lues | A | 5/5 | les deux actes nomment les deux parents, avec le lieu de naissance de la mère |
-| Aranka Altmann est une troisième fille | [acte de décès de son mari](Altmann_Armin_deces_1918-11-10_civil.md), où elle déclare sans dire son lien | A | 2/5 | un prénom et un rôle de déclarante ; une autre parente reste possible |
-| Il n'y a pas d'autres enfants | index FamilySearch, naissances de Budapest | C | 1/5 | les naissances d'avant octobre 1895 sont dans des registres juifs non indexés : ne pas trouver ne prouve rien |
+| **Aranka (1892) et Zsigmond (1893) sont leurs enfants** | index JewishGen des registres juifs de Pest, LDS 642972 | C | 3/5 | l'index nomme les deux parents et leurs villages ; plafonné par la règle 1, l'acte n'étant pas vu |
+| Aranka est la déclarante du décès de son père en 1918 | l'[acte de 1918](Altmann_Armin_deces_1918-11-10_civil.md) et sa naissance de 1892 | A et C | 4/5 | une fille de 26 ans qui déclare la mort de son père ; l'acte ne dit toujours pas le lien |
+| La liste des enfants est complète | index FamilySearch et JewishGen | C | 1/5 | deux index partiels pour une même famille : d'autres enfants restent possibles |
