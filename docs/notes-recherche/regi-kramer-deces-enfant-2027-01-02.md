@@ -44,7 +44,7 @@ Recherches faites le 2 janvier 2027, **sans résultat** :
   existe, ne se trouvera qu'à l'image.
 - **FamilySearch plein texte** ne couvre pas ces registres.
 
-### Ce qu'il faut lire
+### Le registre, et ce qu'il donne pour 1867
 
 Le **registre des décès du district rabbinique de Nyitra** (*Megholtak Anyakönyve /
 Todten-Protokoll, Neutraer Rabbinats-Sprengel*) est sur le **film 004542028** (747 images), qui
@@ -61,9 +61,70 @@ Intentionally ». Le repérage fait ce jour :
 | 360 | les mêmes, dans la **copie** (entrées 1724 à 1749) |
 | 366, 377 | mai et octobre **1871** |
 
-Les années qui nous intéressent, **1867 à 1869**, tiennent donc dans une vingtaine d'images,
-**de 340 à 360**. La liste de l'image 340 s'arrête au 26 février 1867 : **Regi, née le 5 mars, ne
-peut apparaître qu'à partir de l'image 341**. Le registre donne pour chaque mort : nom, date, lieu de naissance, âge en
+Ce registre est celui de la **ville** de Nyitra : les adresses sont des rues de la ville —
+*Párutca*, *Stadt*, *Kapitel-Gasse*, l'hôpital du comitat. Les villages du district, eux,
+arrivaient au rabbinat sur des **feuillets séparés**, comme celui de l'image 352.
+
+#### 1867, 1868 et 1869 : dépouillés en entier, aucun Kramer
+
+Les trois années ont été lues image par image, nom par nom, le 2 janvier 2027.
+
+| Année | Images | Entrées | Kramer |
+|---|---|---|---|
+| **1867** | 340-342 (récapitulatif), 343-346 (registre détaillé) | 1 à 98 | **aucun** |
+| **1868** | 347 à 351 | 99 à 202 | **aucun** |
+| **1869** | 355 à 357 | 1 à 64 | **aucun** |
+
+**266 morts en trois ans, et pas un seul Kramer.** Chaque année est close et signée par le rabbin
+Joseph à Neutra, la dernière le 24 novembre 1869 pour un registre qui court jusqu'au 17 décembre.
+Les images 353 et 354 ne sont pas des décès : le volume passe aux **mariages** entre les deux
+sections.
+
+Pour 1867, dont la liste récapitulative donne les quatre-vingt-dix-huit
+noms d'affilée : Guth, Weinberger, Weisz, Steiner, Schlesinger, Markstein, Kössel,
+Löwenstein, Back, Deutsch, Winter, Offenberger, Messinger, Grosz, Mark, Engel, Floritzky, Stern,
+Schwarz, Grünhut, Sauerwein, Spitzer, Kraus, Boxhorn, Goldman, Adler, Ehrenfeld, Goldberger,
+Sonnenschein, Guth, Salvendi, Brach, Reich, Altman, Lang, Zimmermann, Gutmann, Blum, Breuer,
+Welvart, Ungar, Fund, Lilz, Kutna, Kohn, Löwinger, Bettelheim, Dessauer, Stransky, Hoffman,
+Reichfeld, Bauer, Klinger, Löw, Fuhrman, Schlisler, Man, Winterstein, Rothenstein, Bäckl, Kilz,
+Hoff, Neubrun, Lowenstein, Steinbübel, Bródy…
+
+Plusieurs entrées sont des nouveau-nés sans prénom, désignés par leur père — « le garçon
+nouveau-né de Jakob Stern » (16 mars 1867), « l'enfant nouveau-né d'Emanuel Weisz » (29 avril
+1867), ceux de Wilhelm Dessauer, de Michael Wees et de Wolf Ungar en 1868 : c'est ainsi qu'aurait
+été inscrit un tout petit enfant. **Aucun n'est un Kramer.**
+
+#### Mais ce registre est celui de la ville, et Regi vivait au village
+
+C'est la limite du résultat. La colonne du lieu du décès ne donne, sur les 266 entrées, que des
+adresses de **Nyitra même** : *Párutca*, *Stadt*, *Kapitel-Gasse*, *Cap. Gasse*, l'hôpital du
+comitat. Les lieux de **naissance**, eux, viennent de partout — Gr. Rippény, Rippény, Sáskfalu,
+Érsekújvár, Kremsier, Vágújhely, Bojná, Jelenec — mais ce sont des gens venus mourir en ville.
+**Aucun décès survenu dans un village du district n'est porté au registre**, sauf sur des feuillets
+séparés comme celui de l'image 352, qui ne donne que deux morts pour toute l'année 1868.
+
+Les naissances, elles, remontaient bien des villages au rabbinat : les sept enfants d'Ármin et de
+Jozefa sont nés à **Ujlak** et sont tous inscrits au registre de Nyitra. Les décès suivaient un
+autre chemin — l'enterrement se faisait au village.
+
+Vérification complémentaire : dans l'index des registres juifs, **aucun décès n'est rattaché à
+Nyitraújlak**. Cent décès de Braun entre 1860 et 1900 ont été passés en revue : tous sont
+enregistrés à Nitra, aucun à Ujlak.
+
+**Donc : Regi n'est pas morte dans la ville de Nyitra entre 1867 et 1869.** Si elle est morte à
+Ujlak même, ce qui est de loin le plus probable pour une enfant de deux ans, son décès n'a pas été
+porté sur ce registre, et il n'existe pas de registre de décès d'Ujlak conservé ni indexé. **Ce
+résultat négatif ne l'infirme donc pas : il ferme une piste.**
+
+### Ce qu'il reste à tenter
+
+1. **Les registres de la chevra kadisha et le cimetière juif de Veľké Zálužie (Ujlak).** C'est au
+   village que l'enterrement a eu lieu. Un relevé du cimetière, s'il existe, dirait tout.
+2. **Le Štátny archív v Nitre**, pour les registres propres à Nyitraújlak avant 1895.
+3. **Le recensement de 1857 ou de 1880** : à défaut d'acte, un foyer sans Regi en 1880 confirmerait
+   ce que dit déjà celui de 1869.
+4. **1866 manque au film** : ce n'est pas notre affaire ici, Regi étant née en 1867, mais la lacune
+   est à noter pour d'autres recherches. Le registre donne pour chaque mort : nom, date, lieu de naissance, âge en
 années, mois et jours, rue et numéro de maison, lieu d'inhumation et cause. Une fillette de
 quelques mois ou de deux ans, née et morte à **Ujlak**, y serait reconnaissable du premier coup
 d'œil.
@@ -78,3 +139,5 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../SOURCES-ET-CERTITUDE.md).
 | Elle n'est pas au foyer de ses parents fin 1869 | [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md), image lue | A | 5/5 | le foyer est identifié par les prénoms, le village, le métier et le n° 54 ; sept présents, aucun absent |
 | **Elle est morte entre mars 1867 et décembre 1869** | la même absence, dans une feuille qui déclare zéro absent | A | **3/5** | une absence n'est pas une preuve, et la colonne des remarques de son acte de naissance ne signale pas de décès : l'acte reste à trouver |
 | Elle n'a pas d'acte de décès indexé | collection FamilySearch 1787825 | C | — | les décès de Nyitra ne sont indexés qu'à partir de 1871 : l'absence d'index ne dit rien |
+| **Elle n'est pas au registre des décès de Nyitra, 1867-1869** | film 004542028, images 340 à 357, lues une par une | A | **5/5** | les 266 entrées des trois années ont été lues ; aucun Kramer |
+| Ce registre ne couvre pas les villages du district | les 266 lieux de décès, tous urbains, et le feuillet séparé de l'image 352 | A | 4/5 | constat de lecture, sans mention explicite dans le registre |
