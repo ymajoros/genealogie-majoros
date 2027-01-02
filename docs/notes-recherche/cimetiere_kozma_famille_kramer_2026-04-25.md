@@ -147,6 +147,8 @@ Incohérences ou faiblesses :
 - Aucun acte de mariage Rosenthall × Kramer Mariska indexé sur OSZK ou FS
 - Pas mentionnée sur le faire-part *Pesti Hírlap* 1928 de Zsigmond (« Dr. Majoros Ödönné és Kramer László gyermekei »… mais ces sont les *enfants*, pas les *frères/sœurs*)
 
+**2 janvier 2027 : une piste qui mène ailleurs.** L'index FamilySearch connaît un couple **Rosenthal Miklós × Krammer Mária** à **Kéthely** (Somogy), loin de Nyitra : deux fils y naissent, Dezső le 3 novembre 1916 ([`3:1:33SQ-GBHL-S1M`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBHL-S1M)) et László le 16 décembre 1919 ([`3:1:33SQ-GBH2-9CTH`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBH2-9CTH)). Que cette Mária soit la Mariska de la tombe est possible **[? C · 2/5]** : mêmes noms, époque compatible. Images pas encore lues (site saturé) ; une naissance hongroise de ces années donne en général l'âge de la mère et son lieu de naissance, ce qui trancherait.
+
 → **À confirmer par BFL Budapest** (acte de mariage Rosenthall × Kramer Mariska) ou **FS Hungary Civil Registration** (recherche : naissance Mariska Kramer 1888 Budapest, mère Brunn/Braun Jozefa).
 
 ## Résumé final famille Kramer-Brunn — recherches non résolues
@@ -164,3 +166,21 @@ Incohérences ou faiblesses :
 | Frank Mórné Kramer Julia (sœur, †21.10.1962) | OUI parc.38/D/33/26 | Kozma utca |
 | **Stern Irén** (parc.U/1/33/18, †1985) | OUI mais ❌ **PAS notre famille** — épouse Krammer László parents Weisz/Lipót †1944 (probable Shoah) | Kozma utca |
 | Épouse réelle de notre Dr. Kramer László | INCONNUE | Brésil (avec László ?) ou décédée avant 1946 |
+
+## Sources et certitude
+
+Une base de cimetière vaut **C** : c'est un relevé moderne. Seule, elle plafonne à 3/5.
+
+⚠ Les passages qui disent « inconnue » l'épouse de László sont dépassés.
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Noté le 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Zsigmond et Sarolta partagent la tombe 15/31/20 | base du cimetière ; actes de décès de 1928 et de 1937 | C, A | **5/5** | la base et deux actes indépendants donnent les mêmes dates |
+| Kramer Árminné Braun Jozefin, 40/66/20, est notre Jozefa | base du cimetière ; [acte de décès](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) | C, A | **5/5** | même date, même âge, et la déclarante est sa fille |
+| Júlia (Frank Mórné) repose en 38/D/33/26 | base du cimetière ; [acte de décès](../../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md) | C, A | **5/5** | même date |
+| Ármin n'est pas à Kozma utca | base du cimetière, plusieurs graphies cherchées, aucun résultat | C | **3/5** | une base peut avoir des trous ou une graphie non testée |
+| Stern Irén est la femme de notre László | index FamilySearch ; [mariage de László, 1933](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) | C, A | **0/5** | elle a épousé un autre Krammer László ; le nôtre a épousé **Bokor Janka** en 1933 |
+| Kramer Mariska, femme Rosenthall (1888-1928), est une sœur de Zsigmond | base du cimetière ; index FamilySearch | C | **1/5** | un nom et une date proche ; Jozefa aurait eu 47 ou 48 ans ; un couple du même nom vit à Kéthely, loin de Nyitra ; aucun acte lu |
+| Le voisinage des tombes indique une parenté | relevé de la rangée 40/66 | C | **0/5** | la rangée s'est remplie dans l'ordre des décès |
