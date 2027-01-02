@@ -25,7 +25,7 @@ La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncé
 
 ```
 Nyitra (SK)  ──  Komárom (SK/HU)        Zenta (Bácska, SRB)                Kamajai (LT)             Verviers (BE)
-Kramer Ármin × Brunn Jozefa         Montag József † ≤1912  ⚭  Heiduska Zsófia    Juozapas Smalstys  ⚭  Karolyna Grižaitė
+Kramer Ármin × Brunn Jozefa         Montag József † 1912   ⚭  Heiduska Zsófia    Juozapas Smalstys  ⚭  Karolyna Grižaitė
         │                                  │                                           │
 Kramer Zsigmond  ⚭  Beck Sarolta            │                                           │
          │                                  │                                           │
@@ -69,7 +69,9 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓ source primaire]** **Testament de József, Zenta, 15 mai 1900** : **propriétaire terrien**, il laisse sa maison de la Damjanich utca à sa femme « née Hajduska Zsófia » et sa terre à « mon fils Montág Ödön », seul enfant nommé. Le testament est publié au tribunal le **22 octobre 1912** : József est donc mort avant cette date. Voir la [fiche](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md).
 
-**[◐]** **Ses parents seraient Mór Montag, propriétaire terrien mort avant 1880, et Netti Pollák** : un József mineur est sous la tutelle de celle-ci en 1880 et 1882. Probable, non prouvé.
+**[◐]** **Mort le 3 août 1912 à Budapest**, à 51 ans, d'une hémorragie cérébrale (VIII., acte n° 2144) : voir la [fiche](actes/archives-web/familysearch/Montag_Jozsef_deces_1912-08-03_civil.md). L'acte semble intervertir son épouse et sa mère. **Ses parents seraient Lajos Montag et Róza Klein**, à confirmer.
+
+**[✓]** **La famille avait quitté Zenta pour Budapest** : en 1912, József et Ödön habitent tous deux IV. Károly körút 18 (annuaire). En 1914, Zsófia, veuve, habite **V. Lipót körút 11**.
 
 **[✓]** Patronyme **Montag** confirmé par lecture directe de l'acte de décès d'Ödön (1966) : « Montag József » écrit par le clerc — « Majoros » est une **magyarisation** adoptée par la génération d'Ödön (l'index FS « Majoros József » est secondaire). Image haute résolution : `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg`. Référence FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3).
 
@@ -175,6 +177,8 @@ Décès Sarolta † 1937 : Find a Grave [`Q2WB-XD57`](https://www.familysearch.o
 **[◐]** **VI. Szondy u. 96/a, magasinier, de 1906 environ à 1914 au moins** : neuf éditions de l'annuaire. C'est là que Mária et László auraient grandi.
 
 **[◐]** **Négociant en alcools, puis cabaretier, avant l'épicerie ?** Un Kramer Zsigmond tient un dépôt de liqueurs et spiritueux le 12 mars 1897 (registre du commerce, n° 7938/1), puis un cabaret au VII. Százház u. 23 ou 24 en 1898. Il disparaît de l'édition suivante, au moment où l'épicier de la Fóthi út apparaît. L'identité est **probable, non prouvée** ; l'acte de mariage avec Sarolta trancherait. ⚠ Le Kramer Zsigmond du **VIII. Tisza Kálmán tér 28 (1928) est un boulanger, donc un homonyme**. ⚠ Les deux fac-similés archivés (registre de 1897, Tolnay 1898) montrent les pages voisines, sans son nom : à re-télécharger. L'« association avec Pánisz Sándor » est très probablement une lecture à cheval sur deux lignes du tableau.
+
+**[◐]** **Zsigmond et sa famille étaient voisins de la mère d'Ödön** : Zsófia habitait déjà le V. Lipót körút 11 en 1914, avant le mariage de 1918. Ödön et Mária se sont peut-être connus dans cet immeuble.
 
 **[✓]** **Domicile 1920 V. Lipót-körút 11**, partagé avec son gendre Ödön Majoros et sa fille Mária — *Annuaire téléphonique mai 1920*.
 
@@ -385,6 +389,7 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 | `ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg` | FamilySearch | [ARK `1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3) |
 | `ODon-Majoros-deces-1966-Budapest-XIV-cert978-registre.jpg` | Scan famille (Michel Majoros, mai 2026) | Copie identique (même MD5) du fichier précédent, pas une seconde source |
 | `Mariage_Kramer_Gottler_1924-10-05_Budapest_acte1365.jpg` | FamilySearch `3:1:S3HY-6SP7-4LV` (Yannick, 1.1.2027) | Mariage de Kramer Sámuel, frère de Zsigmond, acte n° 1365, p. 459 |
+| `Montag_Jozsef_deces_1912-08-03_Budapest_VIII_acte2144.jpg` | FamilySearch `3:1:S3HT-6LX3-RHJ` (2.1.2027) | Décès de József Montag, père d’Ödön (très probable), acte n° 2144 ; capture à remplacer |
 | `Mariage_Perlhafter_Kramer_Rozalia_1920-11-03_Budapest_acte1674.pdf` | FamilySearch `3:1:S3HT-DT73-GZB` (Yannick, 1.1.2027) | Mariage de Kramer Rozália (= Sali), sœur de Zsigmond, acte n° 1674, p. 358 |
 | `Deces_Kramer_Roza_Perlhefter_1933-12-20_Budapest_acte2349.pdf` | FamilySearch `3:1:S3HY-X49S-CZ3` (Yannick, 1.1.2027) | Décès de Kramer Róza (= Sali), sœur de Zsigmond, acte n° 2349, p. 392 |
 | `Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.pdf` | FamilySearch `3:1:33SQ-GPBX-9MFY` (Yannick, 1.1.2027) | Décès de Kramer Júlia, sœur de Zsigmond, acte n° 1211, p. 243 |
