@@ -70,3 +70,24 @@ L'article reprend de l'annuaire la même erreur que le livre mémorial sur le pr
 3. L'**acte de naissance de György**, en 1914 ou en janvier 1915, sans doute au registre du IIᵉ (films 007251807 et 007251806, non indexés). Il ne donnerait que l'âge des parents, pas leur origine.
 4. ~~La liste de déportation de Szeged~~ : lue, elle ne donne ni lieu de naissance ni nom de mère pour les Krammer.
 5. Un jugement déclaratif de décès d'après-guerre (Szeged).
+
+## Les Löwinger de Nyitraújlak (JewishGen, 2 janvier 2027)
+
+La femme d'Isák, **Lőwinger Paula Jozefina**, est née le 16 décembre 1886 **à Nyitraújlak**,
+d'après le livre mémorial de Szeged : ils viennent donc du **même village**, ce qui explique le
+mariage. L'index JewishGen de l'état civil slovaque montre cette famille sur place :
+
+- **Herman Löwinger × Sali Müller**, de Nyitraújlak, dont une fille **Hermina née le 8 janvier 1883
+  à Nyitraújlak**, mariée le 28 avril 1903 à Henrik Lipót Stern, de Galánta.
+- Un « Herman LÖWINGER de Nyitraújlak » est témoin d'un mariage du village en 1901.
+
+**[? C · 2/5]** Paula, née trois ans après Hermina dans le même village, est très probablement une
+sœur, donc fille de **Herman Löwinger et de Sali Müller**. Rien ne le prouve : sa naissance (1886)
+est antérieure à l'état civil et n'est donc pas dans cet index, mais dans le **registre juif de
+Nyitra**, où il faut aller la lire.
+
+**L'index des mariages civils de Nyitraújlak s'arrête en 1906** (22 actes, 1897-1906) : le mariage
+d'Isák et de Paula, vers 1908, n'y est pas. Il est dans le volume suivant, au **Štátny archív v
+Nitre**, non numérisé.
+
+Détail des recherches : [la note JewishGen](jewishgen-recensement-1930-2027-01-02.md).
