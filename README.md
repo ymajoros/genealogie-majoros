@@ -404,7 +404,7 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 **[◐ B · 4/5]** **À Düren (Rhénanie) en 1964** : c'est le lieu que donne le *Jahrbuch für Ostrecht* pour l'auteur de « Fragen des Luftrechts in den sozialistischen Staaten », son premier article allemand connu (mai 1964).
 
-**[✓]** **Carrière universitaire en RFA (arrivée entre septembre 1963 et la fin de 1964 ; le « ab 1962 » de Wikipédia DE est faux)** : Université de Cologne 1967-1988, habilitation Würzburg 1982, Privatdozent 1983, professeur associé 1987. Rédacteur en chef de *Die Friedens-Warte* dès 1985. Ouvrages : *Le droit international privé* (PUF, 1975), *Bayern und die Magyaren* (avec B. Rill, 1991), *Geschichte des Osmanenreichs 1300-1922* (1994), *Geschichte Ungarns* (réédition 2008).
+**[◐ D · 4/5]** **Carrière universitaire en RFA** (d'après Wikipédia ; professeur à Würzburg confirmé par la [Bibliothèque nationale allemande](https://d-nb.info/gnd/107964651)). **Arrivée entre septembre 1963 et la fin de 1964 [◐ B · 4/5]** (le « ab 1962 » de Wikipédia DE est faux **[✗ A · 0/5]**) : Université de Cologne 1967-1988, habilitation Würzburg 1982, Privatdozent 1983, professeur associé 1987. Rédacteur en chef de *Die Friedens-Warte* dès 1985. Ouvrages : *Le droit international privé* (PUF, 1975), *Bayern und die Magyaren* (avec B. Rill, 1991), *Geschichte des Osmanenreichs 1300-1922* (1994), *Geschichte Ungarns* (réédition 2008).
 
 ## 6. Jurgita / Georgette Smolski (Verviers 1920 – Bruxelles 2012)
 
