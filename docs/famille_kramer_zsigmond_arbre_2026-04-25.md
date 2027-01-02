@@ -28,8 +28,8 @@ cultivateur puis boulanger    ~1840 – 10.11.1925 Budapest    († avant 1937) 
                                         │
                   ┌─────────────────────┴─────────────────────┐
         Kramer Mária                                 Kramer László = Ladislas Kantor
-        Budapest VI. 14.12.1898 – ≈1983              20.4.1903 – São Paulo ?
-        ⚭ Budapest V. 10.12.1918                     ⚭ 16.12.1933 Bokor Panni
+        Budapest VI. 14.12.1898 – ≈1983              Budapest VII. 20.4.1903 – São Paulo ?
+        ⚭ Budapest V. 10.12.1918                     ⚭ 14.12.1933 Bokor Janka Anna (« Panni »)
         Majoros Ödön (3.4.1884 – 12.8.1966)          arrivé au Brésil le 10.1.1947
                   │
         Majoros Ferenc (8.9.1923 – 6.3.2008), grand-père de Yannick
@@ -67,7 +67,9 @@ L'arbre FamilySearch [`G5QQ-JFY`](https://www.familysearch.org/tree/person/detai
   - József Békési (1854 – DCD) ([`G5QQ-PN3`](https://www.familysearch.org/tree/person/details/G5QQ-PN3)) — note : « Békési » est probablement la magyarisation de « Beck »
   - Ignác Beck (1864 – 1934) ([`GSFV-3DY`](https://www.familysearch.org/tree/person/details/GSFV-3DY))
 
-### 3.1. Filiation confirmée par l'acte de décès de Sarolta
+### 3.1. Filiation confirmée par les actes de mariage et de décès de Sarolta
+
+**[✓ source primaire]** L'[acte de mariage](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) du 29 mars 1898 (Budapest VI., n° 259) la dit née à Komárom en 1874, fille de « néhai Beck Lipót » et « néhai Rausnitz Mária ». **Ses deux parents étaient donc morts avant cette date.**
 
 **[✓ source primaire]** L'acte n° 226 de juillet 1937 nomme « néhai Beck Lipót » et « néhai Rauschnitz Mária ». Le prénom « Jozefa » de l'index de 1928 est celui de la mère de Zsigmond.
 
@@ -78,7 +80,7 @@ Sources convergentes (Pesti Hírlap 17.5.1928, Pesti Napló 4.7.1937, acte déc�
 | Prénom | Naissance | Décès | Conjoint | Sources |
 |---|---|---|---|---|
 | **Mária Kramer** (Mariska) | 14 décembre 1898 Budapest **VI.**, Fóthi út 29 | ≈1983 Budapest | Dr. Majoros Ödön (3.4.1884 – 12.8.1966), ⚭ 10.12.1918 | Acte civil naissance 1898 (FS ARK 3:1:S3HY-DTHW-8L) ; *Az Est* 30.4.1918 (fiançailles) ; acte de mariage n° 607 ; FS [G5QQ-7CG](https://www.familysearch.org/tree/person/details/G5QQ-7CG) ; acte décès Majoros Ödön ARK [6V1G-YBGH](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGH) |
-| **Dr. Kramer László** = Ladislas Kantor | 20 avril 1903 | ?, Brésil (arrivé le 10.1.1947) | Bokor Panni, ⚭ 16.12.1933 | Fiche DEE São Paulo 1947 ; Pesti Hírlap 1928.05.17 ; Pesti Napló 1937.07.04 ; déclarant acte décès Sarolta 1937 ; témoignage Michel Majoros |
+| **Dr. Kramer László** = Ladislas Kantor | 20 avril 1903 Budapest **VII.**, Aréna út 70 | ?, Brésil (arrivé le 10.1.1947) | **Bokor Janka Anna** (« Panni », née à Budapest le 8.6.1912), ⚭ Budapest V. 14.12.1933, [acte n° 927](../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) | [Acte de naissance n° 1237](../actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md), avec le changement de nom en Kántor (1945) ; fiche DEE São Paulo 1947 ; Pesti Hírlap 1928.05.17 ; Pesti Napló 1937.07.04 ; déclarant acte décès Sarolta 1937 ; témoignage Michel Majoros |
 
 > **Note** : la fiche FS [GXXH-TDT](https://www.familysearch.org/tree/person/details/GXXH-TDT) « Lea Kramér 1902 » avait été initialement supposée 3ᵉ enfant. **Hypothèse invalidée** par vérification haute-résolution de l'acte mariage 1936 (mère = Keimovits Sarolta ≠ Beck) — voir [pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/](pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/).
 
@@ -97,7 +99,7 @@ Sources convergentes (Pesti Hírlap 17.5.1928, Pesti Napló 4.7.1937, acte déc�
 
 1. ~~Image originale de l'acte 785~~ : lue, mère = Brunn Jozefa.
 2. ~~Acte de naissance de Kramer Zsigmond~~ : trouvé, Nyitra n° 89, 24.12.1871.
-3. **Décès de Kramer Ármin** (entre 1881 et 1928), à Ujlak, Nyitra ou Budapest.
+3. **Décès de Kramer Ármin**, entre le 29 mars 1898 ([mariage de Zsigmond](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)) et le 3 novembre 1920 (mariage de Rozália), à Ujlak, Nyitra ou Budapest.
 4. ~~Faire-part de Beck Nina~~ : sans objet.
 7. **Tombeau de Kramer Zsigmond** — cimetière Kozma utca, Budapest (base MACSE).
 

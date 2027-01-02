@@ -1,5 +1,7 @@
 # ⚠⚠⚠ CORRECTION MAJEURE — Anna Elek 1909 ≠ Bokor Panni
 
+> ✅ **Résolu le 2 janvier 2027.** L'[acte de mariage](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) (Budapest V., 14 décembre 1933, n° 927) identifie Bokor Panni : **Bokor Janka Anna**, née à Budapest le 8 juin 1912, fille de **Bokor Ernő** et de **Schmidl Katalin**, VII. Vörösmarty u. 7. L'hypothèse « Bokor Magdolna 1914 » ci-dessous tombe aussi. La présomption de mort en 1944 n'est appuyée par rien : elle vivait fin novembre 1940, et son sort ensuite est inconnu. Le « Bokor Ernő, 1889 » d'Újpest n'est pas identifié à son père.
+
 **Date** : 2 mai 2026 (nuit, après agent Yizkor Újpest 1975)
 
 ## Erreur précédente

@@ -71,6 +71,8 @@ Performance mesurée : **10 recherches parallèles en 1.5 s** (cURL avec `&` + `
 
 L'endpoint `oper=moreinfo&id=ID` retourne les co-occupants de la même tombe (parc/sor/sir), permettant d'identifier des couples ou parents inhumés ensemble.
 
+**2 janvier 2027** : même méthode pour les Montag. József († 1912, 29/A/3/66) et Zsófia († 1933, 16/35/37) y sont : voir la [note](zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md).
+
 ## Pistes ouvertes après cette session
 
 1. **Kramer Ármin (notre)** : son cimetière de décès — à chercher en dehors de Budapest. Hypothèses : Komárom (cimetière israélite), Nyitra (Slovaquie aujourd'hui Nitra), ou d'autres villes hongroises.

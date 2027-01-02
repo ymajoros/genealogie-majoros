@@ -104,7 +104,7 @@ Source : *Budapesti Czim- és Lakásjegyzék 1928*, F) Gyárosok, iparosok és k
 
 Entrée OCR : « Kramer Zsigmond VIII Tisza Kálmán tér 28 ».
 
-Cette adresse correspond à son entreprise ou à son domicile en 1928 — année de son décès (16 mai 1928). Décalage géographique net : V. → VIII. kerület.
+⚠ **Corrigé le 2 janvier 2027** : cette page est la liste des boulangers. C'est un **homonyme**, et non notre Zsigmond, mort en mai 1928 au V. Lipót körút 11. Voir [annuaires 1896-1928](../notes-recherche/zsigmond-kramer-annuaires-1896-1928.md).
 
 ### 1.6 Indices familiaux (faire-part)
 
@@ -149,7 +149,7 @@ Le patronyme *Kramer / Krámer / Krämer* est extrêmement répandu dans la comm
 
 ### 3.1 Cohabitation Zsigmond ↔ Majoros Ödön dr
 
-Attestée en 1920 (Lipót-körút 11) et 1929 (adresse à revérifier). Dr Ödön Majoros = *Montag Ödön* magyarisé (cf. mémoire [project_montag_majoros](../../.claude/projects/-home-ymajoros-Documents-Genealogie-Majoros-Kramer/memory/project_montag_majoros.md)), mari présumé de Mária Kramer (fille de Zsigmond × Sarolta Beck).
+Attestée en 1920 (Lipót-körút 11) et 1929 (adresse à revérifier). Dr Ödön Majoros = *Montag Ödön* magyarisé (cf. mémoire « project_montag_majoros »), mari présumé de Mária Kramer (fille de Zsigmond × Sarolta Beck).
 
 Cette cohabitation est le **seul lien direct** de Zsigmond avec l'adresse Bajza u. 2 — via le fait que Majoros Ödön pourrait à un moment avoir résidé à Bajza u. 2 (à vérifier sur les annuaires postérieurs à 1929).
 
@@ -220,6 +220,6 @@ Chrome bloque les downloads programmatiques après le premier par session. Les f
 | [SZTNH_KozpontiErtesito_1897 pg=338](https://library.hungaricana.hu/en/view/SZTNH_KozpontiErtesito_1897/?pg=338&layout=s) | 339 | Inscription 12.03.1897 Kramer Zsigmond × Pánisz Sándor |
 | [FszekCimNevTarak_20_019_01 (1929)](https://library.hungaricana.hu/en/view/FszekCimNevTarak_20_019_01/) | 224 | Cohabitation Zsigmond + Majoros Ö dr (adresse à vérifier) |
 | Tolnay 1898 p.383 | — | Firme Kramer Zsigmond + Rezső pálinka |
-| [BPLAKCIMJEGYZEK 1928](https://library.hungaricana.hu/en/view/BPLAKCIMJEGYZEK_29_1928/) | 1 846 | Kramer Zsigmond VIII Tisza Kálmán tér 28 |
+| [BPLAKCIMJEGYZEK 1928](https://library.hungaricana.hu/en/view/BPLAKCIMJEGYZEK_29_1928/) | 1 846 | Kramer Zsigmond VIII Tisza Kálmán tér 28 (homonyme, boulanger) |
 
 Voir index complet des téléchargements à faire : [telechargements_manuels_hungaricana.md](../notes-recherche/telechargements_manuels_hungaricana.md).

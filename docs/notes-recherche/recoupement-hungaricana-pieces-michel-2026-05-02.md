@@ -96,7 +96,9 @@ Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
 - ~~Cégvezető chez Klein és Fia Finom Vegyészeti Gyár~~ **(homonyme : László est né en 1903)**, fêté pour ses **30 ans de carrière en oct. 1929** (*Vegyi Ipar* 1929-10-18, *Az Illatszerész* 1929-11-15) — collègue de Sik Béla
 - Aussi activité de fabrication de savons (*Az Illatszerész* 1924-1925-1928 : Kramer László dans listes de souscriptions de savonneries)
 
-### ⭐⭐ Mariage László × **Bokor Panni** — 16 décembre 1933
+### ⭐⭐ Mariage László × **Bokor Panni** — 14 décembre 1933
+
+> ✅ **Acte civil trouvé le 2 janvier 2027** : Budapest V., **14 décembre 1933**, n° 927, avec **Bokor Janka Anna**, née à Budapest le 8 juin 1912 ([acte de mariage](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Les journaux cités ci-dessous annonçaient le 16.
 
 - **Fiançailles 30 avril 1933** : annonces dans 7 journaux (*Magyar Hírlap, Pesti Hírlap, Pesti Napló, Az Est, Ujság, Esti Kurir, Magyarország* — même jour)
 - **Mariage 16 décembre 1933** (*Pesti Napló, Pesti Hírlap, Magyarság* 1933-12-17)
@@ -106,7 +108,7 @@ Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
 
 ### Adresse personnelle indépendante (1943)
 
-- **Annuaire téléphonique Bp 1943** : « **Kramer László dr, VII Vörösmarty u 7** » — adresse de leur ménage, pas chez les parents
+- **Annuaire téléphonique Bp 1943** : « **Kramer László dr, VII Vörösmarty u 7** » — c'est l'adresse des parents de sa femme, d'après l'acte de mariage
 
 ### [?] Deux survivants homonymes à Szolnok
 

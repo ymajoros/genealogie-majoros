@@ -1,0 +1,38 @@
+# Décès de József Montag, Budapest VIII., 3 août 1912
+
+**Statut : [✓] c'est le père d'Ödön.** L'adresse du défunt est celle d'Ödön. L'acte contient sans doute une erreur : l'épouse et la mère semblent interverties **[◐]**.
+
+| Champ | Lecture sur l'image |
+|---|---|
+| Acte | Budapest VIII., décès 1912, n° **2144**, inscrit le 4 août 1912 |
+| Mort | **3 août 1912**, 6 heures du matin, VIII. Gyöngytyúk u. 2 (hôpital) |
+| Défunt | **Montag József**, israélite, **51 ans** (né vers 1861) |
+| Domicile | Budapest **V. Falk Miksa u. 19** |
+| Conjoint | **Klein Róza** |
+| Parents | feu **Montag Lajos**, feue **Hajduska Zsófia** |
+| Cause | *agyvérzés* (hémorragie cérébrale) |
+| Déclarant | aucun : inscrit sur **avis écrit** |
+
+FamilySearch : index [`1:1:HTN9-BGW2`](https://www.familysearch.org/ark:/61903/1:1:HTN9-BGW2), image [`3:1:S3HT-6LX3-RHJ`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6LX3-RHJ) (171 sur 210).
+
+![Acte 2144](../../Montag_Jozsef_deces_1912-08-03_Budapest_VIII_acte2144.jpg)
+
+*Capture d'écran agrandie, à remplacer par le fichier complet de FamilySearch.*
+
+## Pourquoi c'est lui
+
+1. **Les deux noms.** L'acte réunit « Montag József » et « Hajduska Zsófia ». Le [testament de 1900](../zenta/Montag_Jozsef_testament_1900-05-15.md) et l'acte de mariage d'Ödön (1918) donnent ce couple.
+2. **La date.** Le testament est publié à Zenta le **22 octobre 1912**, onze semaines plus tard.
+3. **L'adresse, preuve la plus forte.** Annuaire de 1914 : « Majoros **Ödön**, dr., *ügyvédj.*, **V. Falk Miksa u. 19** » ([pg=1991](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_26_1914/?pg=1991&layout=s)). C'est le domicile du défunt de 1912.
+4. **L'adresse précédente, commune elle aussi.** Annuaires de 1911 ([Montag](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_23_1911/?pg=1799&layout=s), [Majoros](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_23_1911/?pg=1749&layout=s)) et 1912 : « Montag **József**, *magánzó*, **IV. Károly körút 18** » ([pg=1904](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_24_1912/?pg=1904&layout=s)) et « Majoros **Ödön**, *ügyvédjelölt* (avocat stagiaire), **IV. Károly körút 18** » ([pg=1851](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_24_1912/?pg=1851&layout=s)). Le père vivait donc à Budapest avec son fils.
+5. **La veuve.** Annuaire 1914 : « Montag **Józsefné**, *özv.* (veuve), *magánzó*, **V. Lipót körút 11** » ([pg=2049](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_26_1914/?pg=2049&layout=s)). C'est l'adresse d'Ödön à son mariage en 1918. Même ligne en 1916 ([pg=2102](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_27_1916/?pg=2102&layout=s)), où Ödön est toujours au V. Falk Miksa u. 19 ([pg=2040](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_27_1916/?pg=2040&layout=s)).
+
+## Pourquoi l'acte se trompe sans doute
+
+L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament la dit **sa femme**, et l'acte de mariage de décembre 1918 la cite **sans *néhai***, alors qu'il l'écrit pour József : elle vivait encore. L'hôpital, sans la famille, a probablement interverti les deux femmes.
+
+**[✓] Confirmé le 2 janvier 2027** : « Montag Józsefné Hajduska Zsófia » est morte à Budapest le **3 février 1933** ([note](../../../docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Elle était bien sa femme, et elle lui a survécu.
+
+**Les parents de József seraient donc Montag Lajos et Klein Róza. [◐]** L'autre lecture, un remariage avec une Klein Róza, suppose la mort ou le divorce de Zsófia avant 1912. L'acte de 1918 et l'annuaire de 1914 vont contre.
+
+**Ce qui trancherait** : l'acte de mariage de József et Zsófia (Zenta ou environs, vers 1883), ou la naissance de József (vers 1861).

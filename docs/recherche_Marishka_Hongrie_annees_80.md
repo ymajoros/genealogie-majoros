@@ -30,11 +30,29 @@ Famille Majoros (côté paternel de Yannick) : début des années 1980, **juin 1
 - Tante (par demi-sang) de Maria, donc rang générationnel cohérent
 - Reste à expliquer pourquoi appelée Marishka et non Juliánna
 
-### Top 1 — Cousine germaine de Maria via Júlia / Sámuel / Róza Kramer ⭐⭐
+### Top 1 — Mária Margit Lermer, veuve Timár ⭐⭐⭐ (2 janvier 2027)
 
-- ⭐⭐⭐ **Frank Mórné Kramer Júlia** (1.1.1877 – 21.10.1962), tante de Maria, **mariée à Budapest en 1900** et **domiciliée Pozsonyi út 3 en 1962**, l'immeuble de Maria ([acte](../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md)). Une fille Frank née vers 1900-1915 aurait eu 65 à 80 ans en 1980 et aurait fréquenté la maison. **Candidate la mieux étayée**, mais aucun enfant n'est encore attesté.
+**[?] Hypothèse la mieux étayée, pas une identification.** Fille de **Kramer Róza**, la sœur de Zsigmond, et de Lermer Salamon : **cousine germaine de Maria** ([actes](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)).
+
+| Critère | Mária Lermer |
+|---|---|
+| Prénom | **Mária**, dont Mariska est le diminutif |
+| Âge en juin 1980 | **72 ans** (née à Budapest le 30 août 1907) |
+| Situation | veuve depuis 1944 ; un remariage après 1953 reste possible |
+| En vie après la guerre | oui, le 21 avril 1953 : son nom marital devient **Timár** |
+| Lien avec Maria | cousine germaine, toutes deux à Budapest |
+
+**Contre** : aucun document ne relie Mária Lermer à Michel, à Ferenc ou au voyage de 1980. On ignore si elle vivait encore en 1980. Mária est un prénom très courant, et la photo donnait plutôt 75 à 85 ans.
+
+**Ce qui trancherait** : le souvenir de Michel (« Timár », « Lermer », « Berényi » ?), une lettre, une légende de photo ou un acte de décès après 1980.
+
+Sa sœur **Anna Vecsei** (« Nusi », née en 1910) est aussi une cousine germaine, mais son prénom et son surnom ne conviennent pas.
+
+### Autres cousines germaines possibles ⭐
+
+- ⭐⭐⭐ **Frank Mórné Kramer Júlia** (1.1.1877 – 21.10.1962), tante de Maria, **mariée à Budapest en 1900** et **domiciliée Pozsonyi út 3 en 1962**, l'immeuble de Maria ([acte](../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md)). Une fille Frank née vers 1900-1915 aurait eu 65 à 80 ans en 1980 et aurait fréquenté la maison. Possible, mais aucun enfant n'est encore attesté : l'index FamilySearch ne montre aucune naissance Frank de mère Kramer qui convienne (2 janvier 2027), et plusieurs films de Budapest ne sont pas indexés. Son mari est très probablement le [Frank Móricz mort en 1933](../actes/archives-web/familysearch/Frank_Moricz_deces_1933-10-01_civil.md).
 - **Sámuel Kramer** (né le 13.2.1869) : Göttler Fanni, épousée en 1924, avait 53 ans, donc pas d'enfant de cette union. Mais Sámuel était **divorcé** : une fille de son **premier mariage**, née vers 1895-1910, aurait eu 70 à 85 ans en 1980. Cohérent ; première épouse à identifier. [Acte](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md).
-- **Kramer Róza** (née Sali, 15.7.1873 – 20.12.1933) : **veuve** quand elle épouse Perlhäfter Fábián en 1920, à 47 ans. Une fille viendrait donc de son **premier mariage**, entre 1893 et 1915 environ, et porterait le nom du premier mari, inconnu. 65 à 87 ans en 1980. Cohérent. [Acte](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md).
+- **Kramer Róza** : voir ci-dessus, Mária Margit Lermer. Une autre fille, **Lenke** (née en 1901), n'est pas suivie après sa naissance.
 
 ### Top 2 — autre tante non identifiée (Krammer József ou Krammer Mór côté Ármin)
 
@@ -60,6 +78,6 @@ Une nièce de Sarolta, donc cousine germaine de Mária : enfants de **József B�
 
 ## Statut
 
-- **Identification** : non confirmée
+- **Identification** : non confirmée ; première hypothèse, Mária Margit Lermer, veuve Timár
 - **Documents disponibles** : 2 photos juin 1980 (déjà archivées)
-- **Action attendue** : témoignage Michel + recherche fratrie Ármin × Brunn Jozefa pour identifier les tantes possibles
+- **Action attendue** : question à Michel (« Timár », « Lermer ») **en attente**, rien à demander pour l'instant ; recherche fratrie Ármin × Brunn Jozefa pour identifier les tantes possibles

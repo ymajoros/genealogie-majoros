@@ -43,7 +43,7 @@ Document nouveau, fourni par Yannick le 1er janvier 2027 : l'[acte de mariage de
 
 ### 1.8. Róza est Sali
 
-L'[acte de mariage de Kramer Rozália](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) (3 novembre 1920), aussi fourni par Yannick, la fait naître le **15 juillet 1873** de Kramer Ármin et Braun Jozefa : c'est la date de Sali au registre d'Ujlak. « Regi = Róza » est réfuté. Elle était **veuve** : son premier mariage est, avec celui de Sámuel, la meilleure piste de cousins germains de Mária. Quatre des huit enfants sont désormais suivis jusqu'à l'âge adulte.
+L'[acte de mariage de Kramer Rozália](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) (3 novembre 1920), aussi fourni par Yannick, la fait naître le **15 juillet 1873** de Kramer Ármin et Braun Jozefa : c'est la date de Sali au registre d'Ujlak. « Regi = Róza » est réfuté. Elle était **veuve** : son [premier mariage](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md), trouvé le 2 janvier 2027, donne neuf cousins germains de Mária. Quatre des huit enfants sont désormais suivis jusqu'à l'âge adulte.
 
 ### 1.9. Júlia vivait à Pozsonyi út 3
 
@@ -104,11 +104,11 @@ L'[acte de décès de Júlia](../../actes/archives-web/familysearch/Kramer_Julia
 Par ordre de rendement :
 
 1. **Demander à l'APESP** (archives de l'État de São Paulo) la fiche de Ladislas Kantor, registre 226.607, **et celle d'une éventuelle épouse Kantor**. L'APESP délivre des certificats à partir de ces fiches et les cherche aussi par filiation. FamilySearch n'est plus une option : l'ARK `QVV9-GP6Z`, testé par Yannick le 1er janvier 2027, est en **accès restreint**. Détails : [Kantor_Ladislas_DEE_1947.md](../../actes/archives-web/Kantor_Ladislas_DEE_1947.md).
-2. **Naissance de László**, 20 avril 1903 : parcourir les naissances de Budapest **VI.**, puis VII. et V.
+2. ~~**Naissance de László**, 20 avril 1903~~ : ✅ **trouvée le 2 janvier 2027**, Budapest VII., n° 1237 ([acte](../../actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md)).
 3. **Re-télécharger deux pages Hungaricana** : [*Központi Értesítő* 1897, `pg=338`](https://library.hungaricana.hu/en/view/SZTNH_KozpontiErtesito_1897/?pg=338&layout=s) et Tolnay 1898, page imprimée 383.
 4. **Paroisse luthérienne de la place Deák** (*Deák téri evangélikus gyülekezet*, Budapest) : registre des conversions du 25 novembre 1938, n° 1543-1544. L'acte peut nommer les parents et les parrains. Ferenc, 15 ans, y est-il aussi ? Selon une étude de la revue [*Turul* (2012)](https://epa.hu/03600/03610/00013/pdf/EPA03610_turul_2012_1_008-010.pdf), vue seulement en extrait, la série complète des registres est restée à la paroisse. L'[USHMM](https://collections.ushmm.org/search/catalog/irn74197) conserve aussi des copies d'archives luthériennes hongroises.
-5. **Cousins germains de Mária** : d'abord le mariage Frank Mór × Kramer Júlia (Budapest, 1900) et les naissances Frank qui ont suivi ; ensuite les premiers mariages de Sámuel (avant 1924) et de Róza (avant 1920), dont l'[acte de décès](../../actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md) ne dit rien. Retrouver aussi la naissance de Sámuel (Ujlak, février 1869, Folder 004542024).
-6. **Naissance d'« Eliás Montag »**, Zenta, 3 avril 1884 : avec la date exacte, une demande aux archives de Senta devient simple. Demander aussi 1882 (Montag Henrik).
+5. **Cousins germains de Mária** : d'abord le mariage Frank Mór × Kramer Júlia (Budapest, 1900 ; registres des V, VI, VII et IX lus en entier le 2 janvier 2027, sans résultat) et les naissances Frank qui ont suivi ; ensuite les premiers mariages de Sámuel (avant 1924) et de Róza (avant 1920), dont l'[acte de décès](../../actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md) ne dit rien. Retrouver aussi la naissance de Sámuel (Ujlak, février 1869, Folder 004542024).
+6. **Naissance d'« Eliás Montag »**, Zenta, 3 avril 1884 : avec la date exacte, la demande devient simple. ⚠ Les registres juifs de Zenta ne sont pas à Senta mais aux **Archives de Voïvodine, à Novi Sad**, fonds F.402 ([détail](../../actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md)). Demander aussi 1882 (Montag Henrik).
 7. **Hadtörténelmi Levéltár** (Budapest) : dossier du certificat n° 3328/1936.
 8. **Demander à Michel** ce qu'il sait de la conversion de 1938, du service d'Ödön pendant la guerre, et de la page de titre du livre édité au Brésil.
 

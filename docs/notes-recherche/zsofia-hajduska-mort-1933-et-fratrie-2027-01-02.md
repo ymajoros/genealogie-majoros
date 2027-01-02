@@ -1,0 +1,80 @@
+# Zsófia Hajduska, mère d'Ödön : mort en 1933, fratrie, père et grands-parents
+
+Recherches du 2 janvier 2027. Jusqu'ici, on savait seulement que Zsófia vivait encore en décembre 1918.
+
+## Sa mort : 3 février 1933, Budapest [✓]
+
+Deux sources indépendantes concordent :
+
+| Source | Ce qu'elle dit |
+|---|---|
+| [Cimetière israélite de Kozma utca](https://database.budapestjewishcemetery.com/hu/adatbazis-kereses/), fiche n° 25463 | **Montag Józsefné Hajduska Zsófia**, † 3.2.1933, 73 ans, née vers **1860** ; parcelle **16/35/37** |
+| *Magyar Hirlap*, 5 février 1933, avis de décès (extrait [Arcanum](https://adt.arcanum.com/)) | veuve Montag Józsefné, morte le 3 février après une longue maladie, à 73 ans ; enterrement le 5 février à 10 h 30 |
+
+Le nom complet, le nom de jeune fille et l'âge l'identifient. **L'acte de décès civil manque** : il n'apparaît pas dans l'index FamilySearch (essais par nom, par conjoint, par date). Il faudrait feuilleter les décès de février 1933 dans l'arrondissement où elle est morte, inconnu.
+
+**József** repose au même cimetière, mais ailleurs : fiche n° 230672, 51 ans, parcelle **29/A/3/66**. La base donne le 2 août 1912 ; l'[acte civil](../../actes/archives-web/familysearch/Montag_Jozsef_deces_1912-08-03_civil.md) dit le 3.
+
+## Conséquence pour József [✓]
+
+Zsófia Hajduska était bien **sa femme**, et elle lui a survécu vingt ans. L'acte de décès de 1912, qui la dit mère de József et déjà morte, s'est donc trompé. L'hypothèse de l'inversion se renforce : **Klein Róza serait la mère** de József, et non son épouse.
+
+## Sa fratrie
+
+**[✓] Zsófia est la sœur de Berta et d'Arthur.** Trois indices se recoupent :
+
+1. **Un faire-part du *Pesti Hírlap*, 6 octobre 1917** (extrait Arcanum, lecture automatique) range parmi les frères et sœurs (*testvérek*) Hajduska Bertha, « Montag Józsefné née Hajduska Zsófia » et Hajduska René. Il cite ensuite Schattelesz Fülöp et un Lefkovits, sans doute les beaux-frères. La veuve du défunt est Pollatschek Irma.
+2. **Le défunt est Hajduska Arthur**, marchand de chaussures, † 4 octobre 1917 à Budapest : son acte nomme la même épouse ([`1:1:6Z2V-QJRZ`](https://www.familysearch.org/ark:/61903/1:1:6Z2V-QJRZ)).
+3. **Zsófia est enterrée à côté du couple Schattelesz** : Fülöp en 16/35/38 († 20.5.1921), Zsófia en 37, Berta en 37A († 26.7.1949).
+
+| Enfant | Naissance | Décès | Mère nommée par l'acte |
+|---|---|---|---|
+| **Berta**, ép. Schattelesz Fülöp | vers 1859 | Budapest, 26.7.1949, n° 684 ([`1:1:6V9P-FYV8`](https://www.familysearch.org/ark:/61903/1:1:6V9P-FYV8)) | **Beer Jozefa** |
+| **Zsófia**, ép. Montag József | vers 1860 | Budapest, 3.2.1933 | acte non trouvé |
+| **Arthur**, ép. Pollatschek Irma | vers 1873-1875 | Budapest, 4.10.1917 | **Weinberger Nóra** |
+| **Béla**, **Cilli** | ? | ? | d'après l'arbre FamilySearch seulement |
+| **René** [?] | ? | après 1917 | extrait de 1917 seulement ; lecture incertaine |
+| une sœur, ép. Lefkovits [?] | ? | ? | peut-être Cilli |
+
+## Son père : Hajduska Fülöp, marchand de grains à Baja [✓]
+
+Les actes de Berta et d'Arthur nomment tous deux **Hajduska Fülöp**. Son propre acte de décès est retrouvé et **lu sur l'image** ([fiche](../../actes/archives-web/familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md)). **Arthur lui-même l'a déclaré** : le Fülöp de Baja est donc bien leur père.
+
+| | Hajduska Fülöp | Weinberger Leonóra (Nóra), sa seconde femme |
+|---|---|---|
+| Décès | **9 avril 1912**, acte n° 158 du 11 avril, 77 ans | **Baja, 27 juillet 1910**, acte n° 350, 78 ans |
+| Né(e) vers | **1835** | 1832 |
+| Parents | **Hajduska Benő** et **Scheffer Sári** | non nommés par l'index |
+| Index | [`1:1:6JYP-2778`](https://www.familysearch.org/ark:/61903/1:1:6JYP-2778) | [`1:1:6JSZ-7YT6`](https://www.familysearch.org/ark:/61903/1:1:6JSZ-7YT6) |
+| Image | [`3:1:33S7-9P6C-987C`](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6C-987C) | [`3:1:33SQ-GPDB-9BC9`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPDB-9BC9) |
+
+- Le *Bajai Független Ujság* du 12 avril 1912 annonce la mort de ce **citoyen de Baja**. Le même journal, le 29 juillet 1910, rapporte que sa femme s'est jetée dans la Sugovica, un bras du Danube.
+- L'**arbre FamilySearch**, construit par un tiers en mars 2025, donne à Fülöp ([`P9DY-R2Z`](https://www.familysearch.org/tree/person/details/P9DY-R2Z)) cinq enfants : Artur, **Berta**, Béla, Cilli et **Zsófia** ([`P9DY-1X2`](https://www.familysearch.org/tree/person/details/P9DY-1X2)). Ni date, ni mari, ni source pour Zsófia : l'auteur ne savait pas qu'elle avait épousé József Montag. Il situe l'enterrement de Fülöp à Baja, le 11 avril 1912.
+- Cet arbre est indépendant de nos recherches et donne la même fratrie. Il manque un acte qui nomme les parents de Zsófia elle-même.
+
+**Sa mère : Beer Jozefa [◐].** L'arbre attribue les cinq enfants à Leonóra Weinberger. Mais l'acte de Berta, 90 ans en juillet 1949, donc née vers 1859, nomme **Beer Jozefa**. Seul celui d'Arthur, né vers 1875, nomme Weinberger Nóra. Zsófia, née vers 1860, est donc probablement du premier lit.
+
+**Avant Baja : Kula, puis Újvidék ? [?]** Un Hajduska Fülöp est marchand à Kula en mai 1870 (*Budapesti Közlöny*, 18.6.1870). Un autre article dit « d'Újvidék » un Hajduska Fülöp de passage à Baja en novembre 1901. Schattelesz Fülöp, le gendre, vendait de la farine à Újvidék (registre du commerce, 1902), et plusieurs Schattelesz sont nés à Kula. Rien ne prouve encore que ce soit le même Fülöp.
+
+**À ne pas confondre** avec Hajduska Fülöp de **Péterréve** (Petrovoselo), près de Zenta : il est marié à Jusztic Regina au moins de 1876 à 1897 (actes des notaires de Zenta), et c'est sans doute lui qui meurt à Zombor en juillet 1914, à 93 ans (*Egyenlőség*, 26.7.1914). Un troisième, mari de Basch Sarolta, est enterré à Budapest.
+
+## Repères de vie
+
+- **1895 et janvier 1906** : une Montag Józsefné figure parmi les dames de la société de Zenta (*Zentai Közlöny*, 23.6.1895 ; *Zentai Híradó*, 10.1.1906). La famille y vit donc encore en 1906 [◐].
+- **1914 et 1916** : veuve, V. Lipót körút 11 à Budapest (annuaires).
+
+## L'homonyme : Montag Józsefné, née Schweiger Olga
+
+Une autre veuve porte le même nom à Budapest. Elle vient d'une famille de Makó. Son adresse, **IV. Mária Valéria u. 1**, apparaît dans un faire-part d'août 1916, puis dans l'annuaire du téléphone de 1929, où elle est dite propriétaire terrienne.
+
+C'est donc très probablement **elle, et non Zsófia, la gagnante du gros lot de la loterie nationale** de septembre 1929 (*Aradi Közlöny*, 8 septembre 1929) : le journal insiste sur sa parenté à Arad. L'abonnée de 1936 (VII. Erzsébet krt. 22) n'est pas Zsófia non plus, morte trois ans plus tôt.
+
+## Suite
+
+1. **Registres israélites de Baja, 1853-1895, filmés par FamilySearch** ([catalogue 243455](https://www.familysearch.org/search/catalog/243455)), lus en partie le 2 janvier 2027 :
+   - **Mariages 1881, 1882 et 1883, lus en entier, et 1884 nos 1 à 10 : Montag × Hajduska n'y est pas** (film 007951738, images 285 à 300).
+   - **Naissances 1859, nos 7 à 67, et janvier 1860, nos 1 à 6 : Zsófia n'y est pas** (film 004432574, images 234 à 244).
+   - Le 18 juin 1859 (n° 34, image 238), la mère d'un enfant est **Katharina née Hajduska**, femme d'Ignatz Joseph Deutsch : une parente possible, déjà à Baja.
+   - Restent, pour les naissances : 1858 (221 à 232), 1859 nos 1 à 6 (233) et 1860 à partir de l'image 245 ; pour les mariages, les années d'avant 1881.
+2. **Archives de Voïvodine, Novi Sad, F.402**, piste désormais la plus probable : Kula, Újvidék et Zenta, dans une seule demande, avec la naissance d'Ödön (3 avril 1884).
+3. **Faire-part entier de 1917** : l'extrait est haché. La page complète (*Pesti Hírlap*, 6 octobre 1917, abonnement Arcanum) donnerait toute la famille.

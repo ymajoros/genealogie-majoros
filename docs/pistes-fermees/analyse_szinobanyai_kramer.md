@@ -38,7 +38,7 @@ L'hypothèse (1) reste la plus probable. Elle expliquerait pourquoi la fonderie 
 - **Absent** du faire-part d'Ignácz 1881 (ni fils, ni petit-fils listé).
 - **Absent** du faire-part de Samu 1906 (qui nomme explicitement les frères survivants avec prédicat *szinóbányai*).
 - **Absent** de la firme *Kramer J.* (associés 1892–1924 tous documentés, aucun Zsigmond).
-- Profession divergente : grossiste en liqueurs / rhum / cognac (VII. Százház u. 23 → VIII. Tisza Kálmán tér 28) vs banquiers-industriels.
+- Profession divergente : grossiste en liqueurs / rhum / cognac (VII. Százház u. 23 ; l'adresse VIII. Tisza Kálmán tér 28 est celle d'un boulanger homonyme, voir [annuaires](../notes-recherche/zsigmond-kramer-annuaires-1896-1928.md)) vs banquiers-industriels.
 - Origine divergente : **Nyitra / Komárom** (nord-ouest, actuelle Slovaquie ouest) vs **Szinóbánya** (Nógrád, nord-centre).
 - Cohabitation documentée à **VI. Bajza u. 2** (propriété de Tivadar + Leó szinóbányai) entre 1918 et 1928.
 
@@ -148,7 +148,7 @@ Un *Kramer Zsigmond* **distinct de notre aïeul** est documenté à Budapest :
 
 - **Kramer Zsigmond × Berger Rozália** — noces d'argent fêtées le 20 mars 1923 (mariage ≈ mars 1898). Profession : *művezetője* (directeur d'atelier) de la **SA Kaszab csavar- és vasárugyár** (visserie et quincaillerie Kaszab). Source : *Egyenlőség*, XLII/12, 24 mars 1923, rubrique *Hymen* — archive locale : [actes/archives-web/bcucluj/XLII-12-19230324.pdf](../../actes/archives-web/bcucluj/XLII-12-19230324.pdf), analyse : [actes/archives-web/bcucluj/README.md](../../actes/archives-web/bcucluj/README.md).
 
-**Notre Zsigmond** est marié à **Sarolta Beck** (pas Berger Rozália), épicier puis employé privé (pas directeur Kaszab), domicilié VIII Tisza Kálmán tér / VI Bajza u. 2 (pas d'adresse Kaszab). **Sans parenté établie** entre les deux homonymes.
+**Notre Zsigmond** est marié à **Sarolta Beck** (pas Berger Rozália), épicier puis employé privé (pas directeur Kaszab), domicilié V. Lipót körút 11 de 1918 à 1928 (pas d'adresse Kaszab). **Sans parenté établie** entre les deux homonymes.
 
 ## 5. Autres questions ouvertes
 
@@ -164,4 +164,4 @@ Voir [telechargements_manuels_hungaricana.md](../notes-recherche/telechargements
 
 ## 6. Caveat méthodologique : hallucinations WebFetch
 
-Les premiers dépouillements via WebFetch sur les bases agrégées (OSZK DSpace, delacharlerie.monrezo.be) ont produit des résultats **hallucinés** — deux fetches successifs de la même URL retournant des données incompatibles. Règle : pour toute donnée factuelle issue d'une base d'archives, exiger le **fac-similé capturé** ou l'**OCR vérifié via Chrome** avant intégration au narratif principal. Voir [feedback_sources_primaires.md](../../.claude/projects/-home-ymajoros-Documents-Genealogie-Majoros-Kramer/memory/feedback_sources_primaires.md).
+Les premiers dépouillements via WebFetch sur les bases agrégées (OSZK DSpace, delacharlerie.monrezo.be) ont produit des résultats **hallucinés** — deux fetches successifs de la même URL retournant des données incompatibles. Règle : pour toute donnée factuelle issue d'une base d'archives, exiger le **fac-similé capturé** ou l'**OCR vérifié via Chrome** avant intégration au narratif principal. Voir « feedback_sources_primaires.md ».

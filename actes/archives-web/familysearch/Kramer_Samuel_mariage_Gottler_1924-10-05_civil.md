@@ -33,9 +33,15 @@ Lecture sûre, sauf le jour de naissance de Sámuel : 13, le dernier chiffre est
 4. **Ármin est mort avant le 5 octobre 1924.**
 5. **[◐] Frank Mór** porte le nom du mari de Júlia, sœur de Sámuel, épousé à Budapest en 1900 ([décès de Júlia, 1962](Kramer_Julia_deces_1962-10-21_civil.md)). C'est très probablement lui, beau-frère et témoin. Adresse du couple en 1924 : V., Váci út 70.
 
+## Suite : décès de Göttler Fanni, 12 avril 1929
+
+**[✓ index, image vue en vue d'ensemble seulement]** Registre de **Rákospalota** (aujourd'hui Budapest XV.), décès 1929, acte n° **107** du 13 avril : Gőttler Fanni, 58 ans, israélite, épouse de Kramer Sámuel, fille de feu Gőttler Ignácz et de feue Klém Janka. FamilySearch : index [`1:1:6V9P-Z8JD`](https://www.familysearch.org/ark:/61903/1:1:6V9P-Z8JD), image [`3:1:33S7-9PBD-LSB`](https://www.familysearch.org/ark:/61903/3:1:33S7-9PBD-LSB) (20 sur 60).
+
+Le couple avait donc quitté la Szabolcs utca pour Rákospalota. Sámuel ne semble pas dit *néhai* : il serait encore vivant en avril 1929. **À relire de près** : l'adresse (une « Apponyi út ») et le nom du déclarant.
+
 ## Pistes
 
 - **Premier mariage de Sámuel**, dissous avant 1924 : épouse et enfants inconnus. Ces enfants seraient des cousins germains de Mária et de László.
 - **Acte de naissance**, Ujlak, février 1869 : registre juif de Nyitra, naissances 1850-1869, Folder 004542024. L'index par parents ne l'avait pas renvoyé en avril 2026 : feuilleter la page de février 1869.
-- **Décès de Sámuel** : non trouvé à Kozma utca.
-- Un « Krámer Sámuel, V. Wekerle Sándor u. 18 » figure dans un annuaire de 1929 : identité non établie.
+- **Décès de Sámuel** : non trouvé à Kozma utca. Chercher **après avril 1929, à Rákospalota d'abord**.
+- Un « Krámer Sámuel, V. Wekerle Sándor u. 18 » figure dans un annuaire de 1929, puis comme commerçant dans deux [actes notariés](../../../docs/notes-recherche/actes-notaries-famille-2027-01-02.md) de 1930 et 1933. Notre Sámuel vivait à Rákospalota en avril 1929 : **probablement un homonyme**.

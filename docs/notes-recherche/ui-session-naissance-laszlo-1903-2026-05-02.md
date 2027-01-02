@@ -1,5 +1,7 @@
 # UI session — recherche acte naissance László Kramer 20.4.1903 Bp
 
+> ✅ **Trouvé le 2 janvier 2027** : Budapest **VII.**, n° 1237, film 004429782 (non indexé), image 558. Voir l'[acte](../../actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md) et le [catalogue des microfilms](catalogue-microfilms-budapest-2027-01-02.md). La suite de cette note est conservée pour la méthode.
+
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). La famille habitait le **VI. arrondissement** (Fóthi út 29) en décembre 1898, pas le VII. : parcourir d'abord les naissances **VI. 1903**, vers le 20-30 avril, puis VII. et V.
 
 ## Méthode

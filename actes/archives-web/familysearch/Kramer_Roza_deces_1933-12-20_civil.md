@@ -12,7 +12,7 @@
 | Enregistrement | 23 décembre 1933 |
 | Décès | **20 décembre 1933**, 10 heures du soir |
 | Nom | **Perlhefter Fábiánné Krammer Róza** |
-| Domicile | Budapest VIII., **Thék Endre u. 37** (le 3 est pâle : 57 possible) |
+| Domicile | Budapest VIII., **Thék Endre u. 37** (confirmé par le [mariage de sa fille Mária](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md), qui y habite trois jours plus tôt) |
 | Religion, âge | *izr.* (israélite), **62 ans** |
 | Conjoint | **Perlhefter Fábián** (sans *néhai*) |
 | Père | *néhai* (feu) **Krammer Ármin** |
@@ -29,7 +29,7 @@
 
 1. **Mêmes parents** que sur son [acte de mariage de 1920](Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md). Jozefa, vivante en 1920 et en octobre 1924, est cette fois dite *néhai* : cela encadre sa mort et s'accorde avec le 10 novembre 1925.
 2. **D'où venait « née vers 1871 »** : des 62 ans déclarés ici par écrit, par un tiers. Née le 15 juillet 1873, Róza en avait 60. La date complète de l'acte de 1920, donnée en sa présence et identique à celle de Sali au registre d'Ujlak, est préférée.
-3. **Ni premier mari, ni enfant** : l'acte n'en dit rien.
+3. **Ni premier mari, ni enfant** : l'acte n'en dit rien. Ils sont connus depuis le 2 janvier 2027 : [Lermer Salamon et neuf enfants](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md).
 
 ## Piste
 

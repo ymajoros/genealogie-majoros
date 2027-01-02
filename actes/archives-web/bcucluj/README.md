@@ -25,11 +25,11 @@ Implications :
 
 ### Distinction d'avec notre Zsigmond Kramer (†1928)
 
-| Attribut | Notre Zsigmond (grossiste alcools, Nyitra → Budapest) | Kramer Zsigmond (*Egyenlőség* 1923) |
+| Attribut | Notre Zsigmond (Nyitra → Budapest) | Kramer Zsigmond (*Egyenlőség* 1923) |
 |---|---|---|
 | Épouse | **Sarolta Beck** | **Berger Rozália** |
-| Profession | Grossiste en liqueurs, rhum, cognac | Directeur d'atelier SA Kaszab (visserie/quincaillerie) |
-| Adresse | VII Százház u. 23 → VIII Tisza Kálmán tér 28 → VI Bajza u. 2 | Non précisée (Budapest) |
+| Profession | Épicier (1898-1903), magasinier (1903), employé privé (1928) ; négociant en alcools en 1897 : probable | Directeur d'atelier SA Kaszab (visserie/quincaillerie) |
+| Adresse | VI. Fóthi út 29 → VII. Aréna út 70 → VI. Szondy u. 96/a (probable) → V. Lipót körút 11 ([annuaires](../../../docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md)) | Non précisée (Budapest) |
 | Date de mariage | Inconnue (enfants Mária et László) | ≈ mars 1898 |
 
 **Ce sont deux personnes distinctes**. *Kramer* était un patronyme très répandu dans la communauté juive hongroise ; l'homonymie à Budapest est donc attendue. Aucune parenté documentée à ce stade avec le *Kramer Zsigmond* de Kaszab.

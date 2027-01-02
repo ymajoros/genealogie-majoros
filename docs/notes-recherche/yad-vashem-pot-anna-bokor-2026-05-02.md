@@ -1,5 +1,7 @@
 # Vérification Yad Vashem — Page of Testimony pour Anna Bokor — 2 mai 2026
 
+> ❌ **Identification fausse.** L'épouse de László est **Bokor Janka Anna**, née à Budapest le 8 juin 1912, mariée le 14 décembre 1933 ([acte](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Ce document concerne une autre famille.
+
 ## Recherche effectuée
 
 URL : <https://collections.yadvashem.org/en/names/search-results-names?gn_first_name=Anna&gn_last_name=Bokor&gn_maidenName=Elek>

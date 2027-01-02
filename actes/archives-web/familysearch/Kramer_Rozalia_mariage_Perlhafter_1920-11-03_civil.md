@@ -34,5 +34,5 @@ La date de naissance de Rozália est nette. Le nom de la mère de Fábián est i
 
 ## Pistes
 
-- **Premier mari de Róza**, mort avant 1920 : inconnu. C'est de ce mariage que viendraient d'éventuels enfants, cousins germains de Mária (Róza avait 47 ans en 1920, Fábián 69).
-- ~~Acte de décès de Róza~~ : [lu](Kramer_Roza_deces_1933-12-20_civil.md), il ne nomme ni premier mari ni enfant. Chercher un **mariage de Kramer Róza, Rozália ou Sali** entre 1891 et 1919.
+- ✅ **Premier mari de Róza : Lermer Salamon**, épousé le 5 janvier 1898 à Budapest VII. ([acte](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Neuf enfants, dont trois connus à l'âge adulte : Imre, Mária et Anna. Les autres maris envisagés plus tôt (Keller, Krausz, Árvai, Fülöp, Reichmann, Schlésinger) sont écartés.
+- ~~Acte de décès de Róza~~ : [lu](Kramer_Roza_deces_1933-12-20_civil.md), il ne nomme ni premier mari ni enfant.

@@ -16,7 +16,7 @@ Trois lignées se rencontrent chez le père de Yannick :
 | Lignée | Origine | Personnalité charnière |
 |---|---|---|
 | Montag → Majoros | Zenta (Bácska, aujourd'hui Serbie) | Ödön Majoros (3.4.1884 – 12.8.1966), avocat, président de chambre au Tribunal de Budapest |
-| Kramer – Beck | Nyitraújlak (SK) & Komárom (SK/HU) → Budapest | Kramer Zsigmond (épicier, puis employé privé ; 24.12.1871 – 16.5.1928 Budapest) × Beck Sarolta († 3.7.1937 Budapest) |
+| Kramer – Beck | Nyitraújlak (SK) & Komárom (SK/HU) → Budapest | Kramer Zsigmond (épicier, puis employé privé ; 24.12.1871 – 16.5.1928 Budapest) × Beck Sarolta († 3.7.1937 Budapest), ⚭ 29.3.1898 Budapest |
 | Smalstys – Geelens | Kamajai (LT) & Verviers (BE) | Jurgis Smalstys-Smolskis (1881-1919), délégué au Grand Seimas de Vilnius |
 
 La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncées le 30 avril 1918 dans *Az Est*). La jonction Majoros ↔ Smolski se fait à Varsovie / Budapest en 1948.
@@ -25,7 +25,9 @@ La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncé
 
 ```
 Nyitra (SK)  ──  Komárom (SK/HU)        Zenta (Bácska, SRB)                Kamajai (LT)             Verviers (BE)
-Kramer Ármin × Brunn Jozefa         Montag József † ≤1918  ⚭  Heiduska Zsófia    Juozapas Smalstys  ⚭  Karolyna Grižaitė
+                                        Hajduska Fülöp (Baja) † 1912 ⚭ Beer Jozefa [◐]
+                                                                   │
+Kramer Ármin × Brunn Jozefa         Montag József † 1912 ⚭ Hajduska Zsófia †1933 Juozapas Smalstys  ⚭  Karolyna Grižaitė
         │                                  │                                           │
 Kramer Zsigmond  ⚭  Beck Sarolta            │                                           │
          │                                  │                                           │
@@ -67,9 +69,19 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓]** Studio « Rosner József » (Zenta) sur la carte de cabinet ; légende manuscrite par Michel : « arrière-grand-père déjà décédé en 1918 ».
 
+**[✓ source primaire]** **Testament de József, Zenta, 15 mai 1900** : **propriétaire terrien**, il laisse sa maison de la Damjanich utca à sa femme « née Hajduska Zsófia » et sa terre à « mon fils Montág Ödön », seul enfant nommé. Le testament est publié au tribunal le **22 octobre 1912** : József est donc mort avant cette date. Voir la [fiche](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md).
+
+**[✓ source primaire]** **Mort le 3 août 1912 à Budapest**, à 51 ans, d'une hémorragie cérébrale, domicilié V. Falk Miksa u. 19, comme Ödön (VIII., acte n° 2144) : voir la [fiche](actes/archives-web/familysearch/Montag_Jozsef_deces_1912-08-03_civil.md).
+
+**[◐]** **Ses parents seraient Lajos Montag et Róza Klein** : l'acte de décès semble intervertir son épouse et sa mère. À confirmer par son acte de mariage.
+
+**[✓]** **La famille avait quitté Zenta pour Budapest** : en 1911 et 1912, József et Ödön, avocat stagiaire, habitent tous deux IV. Károly körút 18 (annuaires), puis V. Falk Miksa u. 19. En 1914 et 1916, Zsófia, veuve, habite **V. Lipót körút 11** ; Ödön reste au V. Falk Miksa u. 19.
+
 **[✓]** Patronyme **Montag** confirmé par lecture directe de l'acte de décès d'Ödön (1966) : « Montag József » écrit par le clerc — « Majoros » est une **magyarisation** adoptée par la génération d'Ödön (l'index FS « Majoros József » est secondaire). Image haute résolution : `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg`. Référence FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3).
 
-**[✓]** **Heiduska Zsófia** mentionnée comme mère d'Ödön sur l'acte de 1966 — FS [`1:1:6V1G-YBGW`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGW). Le rattachement au clan Heiduska de Zenta (taverne, chapellerie, boucheries kasher attestés par Pejin 2003) est cohérent mais non prouvé directement.
+**[✓]** **Heiduska Zsófia** mentionnée comme mère d'Ödön sur l'acte de 1966 — FS [`1:1:6V1G-YBGW`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGW). Le rattachement au clan Heiduska de Zenta (taverne, chapellerie, boucheries kasher attestés par Pejin 2003) n'est pas établi.
+
+**[✓]** **Zsófia meurt à Budapest le 3 février 1933, à 73 ans**, et repose au cimetière de Kozma utca (16/35/37), à côté de sa sœur **Berta** et de son beau-frère Schattelesz Fülöp. Un faire-part de 1917 la nomme parmi les frères et sœurs d'**Arthur Hajduska**. Son père est **[Hajduska Fülöp](actes/archives-web/familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md) [✓]** (vers 1835 – 9 avril 1912), marchand de grains à **Baja**, lui-même fils de **Hajduska Benő** et de **Scheffer Sári** : son fils Arthur a déclaré sa mort. Sa mère serait **Beer Jozefa [◐]**, nommée par l'acte de Berta. Voir la [note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md).
 
 → **Détails sur les clans Montag et Heiduska à Zenta** (extraits Pejin 2003, victimes de la Shoah 1944) : voir [docs/notes-recherche/details-historiques.md](docs/notes-recherche/details-historiques.md) §§A-B.
 
@@ -93,9 +105,11 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 **[✓ source primaire]** **Décret de magyarisation Montag → Majoros publié le 26 août 1905** dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság* du 1905-08-26) : *« kk. **Montag Ödön zentai illetőségű, ugyanottani lakos** családi nevének **Majorosra** kért átváltoztatása engedélyeztetett »*. **kk. = kiskorú** (mineur : moins de 24 ans) ; lieu **Zenta** (Senta, Vojvodine). Recoupements complets : [docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md).
 
 **Carrière à Budapest** :
+- **1911-1916** : avocat stagiaire (*ügyvédjelölt*), IV. Károly körút 18, puis V. Falk Miksa u. 19 (annuaires).
 - **1918** : avocat (`ügyvéd`), officier de réserve impérial-royal, *hadbíró* (auditeur militaire) — *Az Est* 30.4.1918 (avis de fiançailles avec Krámer Mariska).
 - **10 décembre 1918** : **mariage** avec Kramer Mária à Budapest V. ; *törvényszéki jegyző* (greffier de tribunal), domicilié V. Lipót körút 11, comme elle. Acte civil n° **607** (p. 203). Témoins : Dr Bajor Dezső et Dr Fazekas Imre. Voir [actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md](actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md).
 - **1920** : domicile **V. Lipót-körút 11** partagé avec son beau-père Zsigmond Kramer (*Annuaire téléphonique 1920*).
+- **1934** : avocat (acte notarié, [note](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
 - **3 août 1945** : nommé *tanácselnök* (président de chambre) du Tribunal de Budapest par le ministre de la Justice — communiqué MTI / *Külföldi-Belföldi Hírek* 3.8.1945 p. 14.
 - **Mars 1948** : confirmé en fonction, **V. Pozsonyi út 3**, tél. 120-284 — *Annuaire téléphonique mars 1948 p. 197*. Ferenc a sa propre ligne d'annuaire à la même adresse et au même numéro (§5).
 
@@ -114,9 +128,11 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓ source primaire]** **Origines** — Zsigmond est né à **Nyitraújlak** (registre juif de Nyitra, et acte de naissance de sa fille en 1898) ; Sarolta à **Komárom** (acte de 1898). La légende manuscrite de Michel Majoros disait déjà *Sarolta Beck de Komárom, Zsigmond Kramer de Nyitra*.
 
+**[✓ source primaire image]** **Mariage civil le 29 mars 1898, Budapest VI., n° 259** ([transcription](actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)). Zsigmond est épicier, VII. Százház u. 39 ; Sarolta habite VI. Kmetty u. 24. L'acte redonne la naissance de Zsigmond (Nyitraújlak, 24 décembre 1871) et les quatre parents. **Ármin Kramer et Jozefa Braun vivent encore ; Lipót Beck et Mária Rausnitz sont déjà morts.** Témoins : Forster Jenő et Schwarz Ármin.
+
 #### Filiation de Zsigmond — ÉTABLIE
 
-**[✓ source primaire]** **Père : Kramer Ármin** (déjà *néhai* en 1928) ; **Mère : Brunn (Braun) Jozefa**. Source : lecture directe de l'image de l'acte civil n° 785 (Budapest VII., Halottak 1928) ARK [`S3HT-D553-567`](https://www.familysearch.org/ark:/61903/3:1:S3HT-D553-567?cc=1452460&lang=en) ; index FS [`6TFN-D6MW`](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW). L'acte donne **âge 56**, **né 1872**, **épouse Beck Sarolta**, **domicile V. Lipót-körút 11**, **profession magántisztviselő**.
+**[✓ source primaire]** **Père : Kramer Ármin** (vivant le 29 mars 1898, *néhai* en novembre 1920) ; **Mère : Brunn (Braun) Jozefa**. Source : lecture directe de l'image de l'acte civil n° 785 (Budapest VII., Halottak 1928) ARK [`S3HT-D553-567`](https://www.familysearch.org/ark:/61903/3:1:S3HT-D553-567?cc=1452460&lang=en) ; index FS [`6TFN-D6MW`](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW). L'acte donne **âge 56**, **né 1872**, **épouse Beck Sarolta**, **domicile V. Lipót-körút 11**, **profession magántisztviselő**.
 
 **[✓ source primaire, 11 actes lus sur image]** Hermán (Ármin) Kramer × Josefine (Jozefa) Braun ont eu **au moins huit enfants**, tous nés à **Ujlak (Nyitra)**. Sept viennent du registre juif de Nyitra, le huitième, Sámuel, de son acte de mariage de 1924 :
 
@@ -126,19 +142,21 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 | 2 | **Regi** | 5 mars 1867 | n° 54 ; *Oeconom* | inconnu |
 | 3 | **Sámuel** | 13 février 1869 (acte de mariage ; naissance à retrouver) | — | divorcé, puis ⚭ Göttler Fanni, Budapest, 5.10.1924 |
 | 4 | **Sigmund** | **24 décembre 1871** | n° 193 ; *Bäcker* (boulanger) | ⭐ notre Zsigmond |
-| 5 | **Sali** (une fille) | **15 juillet 1873** | n° 193 ; boulanger | = **Róza / Rozália**, veuve, puis ⚭ Perlhäfter Fábián 3.11.1920 ; †20.12.1933 Bp |
+| 5 | **Sali** (une fille) | **15 juillet 1873** | n° 193 ; boulanger | = **Róza / Rozália** ; 1) ⚭ **Lermer Salamon** 5.1.1898 ([acte](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md), 9 enfants) ; 2) veuve, ⚭ Perlhäfter Fábián 3.11.1920 ; †20.12.1933 Bp |
 | 6 | **Julie** | 1 janvier 1877 | n° 193 ; boulanger | notre Júlia, ⚭ Frank Mór, Budapest, 1900 ; †21.10.1962 Bp, domiciliée **Pozsonyi út 3** |
-| 7 | **Isák** | 11 décembre 1878 | n° 193 ; *Handelsmann* (marchand) | inconnu |
+| 7 | **Isák** | 11 décembre 1878 | n° 193 ; *Handelsmann* (marchand) | inconnu ; **[◐]** presque certainement le Krammer Izsák de Szeged, déporté en 1944 |
 | 8 | **Adolf** | 12 août 1881 | n° 193 ; boulanger | inconnu |
 
 → Notre Zsigmond a au moins **7 frères et sœurs germains**. Le père, Ármin (= Hermán), passe donc de l'agriculture à la boulangerie, à Ujlak, entre 1867 et 1871. Le « Temes » que l'index FamilySearch affiche pour Regi et Adolf est une erreur d'indexation. Actes en PDF et lecture détaillée : [actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/](actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md). Pistes : [docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md](docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md).
 
 **Devenir des enfants d'Ármin × Jozefa** :
-- **[✓ source primaire image]** **Sámuel**, né à Nyitraújlak le **13 février 1869**, vendeur occasionnel, **divorcé**, épouse la veuve Göttler Fanni à Budapest le 5 octobre 1924 (acte n° 1365). Ce n'est donc pas Isák. L'acte dit son père *néhai* mais pas sa mère : **Jozefa vivait encore**, ce qui concorde avec sa mort le 10.11.1925. Le témoin **Frank Mór** (V. Váci út 70) est très probablement le mari de Júlia. Son premier mariage et d'éventuels enfants, cousins germains de Mária, restent à trouver. Voir [actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md](actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md).
-- **[✓ source primaire image]** **Róza est Sali.** L'acte de mariage de **Kramer Rozália** (elle signe « Kramer Róza ») avec Perlhäfter Fábián, le 3 novembre 1920 à Budapest (n° 1674), la dit fille de feu Kramer Ármin et de Braun Jozefa, née le **15 juillet 1873** : c'est le jour de naissance de Sali au registre d'Ujlak. Elle était **veuve** et vendait des fruits. Son premier mari et d'éventuels enfants restent à trouver. †20.12.1933, Budapest VIII., Üllői út 78 ([acte n° 2349](actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md) ; Kozma 38/B) ; l'acte ne nomme ni premier mari ni enfant. Voir [actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md).
+- **[✓ source primaire image]** **Sámuel**, né à Nyitraújlak le **13 février 1869**, vendeur occasionnel, **divorcé**, épouse la veuve Göttler Fanni à Budapest le 5 octobre 1924 (acte n° 1365). Ce n'est donc pas Isák. L'acte dit son père *néhai* mais pas sa mère : **Jozefa vivait encore**, ce qui concorde avec sa mort le 10.11.1925. Le témoin **Frank Mór** (V. Váci út 70) est très probablement le mari de Júlia. Fanni meurt le **12 avril 1929** à Rákospalota (acte n° 107, lu dans l'index) ; Sámuel semble encore vivant à cette date. Son premier mariage et d'éventuels enfants, cousins germains de Mária, restent à trouver. Voir [actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md](actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md).
+- **[✓ source primaire image]** **Róza est Sali.** L'acte de mariage de **Kramer Rozália** (elle signe « Kramer Róza ») avec Perlhäfter Fábián, le 3 novembre 1920 à Budapest (n° 1674), la dit fille de feu Kramer Ármin et de Braun Jozefa, née le **15 juillet 1873** : c'est le jour de naissance de Sali au registre d'Ujlak. Elle était **veuve** et vendait des fruits. **Premier mari : Lermer Salamon**, ouvrier tailleur, épousé le **5 janvier 1898** à Budapest VII. (n° 10, [acte](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Ils ont **neuf enfants, cousins germains de Mária**, dont cinq morts en bas âge. Suivis : **Imre** (né en 1905, nommé Berényi en 1945), **Mária Margit** (née en 1907, veuve Timár) et **Anna** (née en 1910, ⚭ Vecsei). Lenke (1901) reste inconnue. †20.12.1933, Budapest VIII., Üllői út 78 ([acte n° 2349](actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md) ; Kozma 38/B) ; l'acte ne nomme ni premier mari ni enfant. Voir [actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md).
 - ✅ **Sigmund/Zsigmond 1871** = notre Zsigmond †16.5.1928 (Kozma 15/31/20)
 - **[✓ source primaire image]** **Júlia** (Julie, née à Ujlak le 1.1.1877), mariée à Budapest en **1900** avec **Frank Mór**, veuve, meurt le **21 octobre 1962** à Amerikai út 53, comme Ödön en 1966. Elle est domiciliée **XIII. Pozsonyi út 3**, l'immeuble de sa nièce Mária et d'Ödön : même foyer très probable. Inhumée à Kozma (38/D/33/26). Voir [actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md](actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md).
-- ❓ **Netti, Regi, Isák, Adolf** : destin inconnu. La colonne « Remarques » du registre ne signale pour aucun des sept un décès en bas âge, alors qu'elle le fait pour d'autres enfants (indice faible). Pistes : Štátny archív v Nitre, recensements tchécoslovaques 1921/1930. Hypothèses Kozma testées et réfutées : voir [docs/notes-recherche/CORRECTION-devenir-enfants-kramer-2026-05-02.md](docs/notes-recherche/CORRECTION-devenir-enfants-kramer-2026-05-02.md).
+- **[◐]** Un **Frank Móricz**, très probablement le mari de Júlia, est mort le **1er octobre 1933 à Pestszenterzsébet** (acte n° 387). Voir [actes/archives-web/familysearch/Frank_Moricz_deces_1933-10-01_civil.md](actes/archives-web/familysearch/Frank_Moricz_deces_1933-10-01_civil.md).
+- **[◐]** **Isák** : presque certainement le Krammer Izsák épicier puis employé à Szeged, déporté en 1944. L'[acte de naissance de son fils Zoltán](actes/archives-web/familysearch/Kramer_Zoltan_naissance_1910-12-07_civil.md) (Budapest, 7 décembre 1910) lui donne 31 ans ; les listes de Szeged le disent né en 1878. Il est donc né entre le 10 et le 31 décembre 1878, et notre Isák est né le 11. Sa femme, **Lőwinger Paula Jozefina**, est née à **Nyitraújlak** le 16 décembre 1886. Deux fils, qui seraient donc cousins germains de Mária : **Zoltán**, mort du typhus à Szeged en 1945, et **György**, mort à 9 ans en [1924](actes/archives-web/familysearch/Kramer_Gyorgy_deces_1924-01-22_Szeged_civil.md). Aucun acte ne nomme encore le lieu de naissance ni les parents d'Izsák. Voir [docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md](docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md).
+- ❓ **Netti, Regi, Adolf** (et Isák, sauf confirmation) : destin inconnu. La colonne « Remarques » du registre ne signale pour aucun des sept un décès en bas âge, alors qu'elle le fait pour d'autres enfants (indice faible). Pistes : Štátny archív v Nitre, recensements tchécoslovaques 1921/1930. Hypothèses Kozma testées et réfutées : voir [docs/notes-recherche/CORRECTION-devenir-enfants-kramer-2026-05-02.md](docs/notes-recherche/CORRECTION-devenir-enfants-kramer-2026-05-02.md).
 
 **Co-localisation funéraire intrigante** : **Lichtblau Jakabné Krámer Róza** †22.11.1925 inhumée Kozma 40/66/34 — **même rangée que Brunn Jozefa** (40/66/20, †10.11.1925, à 12 jours d'intervalle). L'acte de mariage de son fils Lichtblau Ferenc 1928 (FS [`1:1:6Z9M-263S`](https://www.familysearch.org/ark:/61903/1:1:6Z9M-263S)) confirme le couple Lichtblau Jakab × Krámer Rozália mais ne précise pas ses parents ; Ferenc, né à Nagyvárad en 1898, est déclaré mort au 15 août 1944. Ce n'est pas notre Róza, morte en 1933. Lien à notre famille **non démontré**, seulement suggéré par la proximité des tombes.
 
@@ -147,6 +165,8 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 **[✓ origine confirmée Ujlak / Nyitra]** L'acte de naissance de **Netti Kramer 7.5.1865** (FS index ARK [`1:1:6XXD-3F1Y`](https://www.familysearch.org/ark:/61903/1:1:6XXD-3F1Y), source Slovakia Church and Synagogue Books folder 004542024 Item 6 image 64) localise la famille à **Ujlak (= Nyitraújlak / Veľké Zálužie, comitat de Nyitra)** en 1865 — confirme l'origine NW Hongrie de notre lignée Kramer. Détails et pistes d'exploitation : [docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md](docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md).
 
 **[ℹ Ármin = Hermann Kramer]** L'index FS appelle notre Ármin « **Kramer Herman** » (variante germanique-yiddish standard d'Ármin en milieu juif hongrois — Hermann/Herman remplace souvent Ármin/Áron dans les registres germanophones).
+
+**[✗ homonyme écarté]** Le **Kramer Hermann mort le 11 mars 1915** à 74 ans (Kozma 43/24/27) n'est pas notre Ármin. Son acte civil (Budapest VIII., 1915, n° 838, [image](https://www.familysearch.org/ark:/61903/3:1:S3HY-D412-7Y)) nomme Krammer Ármin, artisan de **Paks (Tolna)**, mari de Roder Fáni et fils de Krammer Fülöp. Le décès de notre Ármin reste à trouver, entre le **29 mars 1898** (vivant) et le **3 novembre 1920** (*néhai*) : ni l'index FamilySearch, ni la base de Kozma ne montrent d'acte qui lui convienne (2 janvier 2027).
 
 **[◐]** **Brunn Jozefa † 1925 Budapest, 85 ans** — Find a Grave [`Q2WB-LX1R`](https://www.familysearch.org/ark:/61903/1:1:Q2WB-LX1R) « Arminne Braun Kramer », Burial 1925 Kozma utca, Birth 1840. Sépulture cimetière Kozma utca confirmée par la base [database.budapestjewishcemetery.com](https://database.budapestjewishcemetery.com/) (parc.40/sor.66/sir.20).
 
@@ -164,9 +184,13 @@ Décès Sarolta † 1937 : Find a Grave [`Q2WB-XD57`](https://www.familysearch.o
 
 #### Activité, résidence, décès
 
-**[✓ source primaire]** **Épicier** (*fűszerkereskedő*), VI. Fóthi út 29, en décembre 1898 ; **employé privé** (*magántisztviselő*), V. Lipót körút 11, à son décès en 1928.
+**[✓ source primaire]** **Épicier** (*fűszerkereskedő*), VI. Fóthi út 29, en décembre 1898 ; **magasinier** (*raktárnok*), VII. Aréna út 70, en avril 1903 ([naissance de László](actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md)) ; **employé privé** (*magántisztviselő*), V. Lipót körút 11, à son décès en 1928. Les [annuaires de Budapest](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) confirment les deux premières adresses, de 1899 à 1904.
 
-**[?]** **Négociant en alcools ?** Un Kramer Zsigmond, « dépôt d'usine de liqueurs, rhum, cognac et autres spiritueux », figure au registre du commerce le 12 mars 1897 (n° 7938/1), puis à VII. Százház u. 23 (1898) et VIII. Tisza Kálmán tér 28 (1928). L'identité avec le nôtre est plausible, **non prouvée** : métier et adresses diffèrent des actes, et le nom n'était pas unique à Budapest (un Kramer Zsigmond × Berger Rozália, chef d'atelier, y est attesté en 1923). En outre, **les deux fac-similés archivés dans ce dépôt ne montrent pas son nom** : ce sont les pages voisines (p. 340 au lieu de 339 ; p. 313 au lieu de 383). À re-télécharger. L'« association avec Pánisz Sándor » est très probablement une lecture à cheval sur deux lignes du tableau : ce marchand de bois de Szentendre a sa propre inscription (n° 7910/1). À vérifier sur la bonne page.
+**[◐]** **VI. Szondy u. 96/a, magasinier, de 1906 environ à 1914 au moins** : neuf éditions de l'annuaire. C'est là que Mária et László auraient grandi. Fin 1915, un acte notarié le dit encore magasinier, sans doute de la **maison de gros Baruch Jeremiás**, V. Nagykorona u. 19 ([actes notariés](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
+
+**[◐]** **Négociant en alcools, puis cabaretier, avant l'épicerie : très probable.** Un Kramer Zsigmond tient un dépôt de liqueurs et spiritueux le 12 mars 1897 (registre du commerce, n° 7938/1), puis un cabaret au VII. Százház u. 23 ou 24 en 1898. L'[acte de mariage](actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) du 29 mars 1898 place notre Zsigmond **dans la même rue, au n° 39**, déjà épicier. Il s'installe ensuite VI. Fóthi út 29, et le cabaretier disparaît de l'annuaire. Seuls le numéro et le métier diffèrent. ⚠ Le Kramer Zsigmond du **VIII. Tisza Kálmán tér 28 (1928) est un boulanger, donc un homonyme**. ⚠ Les deux fac-similés archivés (registre de 1897, Tolnay 1898) montrent les pages voisines, sans son nom : à re-télécharger. L'« association avec Pánisz Sándor » est très probablement une lecture à cheval sur deux lignes du tableau.
+
+**[◐]** **Zsigmond et sa famille étaient voisins de la mère d'Ödön** : Zsófia habitait déjà le V. Lipót körút 11 en 1914, avant le mariage de 1918. Ödön et Mária se sont peut-être connus dans cet immeuble.
 
 **[✓]** **Domicile 1920 V. Lipót-körút 11**, partagé avec son gendre Ödön Majoros et sa fille Mária — *Annuaire téléphonique mai 1920*.
 
@@ -224,14 +248,16 @@ Sarolta est inhumée au cimetière israélite de Rákoskeresztúr (= Kozma utca)
 
 **[✓ source primaire image]** **László Kramer = Ladislas KANTOR** (et non *Cantor*), **né le 20 avril 1903**, fils de Kramer Zsigmond (« Sigismond Kramere », *sic*) et de Beck Sarolta (« Charlotte Beck »). **Profession à l'enregistrement : *técnico-químico* (chimiste)** — pas juriste ni médecin. Source : fiche de la *Delegacia Especializada de Estrangeiros*, São Paulo, **2 avril 1947** ; carteira n° **226 607** délivrée à **Rio de Janeiro le 10 février 1947**. ARK lisible sur la capture FamilySearch : [`1:1:QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z) (**accès restreint**, testé le 1.1.2027 ; le `69VG-XPNZ` cité auparavant était une erreur de copie). Image et transcription : [actes/archives-web/Kantor_Ladislas_DEE_1947.md](actes/archives-web/Kantor_Ladislas_DEE_1947.md).
 
+**[✓ source primaire image]** **Acte de naissance trouvé le 2 janvier 2027** : Budapest **VII.**, n° **1237**, VII. Aréna út 70, parents Kramer Zsigmond et Beck Sarolta. Deux mentions marginales : **conversion au catholicisme le 23 novembre 1940** (paroisse de Rákospalota MÁV-telep) et **changement de nom en Kántor**, décision ministérielle 219/1945, inscrite le 28 septembre 1945. L'identité László Kramer = Ladislas Kantor est donc **prouvée par l'acte lui-même**. Voir [actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md](actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md).
+
 **[◐ presse et annuaires, Hungaricana/Arcanum 2.5.2026]** **En Hongrie avant l'émigration** (« Kramer László » est un nom courant : chaque élément reste à rattacher avec certitude) :
 - **Évangélique Gimnázium de Budapest** 1913-1917 (5 années consécutives, annuaires confirmés)
 - **Okleveles vegyészmérnök** (ingénieur chimiste diplômé)
 - **Brevet hongrois n° 95816** déposé décembre 1927 (*Bányászati és Kohászati Lapok* 1928, *Vegyi Ipar* 1928)
 - ~~*Cégvezető* chez Klein és Fia, fêté pour ses 30 ans de carrière en octobre 1929~~ : **homonyme**, impossible pour un homme né en 1903.
 - Activités annexes savonnerie 1924-1928
-- **Mariage 16 décembre 1933** avec **Bokor Panni** (cf. §3.6 ci-dessous)
-- **Annuaire téléphonique Bp 1943** : « Kramer László dr, VII Vörösmarty u 7 »
+- **Mariage civil, 14 décembre 1933**, avec **Bokor Janka Anna, dite Panni** (voir plus bas)
+- **[✓]** **Annuaires de 1939, 1942 et 1943** : « Kramer László dr, VII Vörösmarty u 7 », ingénieur chimiste et **grossiste en produits chimiques** en 1939. C'est l'adresse de ses beaux-parents dans l'[acte de mariage](actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) : l'identification est donc sûre.
 - **[?]** « Kramer László + Kramer Mária, Szolnok, Baross u. 84 », liste de survivants (*Magyar Jövő* NY 1945-07-21) : identification **non établie**. Les deux noms sont courants, et Mária s'appelait officiellement Majoros Ödönné depuis 1918.
 
 **[◐ Új Kelet, Tel-Aviv, 1965-07-08]** **Adresse 1965 à São Paulo** : « R. Los Ingleses », soit la **Rua dos Ingleses** (Morro dos Ingleses, Bela Vista). Le journal l'appelle encore Kramer László : homonymie possible.
@@ -248,7 +274,9 @@ Sarolta est inhumée au cimetière israélite de Rákoskeresztúr (= Kozma utca)
 
 **[◐ témoignage Michel Majoros]** Ferenc Imre Majoros a visité les Kantor dans les années 1970-1980 et y a édité une traduction portugaise de son ouvrage *Convenções internacionais no campo do direito internacional privado*. L'œuvre source est probablement *Les conventions internationales en matière de droit privé* (Pedone, Paris, 1976). Pistes de localisation : [docs/notes-recherche/recoupement-bresil-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-bresil-pieces-michel-2026-05-02.md).
 
-**[✓]** **Mariage 16 décembre 1933 Budapest** avec **Bokor Panni** — fiançailles annoncées 30 avril 1933 (7 journaux) puis mariage 16.12.1933 (*Pesti Napló, Pesti Hírlap, Magyarság* 1933-12-17). Bokor Panni est la « dr. Kramer Lászlóné menye » du faire-part Beck Sarolta 1937. Identité civile et **sort inconnus** : la présomption de mort en 1944 reposait sur son absence d'une liste qui ne concerne peut-être pas la famille, et l'état civil laissé vide sur la fiche de 1947 ne prouve rien. Une identification Anna Bokor née Elek 1909 Újpest a été tentée puis invalidée — voir [docs/notes-recherche/CORRECTION-bokor-panni-anna-elek-2026-05-02.md](docs/notes-recherche/CORRECTION-bokor-panni-anna-elek-2026-05-02.md).
+**[✓ source primaire image]** **Mariage civil le 14 décembre 1933, Budapest V., n° 927**, avec **Bokor Janka Anna, dite « Panni »**, née à Budapest le **8 juin 1912**, fille de **Bokor Ernő** et de **Schmidl Katalin**, VII. Vörösmarty u. 7. **Ödön Majoros est témoin**, et László habite chez lui, V. Személynök u. 16. Trouvé le 2 janvier 2027 : [acte et transcription](actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md). Les journaux avaient annoncé le 16 décembre, peut-être la cérémonie religieuse.
+
+Les deux époux sont devenus catholiques le 23 novembre 1940, et elle signe elle-même la mention le 27 : c'est sa **dernière trace sûre**, avec la mention « dr. Kramer Lászlóné » du faire-part de 1937. **Sort ensuite inconnu** : rien ne prouve sa mort en 1944, ni son départ au Brésil. Les identifications à Anna Elek (1909) et à Bokor Magdolna (1914), d'Újpest, sont exclues par l'acte ([correction](docs/notes-recherche/CORRECTION-bokor-panni-anna-elek-2026-05-02.md)).
 
 **[?]** **Descendance brésilienne** (cousins au 2ᵉ-4ᵉ degré de Yannick) : à rechercher via cartórios de São Paulo (mariages post-1947), JUCESP, Hevra Kadisha São Paulo, Museu Judaico de São Paulo. Pistes documentées : [docs/notes-recherche/recoupement-bresil-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-bresil-pieces-michel-2026-05-02.md).
 
@@ -257,11 +285,9 @@ Sarolta est inhumée au cimetière israélite de Rákoskeresztúr (= Kozma utca)
 
 **[✓ confirmé par actes primaires]** Notre Krámer Zsigmond × Beck Sarolta a eu **2 enfants** :
 - **Krámer Mária** (Budapest **14 décembre 1898** – Budapest ~1983) — voir §3.3.
-- **Krámer László** = **Ladislas Kantor** (**20 avril 1903**, lieu à établir – São Paulo ?, date à établir) — voir §3.5.
+- **Krámer László** = **Ladislas Kantor** (Budapest VII., **20 avril 1903** – São Paulo ?, date à établir) — voir §3.5.
 
-Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pesti Hírlap* 17.5.1928, *Pesti Napló* 4.7.1937, acte civil décès Sarolta 1937, fiche DEE São Paulo 2.4.1947.
-
-**[?]** Lieu et acte de naissance de László (20 avril 1903) : à chercher dans les naissances de Budapest, **d'abord au VI. arrondissement**, où la famille habitait en 1898, puis au VII. et au V. — collection *Hungary, Civil Registration, 1895-1980* sur FamilySearch.
+Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pesti Hírlap* 17.5.1928, *Pesti Napló* 4.7.1937, acte civil décès Sarolta 1937, [acte de naissance de László 1903](actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md), fiche DEE São Paulo 2.4.1947.
 
 **[✗ piste fermée]** Une fiche FS [GXXH-TDT](https://www.familysearch.org/tree/person/details/GXXH-TDT) « Lea Kramér 1902 × Goldstein Jenő » avait été rattachée par erreur à notre Zsigmond. Vérification haute résolution de l'acte mariage 1936 : mère = **Keimovits Sarolta** (≠ Beck) → autre famille. Dossier complet déplacé en piste fermée : [docs/pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/](docs/pistes-fermees/lea-kramer-goldstein-mauvais-rattachement/).
 
@@ -326,7 +352,7 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 **[✓]** **Attaché à la légation de Hongrie à Varsovie 1948** — CArCoB PP 23.
 
-**[✓]** **Mariage 1948** Varsovie/Budapest avec Jurgita Smolski. **Divorce 1951** (acte primaire conservé par Michel ; motif : adultère du 13.9.1950).
+**[✓]** **Mariage 1948** Varsovie/Budapest avec Jurgita Smolski. **Divorce 1951** (acte primaire conservé par Michel ; motif : adultère du 13.9.1950). La même année, Ferenc donne procuration au Dr Ofner Sándor pour le procès ; il est employé et vit Pozsonyi út 3 ([actes notariés](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
 
 **[✓ témoignage direct]** **Demi-frère Gabor**, né ~juin 1951, fils de Ferenc et d'une autre femme. Vraisemblablement hérité de l'appartement de Pozsonyi út 3. Existence et descendance à investiguer (registre foncier BFL ; actes de naissance hongrois protégés 90 ans → accessibles 2041).
 
@@ -376,10 +402,18 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 |---|---|---|
 | `ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg` | FamilySearch | [ARK `1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3) |
 | `ODon-Majoros-deces-1966-Budapest-XIV-cert978-registre.jpg` | Scan famille (Michel Majoros, mai 2026) | Copie identique (même MD5) du fichier précédent, pas une seconde source |
+| `Mariage_Kramer_Zsigmond_Beck_Sarolta_1898-03-29_Budapest_VI_acte259.jpg` | FamilySearch `3:1:S3HY-D1Z7-NQX` (captures d'écran recadrées, 2.1.2027 ; à remplacer par l'image complète) | Mariage de Zsigmond et Sarolta, acte n° 259, film 4429775 image 115 |
 | `Mariage_Kramer_Gottler_1924-10-05_Budapest_acte1365.jpg` | FamilySearch `3:1:S3HY-6SP7-4LV` (Yannick, 1.1.2027) | Mariage de Kramer Sámuel, frère de Zsigmond, acte n° 1365, p. 459 |
+| `Montag_Jozsef_deces_1912-08-03_Budapest_VIII_acte2144.jpg` | FamilySearch `3:1:S3HT-6LX3-RHJ` (2.1.2027) | Décès de József Montag, père d’Ödön, acte n° 2144 ; capture à remplacer |
+| `Mariage_Kramer_Rozalia_Lermer_Salamon_1898-01-05_Budapest_VII_acte10.jpg` | FamilySearch `3:1:S3HY-DT97-3VB` (captures recadrées, 2.1.2027 ; à remplacer) | Premier mariage de Róza (= Sali), acte n° 10 |
+| `Mariage_Lermer_Maria_Margit_Tauch_Miklos_1933-12-17_Budapest_IX_acte982.jpg` | FamilySearch `3:1:S3HT-DRV9-L8S` (capture recadrée, 2.1.2027 ; à remplacer) | Mariage de Mária Lermer, fille de Róza, acte n° 982, avec mentions de 1953 |
 | `Mariage_Perlhafter_Kramer_Rozalia_1920-11-03_Budapest_acte1674.pdf` | FamilySearch `3:1:S3HT-DT73-GZB` (Yannick, 1.1.2027) | Mariage de Kramer Rozália (= Sali), sœur de Zsigmond, acte n° 1674, p. 358 |
 | `Deces_Kramer_Roza_Perlhefter_1933-12-20_Budapest_acte2349.pdf` | FamilySearch `3:1:S3HY-X49S-CZ3` (Yannick, 1.1.2027) | Décès de Kramer Róza (= Sali), sœur de Zsigmond, acte n° 2349, p. 392 |
-| `Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.jpg` | FamilySearch `3:1:33SQ-GPBX-9MFY` (Yannick, 1.1.2027) | Décès de Kramer Júlia, sœur de Zsigmond, acte n° 1211, p. 243 |
+| `Deces_Kramer_Julia_Frank_1962-10-21_Budapest_acte1211.pdf` | FamilySearch `3:1:33SQ-GPBX-9MFY` (Yannick, 1.1.2027) | Décès de Kramer Júlia, sœur de Zsigmond, acte n° 1211, p. 243 |
+| `Naissance_Kramer_Laszlo_1903-04-20_Budapest_acte1237.jpg` | FamilySearch `3:1:S3HY-DB19-4LB` (captures d'écran assemblées, 2.1.2027 ; à remplacer par l'image complète) | Naissance de László, acte n° 1237, p. 207, film 004429782 image 558 |
+| `Naissance_Kramer_Zoltan_1910-12-07_Budapest_II_acte2482.jpg` | FamilySearch `3:1:3QS7-894V-S6CF` (capture recadrée, 2.1.2027 ; à remplacer) | Naissance de Zoltán, fils d'Izsák et de Lőwinger Jozefa, acte n° 2482, film 007251810 image 208 |
+| `Deces_Kramer_Gyorgy_1924-01-22_Szeged_acte129.jpg` | FamilySearch `3:1:3QSQ-G9QF-9D34` (capture recadrée, 2.1.2027 ; à remplacer) | Décès de György, fils d'Izsák et de Lőwinger Paula, Szeged, acte n° 129 |
+| `Deces_Frank_Moricz_1933-10-01_Pestszenterzsebet_acte387.jpg` | FamilySearch (capture d'écran, 2.1.2027 ; à remplacer par l'image complète) | Décès de Frank Móricz, mari probable de Júlia, acte n° 387 |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p1.jpg` | Scan famille (Michel Majoros, mai 2026) | Acte civil n° 607, p. 203, Budapest V. (signatures, mentions marginales) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p2.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (vue de page) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p3.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (col. 1-7) |
@@ -450,6 +484,13 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 - [familysearch_tree_kramer_2026-04-25.md](docs/notes-recherche/familysearch_tree_kramer_2026-04-25.md) — arbre FS GXXH-YFJ et homonymes
 - [fs-tree-correction-gxxh-yfj-2026-05-02.md](docs/notes-recherche/fs-tree-correction-gxxh-yfj-2026-05-02.md) — audit + plan corrections profil GXXH-YFJ
 
+*Branche Kramer-Beck, recherches de janvier 2027* :
+- [catalogue-microfilms-budapest-2027-01-02.md](docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md) — quel microfilm FamilySearch pour quel arrondissement et quelle année, avec les films non indexés
+- [zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md) — mort de Zsófia, sa sœur Berta, son frère Arthur, leur père Fülöp, de Baja
+- [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915, Ödön et Mária en 1934, 1947 et 1951, divorce de Ferenc en 1951
+- [zsigmond-kramer-annuaires-1896-1928.md](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) — Zsigmond année par année dans les annuaires, et ses cinq homonymes
+- [isak-kramer-szeged-piste-2027-01-02.md](docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md) — Isák = Krammer Izsák de Szeged : presque certain, sans acte qui nomme ses parents
+
 *Pièces familiales du 2 mai 2026 (Michel Majoros)* :
 - [recoupement-fs-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-fs-pieces-michel-2026-05-02.md) — recoupement FS
 - [recoupement-hungaricana-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md) — recoupement Hungaricana ADT (magyarisation, témoins, etc.)
@@ -469,6 +510,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 *Ferenc Majoros (novembre 2026)* :
 - [ferenc-majoros-1948-1963-defection-2026-11-04.md](docs/notes-recherche/ferenc-majoros-1948-1963-defection-2026-11-04.md) — nyitottaktak.hu (ÁBTL), carrière aviation civile 1959-1963, défection Londres 1963
+- [abtl-demandes-ferenc-brouillons-2027-01-02.md](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md) — nouvelle loi hongroise sur les archives de la Sûreté de l'État, et brouillons des deux demandes
 
 *Côté Geelens-Smolskis* :
 - [geneanet_fgssoc_2026-04-25.md](docs/notes-recherche/geneanet_fgssoc_2026-04-25.md) — Geelens-Parisis-Stembert
@@ -493,12 +535,12 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 ### 9.1. À vérifier sur pièce
 
-1. **Acte de mariage Kramer × Beck** (Komárom ou Budapest, avant décembre 1898). L'acte de naissance de Zsigmond est trouvé : Nyitra, n° 89, 24.12.1871 (§3.1).
-2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884 (Arhiv Vojvodine / archives de Senta). La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
+1. **Kramer × Beck** — ✓ mariage trouvé : Budapest VI., 29 mars 1898, n° 259 ([acte](actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)). Restent la **naissance de Sarolta** (Komárom, 1873 ou 1874), le **décès de ses parents** (avant mars 1898) et celui d'**Ármin Kramer** (entre mars 1898 et novembre 1920).
+2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884. Écrire d'abord aux **Archives de Voïvodine, Novi Sad, fonds F.402** (copies israélites du Bács-Bodrog, 1844-1895) ; FamilySearch n'a que les registres catholiques. Détail : [fiche du testament de József](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md). La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
 3. **Décret de magyarisation Montag → Majoros = 26 août 1905** ✓ identifié dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság*) ; texte source à retrouver dans *Belügyi/Budapesti Közlöny 1905-08* (avec parents indiqués). Cf. §2.2.
-4. **Heiduska Zsófia** — lieu de naissance, relation au clan Heiduska de Zenta (Pejin 2003 + Arhiv Vojvodine).
+4. **Heiduska (Hajduska) Zsófia** — ✓ † 3.2.1933 ([note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Restent : son mariage vers 1883 et sa naissance vers 1860, absents des registres israélites de **Baja** pour les années lues (mariages 1882-1883, naissances 1859), donc à chercher à Novi Sad (F.402 : Kula, Újvidék, Zenta).
 5. **Décès Maria Kramer ~1983** (Kormányhivatal BFKH + Chevra Kadisha Síp utca 12).
-6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : demande de consultation à déposer (§5).
+6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md).
 7. **Acte de mariage Geelens × Parisis** (~1885 Verviers) pour confirmer Mathias Geelens × Marie Nokin comme parents.
 8. **Conversion du 25 novembre 1938** — registres de la paroisse luthérienne de la place Deák (certificats n° 1543-1544/1938) : parrains, lieu de naissance, et sort de Ferenc.
 9. **Service d'Ödön pendant la Première Guerre** — certificat n° 3328/1936, Hadtörténelmi Levéltár (Budapest).
@@ -507,6 +549,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 ### 9.2. Branches à poursuivre
 
 1. **Ladislas Kantor (= László Kramer) à São Paulo, et descendance** — direction § 3.5 :
+   (00) ⭐ **dossier de changement de nom Kramer → Kántor**, décision 219/1945. II. B.M., Magyar Nemzeti Levéltár : il peut nommer une épouse et donner l'adresse de 1945 ;
    (0) ⭐ **APESP** : demander une certidão des fiches de la *Delegacia Especializada de Estrangeiros* (1939-1984) au nom de Ladislas Kantor (n° 226.607) **et d'une éventuelle épouse Kantor** ; FamilySearch n'y donne plus accès ;
    (a) liste de passagers Rio 10.1.1947, Arquivo Nacional ([SIAN](https://sian.an.gov.br/)) ;
    (b) cartórios de mariage São Paulo capitale post-1947 (registrocivil.org.br) ;
@@ -514,12 +557,12 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
    (d) Hevra Kadisha São Paulo (cimetières israélites Butantã / Embu / Vila Mariana) — recherche d'inhumation ;
    (e) Centro de Memória du Museu Judaico de São Paulo ([museujudaicosp.org.br](https://museujudaicosp.org.br/)) — déposer un signalement ;
    (f) traduction portugaise de l'ouvrage de Ferenc Majoros à localiser (USP, FGV-SP, BN-BR, WorldCat) — peut révéler dédicace ou éditeur scientifique cousin.
-2. **Bokor Panni, épouse de Dr. Kramer László** (16.12.1933) — acte civil de mariage de Budapest à retrouver : il donnerait sa date de naissance et ses parents. Sort après 1937 inconnu.
+2. **Sort de Bokor Janka Anna (« Panni »), épouse de Dr. Kramer László, après novembre 1940** — l'[acte de mariage](actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) donne désormais sa naissance (Budapest, 8 juin 1912) et ses parents (Bokor Ernő × Schmidl Katalin). Demander à l'APESP une fiche **Kantor** à ces nom, date et filiation ; dossier de changement de nom 219/1945 ; registre de baptême de Rákospalota-MÁV-telep, nos 221 et 222/1940 ; acte de naissance de 1912 (non indexé).
 3. **Parents et fratrie de Kramer Ármin** (= Hermán) — Ujlak/Nyitraújlak/Veľké Zálužie. Les naissances d'avant 1850 ne sont pas numérisées sur FamilySearch, et les mariages 1851-1885 n'existent que sur film (DGS 4542027) : écrire au Štátny archív v Nitre. Cousinage avec les szinóbányai Kramer à écarter ou confirmer via les parents d'Ignácz Kramer 1789-1881. Autres Kramer de Nyitra, sans lien démontré : voir [docs/notes-recherche/cousinage-kramer-nyitra-2026-04-26.md](docs/notes-recherche/cousinage-kramer-nyitra-2026-04-26.md).
 4. **Demi-frère Gabor Majoros** — registre foncier Pozsonyi út 3, BFL, post-2041 (actes 90 ans).
 5. **Maryté Smolski (1890-1975 Kaunas)** — branche cousine lituanienne, descendance soviétique.
 6. **Branche Komárom Kramer** — Lővinger Mórné née Kramer Júlia (1827-1909), faire-part OSZK [handle 154194](http://hdl.handle.net/20.500.12346/154194). Possible parente lointaine d'Ármin Kramer.
-7. **Marishka, visiteuse début années 1980 à Marbisous (Belgique)** — visite chez Michel Majoros avec Maria Kramer + Ferenc Majoros ; **2 photos archivées** (`docs/Maria Kramer Ferenc Marishka visite Michel vers 1980 jardin.jpg`, `docs/Maria Kramer avec petit-enfant vers 1980 interieur.jpg`). Photo intérieure datée **juin 1980** ; sur la photo de jardin, Yannick lui-même (3 ans, né 1977) à droite avec Ferenc. Marishka apparaît **âgée** (~75-85 ans). Identité **inconnue** — l'hypothèse antérieure « = Lea Kramer » est **invalidée** par la correction 25.4.2026 nuit (Lea n'est pas notre famille, cf. §3.6). Hypothèses restantes : cousine germaine de Maria, d'abord une **fille de Júlia et de Frank Mór** (Júlia habitait Pozsonyi út 3 en 1962), ou une fille du **premier mariage** de Sámuel (divorcé avant 1924) ou de Róza (veuve avant 1920) ; ou autre parente non identifiée. Détails : [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md).
+7. **Marishka, visiteuse début années 1980 à Marbisous (Belgique)** — visite chez Michel Majoros avec Maria Kramer + Ferenc Majoros ; **2 photos archivées** (`docs/Maria Kramer Ferenc Marishka visite Michel vers 1980 jardin.jpg`, `docs/Maria Kramer avec petit-enfant vers 1980 interieur.jpg`). Photo intérieure datée **juin 1980** ; sur la photo de jardin, Yannick lui-même (3 ans, né 1977) à droite avec Ferenc. Marishka apparaît **âgée** (~75-85 ans). Identité **inconnue** — l'hypothèse antérieure « = Lea Kramer » est **invalidée** par la correction 25.4.2026 nuit (Lea n'est pas notre famille, cf. §3.6). **[?] Meilleure candidate : Mária Margit Lermer**, née à Budapest le 30 août 1907, fille de Róza et donc cousine germaine de Maria ; veuve en 1944, nommée Timár en 1953, elle aurait eu 72 ans en juin 1980 ([acte](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Restent possibles une fille de Júlia et de Frank Mór, ou du premier mariage de Sámuel. **À demander à Michel : « Timár » ou « Lermer » lui disent-ils quelque chose ?** Détails : [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md).
 8. **Inscription d'Ödön à Kolozsvár 1904-1908** (diplôme n° 913-1908/9) — direction § 2.2 :
    (a) **Arhivele Naționale ale României, Direcția Județeană Cluj** : fonds *Universitatea Regele Ferdinand I (Cluj)* ;
    (b) **Egyetemi Levéltár SZTE Szeged** : registres d'inscription rapatriés en 1919-1921 ;

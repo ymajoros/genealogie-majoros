@@ -57,7 +57,7 @@ La signature « Sekulés István » est en fait **Schöberl István**. Il n'y a 
 
 - **Naissance d'Ödön : 3 avril 1884.** L'acte de décès de 1966 donne la même date, avec le lieu (Zenta). Deux actes indépendants concordent ; le « 3 novembre 1888 » de la tradition orale est écarté. *Hypothèse* : il peut venir d'une lecture de l'acte voisin sur la même page (n° 608, époux né le 3 novembre 1889).
 - **Second prénom Eliás** : confirme la légende « Elyas » de l'album.
-- **Domicile commun** V. Lipót körút 11 dès le mariage, chez les parents de Mária.
+- **Domicile commun** V. Lipót körút 11 dès le mariage. C'est l'adresse des parents de Mária, mais aussi celle de **la mère d'Ödön dès 1914** (annuaire : « Montag Józsefné, *özv.* »).
 - **Profession** : *törvényszéki jegyző* (greffier de tribunal). La presse juridique relevée en 2026 le donne déjà greffier en 1914 et 1916 ; ce n'est donc pas un changement de carrière de 1918.
 - **Témoins** : les adresses relues (VIII. Rökk Szilárd u., V. Alkotmány u. 15) suppriment la contradiction de district relevée en 2026 (« Akácfa u. est dans le VII. »).
 
