@@ -14,6 +14,8 @@ Assez pour que quelqu'un d'autre la retrouve sans nous :
 - **La copie** : le fichier dans `actes/`, s'il existe.
 - **Les doutes de lecture** : mot incertain, date corrigée, page pâle.
 
+**Doubles recopiés.** Beaucoup de registres civils de Budapest sont des seconds exemplaires (*másodpéldány*), recopiés vers 1950, où les signatures portent *s. k.* On les note **A**, comme les autres registres officiels, en signalant la recopie : elle explique une faute de copie, et ses signatures ne prouvent rien.
+
 Une recherche **sans résultat** se consigne aussi : registre, années, images lues, trous, et ce qui n'a été vu que dans l'index.
 
 ## 2. Qualité de la source : A à E
