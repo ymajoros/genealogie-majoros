@@ -42,7 +42,20 @@ Sárfő est dans la région de Topoľčany, comme Pereszlény. L'emplacement exa
 
 ## Le nom Porész
 
-*Porész* est le nom de la mère de Jozefa dans l'acte de 1925. La recherche trouve deux « Poresz » dans le comitat : **Andreas** (n° 39) et **Josephus** (n° 42), à **Tőkés-Ujfalu** ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/)). Ils ne sont pas marqués comme juifs : **écartés**. Aucun Porges ni Porjes dans les pages lues de Bazin et de Czajla. Les Porjes que donne la lecture automatique sont à Varin et à Hunsdorf, loin de là ; leurs pages n'ont pas été lues.
+*Porész* est le nom de la mère de Jozefa dans l'acte de 1925. La recherche trouve deux « Poresz » dans le comitat : **Andreas** (n° 39) et **Josephus** (n° 42), à **Tőkés-Ujfalu** ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/)). Ils ne sont pas marqués comme juifs : **écartés**.
+
+**À Czajla, les Porjes s'appellent « Paris ».** Une première lecture les avait manqués, faute de chercher cette graphie. Deux foyers juifs, et deux seulement, portent ce nom dans le village :
+
+| Foyer | Ce que dit la page | Qui c'est |
+|---|---|---|
+| n° 194, **« Paris Isac Jud. »** | 2 personnes, 1 fils ; *quaestor* de 6e classe, c'est-à-dire petit marchand, sans doute de bœufs (*boum*). [page 20](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/5F930F048B7F4EAF8EBEC85CC0FDFE2A/), [page 21](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/C7C58A5EE0784D7AE4337F2F341148CF/) | **Isak Porjes**, marchand, né à Czajla vers 1776, mort à Bösing en 1860 **[◐ A · 4/5]** |
+| n° 229, **« Paris Filip Jud. »** | 2 personnes ; *mercator* de 6e classe, en marchandises de tout genre. [page 24](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/B1F87B84CBC044D62C09817F28333C7F/), [page 25](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/1EA31B7D52C3462A783DDB0C48CCE7D3/) | **Philip Porjes**, né vers 1802, père de Catharina, mort à Bösing en 1878 **[◐ A · 4/5]** |
+
+Deux prénoms, le village, la religion et le métier concordent : le même nom s'écrit donc *Porjes*, *Porges*, *Poris* ou *Paris* selon le greffier. Cela rend plus crédible que **« Porész »** soit encore une de ses formes. Cela ne dit rien de Julie.
+
+**À Felső-Elefánt**, près de Nyitra, deux autres foyers juifs : n° 42 **Israel « Pariz »** et n° 47 **Jos. « Pariz »**, 2 personnes chacun ; Israel a une bête, Jos. loge dans la maison d'un noble ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/A320E9D7BEA1494E386C19E438E7DE23/), [page 7](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/73ABB18A878B44C9AD9989995DC30F49/)). Julie pourrait venir de là aussi bien que de Czajla **[? A · 1/5]**.
+
+**Ailleurs.** Un Salamon Porjes vit à Hunsdorf, communauté juive du Szepes, trop loin pour nous ([page 3](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/24A80992BA75439ED6F1C73A5B0263D2/)). Les « Pariz » et « Paris » de Diószeg (nos 137, 222 et 225) et celui de Szets (n° 22) ne sont pas marqués comme juifs : écartés. Restent non lus : les Porjes que la lecture automatique donne à Varin, les Porges de Kunszentmárton et de Pridvorje, et « Parisz » à Rudno-Lehota.
 
 ## Suites possibles
 
@@ -63,4 +76,8 @@ Sárfő est dans la région de Topoľčany, comme Pereszlény. L'emplacement exa
 | Isac Braun est un proche de Salamon Braun | même village, même milieu | A | **2/5** | aucune parenté écrite |
 | Le mari de Gizella est Philipp, Israel ou Joachim Kramer | nom et comitat | A | **1/5** | simple liste de candidats |
 | Le prénom de Joachim Kramer, à Vozokány | page 6 | A | **3/5** | l'image et la lecture automatique diffèrent (« Josephus ») |
+| « Paris Isac », n° 194 de Czajla, est Isak Porjes | pages 20 et 21 ; [décès de 1860](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) | A | **4/5** | prénom, village, religion et métier concordent ; le nom est écrit autrement |
+| « Paris Filip », n° 229 de Czajla, est Philip Porjes | pages 24 et 25 ; mariage de sa fille en 1857, décès de 1878 | A | **4/5** | mêmes raisons |
+| Philip est le fils d'Isak | mêmes pages | A | **3/5** | seuls foyers de ce nom au village, 26 ans d'écart ; aucun acte ne le dit |
+| Les « Pariz » de Felső-Elefánt sont des Porjes | page 6 | A | **2/5** | même nom entendu, même religion ; aucun lien écrit |
 | Les Poresz de Tőkés-Ujfalu sont parents de Jozefa | page 6 | A | **0/5** | foyers non juifs |
