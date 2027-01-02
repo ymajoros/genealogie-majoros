@@ -37,7 +37,21 @@ Film 004632866, image [`3:1:939N-358J`](https://www.familysearch.org/ark:/61903/
 
 ## Ce que ces actes établissent
 
-1. **[✓] L'ascendance de [Laure Guilmin](Delacharlerie_Guilmin_1897.md)** : Théodore × Élise Legrand ; François Joseph Guilmin × Marie Joseph Delsart ; Adolphe Legrand × Rosalie Mouchart ; Dieudonné Joseph Legrand × Marie Françoise Jaume ; Emmanuel Joseph Mouchart × Françoise Joseph André.
+1. **[✓ A · 5/5] L'ascendance de [Laure Guilmin](Delacharlerie_Guilmin_1897.md)** : Théodore × Élise Legrand ; François Joseph Guilmin × Marie Joseph Delsart ; Adolphe Legrand × Rosalie Mouchart ; Dieudonné Joseph Legrand × Marie Françoise Jaume ; Emmanuel Joseph Mouchart × Françoise Joseph André, ces deux derniers à **[◐ A · 4/5]** car ils étaient morts en 1842.
 2. **L'histoire se répète.** En 1871, Élise se marie sans l'accord de son père, après un acte respectueux. En 1897, Élise et Théodore refusent à leur tour leur accord à leur fille Laure, qui emploie le même moyen.
 3. Élise naît sept semaines après le mariage de ses parents.
-4. **Deux corrections à l'arbre `fgssoc`** : le mariage de 1842 est du 28 décembre, non du 18 ; Rosalie Mouchart est née à Marchienne-au-Pont, non à Monceau, d'après son acte de mariage.
+4. **Deux écarts avec l'arbre `fgssoc`.** Le mariage de 1842 est du 28 décembre, non du 18 **[✓ A · 5/5]**. Rosalie Mouchart serait née à Marchienne-au-Pont, non à Monceau, d'après son acte de mariage **[◐ A · 4/5]**.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Adolphe Legrand épouse Rosalie Mouchart le 28.12.1842 | mariage n° 5 ; table du registre | A | **5/5** | acte direct, et la table concorde |
+| Théodore Guilmin épouse Élise Legrand le 29.11.1871 | mariage n° 36 | A | **5/5** | acte direct, lu sur l'image |
+| Élise est la fille d'Adolphe et de Rosalie | mariage de 1871 | A | **5/5** | le père, vivant, reçoit l'acte respectueux |
+| Théodore est le fils de François Joseph Guilmin et de Marie Joseph Delsart | mariage de 1871 | A | **5/5** | la mère est présente |
+| Adolphe est le fils de Dieudonné Legrand et de Marie Françoise Jaume | mariage de 1842 | A | **5/5** | la mère est présente |
+| Rosalie est la fille d'Emmanuel Mouchart et de Françoise André | mariage de 1842 | A | **4/5** | les deux parents sont morts |
+| Naissances de 1812, 1813, 1840 et 1843 | dates citées aux mariages | A | **4/5** | actes de naissance cités, pas vus |

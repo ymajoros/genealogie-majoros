@@ -29,6 +29,19 @@
 
 ## Ce que l'acte établit
 
-1. **[✓] Les parents des deux époux**, donc une génération de plus au-dessus de Jean Henri Joseph Gueur, né en 1821. Le lien avec lui est prouvé par [son acte de décès de 1885](Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md).
-2. **[✓] Le nom s'écrivait Gheur** à Wandre et à Verviers. La forme Gueur apparaît avec l'installation en Hainaut.
-3. **L'arbre en ligne `fgssoc` est à corriger** : il date le mariage du 9 janvier 1818, ce qui est impossible puisque le père de l'époux, mort en septembre, est dit défunt. Pour l'époux, il donne le 20 avril 1793 : c'est peut-être le jour de la naissance, veille du baptême **[?]**. Pour l'épouse, il donne le 23 octobre 1793 à Melen ; ce peut être le baptême qu'on n'avait pas retrouvé en 1818 **[?]**.
+1. **[✓ A · 5/5] Les parents des deux époux**, donc une génération de plus au-dessus de Jean Henri Joseph Gueur, né en 1821. Le lien avec lui vient de [son acte de décès de 1885](Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md) **[◐ A · 4/5]**.
+2. **[✓ A · 5/5] Le nom s'écrivait Gheur** à Wandre et à Verviers. La forme Gueur apparaît avec l'installation en Hainaut.
+3. **L'arbre en ligne `fgssoc` est à corriger** : il date le mariage du 9 janvier 1818, ce qui est impossible puisque le père de l'époux, mort en septembre, est dit défunt. Pour l'époux, il donne le 20 avril 1793 : c'est peut-être le jour de la naissance, veille du baptême **[◐ A · 3/5]**. Pour l'épouse, il donne le 23 octobre 1793 à Melen ; ce peut être le baptême qu'on n'avait pas retrouvé en 1818 **[? E · 2/5]**.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ils se marient à Verviers le 9.12.1818 | mariage, folio 55 | A | **5/5** | acte direct, lu sur l'image |
+| Jean Laurent Joseph est le fils de Jean Joseph Gheur et d'Anne Catherine Moureau | le même acte ; son baptême de 1793 | A | **5/5** | deux actes indépendants concordent |
+| Catherine est la fille de Jean Demarche et de Marie Louise Neujean | le même acte | A | **5/5** | les deux parents sont présents |
+| Il est né le 20 ou le 21.4.1793 à Wandre | baptême du 21 ; mariage ; arbre `fgssoc` | A | **4/5** | baptisé le 21 ; le baptême ne dit pas s'il est né la veille |
+| Elle est née à Tignée le 25 ou le 26.7.1794 | acte de notoriété cité au mariage | A | **3/5** | mémoire de témoins, 24 ans après ; l'arbre donne une autre date |
+| Ses parents à lui sont morts à Wandre en 1818 et 1816 | dates citées au mariage | A | **4/5** | actes de décès cités, pas vus |

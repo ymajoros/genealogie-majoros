@@ -544,11 +544,11 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 **Pédigrees consolidés** :
 - [docs/famille_kramer_zsigmond_arbre_2026-04-25.md](docs/famille_kramer_zsigmond_arbre_2026-04-25.md) — pédigree Kramer-Beck consolidé
 - [docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md](docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md) — découverte Brunn Jozefa = mère biologique
-- [docs/famille_gueur.md](docs/famille_gueur.md) — branche maternelle : ascendance Gueur et François sur actes, comparée à l'arbre de Françoise Gueur
+- [docs/famille_gueur.md](docs/famille_gueur.md) — branche maternelle : ascendance Gueur et François sur actes, comparée à l'arbre de Françoise Gueur. Couples mariés de 1803 à 1918 **[✓ A · 5/5]** pour la plupart ; jonction avec Lucien Gueur et avec la Charente **[◐ A · 3/5]**
 
 **Pistes ouvertes** :
 - [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md) — visiteuse Bruxelles 1980, identification
-- [docs/recherche_Marie_Bondarenko.md](docs/recherche_Marie_Bondarenko.md) — branche Delacharlerie (côté maternel Françoise Gueur)
+- [docs/recherche_Marie_Bondarenko.md](docs/recherche_Marie_Bondarenko.md) — branche Delacharlerie (côté maternel Françoise Gueur) ; son mari est Georges, né à Anseremme en 1875 **[◐ B · 4/5]**
 
 **Notes de recherche détaillées** ([docs/notes-recherche/](docs/notes-recherche/)) :
 

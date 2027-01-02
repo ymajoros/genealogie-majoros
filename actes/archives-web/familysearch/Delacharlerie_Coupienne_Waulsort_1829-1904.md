@@ -45,6 +45,20 @@ Cinq actes de Waulsort (Namur), lus sur l'image le 2 janvier 2027. Ils fixent le
 
 ## Ce que ces actes établissent
 
-1. **[✓] Trois générations à Waulsort** : Pierre × Magdelaine Delobbe, Augustin (vers 1765-1829) × Catherine Pirlot, Henri Joseph (vers 1806-1904) × Henriette Coupienne.
-2. **[✓] Les parents d'Henriette** : Toussaint Coupienne et Antoinette Guilmin.
+1. **Trois générations à Waulsort** : Henri Joseph (1806-1904) × Henriette Coupienne, fils d'Augustin (vers 1765-1829) × Catherine Pirlot **[✓ A · 5/5]**, lui-même fils de Pierre × Magdelaine Delobbe **[◐ B · 4/5]**.
+2. **[✓ A · 5/5] Les parents d'Henriette** : Toussaint Coupienne et Antoinette Guilmin.
 3. **Les arbres en ligne sont à corriger** : `fgssoc` et [delacharlerie.monrezo.be](https://delacharlerie.monrezo.be/arbre/n1483.htm) font mourir Henri Joseph le 25 juillet 1904. Le second date la mort d'Augustin du 25 janvier 1829, d'après l'acte de mariage de 1832. La mort d'Henriette en 1885 manque dans les deux.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ils se marient à Waulsort le 26.4.1832 | mariage | A | **5/5** | acte direct, lu sur l'image |
+| Henri Joseph est le fils d'Augustin et de Catherine Pirlot | le même acte ; son décès | A | **5/5** | la mère est présente, et deux actes concordent |
+| Henriette est la fille de Toussaint Coupienne et d'Antoinette Guilmin | le même acte ; son décès | A | **5/5** | les deux parents sont présents |
+| Augustin est le fils de Pierre et de Magdelaine Delobbe | extrait de son acte de décès | B | **4/5** | extrait officiel, parents déclarés par des proches ; les arbres concordent |
+| Augustin est mort le 21.1.1829 | le même extrait | B | **4/5** | le mariage de 1832 dit le 25 ; l'acte du 22 exclut cette date |
+| Henriette meurt le 30.3.1885 | décès n° 5 de 1885 | A | **5/5** | acte direct, lu sur l'image |
+| Henri Joseph meurt le 27.8.1904 | décès n° 5 de 1904 | A | **5/5** | acte direct ; les deux arbres se trompent |

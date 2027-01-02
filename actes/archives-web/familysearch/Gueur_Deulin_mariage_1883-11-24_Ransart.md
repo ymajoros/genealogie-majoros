@@ -25,6 +25,18 @@
 
 ## Ce que ces actes établissent
 
-1. **[✓] Les quatre parents du couple.** C'est la pièce qui relie Camille Gueur à Jean Henri Joseph Gueur : sa naissance à Châtelineau (1859) et le mariage de ses parents (1857) ne sont pas sur FamilySearch. [L'acte de décès de Jean Henri Joseph](Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md) donne la génération suivante.
-2. **[✓] Le nom s'écrit Gueur** dès cette génération. Le grand-père se mariait encore sous le nom de Gheur ([Verviers, 1818](Gheur_Demarche_mariage_1818-12-09_Verviers.md)).
-3. **L'arbre `fgssoc` a raison pour Irma** : le 26 mai 1858, et non le 20 comme le dit son acte de mariage. Pour Camille, il donne le 6 mars 1859 et l'acte le 7 ; son acte de naissance n'a pas pu être lu **[?]**.
+1. **[✓ A · 5/5] Les quatre parents du couple.** C'est la pièce qui relie Camille Gueur à Jean Henri Joseph Gueur : sa naissance à Châtelineau (1859) et le mariage de ses parents (1857) ne sont pas sur FamilySearch. [L'acte de décès de Jean Henri Joseph](Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md) donne la génération suivante.
+2. **[✓ A · 5/5] Le nom s'écrit Gueur** dès cette génération. Le grand-père se mariait encore sous le nom de Gheur ([Verviers, 1818](Gheur_Demarche_mariage_1818-12-09_Verviers.md)).
+3. **L'arbre `fgssoc` a raison pour Irma** : le 26 mai 1858, et non le 20 comme le dit son acte de mariage. Pour Camille, il donne le 6 mars 1859 et l'acte le 7 ; son acte de naissance n'a pas pu être lu **[◐ A · 3/5]**.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ils se marient à Ransart le 24.11.1883 | mariage n° 42 | A | **5/5** | acte direct, lu sur l'image |
+| Camille est le fils de Jean Henri Joseph Gueur et de Désirée Roisin | le même acte | A | **5/5** | les deux parents sont présents et signent |
+| Irma est la fille de Léandre Deulin et d'Agnès Piérard | le même acte ; sa naissance | A | **5/5** | les parents sont présents, et deux actes concordent |
+| Irma est née le 26.5.1858 | naissance n° 39 de 1858 | A | **5/5** | acte direct, déclaré par le père ; le « 20 » du mariage est une erreur |
+| Camille est né à Châtelineau le 7.3.1859 | mariage de 1883 | A | **3/5** | cet acte se trompe pour Irma, et l'arbre donne le 6 |

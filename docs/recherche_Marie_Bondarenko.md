@@ -19,11 +19,11 @@ Familles alliées : Delacharlerie, Fries. Mortuaire : 33 rue Ernest Charles, Mar
 
 ## Mise à jour du 2 janvier 2027 : qui est Georges, et où chercher
 
-- **[✓] Georges Alphonse Louis Joseph Delacharlerie est né à Anseremme le 20 avril 1875**, fils de Frédéric Henri, marchand brasseur, et de Fanny Félicie Lambert ([acte n° 11, lu sur l'image](../actes/archives-web/familysearch/Delacharlerie_Georges_naissance_1875-04-20_Anseremme.md)).
-- **[◐] C'est bien le mari de Marie Bondarenko.** Deux arbres en ligne le disent : `fgssoc` (Geneanet) et la [fiche de delacharlerie.monrezo.be](https://delacharlerie.monrezo.be/arbre/n1546.htm), qui écrit « Bendarenko ». Aucun acte lu ne le prouve.
-- **[◐] Le couple existait déjà en 1919.** `fgssoc` le cite d'après le faire-part de décès de **Louis Delacharlerie**, frère de Georges. Nous n'avons pas vu ce faire-part.
-- **[◐] Louis est mort à Kazan, en Russie, en 1919.** Les deux arbres s'accordent sur le lieu, mais pas sur le jour : 23 juillet pour `fgssoc`, 27 mars pour monrezo.be.
-- **[?] Georges a donc pu rencontrer Marie dans l'Empire russe**, où au moins un de ses frères vivait, et s'y marier avant 1919. Dans ce cas, l'acte de mariage n'est pas en Belgique. L'hypothèse d'une immigrée arrivée à Marcinelle dans les années 1920 (§ 4) devient peu probable.
+- **[✓ A · 5/5] Georges Alphonse Louis Joseph Delacharlerie est né à Anseremme le 20 avril 1875**, fils de Frédéric Henri, marchand brasseur, et de Fanny Félicie Lambert ([acte n° 11, lu sur l'image](../actes/archives-web/familysearch/Delacharlerie_Georges_naissance_1875-04-20_Anseremme.md)).
+- **[◐ B · 4/5] C'est bien le mari de Marie Bondarenko.** Deux arbres en ligne le disent : `fgssoc` (Geneanet) et la [fiche de delacharlerie.monrezo.be](https://delacharlerie.monrezo.be/arbre/n1546.htm), qui écrit « Bendarenko ». Aucun acte lu ne le prouve.
+- **[◐ D · 3/5] Le couple existait déjà en 1919.** `fgssoc` le cite d'après le faire-part de décès de **Louis Delacharlerie**, frère de Georges. Nous n'avons pas vu ce faire-part.
+- **[◐ D · 3/5] Louis est mort à Kazan, en Russie, en 1919.** Les deux arbres s'accordent sur le lieu, mais pas sur le jour : 23 juillet pour `fgssoc`, 27 mars pour monrezo.be.
+- **[? D · 2/5] Georges a donc pu rencontrer Marie dans l'Empire russe**, où au moins un de ses frères vivait, et s'y marier avant 1919. Dans ce cas, l'acte de mariage n'est pas en Belgique. L'hypothèse d'une immigrée arrivée à Marcinelle dans les années 1920 (§ 4) devient peu probable.
 
 **Cherché sans résultat ce jour** : archives en ligne (OpenArchives) pour Bondarenko en Belgique : un seul mariage, à Saint-Gilles en 1907, sans rapport. Presse belge (BelgicaPress) : aucune page ne réunit les deux noms. Les pages qui associent Delacharlerie à Kazan (1895) ou à Ekaterinoslav (1898) sont des coïncidences.
 
@@ -74,3 +74,15 @@ Statistiquement, filière 2 la plus probable pour un couple formé à Marcinelle
 - https://en.geneanet.org/fonds/individus/?go=1&nom=BONDARENKO
 - https://www.aghb.org/section/charleroi/
 - https://www.arch.be/ (Archives de l'État belge)
+
+## Sources et certitude
+
+[Barème](SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Le tableau porte sur la mise à jour du 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Georges Delacharlerie est né à Anseremme le 20.4.1875 | naissance n° 11, image lue | A | **5/5** | acte direct |
+| Il est le mari de Marie Bondarenko | faire-part de 1933 ; arbres `fgssoc` et monrezo.be | B | **4/5** | le faire-part le nomme parmi les frères et la sœur de Louis ; aucun acte de mariage lu |
+| Le couple existait en 1919 | arbre `fgssoc`, qui cite un faire-part | D | **3/5** | faire-part pas vu |
+| Louis est mort à Kazan en 1919 | les deux mêmes arbres | D | **3/5** | même lieu, mais deux dates ; l'un a pu copier l'autre |
+| Georges et Marie se sont connus en Russie | déduction des deux lignes précédentes | D | **2/5** | aucun document ne le dit |

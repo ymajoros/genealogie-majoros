@@ -25,6 +25,19 @@
 
 ## Ce que ces actes établissent
 
-1. **[✓] Une génération de plus** : Pierre Pillorget × Antoinette Mayoux, et Jean Lanoix × Anne Reynaud.
+1. **[✓ A · 5/5] Une génération de plus** : Pierre Pillorget × Antoinette Mayoux, et Jean Lanoix × Anne Reynaud.
 2. Le nom de la mère est écrit Rainaud, celui de son frère **Reynaud** : c'est la même famille.
 3. L'arbre `fgssoc` donne la naissance de Catherine au 11 janvier 1825. C'est la date de la déclaration : son acte de naissance la dit née la veille, le 10, comme l'acte de mariage.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ils se marient à La Rochefoucauld le 17.10.1843 | mariage | A | **5/5** | acte direct, lu sur l'image |
+| Pierre est le fils de Pierre Pillorget et d'Antoinette Mayoux | le même acte | A | **5/5** | la mère est présente |
+| Catherine est la fille de Jean Lanoix et d'Anne Reynaud | le même acte ; sa naissance | A | **5/5** | deux actes concordent |
+| Catherine est née le 10.1.1825 | naissance n° 3 de 1825 | A | **5/5** | acte direct, déclaré par le père |
+| Pierre est né le 7.2.1817 | date citée au mariage | A | **4/5** | acte de naissance cité, pas vu |
+| Ils sont les parents du marié de Vilhonneur (1868) | naissance de 1846 ; mariage de 1868 | A | **5/5** | mêmes noms, même date de naissance |

@@ -64,11 +64,29 @@ Registre 3 E 163/16, [vue 50](https://lasource.archives.lacharente.fr/ark:/61904
 
 ## Ce que ces actes établissent
 
-1. **[✓] L'ascendance de Louise Rougier** : Pierre × Jeanne Bouquet, puis François × Marie Nivelle, puis François × Jeanne Brouillet et Paul Nivelle × Marie Dumontet.
-2. **[✓] Jeanne Bouquet est fille naturelle** de Marie Bouquet. Son père est inconnu : la branche s'arrête là.
+1. **[✓ A · 5/5] L'ascendance de Louise Rougier**, née en 1878 : Pierre × Jeanne Bouquet, puis François × Marie Nivelle, puis François × Jeanne Brouillet et Paul Nivelle × Marie Dumontet.
+2. **[✓ A · 5/5] Jeanne Bouquet est fille naturelle** de Marie Bouquet. Son père est inconnu : la branche s'arrête là.
 3. **L'arbre `fgssoc` avait raison** sur la naissance de Pierre, le 13 avril.
 4. **François Rougier était soldat** à son mariage ; l'arbre ne le disait pas.
 
 ## Le mariage de Louise reste introuvable
 
-Louise épouse Jean Pillorget avant août 1897. Les tables décennales de Gond-Pontouvre (3 E 163/14, [vues 205](https://lasource.archives.lacharente.fr/ark:/61904/s00552b5fdd08624/dao/0/205) à [207](https://lasource.archives.lacharente.fr/ark:/61904/s00552b5fdd08624/dao/0/207)) ne montrent **aucun Pillorget de 1893 à 1898**. Bordeaux non plus : voir [la fiche du couple](Gueur_Pillorget_1890-1918.md).
+**[◐ A · 3/5] Que cette Louise soit la femme de Jean Pillorget** n'est dit par aucun acte lu. L'arbre `fgssoc` l'affirme et l'âge concorde.
+
+Louise épouse Jean Pillorget avant août 1897. Les tables décennales de Gond-Pontouvre (3 E 163/14, [vues 205](https://lasource.archives.lacharente.fr/ark:/61904/s00552b5fdd08624/dao/0/205) à [207](https://lasource.archives.lacharente.fr/ark:/61904/s00552b5fdd08624/dao/0/207)) ne montrent **aucun Pillorget de 1893 à 1898**. Bordeaux et Angoulême non plus : voir [la fiche du couple](Gueur_Pillorget_1890-1918.md).
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| François Rougier épouse Marie Nivelle le 8.5.1837 | mariage n° 2 | A | **5/5** | acte direct, lu sur l'image |
+| Leurs parents : Rougier × Brouillet, Nivelle × Dumontet | le même acte | A | **5/5** | les quatre parents sont présents |
+| Pierre, leur fils, est né le 13.4.1841 | naissance n° 5 ; table de l'année | A | **5/5** | acte direct ; le « 14 » du mariage est le jour de la déclaration |
+| Pierre épouse Jeanne Bouquet le 17.5.1864 | mariage n° 10 | A | **5/5** | acte direct, lu sur l'image |
+| Jeanne est la fille naturelle de Marie Bouquet | le même acte | A | **5/5** | la mère est présente, aucun père n'est nommé |
+| Jeanne est née à Saint-Mathieu le 26.1.1844 | date citée au mariage | A | **4/5** | acte de naissance cité, pas vu |
+| Louise, leur fille, est née le 9.10.1878 | naissance n° 50 | A | **5/5** | acte direct, lu sur l'image |
+| Jeanne meurt au Pontouvre le 11.3.1908 | décès n° 15 | A | **5/5** | acte direct, lu sur l'image |
+| Cette Louise est la femme de Jean Pillorget | âge en 1897 ; arbre `fgssoc` | A | **3/5** | aucun acte ne le dit |
