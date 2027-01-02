@@ -37,4 +37,6 @@ L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament l
 
 **Les parents de József seraient donc Montag Lajos et Klein Róza. [◐]** L'autre lecture, un remariage avec une Klein Róza, suppose la mort ou le divorce de Zsófia avant 1912. L'acte de 1918 et l'annuaire de 1914 vont contre.
 
+**Plus haut ?** Deux foyers Montag juifs vivent à Zenta en 1828, ceux de **Josephus** et de **Franciscus**. L'un d'eux est peut-être le père de Lajos **[? A · 2/5]** ([recensement de 1828](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
+
 **Ce qui trancherait** : l'acte de mariage de József et Zsófia (Zenta ou environs, vers 1883), la naissance de József (vers 1861), ou son dossier de succession (Budapest, Ve arrondissement, n° 1912. Pv. V. 569).
