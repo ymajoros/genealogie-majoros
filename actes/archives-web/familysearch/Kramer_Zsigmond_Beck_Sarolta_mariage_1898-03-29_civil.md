@@ -61,6 +61,6 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
 | Zsigmond épouse Beck Sarolta le 29 mars 1898, Budapest VI. | acte n° 259, film 4429775 image 115, lu sur l'image | A | 5/5 | acte direct ; registre non indexé, trouvé en lisant les pages |
 | Zsigmond est né à Nyitraújlak le 24 décembre 1871, fils d'Ármin et de Braun Jozefa | le même acte, déclaré par lui | A | 5/5 | de première main, et conforme au registre de Nyitra |
 | Ármin et Jozefa vivaient encore le 29 mars 1898 | le même acte : *néhai* n'est écrit que pour les parents de l'épouse | A | 5/5 | absence de mention, mais systématique dans ce registre, et vérifiée ligne à ligne |
-| Sarolta est née à Komárom en 1874 | le même acte (année seule) | A | 3/5 | de seconde main ; son acte de décès de 1937 et le registre de Komárom donnent plutôt 1868 — contradiction non résolue |
+| Sarolta est née à Komárom en 1874 | le même acte (année seule) | A | 3/5 | de seconde main ; son acte de décès de 1937 (64 ans) donne 1873, et le registre de Komárom 1868, si Sali est bien Sarolta : contradiction non résolue |
 | Zsigmond est le cabaretier de la Százház utca | annuaires de Budapest 1898, lus sur l'image | B | 3/5 | même rue, même année, numéro différent ; aucun acte ne les relie |
 | Les signatures sont autographes | second exemplaire du registre, recopié vers 1950 | A | 0/5 | les signatures y sont des copies (*s. k.*) |

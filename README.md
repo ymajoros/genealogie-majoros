@@ -204,9 +204,9 @@ Qualité de la source (A à E) et certitude de la conclusion (0 à 5) : [docs/SO
 **[✓ source primaire image]** Le registre juif de **Komárom**, lu page à page, complète la famille ([les Beck de Komárom](actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md)) :
 - **Lipót Beck**, voiturier, né vers 1819 en **Russie**, meurt à Komárom le **10 juillet 1894** ; **Mari Rausnitz**, née vers 1830 à **Dunaszerdahely**, y meurt le **7 août 1882**.
 - **Six enfants** : József (1854, nommé Békesi en 1881), **Rosi** (1857, ⚭ Alois Dukesz, d'Érsekújvár, en 1875), **Béla** (1859), **Leni** (1861), Ignác (1864) et **Sali** (13 août 1868).
-- **[◐]** **Sali est très probablement Sarolta** : aucune autre fille possible au registre. Elle se serait rajeunie de cinq ou six ans, puisque ses actes la disent née en 1873 ou 1874. Quatre autres Sarolta ou Sára Beck nées vers 1868 sont écartées, deux sur l'image et deux d'après l'index.
-- **[?]** **Rosi était peut-être morte, ou séparée, avant mi-1883** : un Alajos Dukes d'Érsekújvár, son mari ou un homonyme, a un fils avec Hani Wiener en mars 1884.
-- **[✗]** **« Steiner Zsigmondné Beck Juli »** n'est pas de la famille : elle est fille de Károly Beck et d'Antónia Wellisch.
+- **[◐ A · 3/5]** **Sali est très probablement Sarolta** : aucune autre fille possible au registre. Elle se serait rajeunie de cinq ou six ans, puisque ses actes la disent née en 1873 ou 1874. Quatre autres Sarolta ou Sára Beck nées vers 1868 ne conviennent pas : deux sont écartées sur l'image, deux d'après l'index seulement.
+- **[? A · 2/5]** **Rosi était peut-être morte, ou séparée, avant mi-1883** : un Alajos Dukes d'Érsekújvár, son mari ou un homonyme, a un fils avec Hani Wiener en mars 1884.
+- **[✗ A · 0/5]** **« Steiner Zsigmondné Beck Juli »** n'est pas de la famille : elle est fille de Károly Beck et d'Antónia Wellisch.
 - **Origine de Lipót et parents de Mari** : toujours inconnus. Leur mariage n'est dans aucun registre lu ; les deux exemplaires de Dunaszerdahely n'ont rien de janvier 1854 à novembre 1856.
 
 Décès Sarolta † 1937 : Find a Grave [`Q2WB-XD57`](https://www.familysearch.org/ark:/61903/1:1:Q2WB-XD57) « Sarolta Beck Kramer, Burial 1937 Budapest ».
