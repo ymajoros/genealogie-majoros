@@ -101,9 +101,11 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 **[✓ source primaire]** **Décret de magyarisation Montag → Majoros publié le 26 août 1905** dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság* du 1905-08-26) : *« kk. **Montag Ödön zentai illetőségű, ugyanottani lakos** családi nevének **Majorosra** kért átváltoztatása engedélyeztetett »*. **kk. = kiskorú** (mineur : moins de 24 ans) ; lieu **Zenta** (Senta, Vojvodine). Recoupements complets : [docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md).
 
 **Carrière à Budapest** :
+- **1911-1916** : avocat stagiaire (*ügyvédjelölt*), IV. Károly körút 18, puis V. Falk Miksa u. 19 (annuaires).
 - **1918** : avocat (`ügyvéd`), officier de réserve impérial-royal, *hadbíró* (auditeur militaire) — *Az Est* 30.4.1918 (avis de fiançailles avec Krámer Mariska).
 - **10 décembre 1918** : **mariage** avec Kramer Mária à Budapest V. ; *törvényszéki jegyző* (greffier de tribunal), domicilié V. Lipót körút 11, comme elle. Acte civil n° **607** (p. 203). Témoins : Dr Bajor Dezső et Dr Fazekas Imre. Voir [actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md](actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md).
 - **1920** : domicile **V. Lipót-körút 11** partagé avec son beau-père Zsigmond Kramer (*Annuaire téléphonique 1920*).
+- **1934** : avocat (acte notarié, [note](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
 - **3 août 1945** : nommé *tanácselnök* (président de chambre) du Tribunal de Budapest par le ministre de la Justice — communiqué MTI / *Külföldi-Belföldi Hírek* 3.8.1945 p. 14.
 - **Mars 1948** : confirmé en fonction, **V. Pozsonyi út 3**, tél. 120-284 — *Annuaire téléphonique mars 1948 p. 197*. Ferenc a sa propre ligne d'annuaire à la même adresse et au même numéro (§5).
 
@@ -176,7 +178,7 @@ Décès Sarolta † 1937 : Find a Grave [`Q2WB-XD57`](https://www.familysearch.o
 
 **[✓ source primaire]** **Épicier** (*fűszerkereskedő*), VI. Fóthi út 29, en décembre 1898 ; **magasinier** (*raktárnok*), VII. Aréna út 70, en avril 1903 ([naissance de László](actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md)) ; **employé privé** (*magántisztviselő*), V. Lipót körút 11, à son décès en 1928. Les [annuaires de Budapest](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) confirment les deux premières adresses, de 1899 à 1904.
 
-**[◐]** **VI. Szondy u. 96/a, magasinier, de 1906 environ à 1914 au moins** : neuf éditions de l'annuaire. C'est là que Mária et László auraient grandi.
+**[◐]** **VI. Szondy u. 96/a, magasinier, de 1906 environ à 1914 au moins** : neuf éditions de l'annuaire. C'est là que Mária et László auraient grandi. Fin 1915, un acte notarié le dit encore magasinier, sans doute de la **maison de gros Baruch Jeremiás**, V. Nagykorona u. 19 ([actes notariés](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
 
 **[◐]** **Négociant en alcools, puis cabaretier, avant l'épicerie ?** Un Kramer Zsigmond tient un dépôt de liqueurs et spiritueux le 12 mars 1897 (registre du commerce, n° 7938/1), puis un cabaret au VII. Százház u. 23 ou 24 en 1898. Il disparaît de l'édition suivante, au moment où l'épicier de la Fóthi út apparaît. L'identité est **probable, non prouvée** ; l'acte de mariage avec Sarolta trancherait. ⚠ Le Kramer Zsigmond du **VIII. Tisza Kálmán tér 28 (1928) est un boulanger, donc un homonyme**. ⚠ Les deux fac-similés archivés (registre de 1897, Tolnay 1898) montrent les pages voisines, sans son nom : à re-télécharger. L'« association avec Pánisz Sándor » est très probablement une lecture à cheval sur deux lignes du tableau.
 
@@ -469,6 +471,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 *Branche Kramer-Beck, recherches de janvier 2027* :
 - [catalogue-microfilms-budapest-2027-01-02.md](docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md) — quel microfilm FamilySearch pour quel arrondissement et quelle année, avec les films non indexés
+- [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915, Ödön et Mária en 1934, 1947 et 1951
 - [zsigmond-kramer-annuaires-1896-1928.md](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) — Zsigmond année par année dans les annuaires, et ses cinq homonymes
 - [isak-kramer-szeged-piste-2027-01-02.md](docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md) — Isák = Krammer Izsák de Szeged ? piste non prouvée
 

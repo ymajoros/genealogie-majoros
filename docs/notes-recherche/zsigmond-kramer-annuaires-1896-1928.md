@@ -20,7 +20,7 @@
 
 **[✓]** Fóthi út 29 est l'adresse de l'acte de [naissance de Mária](../../actes/archives-web/familysearch/Kramer_Maria_naissance_1898_civil.md) (décembre 1898). Aréna út et *raktárnok* sont ceux de l'acte de [naissance de László](../../actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md) (avril 1903).
 
-**[◐]** Le *raktárnok* de la Szondy utca est très probablement lui : même métier, rare pour ce nom, et aucun autre Zsigmond magasinier. **La famille aurait donc habité VI. Szondy utca 96/a de 1906 environ à 1914 au moins.** C'est là que Mária et László auraient grandi.
+**[◐]** Le *raktárnok* de la Szondy utca est très probablement lui : même métier, rare pour ce nom, et aucun autre Zsigmond magasinier. **La famille aurait donc habité VI. Szondy utca 96/a de 1906 environ à 1914 au moins.** C'est là que Mária et László auraient grandi. Fin 1915, un [acte notarié](actes-notaries-famille-2027-01-02.md) cite Kramer Zsigmond, *raktárnok*, à l'adresse de la maison de gros Baruch Jeremiás, V. Nagykorona u. 19.
 
 ## Le négociant en alcools de 1897 : sans doute lui
 
