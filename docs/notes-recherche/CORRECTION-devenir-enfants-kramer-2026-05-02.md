@@ -78,7 +78,7 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 | 1 | **Netti** | 7.5.1865 | inconnu | — |
 | 2 | **Regi** | 5.3.1867 | inconnu (NON = Krámer Róza, qui est Sali) | ❌ hypothèse réfutée le 1.1.2027 |
 | 3 | **Sigmund/Zsigmond** ⭐ | 24.12.1871 | = notre Zsigmond †16.5.1928 (Kozma 15/31/20) | ✅ acte civil 1928 |
-| 4 | **Sali** | 15.7.1873 | = Perlhäfter Fábiánné Kramer Róza / Rozália †20.12.1933 (Kozma 38/B/59/7) | ✅ [acte de mariage 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
+| 4 | **Sali** | 15.7.1873 | = Perlhäfter Fábiánné Kramer Róza / Rozália †20.12.1933 (Kozma 38/B/59/7) | ✅ [premier mariage, 1898](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md) ; [acte de mariage 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
 | 5 | **Julie** | 1.1.1877 | = Frank Mórné Krámer Júlia †21.10.1962 (Kozma 38/D/33/26) | ✅ Kozma + faire-part |
 | 6 | **Isák** | 11.12.1878 | inconnu (NON = Krämer Izsák Hoffmann †1957) ; **piste : Krammer Izsák de Szeged**, déporté en 1944 | ❓ [non prouvé](isak-kramer-szeged-piste-2027-01-02.md) |
 | 7 | **Adolf** | 12.8.1881 | inconnu (NON = Krámer Ármin Deutsch †1927) | ❌ hypothèse réfutée par acte civil |

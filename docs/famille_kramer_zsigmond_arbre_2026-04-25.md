@@ -67,7 +67,9 @@ L'arbre FamilySearch [`G5QQ-JFY`](https://www.familysearch.org/tree/person/detai
   - József Békési (1854 – DCD) ([`G5QQ-PN3`](https://www.familysearch.org/tree/person/details/G5QQ-PN3)) — note : « Békési » est probablement la magyarisation de « Beck »
   - Ignác Beck (1864 – 1934) ([`GSFV-3DY`](https://www.familysearch.org/tree/person/details/GSFV-3DY))
 
-### 3.1. Filiation confirmée par l'acte de décès de Sarolta
+### 3.1. Filiation confirmée par les actes de mariage et de décès de Sarolta
+
+**[✓ source primaire]** L'[acte de mariage](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) du 29 mars 1898 (Budapest VI., n° 259) la dit née à Komárom en 1874, fille de « néhai Beck Lipót » et « néhai Rausnitz Mária ». **Ses deux parents étaient donc morts avant cette date.**
 
 **[✓ source primaire]** L'acte n° 226 de juillet 1937 nomme « néhai Beck Lipót » et « néhai Rauschnitz Mária ». Le prénom « Jozefa » de l'index de 1928 est celui de la mère de Zsigmond.
 
@@ -97,7 +99,7 @@ Sources convergentes (Pesti Hírlap 17.5.1928, Pesti Napló 4.7.1937, acte déc�
 
 1. ~~Image originale de l'acte 785~~ : lue, mère = Brunn Jozefa.
 2. ~~Acte de naissance de Kramer Zsigmond~~ : trouvé, Nyitra n° 89, 24.12.1871.
-3. **Décès de Kramer Ármin** (entre 1881 et 1928), à Ujlak, Nyitra ou Budapest.
+3. **Décès de Kramer Ármin**, entre le 29 mars 1898 ([mariage de Zsigmond](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)) et le 3 novembre 1920 (mariage de Rozália), à Ujlak, Nyitra ou Budapest.
 4. ~~Faire-part de Beck Nina~~ : sans objet.
 7. **Tombeau de Kramer Zsigmond** — cimetière Kozma utca, Budapest (base MACSE).
 

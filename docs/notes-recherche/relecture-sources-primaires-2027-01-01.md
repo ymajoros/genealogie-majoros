@@ -43,7 +43,7 @@ Document nouveau, fourni par Yannick le 1er janvier 2027 : l'[acte de mariage de
 
 ### 1.8. Róza est Sali
 
-L'[acte de mariage de Kramer Rozália](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) (3 novembre 1920), aussi fourni par Yannick, la fait naître le **15 juillet 1873** de Kramer Ármin et Braun Jozefa : c'est la date de Sali au registre d'Ujlak. « Regi = Róza » est réfuté. Elle était **veuve** : son premier mariage est, avec celui de Sámuel, la meilleure piste de cousins germains de Mária. Quatre des huit enfants sont désormais suivis jusqu'à l'âge adulte.
+L'[acte de mariage de Kramer Rozália](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) (3 novembre 1920), aussi fourni par Yannick, la fait naître le **15 juillet 1873** de Kramer Ármin et Braun Jozefa : c'est la date de Sali au registre d'Ujlak. « Regi = Róza » est réfuté. Elle était **veuve** : son [premier mariage](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md), trouvé le 2 janvier 2027, donne neuf cousins germains de Mária. Quatre des huit enfants sont désormais suivis jusqu'à l'âge adulte.
 
 ### 1.9. Júlia vivait à Pozsonyi út 3
 

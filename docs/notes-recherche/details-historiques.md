@@ -116,7 +116,7 @@ Ferenc et Ödön ont chacun leur ligne, à la même adresse et avec le **même n
 
 > ⚠ **Attribution ramenée à [?] le 1er janvier 2027.** Les deux fac-similés archivés (D.1 et D.2) ne sont **pas les bonnes pages** : aucun Kramer Zsigmond n'y figure. Les extraits ci-dessous ne reposent donc que sur des lectures en ligne et de l'OCR d'avril 2026. Par ailleurs, les actes d'état civil donnent au nôtre d'autres métiers et d'autres adresses : **épicier** (*fűszerkereskedő*) à VI. Fóthi út 29 en 1898, **employé privé** (*magántisztviselő*) à V. Lipót körút 11 en 1928. Le nom n'était pas unique à Budapest (voir §F). L'identité reste plausible, non prouvée.
 >
-> **Mise à jour du 2 janvier 2027 : [◐] probable.** Le cabaretier de la Százház utca (1898) disparaît des annuaires quand l'épicier de la Fóthi út y apparaît (1899). Détail : [annuaires 1896-1928](zsigmond-kramer-annuaires-1896-1928.md).
+> **Mise à jour du 2 janvier 2027 : [◐] très probable.** Le 29 mars 1898, notre Zsigmond habite VII. Százház u. 39 ([acte de mariage](../../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)), et sa sœur Róza au n° 21. Le cabaretier de la Százház utca (1898) disparaît des annuaires quand l'épicier de la Fóthi út y apparaît (1899). Détail : [annuaires 1896-1928](zsigmond-kramer-annuaires-1896-1928.md).
 
 **[?]** Un **Kramer Zsigmond, négociant en alcools à Budapest** — liqueurs, rhum, cognac et divers (*likőr, rum, cognac és különféle*) — apparaît dans trois publications (consultation Hungaricana du 19 avril 2026) :
 
