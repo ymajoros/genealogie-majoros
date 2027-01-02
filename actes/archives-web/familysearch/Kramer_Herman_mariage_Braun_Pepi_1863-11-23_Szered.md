@@ -24,7 +24,7 @@
 
 **Schintau** est le nom allemand de **Sempte**, aujourd'hui Šintava, sur l'autre rive du Vág, en face de Szered. **Csoporna** est **Sopornya**, aujourd'hui Šoporňa, le village voisin. Ce n'est pas Csöpöny (Čepeň) : le même rabbin écrit « N. Csöpöny » pour ce village, trois lignes plus haut, et « Csopornya » pour une autre mariée en juin 1864.
 
-## Est-ce notre couple ? [◐ presque certain]
+## Est-ce notre couple ? [◐ A · 4/5, presque certain]
 
 1. **Les prénoms.** Herman est le prénom d'Ármin dans tous les registres juifs. Pepi est la forme courante de Josefine ou Jozefa.
 2. **L'âge de Jozefa.** Elle meurt à 85 ans en novembre 1925 : elle est née vers 1840, et avait 23 ans en 1863.
@@ -44,4 +44,17 @@
 ## Pistes
 
 - **Naissance d'Ármin**, vers 1837, et celle de Jozefa, vers 1840 : les naissances conservées de Szered commencent en 1845 dans les volumes vus.
-- **Le nom de jeune fille de Julie Braun** : « Porész » n'a été trouvé dans aucun registre de Szered ni de Galánta.
+- **Le nom de jeune fille de Julie Braun** : « Porész » n'a été trouvé dans aucun registre de Szered ni de Galánta. Une [piste à Bösing](Braun_de_Schintau_Sempte_1825-1893.md), sans preuve.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Herman Kramer, de Sopornya, épouse Pepi Braun, de Schintau, le 23.11.1863 | registre juif de Szered, n° 16 de 1863, deux copies | A | **5/5** | acte direct, lu sur les deux copies |
+| **Ce couple est Ármin et Jozefa** | cet acte, les naissances d'Ujlak, le décès de 1925 | A | **4/5** | prénoms, âge, date et villages concordent ; l'acte ne nomme pas les parents |
+| « Csoporna » est Sopornya | même acte, comparé aux autres pages du même rabbin | A | **4/5** | le rabbin distingue ce village de Csöpöny |
+| Jozefa est née vers 1840 | 23 ans en 1863, 85 ans en 1925 | A | **4/5** | deux âges indépendants concordent ; l'année exacte manque |
+| Ármin est né vers 1837 | 26 ans en 1863 | A | **3/5** | un seul âge déclaré |
+| Ármin venait de Sopornya | même acte | A | **4/5** | vaut autant que l'identité du couple ; c'est un domicile, pas forcément un lieu de naissance |
