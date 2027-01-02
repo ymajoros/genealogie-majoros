@@ -22,7 +22,7 @@ Relevé des étiquettes et lecture sur l'image, 2 janvier 2027. Les volumes s'ou
 
 | Inventaire | Film et images | Villages | Contenu | Lu pour nous |
 |---|---|---|---|---|
-| **2090** | 4542025, 512-624 | Nitra, Janíkovce, Podhorany, Veľký Lapáš, Kolíňany, Hrnčiarovce, Golianovo, **Veľké Zálužie (Ujlak)**, Mlynárce, Veľký Cetín, Paňa | N 1850-1871 | en partie |
+| **2090** | 4542025, 512-624 | Nitra, Janíkovce, Podhorany, Veľký Lapáš, Kolíňany, Hrnčiarovce, Golianovo, **Veľké Zálužie (Ujlak)**, Mlynárce, Veľký Cetín, Paňa | N 1850-1871, classées par initiale | en partie ; **lettre P en entier** (images 580-582) : un seul Porjes |
 | 2091 | 4542025, 625-643 | Horné et Dolné Krškany | N 1850-80, M 1855-56, D 1851-57 | M |
 | **2092** | 4542025, 644-665 | Kolíňany, Čitáre, Ladice, **Horné Obdokovce (commune de Paczolaj)**, Pohranice, Žirany, Jelenec, Neverice | N 1850-70, M 1852-71, D 1851-70 | **M et D en entier : aucun Kramer** |
 | 2093 | 4542025, 666-674 | Sokolníky, Mechenice, Bádice | N 1851-71, M 1858 et 1864, D 1853-59 | M |
@@ -37,6 +37,21 @@ Relevé des étiquettes et lecture sur l'image, 2 janvier 2027. Les volumes s'ou
 | 2120 | 4542028 | Koniarovce, Jelšovce, Hrušovany, Výčapy | N, M et D 1874-85 | non |
 
 Un index par nom et par localité ferme le film 4542028. Un volume de décès de 1867 à 1871 est marqué « soumis à restriction » quand on l'ouvre depuis la liste ; il n'a pas été essayé autrement.
+
+## Hors de Nitra : les registres juifs les plus proches de Topoľčany
+
+Liste relevée dans la collection 1554443 le 2 janvier 2027. **Il n'y a aucun registre juif de Topoľčany, de Partizánske ni de Hlohovec.** Les plus proches :
+
+| Registre | Film et images | Contenu | Lu pour nous |
+|---|---|---|---|
+| **Bánovce nad Bebravou** | 005363605, 403 env.-597 | N, M et D 1851-1885 | index interrogé sur tout le film : Porges, 6 mentions, voir [les Porjesz](../../actes/archives-web/familysearch/Porjesz_de_Tokes-Ujfalu_1796-1904.md) ; Kramer, 2 mentions, sans lien connu |
+| Bánovce nad Bebravou | 005363605, 598-664 | N 1886-1900 | même recherche |
+| **Nové Mesto nad Váhom**, Inv. 1613 | 004528736, à partir de 621 | N 1830-1883, avec des lacunes | deux pages (1839 et 1841) |
+| **Prievidza** | non relevé | N 1852-1892 | non |
+
+Les deux Kramer de Bánovce (image 510, [`3:1:33SQ-G11T-99C7`](https://www.familysearch.org/ark:/61903/3:1:33SQ-G11T-99C7)) : **Samuel Kramer**, 31 ans, marchand à St Marton, fils de **Josef et de Leonora Schlesinger**, se marie à Bán le 30 juin 1874 (n° 11) ; **Hanni Kramer**, de Kotesov, est la mère d'Adolf Milch, marié le 24 novembre 1874 (n° 19).
+
+**Deux pièges de méthode.** La liste des personnes indexées d'une image s'arrête à douze, même si la page en compte trente : elle ne prouve aucune absence. La recherche par nom limitée à un film (`q.filmNumber`) couvre, elle, tout ce qui est indexé. Mais l'index a ses propres trous : une absence y vaut moins qu'une lecture de l'image.
 
 ### Ce que les mariages de Nyitra de 1856 à 1873 donnent
 
