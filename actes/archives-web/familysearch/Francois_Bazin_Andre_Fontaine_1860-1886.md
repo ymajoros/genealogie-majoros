@@ -55,7 +55,22 @@ Image [`3:1:9Q97-Y999-29J`](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y99
 
 ## Ce que ces actes établissent
 
-1. **[✓] La chaîne Gaston François → Hippolyte François × Louise Bazin → leurs quatre parents**, acte par acte.
-2. **[✓] Louise Bazin est née hors mariage**, sous le nom de sa mère, puis a été reconnue et légitimée en 1863. Une recherche de sa naissance au nom de Bazin ne donne donc rien.
-3. **[✓] Célestin Bazin était lui aussi un enfant naturel** : il porte le nom de sa mère, et aucun acte lu ne nomme son père.
+1. **[✓ A · 5/5] La chaîne Gaston François → Hippolyte François × Louise Bazin → leurs quatre parents**, acte par acte.
+2. **[✓ A · 5/5] Louise Bazin est née hors mariage**, sous le nom de sa mère, puis a été reconnue et légitimée en 1863. Une recherche de sa naissance au nom de Bazin ne donne donc rien.
+3. **[◐ A · 4/5] Célestin Bazin était lui aussi un enfant naturel** : il porte le nom de sa mère, et aucun acte lu ne nomme son père.
 4. Les dates données par l'arbre Geneanet `fgssoc` pour ces personnes sont confirmées.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Louise est née le 2.10.1860, fille naturelle de Christophorine André | naissance n° 75 | A | **5/5** | acte direct, lu sur l'image |
+| Célestin Bazin la légitime en épousant sa mère le 18.2.1863 | mariage n° 2 ; mention en marge de 1860 | A | **5/5** | deux actes concordent |
+| Célestin est le fils naturel d'Espérante Bazin | mariage de 1863 | A | **4/5** | la mère est morte ; naissance de 1834 pas vue |
+| Espérante est la fille d'Hippolyte Bazin et de Louise Mathieu | mariage de 1863 | A | **4/5** | tous sont morts ; dates de décès citées |
+| Christophorine est la fille de Jean Joseph André et de Catherine Dumont | mariage de 1863 | A | **5/5** | la mère est présente |
+| Hippolyte François épouse Louise le 23.5.1885 | mariage n° 17 | A | **5/5** | acte direct, lu sur l'image |
+| Gaston, leur fils, est né le 10.9.1886 | naissance n° 82 | A | **5/5** | acte direct, lu sur l'image |
+| Janine François (1925) est la fille de Gaston | arbre familial `fgssoc` | E | **2/5** | aucun acte lu ne le dit ; son acte de naissance n'est pas en ligne |

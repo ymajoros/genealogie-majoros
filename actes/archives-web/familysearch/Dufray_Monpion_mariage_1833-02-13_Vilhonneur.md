@@ -25,6 +25,20 @@
 
 ## Ce que ces actes établissent
 
-1. **[✓] Les parents de chacun** : Jean Dufray × Marguerite Chabrout (Chabroux), et Jean Monpion × Marie Melingue.
+1. **[✓ A · 5/5] Les parents de chacun** : Jean Dufray × Marguerite Chabrout (Chabroux), et Jean Monpion × Marie Melingue.
 2. Ce couple est celui des parents de **Marguerite Dufray**, présents à [son mariage en 1868](Pillorget_Dufray_mariage_1868-05-21_Vilhonneur.md). Jean Monpion y assistait encore, à 83 ans.
 3. L'arbre `fgssoc` fait mourir Jean Dufray le 1ᵉʳ décembre 1821. L'acte de 1833 dit le 2 ; l'acte de décès n'a pas été lu.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ils se marient à Vilhonneur le 13.2.1833 | mariage n° 7 | A | **5/5** | acte direct, lu sur l'image |
+| Pierre est le fils de Jean Dufray et de Marguerite Chabroux | le même acte | A | **5/5** | la mère est présente |
+| Marie est la fille de Jean Monpion et de Marie Melingue | le même acte ; son décès | A | **5/5** | les parents sont présents, et deux actes concordent |
+| Ils sont les parents de Marguerite, mariée en 1868 | mariage de 1868 ; décès de 1891, déclaré par le gendre | A | **5/5** | deux actes concordent |
+| Ils sont nés le 2.12.1809 et le 3.6.1814 | dates citées au mariage | A | **4/5** | actes de naissance cités, pas vus |
+| Marie meurt le 16.4.1891, Marguerite le 2.5.1894 | décès n° 3 de 1891 et n° 2 de 1894 | A | **5/5** | acte direct, lu sur l'image |
+| Jean Dufray est mort le 2.12.1821 | date citée au mariage | A | **3/5** | acte de décès pas vu, et l'arbre donne le 1ᵉʳ |

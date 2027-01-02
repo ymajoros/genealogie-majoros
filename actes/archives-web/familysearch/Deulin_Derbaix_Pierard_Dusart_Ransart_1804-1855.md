@@ -45,7 +45,21 @@ Les deux époux ont signé.
 
 ## Ce que ces actes établissent
 
-1. **[✓] L'ascendance d'Agnès Piérard** et celle de Léandre Deulin, sur deux générations chacune.
+1. **[✓ A · 5/5] L'ascendance d'Agnès Piérard** et celle de Léandre Deulin, sur deux générations chacune.
 2. **Léandre Deulin s'est marié trois fois.** Il a épousé deux sœurs Piérard l'une après l'autre, ce que la loi n'autorisait alors qu'avec une dispense du roi. Irma, la grand-mère de Lucien Gueur, naît du troisième mariage. L'arbre `fgssoc` ne connaît que celui-là : **les deux premiers n'y figurent pas**.
-3. **[✓] Les dates de l'arbre `fgssoc` sont exactes** pour les trois mariages et pour les quatre naissances lues dans les actes de 1810 et de 1855. Il ne donne pas la mort de Marie Anne Pierart, en 1794.
-4. Lambert Piérard, colporteur en 1810, est bourgmestre de Ransart vers 1850 selon `fgssoc` **[◐]**. En 1855, le bourgmestre qui signe au registre (actes n° 4, 14) est Edouard Piérard, et sa signature ressemble de près à celle du frère de la mariée **[◐]**.
+3. **[✓ A · 5/5] Les dates de l'arbre `fgssoc` sont exactes** pour les trois mariages et pour les quatre naissances lues dans les actes de 1810 et de 1855. Il ne donne pas la mort de Marie Anne Pierart, en 1794.
+4. Lambert Piérard, colporteur en 1810, est bourgmestre de Ransart vers 1850 selon `fgssoc` **[? E · 2/5]**. En 1855, le bourgmestre qui signe au registre (actes n° 4, 14) est Edouard Piérard, et sa signature ressemble de près à celle du frère de la mariée **[◐ A · 3/5]**.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Léandre épouse Agnès Piérard le 12.9.1855 | mariage n° 13 | A | **5/5** | acte direct, lu sur l'image |
+| Léandre est le fils d'Antoine Deulin et de Marie Thérèse Derbaix | le même acte ; leur mariage de 1804 | A | **5/5** | le père est présent |
+| Agnès est la fille de Lambert Piérard et de Marie Joseph Dusart | le même acte ; leur mariage de 1810 | A | **5/5** | les deux parents sont présents |
+| Léandre s'était déjà marié deux fois | le même acte ; dispense royale | A | **5/5** | la dispense s'explique par son deuxième mariage |
+| Lambert épouse Marie Joseph Dusart le 20.1.1810 ; parents des deux époux | mariage de 1810 | A | **5/5** | les deux pères sont présents |
+| Antoine épouse Marie Thérèse Derbaix le 14.11.1804 ; parents des deux époux | mariage du 23 brumaire an XIII | A | **5/5** | trois des quatre parents sont présents |
+| Marie Anne Pierart est morte le 16.7.1794 | acte de décès cité au mariage de 1804 | A | **4/5** | acte cité, pas vu |

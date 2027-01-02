@@ -29,7 +29,20 @@ Image [`3:1:9Q97-Y99S-N1G`](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y99
 
 ## Ce que ces actes établissent
 
-1. **[✓] Les parents d'Auguste** sont Frédéric Henri (ailleurs Henri Frédéric) Delacharlerie et Fanny Lambert. C'est aussi le couple nommé dans la [naissance de Georges en 1875](Delacharlerie_Georges_naissance_1875-04-20_Anseremme.md).
-2. **[✓] Suzanne est la fille d'Auguste et de Laure**, née quatre mois et demi après leur mariage. Cela peut expliquer le refus des parents Guilmin **[?]** : l'acte n'en donne pas la raison.
-3. **Auguste est né le 4 septembre 1868**, comme le dit l'arbre Geneanet `fgssoc`. L'arbre `monrezo` donne le 12 septembre.
-4. Deux frères d'Auguste sont témoins **[◐]** : Frédéric et Fernand. Le lien de parenté n'est pas écrit, mais les noms, les âges et le domicile concordent.
+1. **[✓ A · 5/5] Les parents d'Auguste** sont Frédéric Henri (ailleurs Henri Frédéric) Delacharlerie et Fanny Lambert. Ils se sont [mariés à Anseremme en 1861](Delacharlerie_Lambert_Anseremme_1835-1871.md). C'est aussi le couple nommé dans la [naissance de Georges en 1875](Delacharlerie_Georges_naissance_1875-04-20_Anseremme.md).
+2. **[✓ A · 5/5] Suzanne est la fille d'Auguste et de Laure**, née quatre mois et demi après leur mariage. Cela peut expliquer le refus des parents Guilmin **[? A · 2/5]** : l'acte n'en donne pas la raison.
+3. **[✓ A · 5/5] Auguste est né le 4 septembre 1868**, d'après [son acte de naissance](Delacharlerie_Lambert_Anseremme_1835-1871.md) et comme le dit l'arbre Geneanet `fgssoc`. L'arbre `monrezo` donne le 12 septembre.
+4. Deux frères d'Auguste sont témoins **[◐ A · 4/5]** : Frédéric et Fernand. Le lien de parenté n'est pas écrit, mais les noms, les âges et le domicile concordent.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ils se marient à Monceau le 5.6.1897 | mariage n° 33 | A | **5/5** | acte direct, lu sur l'image |
+| Auguste est le fils de Frédéric Henri et de Fanny Lambert | le même acte ; sa naissance | A | **5/5** | les parents sont présents, et deux actes concordent |
+| Laure est la fille de Théodore Guilmin et d'Élise Legrand | le même acte | A | **5/5** | les parents sont vivants et reçoivent un acte respectueux |
+| Suzanne, leur fille, est née le 24.10.1897 | naissance n° 175 | A | **5/5** | acte direct, lu sur l'image |
+| Frédéric et Fernand sont des frères d'Auguste | témoins du mariage | A | **4/5** | parenté non écrite ; noms et âges concordent |
+| Suzanne est la femme de Gaston François et la mère de Janine | arbre familial `fgssoc` | E | **2/5** | mariage de 1923 et naissance de 1925 pas en ligne |

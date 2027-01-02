@@ -25,7 +25,20 @@
 
 ## Ce que ces actes établissent
 
-1. **[✓] L'ascendance de Jean Pillorget**, le coiffeur de Bordeaux, sur deux générations.
-2. **[✓] Pierre Pillorget père est mort en Algérie**, à Gastu (aujourd'hui dans la wilaya de Skikda). L'arbre `fgssoc` donnait la date sans le lieu.
+1. **[✓ A · 5/5] L'ascendance de Jean Pillorget**, né à Vilhonneur en 1870, sur deux générations. Qu'il soit le coiffeur de Bordeaux est seulement probable **[◐ A · 3/5]** : voir [la fiche du couple](Gueur_Pillorget_1890-1918.md).
+2. **[◐ A · 4/5] Pierre Pillorget père est mort en Algérie**, à Gastu (aujourd'hui dans la wilaya de Skikda). L'arbre `fgssoc` donnait la date sans le lieu. L'acte de décès est à chercher dans l'état civil d'Algérie (Archives nationales d'outre-mer).
 3. **Le prénom de la mère** est Catherine : elle signe ainsi, et c'est celui de son mariage de 1843. L'officier a écrit Marguerite par erreur.
 4. Une famille de **carriers** : le père, le fils et un oncle exercent ce métier.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ils se marient à Vilhonneur le 21.5.1868 | mariage n° 1 | A | **5/5** | acte direct, lu sur l'image |
+| Pierre est le fils de Pierre Pillorget et de Catherine Lanoix | le même acte ; sa naissance de 1846 | A | **5/5** | la mère est présente, et deux actes concordent |
+| Marguerite est la fille de Pierre Dufray et de Marie Monpion | le même acte | A | **5/5** | les deux parents sont présents |
+| Jean, leur fils, est né le 11.2.1870 | naissance n° 1 de 1870 | A | **5/5** | acte direct, lu sur l'image |
+| Ce Jean est le coiffeur de Bordeaux | âge en 1897 ; arbre `fgssoc` | A | **3/5** | aucun acte ne le dit |
+| Pierre père est mort à Gastu le 9.9.1865 | date et lieu cités au mariage de son fils | A | **4/5** | acte de décès cité, pas vu |

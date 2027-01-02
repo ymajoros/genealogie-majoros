@@ -40,11 +40,28 @@ Archives Bordeaux Métropole, BORDEAUX 2 E 425, [vue 161](https://archives.borde
 
 ## Ce que ces actes établissent
 
-1. **[✓] Camille Gueur est le fils de Camille Gueur et d'Irma Deulin**, Jeanne la fille de Jean Pillorget et de Louise Rougier. Les deux filiations figurent dans l'acte de naissance et dans l'acte de mariage.
-2. **Camille était à l'armée en août 1918** : il lui fallait l'autorisation de son commandant de compagnie. L'acte ne nomme pas son unité. Belge, il dépendait sans doute de l'armée belge **[◐]** ; son dossier est à chercher au Musée royal de l'Armée, à Bruxelles.
+1. **[✓ A · 5/5] Camille Gueur est le fils de Camille Gueur et d'Irma Deulin**, Jeanne la fille de Jean Pillorget et de Louise Rougier. Les deux filiations figurent dans l'acte de naissance et dans l'acte de mariage.
+2. **Camille était à l'armée en août 1918** : il lui fallait l'autorisation de son commandant de compagnie. L'acte ne nomme pas son unité. Belge, il dépendait sans doute de l'armée belge **[◐ A · 3/5]** ; son dossier est à chercher au Musée royal de l'Armée, à Bruxelles.
 3. La Belgique étant occupée, il n'a pu produire ni son acte de naissance ni l'accord de ses parents. D'où l'acte de notoriété.
 4. L'arbre Geneanet `fgssoc` lui donne quatre prénoms (Camille Jean Edouard Léandre). **Ses actes de naissance et de mariage n'en portent qu'un.**
 
 ## Ce qui manque
 
-Le **mariage de Jean Pillorget et de Louise Rougier**. L'arbre `fgssoc` le place à Bordeaux le 20 juin 1896. Or la table décennale des mariages de Bordeaux (8 E 20, [vues 260 à 272](https://archives.bordeaux-metropole.fr/ark:/75241/vta9f44ab8e54491c57/daoloc/0/260)) ne montre **aucun Pillorget** à la lettre P, ni en 1896 ni de janvier à septembre 1897, dans les trois sections. L'acte de 1897 les dit pourtant mariés. Le mariage n'est pas non plus au pays de Louise : les tables de Gond-Pontouvre ne portent aucun Pillorget de 1893 à 1898 ([détail](Rougier_Nivelle_Bouquet_Charente_1837-1908.md)). Le lieu ou la date de l'arbre est donc à revoir ; Angoulême et la banlieue de Bordeaux restent à voir.
+Le **mariage de Jean Pillorget et de Louise Rougier**. L'arbre `fgssoc` le place à Bordeaux le 20 juin 1896. Or la table décennale des mariages de Bordeaux (8 E 20, [vues 260 à 272](https://archives.bordeaux-metropole.fr/ark:/75241/vta9f44ab8e54491c57/daoloc/0/260)) ne montre **aucun Pillorget** à la lettre P, ni en 1896 ni de janvier à septembre 1897, dans les trois sections. L'acte de 1897 les dit pourtant mariés. Le mariage n'est pas non plus au pays de Louise : les tables de Gond-Pontouvre ne portent aucun Pillorget de 1893 à 1898 ([détail](Rougier_Nivelle_Bouquet_Charente_1837-1908.md)). Le lieu ou la date de l'arbre est donc à revoir ; Angoulême non plus : aucun Pillorget de 1893 à 1897 ([3 E 16/458, vues 398](https://lasource.archives.lacharente.fr/ark:/61904/vta368ce264acc59d59/dao/0/398) et [399](https://lasource.archives.lacharente.fr/ark:/61904/vta368ce264acc59d59/dao/0/399)). La banlieue de Bordeaux reste à voir.
+
+**Ce trou affaiblit toute la branche de Charente.** Les actes de Bordeaux ne disent pas où Jean et Louise sont nés. C'est l'arbre `fgssoc` qui les identifie au Jean Pillorget de [Vilhonneur](Pillorget_Dufray_mariage_1868-05-21_Vilhonneur.md) (1870) et à la Louise Rougier de [L'Houmeau-Pontouvre](Rougier_Nivelle_Bouquet_Charente_1837-1908.md) (1878). Les âges de 1897, 27 et 18 ans, tombent juste **[◐ A · 3/5]**. L'acte de mariage trancherait. Le registre militaire n'aide pas : la classe 1890 d'Angoulême ne cite qu'un « Jean Evariste » Pillorget, exempté, sans fiche ([1 R 73, vue 10](https://lasource.archives.lacharente.fr/ark:/61904/s00552b6052d0c45/dao/0/10)). C'est peut-être lui, peut-être un homonyme.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Camille est né le 26.6.1890, fils de Camille et d'Irma Deulin | naissance n° 92 ; son mariage | A | **5/5** | deux actes concordent |
+| Jeanne est née le 13.8.1897, fille de Jean Pillorget et de Louise Rougier | naissance n° 1073 ; son mariage | A | **5/5** | deux actes concordent |
+| Ils se marient à Bordeaux le 27.8.1918 | mariage n° 462 ; mention en marge de 1897 | A | **5/5** | acte direct, lu sur l'image |
+| Camille est militaire en août 1918 | autorisation militaire citée au mariage | A | **5/5** | pièce exigée pour le mariage |
+| Jean est celui de Vilhonneur, né le 11.2.1870 | âge en 1897 ; arbre `fgssoc` | A | **3/5** | aucun acte ne le dit ; un homonyme reste possible |
+| Louise est celle de L'Houmeau-Pontouvre, née le 9.10.1878 | âge en 1897 ; arbre `fgssoc` | A | **3/5** | aucun acte ne le dit |
+| Jean et Louise se marient à Bordeaux le 20.6.1896 | arbre `fgssoc` | E | **1/5** | ils sont absents des tables de Bordeaux pour 1896 et 1897 |
+| Lucien Gueur (1922) est le fils de Camille et de Jeanne | arbre familial `fgssoc`, mariage de 1918 | A | **3/5** | tout concorde, mais aucun acte lu ne le dit |
