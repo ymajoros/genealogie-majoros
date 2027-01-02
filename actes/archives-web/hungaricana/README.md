@@ -145,4 +145,4 @@ Priorités :
 5. **ORSZ_SKAN_He_10** — page 131 (catalogue illustré Kramer Szinóbányai 1895).
 6. **SZAK_TEXT_Ek_11_2003** — page 87 (fers à repasser Kramer).
 7. **SZTNH_KozpontiErtesito_1897** — page 339 (inscription commerciale Zsigmond 12.03.1897).
-8. **Budapesti Czim- és Lakásjegyzék 1928** — page 1 846 (Zsigmond VIII. Tisza Kálmán tér 28).
+8. **Budapesti Czim- és Lakásjegyzék 1928** — page 1 846 (Zsigmond VIII. Tisza Kálmán tér 28 ; **homonyme boulanger**, voir [annuaires 1896-1928](../../../docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md)).

@@ -44,4 +44,4 @@ Le couple avait donc quitté la Szabolcs utca pour Rákospalota. Sámuel ne semb
 - **Premier mariage de Sámuel**, dissous avant 1924 : épouse et enfants inconnus. Ces enfants seraient des cousins germains de Mária et de László.
 - **Acte de naissance**, Ujlak, février 1869 : registre juif de Nyitra, naissances 1850-1869, Folder 004542024. L'index par parents ne l'avait pas renvoyé en avril 2026 : feuilleter la page de février 1869.
 - **Décès de Sámuel** : non trouvé à Kozma utca. Chercher **après avril 1929, à Rákospalota d'abord**.
-- Un « Krámer Sámuel, V. Wekerle Sándor u. 18 » figure dans un annuaire de 1929 : identité non établie.
+- Un « Krámer Sámuel, V. Wekerle Sándor u. 18 » figure dans un annuaire de 1929, puis comme commerçant dans deux [actes notariés](../../../docs/notes-recherche/actes-notaries-famille-2027-01-02.md) de 1930 et 1933. Notre Sámuel vivait à Rákospalota en avril 1929 : **probablement un homonyme**.

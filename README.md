@@ -342,7 +342,7 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 **[✓]** **Attaché à la légation de Hongrie à Varsovie 1948** — CArCoB PP 23.
 
-**[✓]** **Mariage 1948** Varsovie/Budapest avec Jurgita Smolski. **Divorce 1951** (acte primaire conservé par Michel ; motif : adultère du 13.9.1950).
+**[✓]** **Mariage 1948** Varsovie/Budapest avec Jurgita Smolski. **Divorce 1951** (acte primaire conservé par Michel ; motif : adultère du 13.9.1950). La même année, Ferenc donne procuration au Dr Ofner Sándor pour le procès ; il est employé et vit Pozsonyi út 3 ([actes notariés](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
 
 **[✓ témoignage direct]** **Demi-frère Gabor**, né ~juin 1951, fils de Ferenc et d'une autre femme. Vraisemblablement hérité de l'appartement de Pozsonyi út 3. Existence et descendance à investiguer (registre foncier BFL ; actes de naissance hongrois protégés 90 ans → accessibles 2041).
 
@@ -471,7 +471,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 *Branche Kramer-Beck, recherches de janvier 2027* :
 - [catalogue-microfilms-budapest-2027-01-02.md](docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md) — quel microfilm FamilySearch pour quel arrondissement et quelle année, avec les films non indexés
-- [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915, Ödön et Mária en 1934, 1947 et 1951
+- [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915, Ödön et Mária en 1934, 1947 et 1951, divorce de Ferenc en 1951
 - [zsigmond-kramer-annuaires-1896-1928.md](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) — Zsigmond année par année dans les annuaires, et ses cinq homonymes
 - [isak-kramer-szeged-piste-2027-01-02.md](docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md) — Isák = Krammer Izsák de Szeged ? piste non prouvée
 

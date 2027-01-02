@@ -96,6 +96,8 @@ Dernière mise à jour : 2026-04-23.
 
 ### A.8 **BPLAKCIMJEGYZEK_29_1928** — Kramer Zsigmond VIII Tisza Kálmán tér 28
 
+⚠ **Inutile de la télécharger** : c'est un boulanger homonyme ([annuaires](zsigmond-kramer-annuaires-1896-1928.md), 2 janvier 2027).
+
 - URL document : https://library.hungaricana.hu/en/view/BPLAKCIMJEGYZEK_29_1928/
 - Page : **1 846**
 - URL directe : https://library.hungaricana.hu/en/view/BPLAKCIMJEGYZEK_29_1928/?pg=1846&layout=s
