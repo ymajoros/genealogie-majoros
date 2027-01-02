@@ -69,11 +69,11 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓]** Studio « Rosner József » (Zenta) sur la carte de cabinet ; légende manuscrite par Michel : « arrière-grand-père déjà décédé en 1918 ».
 
-**[✓ source primaire]** **Testament de József, Zenta, 15 mai 1900** : **propriétaire terrien**, il laisse sa maison de la Damjanich utca à sa femme « née Hajduska Zsófia » et sa terre à « mon fils Montág Ödön », seul enfant nommé. Le testament est publié au tribunal le **22 octobre 1912** : József est donc mort avant cette date. Voir la [fiche](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md).
+**[✓ source primaire]** **Testament de József, Zenta, 15 mai 1900** : **propriétaire terrien**, il laisse sa maison de la Damjanich utca à sa femme « née Hajduska Zsófia » et sa terre à « mon fils Montág Ödön », seul enfant nommé. Une ordonnance jointe, du tribunal du Ve arrondissement de Budapest (septembre 1912), dit le testateur « mort à Budapest le 3 août 1912 ». Voir la [fiche](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md).
 
 **[✓ source primaire]** **Mort le 3 août 1912 à Budapest**, à 51 ans, d'une hémorragie cérébrale, domicilié V. Falk Miksa u. 19, comme Ödön (VIII., acte n° 2144) : voir la [fiche](actes/archives-web/familysearch/Montag_Jozsef_deces_1912-08-03_civil.md).
 
-**[◐]** **Ses parents seraient Lajos Montag et Róza Klein** : l'acte de décès semble intervertir son épouse et sa mère. À confirmer par son acte de mariage.
+**[◐]** **Ses parents seraient Lajos Montag et Róza Klein** : l'acte de décès semble intervertir son épouse et sa mère. À confirmer par son acte de mariage ou par son dossier de succession (Budapest, 1912). Il y avait au moins un autre József Montag à Zenta, fils de Mór et de Netti Pollák.
 
 **[✓]** **La famille avait quitté Zenta pour Budapest** : en 1911 et 1912, József et Ödön, avocat stagiaire, habitent tous deux IV. Károly körút 18 (annuaires), puis V. Falk Miksa u. 19. En 1914 et 1916, Zsófia, veuve, habite **V. Lipót körút 11** ; Ödön reste au V. Falk Miksa u. 19.
 
@@ -81,7 +81,7 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓]** **Heiduska Zsófia** mentionnée comme mère d'Ödön sur l'acte de 1966 — FS [`1:1:6V1G-YBGW`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGW). Le rattachement au clan Heiduska de Zenta (taverne, chapellerie, boucheries kasher attestés par Pejin 2003) n'est pas établi.
 
-**[✓]** **Zsófia meurt à Budapest le 3 février 1933, à 73 ans**, et repose au cimetière de Kozma utca (16/35/37), à côté de sa sœur **Berta** et de son beau-frère Schattelesz Fülöp. Un faire-part de 1917 la nomme parmi les frères et sœurs d'**Arthur Hajduska**. Son père est **[Hajduska Fülöp](actes/archives-web/familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md) [✓]** (vers 1835 – 9 avril 1912), marchand de grains à **Baja**, lui-même fils de **Hajduska Benő** et de **Scheffer Sári** : son fils Arthur a déclaré sa mort. Sa mère serait **Beer Jozefa [◐]**, nommée par l'acte de Berta. Voir la [note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md).
+**[✓]** **Zsófia meurt à Budapest le 3 février 1933, à 73 ans**, et repose au cimetière de Kozma utca (16/35/37), à côté de sa sœur **Berta** et de son beau-frère Schattelesz Fülöp. Son père est **[Hajduska Fülöp](actes/archives-web/familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md) [✓]** (vers 1835 – 9 avril 1912), marchand de grains à **Baja**, lui-même fils de **Hajduska Benő** et de **Scheffer Sári**. Le [faire-part de Fülöp](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md) nomme ses cinq enfants, **Cilli, Berta, Zsófia, Béla et Artur**, et József Montag parmi ses gendres. La mère de Zsófia serait **Beer Jozefa [◐]**, nommée par l'acte de Berta. Voir la [note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md).
 
 → **Détails sur les clans Montag et Heiduska à Zenta** (extraits Pejin 2003, victimes de la Shoah 1944) : voir [docs/notes-recherche/details-historiques.md](docs/notes-recherche/details-historiques.md) §§A-B.
 
@@ -98,15 +98,18 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓ source primaire]** **Études de droit — Université Ferenc József de Kolozsvár** : diplôme **n° 913-1908/9 délivré le 23 décembre 1908** par la *Kolozsvári Magyar Királyi Ferencz József Tudományegyetem*. Source : aranyoklevél (golden diploma 50 ans) délivré par l'Université József Attila de Szeged le 16 septembre 1963 — voir [actes/archives-web/Majoros_Odon_Aranyoklevel_1963.md](actes/archives-web/Majoros_Odon_Aranyoklevel_1963.md). Image : `actes/Majoros_Odon_Aranyoklevel_1963-09-16_Szeged_diplome-1908-Kolozsvar.jpg`.
 
-→ **Transfert à Kolozsvár** entre 1904 et 1908. Archives universitaires : (1) **Arhivele Naționale Cluj**, fonds *Universitatea Regele Ferdinand I (Kolozsvár/Cluj)* ; (2) **Egyetemi Levéltár du SZTE** (Szeged) où une partie des registres d'inscription a suivi le repli de 1919-1921 ; (3) annuaires universitaires Kolozsvár numérisés sur Hungaricana.
+**[◐]** **Entrée à Kolozsvár à l'automne 1906** : « Majoros Ödön » figure parmi les étudiants en droit de 1906-1907, inscrit au semestre d'hiver 1906 ([almanach 1907-1908, p. 80](actes/archives-web/kolozsvar/Almanach_Kolozsvar_1907-1908_I_p80_Majoros_Odon.jpg)). La page ne donne que le nom, mais il est rare et tout concorde avec le diplôme. L'année 1905-1906 reste à trouver. Détail : [études, carrière et guerre](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md).
 
-**[✓ source primaire]** **Études à Budapest 1903 puis transfert à Kolozsvár avant 1908** : *Almanach ELTE 1903-1904* p. 144 atteste « **Montág Ödön 903 i ii** » comme *joghallgató* (étudiant en droit) à l'Université Royale de Budapest pour les semestres 1+2 de 1903. Pratique courante du transfert intra-universitaire pour l'examen final.
+**[✓ source primaire]** **Études à Budapest de 1903 à début 1905** : *Almanach ELTE 1903-1904* p. 144 atteste « **Montág Ödön 903 i ii** » comme *joghallgató* (étudiant en droit) à l'Université Royale de Budapest pour les semestres 1+2 de 1903. L'almanach suivant (1904-1905, p. 152, extrait) ne lui compte que le premier semestre. Il avait passé son baccalauréat à **Zenta en 1902** (annuaire du lycée, p. 114, extrait).
 
 **[✓ source primaire]** **Décret de magyarisation Montag → Majoros publié le 26 août 1905** dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság* du 1905-08-26) : *« kk. **Montag Ödön zentai illetőségű, ugyanottani lakos** családi nevének **Majorosra** kért átváltoztatása engedélyeztetett »*. **kk. = kiskorú** (mineur : moins de 24 ans) ; lieu **Zenta** (Senta, Vojvodine). Recoupements complets : [docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md).
 
 **Carrière à Budapest** :
-- **1911-1916** : avocat stagiaire (*ügyvédjelölt*), IV. Károly körút 18, puis V. Falk Miksa u. 19 (annuaires).
-- **1918** : avocat (`ügyvéd`), officier de réserve impérial-royal, *hadbíró* (auditeur militaire) — *Az Est* 30.4.1918 (avis de fiançailles avec Krámer Mariska).
+- **1908-1912** : avocat stagiaire (*ügyvédjelölt*), à **Ada**, près de Zenta, puis à Budapest dès décembre 1909 ; IV. Károly körút 18, puis V. Falk Miksa u. 19.
+- **Juin 1914** : greffier (*jegyző*) au tribunal de commerce de Budapest, puis au tribunal royal (annuaire de 1916).
+- **Avril 1916 [◐]** : caporal de réserve au **62e régiment d'infanterie**, nommé lieutenant auditeur de réserve, c'est-à-dire juge militaire (*Budapesti Közlöny*, 26.4.1916, extrait).
+- **1918** : toujours lieutenant de réserve impérial-royal et *hadbíró* (auditeur militaire) — *Az Est* 30.4.1918 (avis de fiançailles avec Krámer Mariska).
+- **1928-1942** : propriétaire, d'abord avec sa femme, d'un immeuble, **IX. Földváry utca 3** ; administrateur, en 1924 et 1928, d'une société de commerce qui siège à son domicile ([détail](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md)).
 - **10 décembre 1918** : **mariage** avec Kramer Mária à Budapest V. ; *törvényszéki jegyző* (greffier de tribunal), domicilié V. Lipót körút 11, comme elle. Acte civil n° **607** (p. 203). Témoins : Dr Bajor Dezső et Dr Fazekas Imre. Voir [actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md](actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md).
 - **1920** : domicile **V. Lipót-körút 11** partagé avec son beau-père Zsigmond Kramer (*Annuaire téléphonique 1920*).
 - **1934** : avocat (acte notarié, [note](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
@@ -438,6 +441,8 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 | `Naissance_Kramer_Zoltan_1910-12-07_Budapest_II_acte2482.jpg` | FamilySearch `3:1:3QS7-894V-S6CF` (capture recadrée, 2.1.2027 ; à remplacer) | Naissance de Zoltán, fils d'Izsák et de Lőwinger Jozefa, acte n° 2482, film 007251810 image 208 |
 | `Deces_Kramer_Gyorgy_1924-01-22_Szeged_acte129.jpg` | FamilySearch `3:1:3QSQ-G9QF-9D34` (capture recadrée, 2.1.2027 ; à remplacer) | Décès de György, fils d'Izsák et de Lőwinger Paula, Szeged, acte n° 129 |
 | `Deces_Frank_Moricz_1933-10-01_Pestszenterzsebet_acte387.jpg` | FamilySearch (capture d'écran, 2.1.2027 ; à remplacer par l'image complète) | Décès de Frank Móricz, mari probable de Júlia, acte n° 387 |
+| `archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.jpg` | OSZK [261964](https://dspace.oszk.hu/handle/20.500.12346/261964) | Faire-part de Fülöp Hajduska, 10.4.1912 ; nomme Zsófia et József Montag ([fiche](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md)) |
+| `archives-web/kolozsvar/Almanach_Kolozsvar_1907-1908_I_p80_Majoros_Odon.jpg` | Université de Szeged, [19502](https://univ.bibl.u-szeged.hu/19502/1/marki_tanrend_01_1907_08_tanrend_01.pdf) | Étudiants en droit de Kolozsvár, 1906-1907 : « Majoros Ödön », entré à l'hiver 1906 |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p1.jpg` | Scan famille (Michel Majoros, mai 2026) | Acte civil n° 607, p. 203, Budapest V. (signatures, mentions marginales) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p2.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (vue de page) |
 | `Mariage_Majoros_Kramer_1918-12-10_Budapest_acte607_p3.jpg` | Scan famille (Michel Majoros, mai 2026) | idem (col. 1-7) |
@@ -511,7 +516,9 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 *Branche Kramer-Beck, recherches de janvier 2027* :
 - [catalogue-microfilms-budapest-2027-01-02.md](docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md) — quel microfilm FamilySearch pour quel arrondissement et quelle année, avec les films non indexés
-- [zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md) — mort de Zsófia, sa sœur Berta, son frère Arthur, leur père Fülöp, de Baja
+- [zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md) — mort de Zsófia, ses quatre frères et sœurs, leur père Fülöp, de Baja ; registres israélites de Baja lus
+- [odon-etudes-carriere-guerre-2027-01-02.md](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md) — Ödön : lycée, Kolozsvár en 1906, greffier, 62e régiment, auditeur militaire, immeuble de la Földváry utca
+- [archives-voivodine-demande-brouillon-2027-01-02.md](docs/notes-recherche/archives-voivodine-demande-brouillon-2027-01-02.md) — demande en serbe et en français pour la naissance d'Ödön, **non envoyée**
 - [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915, Ödön et Mária en 1934, 1947 et 1951, divorce de Ferenc en 1951
 - [zsigmond-kramer-annuaires-1896-1928.md](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) — Zsigmond année par année dans les annuaires, et ses cinq homonymes
 - [isak-kramer-szeged-piste-2027-01-02.md](docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md) — Isák = Krammer Izsák de Szeged : presque certain, sans acte qui nomme ses parents
@@ -561,14 +568,14 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 ### 9.1. À vérifier sur pièce
 
 1. **Kramer × Beck** — ✓ mariage trouvé : Budapest VI., 29 mars 1898, n° 259 ([acte](actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)). Le registre de Komárom donne la mort de ses parents et, très probablement, sa naissance, le 13 août 1868 ([les Beck](actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md)). Restent le **mariage de Lipót et Mari** (vers 1850-1854 ; absent de Komárom, et de Dunaszerdahely jusqu'en janvier 1854) et le **décès d'Ármin Kramer** (entre mars 1898 et novembre 1920).
-2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884. Écrire d'abord aux **Archives de Voïvodine, Novi Sad, fonds F.402** (copies israélites du Bács-Bodrog, 1844-1895) ; FamilySearch n'a que les registres catholiques. Détail : [fiche du testament de József](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md). La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
-3. **Décret de magyarisation Montag → Majoros = 26 août 1905** ✓ identifié dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság*) ; texte source à retrouver dans *Belügyi/Budapesti Közlöny 1905-08* (avec parents indiqués). Cf. §2.2.
-4. **Heiduska (Hajduska) Zsófia** — ✓ † 3.2.1933 ([note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Restent : son mariage vers 1883 et sa naissance vers 1860, absents des registres israélites de **Baja** pour les années lues (mariages 1882-1883, naissances 1859), donc à chercher à Novi Sad (F.402 : Kula, Újvidék, Zenta).
+2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884. Aucune copie en ligne. Écrire aux **Archives de Voïvodine, Novi Sad, fonds F.402** (doubles des registres, numérisés mais consultables sur place) : [demande prête en serbe et en français](docs/notes-recherche/archives-voivodine-demande-brouillon-2027-01-02.md), **non envoyée**. La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
+3. **Décret de magyarisation Montag → Majoros = 26 août 1905** ✓ identifié dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság*) ; texte officiel **non trouvé** en ligne (*Belügyi Közlöny*, *Budapesti Közlöny*). À demander : le dossier de changement de nom de 1905 (MNL OL, ministère de l'Intérieur), qui peut contenir un extrait de naissance. Cf. §2.2.
+4. **Heiduska (Hajduska) Zsófia** — ✓ † 3.2.1933 ([note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Son père est prouvé par le [faire-part de 1912](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md). Restent : sa mère, son mariage vers 1883 et sa naissance vers 1860, absents des registres israélites de **Baja** (mariages 1881-1883, naissances 1858-1860, lus en entier), donc à chercher à Novi Sad (F.402 : Kula, Újvidék, Zenta). Autre piste : le **dossier de succession de József**, Budapest Ve arrondissement, n° 1912. Pv. V. 569 (BFL).
 5. **Décès Maria Kramer ~1983** (Kormányhivatal BFKH + Chevra Kadisha Síp utca 12).
 6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md).
 7. **Acte de mariage Geelens × Parisis** (~1885 Verviers) pour confirmer Mathias Geelens × Marie Nokin comme parents.
 8. **Conversion du 25 novembre 1938** — registres de la paroisse luthérienne de la place Deák (certificats n° 1543-1544/1938) : parrains, lieu de naissance, et sort de Ferenc.
-9. **Service d'Ödön pendant la Première Guerre** — certificat n° 3328/1936, Hadtörténelmi Levéltár (Budapest).
+9. **Service d'Ödön pendant la Première Guerre** — 62e régiment d'infanterie, puis auditeur militaire en avril 1916 [◐] ; restent les dates et le lieu du front. Certificat n° 3328/1936, Hadtörténelmi Levéltár (Budapest).
 10. **Commerce de Zsigmond** — re-télécharger *Központi Értesítő* 1897 (`pg=338`) et Tolnay 1898 (p. 383) ; chercher au registre des sociétés (BFL) si le négociant en alcools est bien le nôtre.
 
 ### 9.2. Branches à poursuivre
@@ -588,11 +595,11 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 5. **Maryté Smolski (1890-1975 Kaunas)** — branche cousine lituanienne, descendance soviétique.
 6. **Branche Komárom Kramer** — Lővinger Mórné née Kramer Júlia (1827-1909), faire-part OSZK [handle 154194](http://hdl.handle.net/20.500.12346/154194). Possible parente lointaine d'Ármin Kramer.
 7. **Marishka, visiteuse début années 1980 à Marbisous (Belgique)** — visite chez Michel Majoros avec Maria Kramer + Ferenc Majoros ; **2 photos archivées** (`docs/Maria Kramer Ferenc Marishka visite Michel vers 1980 jardin.jpg`, `docs/Maria Kramer avec petit-enfant vers 1980 interieur.jpg`). Photo intérieure datée **juin 1980** ; sur la photo de jardin, Yannick lui-même (3 ans, né 1977) à droite avec Ferenc. Marishka apparaît **âgée** (~75-85 ans). Identité **inconnue** — l'hypothèse antérieure « = Lea Kramer » est **invalidée** par la correction 25.4.2026 nuit (Lea n'est pas notre famille, cf. §3.6). **[?] Meilleure candidate : Mária Margit Lermer**, née à Budapest le 30 août 1907, fille de Róza et donc cousine germaine de Maria ; veuve en 1944, nommée Timár en 1953, elle aurait eu 72 ans en juin 1980 ([acte](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Restent possibles une fille de Júlia et de Frank Mór, ou du premier mariage de Sámuel. **À demander à Michel : « Timár » ou « Lermer » lui disent-ils quelque chose ?** Détails : [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md).
-8. **Inscription d'Ödön à Kolozsvár 1904-1908** (diplôme n° 913-1908/9) — direction § 2.2 :
+8. **Inscription d'Ödön à Kolozsvár** (diplôme n° 913-1908/9) — entré à l'hiver **1906** [◐], § 2.2. Reste son dossier, qui donnerait sa naissance et l'état de son père :
    (a) **Arhivele Naționale ale României, Direcția Județeană Cluj** : fonds *Universitatea Regele Ferdinand I (Cluj)* ;
    (b) **Egyetemi Levéltár SZTE Szeged** : registres d'inscription rapatriés en 1919-1921 ;
    (c) **MNL OL** : K 636 et K 802 (ministère hongrois des cultes et de l'instruction publique) ;
-   (d) **Hungaricana** : annuaires universitaires de Kolozsvár 1900-1910 (matricule des étudiants).
+   (d) **almanachs de Kolozsvár** en ligne à Szeged ([univ.bibl.u-szeged.hu](https://univ.bibl.u-szeged.hu/)) : restent 1904-1905 II, 1905-1906, 1906-1907 et 1907-1908 II.
 
 ### 9.3. Adresses archivistiques utiles
 
