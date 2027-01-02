@@ -11,7 +11,8 @@
 > | Jeanneton Guyot née « ~1806 » | **[✗]** née à Dison le **7.2.1803** ([actes](../../actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md)) |
 > | Germaine née en 1887 ou 1888 | **[✓]** née le **27.10.1888** ([acte n° 1141](../../actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md)) |
 > | Mariage Ferenc × Jurgita « 1948 Verviers » | **[✗]** **Budapest, 26.7.1948** ([mention en marge](../../actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)) |
-> | Nokin, Guyot, Polis, Bairin et Stembert avant 1790 | **[?]** aucun acte vu au-delà des parents nommés dans les mariages de 1815 à 1823 |
+> | Mère de Guillaume Paschal Joseph Stembert : « Pétronille FAIRON » | l'acte de décès de 1836 écrit **Gertrude** Fairon ([fiche](../../actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md)) |
+> | Générations plus anciennes (Nokin, Guyot, Polis, Bairin, Stembert) | **[?]** aucun acte vu au-delà des parents nommés dans les actes ci-dessus |
 
 ## Identification du compte fgssoc
 

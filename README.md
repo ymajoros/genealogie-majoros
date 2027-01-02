@@ -345,8 +345,8 @@ Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pes
 | **Donné (Dieudonné) Antoine Joseph Parisis × Marie Catherine Stembert** | tisserand, puis boulanger ; Thimister 26.4.1821 – Verviers 16.3.1887 | blanchisseuse ; Verviers 7.9.1825 – 10.1.1899 ([actes](actes/archives-web/familysearch/Parisis_Stembert_naissances_deces_1821-1899.md)) | [Verviers 29.8.1850](actes/archives-web/familysearch/Parisis_Stembert_mariage_1850-08-29_Verviers.md) |
 | **Mathias Geelens × Anne (Jeanne) Marie Fryns** | tisserand en toiles ; Aubel 8.6.**1753** – 17.3.1833 | servante ; Teuven 26.12.1790 – Aubel 17.4.1842 | [Aubel 6.5.1823](actes/archives-web/familysearch/Geelens_Fryns_Aubel_1823-1842.md) |
 | **Joseph Nokin × Jeanneton Guyot** | tisserand ; Verviers 10.11.1790 – 29.8.1861 | journalière ; Dison 7.2.1803 – Verviers 15.10.1872 | [Verviers 20.8.1823](actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md) |
-| **Jean Joseph Parisis × Anne Barbe Gustin** | teinturier, cabaretier, boulanger ; Bolland 8.2.1792 – Verviers 23.12.1862 | Thimister 3.12.1796 – après 1862 | [Thimister 14.8.1819](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
-| **Mathieu Joseph Stembert × Marie Jeanne Joseph Francotte** | tisserand ; Verviers 1.6.1795 – 3.6.1861 [◐ Geneanet] | tisserande ; Stembert 18.5.1797 – 1852 [◐ Geneanet] | [Verviers 31.5.1815](actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md) |
+| **Jean Joseph Parisis × Anne Barbe Gustin** | teinturier, cabaretier, tisserand, boulanger ; Bolland 8.2.1792 – Verviers 23.12.1862 | Thimister 3.12.1796 – Verviers 20.5.1866 | [Thimister 14.8.1819](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
+| **Mathieu Joseph Stembert × Marie Jeanne Joseph Francotte** | tisserand ; Verviers 1.6.1795 – 3.6.1861 | tisserande ; Stembert 18.5.1797 – Verviers 30.8.1852 | [Verviers 31.5.1815](actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md) |
 
 **[✓] Jean Joseph Parisis était chevalier de la Légion d'honneur** : les actes de 1850 et de 1862 le disent. **[◐]** Voltigeur au 8ᵉ régiment de la Garde impériale, il aurait reçu la croix le 14 septembre 1813, après Dresde, et été blessé à Leipzig. Deux relevés modernes concordent, mais le dossier d'époque n'a pas été vu ([détail](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md)).
 
@@ -354,9 +354,9 @@ Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pes
 - **Mathy Gelens** († Aubel 14.7.1787) × **Marie Catherine Delflys** († Aubel 1795) ; **Jacques Fryns** × **Marie Joseph Baltus** († Hombourg 25.4.1798) ;
 - **Jean Joseph Nokin** († Verviers 3.10.1795) × **Catherine Joseph Bairin** ; **Jean François Guyot** × **Marie Joseph Polis** ;
 - **Dieudonné Ferdinand Parisis** × **Marie Thérèse Fransen** ; **Antoine Gustin** × **Anne Marie Mignot** ;
-- **Guillaume Paschal Joseph Stembert** × **Marie Catherine Bouillard** ; **Toussaint Joseph Francotte** × **Jeanne Hubertine Gilson**.
+- **Guillaume Paschal Joseph Stembert** (né vers le 21.4.1764, † Verviers 4.5.1836, fils de **Martin Joseph Stembert** et de **Gertrude Fairon** : [décès](actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md#son-père-guillaume-paschal-joseph-stembert)) × **Marie Catherine Bouillard** († avant 1836) ; **Toussaint Joseph Francotte** × **Jeanne Hubertine Gilson**.
 
-**[?]** **Plus haut**, seulement dans les arbres Geneanet, sans acte vu : Joseph Nokin (1717-1786) × Angéline Le Muse ; Jean Pierre Guyot × Geniton Coumont ; Jacques Polis × Marie Joseph Bertholome ; Gérard Bairin × Elisabeth Delvaux ; Martin Joseph Stembert (1736-1795) × Pétronille Fairon ; Jean François Stembert († 1774) × Marie Isabelle Aldenhof. Détails : [note Geneanet](docs/notes-recherche/geneanet_fgssoc_2026-04-25.md), corrigée le 2 janvier 2027.
+**[?]** **Plus haut**, seulement dans les arbres Geneanet, sans acte vu : Joseph Nokin (1717-1786) × Angéline Le Muse ; Jean Pierre Guyot × Geniton Coumont ; Jacques Polis × Marie Joseph Bertholome ; Gérard Bairin × Elisabeth Delvaux ; Jean François Stembert († 1774) × Marie Isabelle Aldenhof. Détails : [note Geneanet](docs/notes-recherche/geneanet_fgssoc_2026-04-25.md), corrigée le 2 janvier 2027.
 
 ## 5. Ferenc Imre Majoros (Budapest 1923 – Köln 2008)
 
@@ -488,7 +488,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 | [Geneanet `pbaudon`](https://gw.geneanet.org/pbaudon) | Stembert-Parisis-Francotte | 13 772 individus, sourcé acte par acte ; mariages de 1815 et 1850 vérifiés (§4.3) | (consulté en ligne) |
 | [Geneanet `mdelbrouck`](https://gw.geneanet.org/mdelbrouck) | Geelens-Nokin | Joseph Geelens 1855 commissionnaire en draperie : **confirmé** par les actes (§4.3) | (consulté en ligne) |
 | [Médaillés de Sainte-Hélène, fiche 16938](https://www.geneanet.org/cercles/view/colgnecmstehelene/16938) ; [Degroide, *Mille Belges honorés de la Légion d'Honneur*, 2026, p. 190](https://les-soldats-belges-de-napoleon.fr/documents/LH-volume%204.pdf) | Jean Joseph Parisis | 8ᵉ voltigeurs de la Garde, Légion d'honneur 1813 | résumé dans la [fiche Parisis × Gustin](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
-| FamilySearch, état civil de Verviers, Aubel et Thimister | Geelens, Parisis, Nokin, Stembert | 28 actes lus sur l'image, 1815-1920 | 13 fiches dans [`familysearch/`](actes/archives-web/familysearch/), liées au §4.3 |
+| FamilySearch, état civil de Verviers, Aubel, Thimister et Liège | Geelens, Parisis, Nokin, Stembert | 37 actes lus sur l'image, 1815-1920 | 13 fiches dans [`familysearch/`](actes/archives-web/familysearch/), liées au §4.3 |
 | [Wikipedia EN — Jurgis Smolskis](https://en.wikipedia.org/wiki/Jurgis_Smolskis) | Jurgis | Biographie politique | [`wikipedia-en-Jurgis_Smolskis.md`](actes/archives-web/wikipedia-en-Jurgis_Smolskis.md) |
 | [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/wiki/Ferenc_Majoros) | Ferenc | Carrière universitaire | [`wikipedia-de-Ferenc_Majoros.md`](actes/archives-web/wikipedia-de-Ferenc_Majoros.md) |
 | [Maitron](https://maitron.fr/spip.php?article242204) | Jurgita | Notice biographique | [`maitron-Smolski-Georgette.md`](actes/archives-web/maitron-Smolski-Georgette.md) |

@@ -21,6 +21,16 @@ Images [`3:1:939F-DJS4-LB`](https://www.familysearch.org/ark:/61903/3:1:939F-DJS
 | **Joseph**, n° 636 de 1861 | † **29 août 1861**, 5 heures de relevée, rue Xhavée (lecture), déclaré le 30 ; « septante ans, neuf mois, dix neuf jours » ; veuf de Marie Barbe Joséphine Remy, époux de Jeanneton Guyot ; fils de Jean Joseph Nokin et de Catherine Joseph Bairin | [`3:1:939F-DV9M-W5`](https://www.familysearch.org/ark:/61903/3:1:939F-DV9M-W5) (film 004620939, 610/687) |
 | **Jeanneton**, n° 855 de 1872 | † **15 octobre 1872**, 7 heures du matin, rue vieille Xhavée 3 ; née à Dison, veuve de Joseph Nokin ; fille de Jean François Guyot et de Marie Joseph Polis | [`3:1:9Q97-YMBR-5LQ`](https://www.familysearch.org/ark:/61903/3:1:9Q97-YMBR-5LQ) (film 004472492, 145/221) |
 
+## Leurs enfants
+
+| Enfant | Ce que dit l'acte | Image |
+|---|---|---|
+| **Catherine** | née à Verviers le **15 juillet 1825**, 2 heures du matin, rue Spintay 238 (n° 410) ; témoin Jean François Guyot, tisserand, 48 ans | [`3:1:939F-DXSM-5G`](https://www.familysearch.org/ark:/61903/3:1:939F-DXSM-5G) |
+| **[Marie](Geelens_Nokin_naissances_deces_1827-1897.md)** | née à Verviers le 24 novembre 1827 | voir sa fiche |
+| **Joseph** | † à Liège le **2 novembre 1868**, quai de Maestricht 4 ; comptable, célibataire, 38 ans, né à Verviers ; déclaré le 3 par son frère **Renier** Nokin, comptable, 26 ans | [`3:1:9392-WD2X-1`](https://www.familysearch.org/ark:/61903/3:1:9392-WD2X-1) |
+
+Selon l'index, Catherine a épousé Albert Joseph Deby en 1849, et une autre fille a épousé Julien Colard en 1865. Ces actes n'ont pas été lus.
+
 ## Ce que les actes établissent
 
 1. **[✓] La date de naissance de Joseph se vérifie au jour près** : le 10 novembre 1790 plus 70 ans, 9 mois et 19 jours donne le 29 août 1861.
