@@ -4,7 +4,7 @@
 >
 > **Mariages de Nyitra, film 4542027** : images 303-423 (1856-1885) et 563-633 (1886-1904), lues en entier. Trouvés : [Netti en 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) et [Sámuel en 1894](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Aucun mariage de Regi, de Zsigmond, de Sali, de Júlia, d'Isák ou d'Adolf.
 >
-> **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320. Les décès de 1886 à juin 1903 sont lus en entier : Ármin n'y est pas, ni les parents de Jozefa. Le second volume va en fait au-delà de 1875, jusqu'en 1883 au moins. Ses décès de **1856 à 1882** (images 322-507) ont été parcourus page à page, pour les noms, les dates et les lieux de naissance : **aucun homme adulte Kramer**, aucun Porges, aucun Kramer né à Sopornya ou à Ujlak. L'année 1866 manque ; 1883-1885 n'est pas lu. Kramer relevées, sans lien connu avec nous : Johana, 28 ans, †28.11.1874 (`3:1:9398-9TRZ-P`) ; Róza, 52 ans, femme d'un marchand, †14.9.1880 (`3:1:9398-9TRZ-5`) ; Sidonia, enfant née à Nyitra, †8.1.1881 (`3:1:9398-9T5D-5`) ; Fanni, épouse Ehrnfeld, 33 ans, †29.1.1883 (`3:1:9398-9T5W-3`).
+> **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320. Les décès de 1886 à juin 1903 sont lus en entier : Ármin n'y est pas, ni les parents de Jozefa. Le second volume va en fait au-delà de 1875, jusqu'en 1883 au moins. Ses décès de **1856 à 1885** (images 322-540) ont été parcourus page à page, pour les noms, les dates et les lieux de naissance : **aucun homme adulte Kramer**, aucun Porges, aucun Kramer né à Sopornya ou à Ujlak. L'année 1866 manque. À partir de l'image 541, le volume double celui de 1886 à 1895, déjà lu. Kramer relevées, sans lien connu avec nous : Johana, 28 ans, †28.11.1874 (`3:1:9398-9TRZ-P`) ; Róza, 52 ans, femme d'un marchand, †14.9.1880 (`3:1:9398-9TRZ-5`) ; Sidonia, enfant née à Nyitra, †8.1.1881 (`3:1:9398-9T5D-5`) ; Fanni, épouse Ehrnfeld, 33 ans, †29.1.1883 (`3:1:9398-9T5W-3`).
 >
 > **Le mariage d'Ármin et de Jozefa n'était pas à Nyitra** : [23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
 >
@@ -22,6 +22,8 @@ Relevé des étiquettes et lecture sur l'image, 2 janvier 2027. Les volumes s'ou
 
 | Inventaire | Film et images | Villages | Contenu | Lu pour nous |
 |---|---|---|---|---|
+| **2088** | 4542024, 549-574 | **Nagyemőke (Janíkovce)**, Veľký et Malý Lapáš | N 1843-1885, M 1877-1885, D 1860-1885 ; liste refaite en 1878, l'original ayant brûlé en 1873 | **en entier : [trois Porjesz](../../actes/archives-web/familysearch/Porjesz_de_Tokes-Ujfalu_1796-1904.md#les-porjesz-demőke-présents-dès-1799-environ)**, aucun Kramer |
+| 2089 | 4542024, 575-708 env. (pages 1-151) ; 4542025, 7-510 (pages 152-645) | Nitra | N 1850-1895 ; la page 152 commence en 1869 | non |
 | **2090** | 4542025, 512-624 | Nitra, Janíkovce, Podhorany, Veľký Lapáš, Kolíňany, Hrnčiarovce, Golianovo, **Veľké Zálužie (Ujlak)**, Mlynárce, Veľký Cetín, Paňa | N 1850-1871, classées par initiale | en partie ; **lettre P en entier** (images 580-582) : un seul Porjes |
 | 2091 | 4542025, 625-643 | Horné et Dolné Krškany | N 1850-80, M 1855-56, D 1851-57 | M |
 | **2092** | 4542025, 644-665 | Kolíňany, Čitáre, Ladice, **Horné Obdokovce (commune de Paczolaj)**, Pohranice, Žirany, Jelenec, Neverice | N 1850-70, M 1852-71, D 1851-70 | **M et D en entier : aucun Kramer** |
@@ -33,10 +35,10 @@ Relevé des étiquettes et lecture sur l'image, 2 janvier 2027. Les volumes s'ou
 | **2112** | 4542027, 300-468 env. | ville de Nitra et tout le district, dont **Veľké Zálužie (Ujlak)** et Horné Obdokovce | M 1856-1895 (1866 manque) ; quelques N et D | **M 1856-1885 en entier** (1874-1881 : colonnes des noms) |
 | **2113** | 4542027, 470-490 | communauté d'**Assakürt (Nové Sady)** : Zemianske Sady (**Nemeskürt**), Čab, Lukáčovce, Žirany… | M 1861-85, D 1857-85 | **en entier, sauf les mariages nos 1 à 14, absents** |
 | **2118** | 4542028, 20-317 | Nitra, Výčapy-Opatovce, **Veľké Zálužie (Ujlak)**, Kolíňany… | D 1886-1903 | **en entier : Ármin n'y est pas** |
-| **2119** | 4542028, 320-650 env. | Nitra et villages, dont **Veľké Zálužie (Ujlak)** | D 1856-1895 (1866 manque), M 1869-70 (copie), N 1871-72 | D 1856-1882 ; M en entier |
+| **2119** | 4542028, 320-650 env. | Nitra et villages, dont **Veľké Zálužie (Ujlak)** | D 1856-1895 (1866 manque), M 1869-70 (copie), N 1871-72 | D 1856-1885 ; M en entier |
 | 2120 | 4542028 | Koniarovce, Jelšovce, Hrušovany, Výčapy | N, M et D 1874-85 | non |
 
-Un index par nom et par localité ferme le film 4542028. Un volume de décès de 1867 à 1871 est marqué « soumis à restriction » quand on l'ouvre depuis la liste ; il n'a pas été essayé autrement.
+Un index par nom et par localité ferme le film 4542028 (Inv. 2121, images 678 à 705 environ, naissances de 1851 à 1881) : il est partiel. Lettre K (image 692) : aucun Kramer. Lettre P : un seul nom, Pach. La première page de la lettre B n'est pas lue. Un volume de décès de 1867 à 1871 est marqué « soumis à restriction » quand on l'ouvre depuis la liste ; il n'a pas été essayé autrement.
 
 ## Hors de Nitra : les registres juifs les plus proches de Topoľčany
 
@@ -76,6 +78,18 @@ Images 349 à 399, noms des mariés et de leurs parents lus le 2 janvier 2027. *
 | 1881 | n° 23 : Philipp Schwarz, de Nagysurány × **Cäcilia Kramer**, née à Nyitra, fille d'**Herman et de Rosalie Weinberger** ([`3:1:9398-95T4-2`](https://www.familysearch.org/ark:/61903/3:1:9398-95T4-2), image 391) | le couple homonyme de Pár, [déjà connu](cousinage-kramer-nyitra-2026-04-26.md) |
 
 Des Braun s'y marient aussi, tous d'autres parents que Salamon et Julie, ou que Samú : Bernhard, fils d'Emanuel et de Marie Reitman (1874, n° 19) ; Max (1875, n° 1) et Antonie (1878, n° 22), dont la mère est Betti Michel et le père Wilhelm ou Wolf ; Bertha, fille de Philip et Katti (1875, n° 2) ; Marie, née à Beczkó, fille de Daniel et Netti (image 397).
+
+### Ce que donnent le registre d'Emőke et les décès de 1883 à 1885
+
+Lus sur l'image le 2 janvier 2027 : Inv. 2088 en entier, et Inv. 2119, images 508 à 540. **Aucun Kramer**, sauf Fanni Ehrnfeld, morte en 1883 et déjà connue. **Aucun lien trouvé avec nos [Braun de Sempte](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md).** Les Braun relevés, pour ne pas les confondre avec eux :
+
+| Lieu | Braun | Source |
+|---|---|---|
+| Nagyemőke | **Moritz** et Theresia Dukesz : sept enfants, de 1854 à 1863 | naissances, images 552 à 555 |
+| Nagyemőke | **Bernhard** et Regina Fuchs : six enfants, de 1855 à 1865, dont Leopold, mort le 12 avril 1872 | naissances, images 552 à 556 ; décès, image 570 |
+| Nagyemőke | **Herman** et Maria Mautner : sept enfants, de 1857 à 1868. **Alois**, 24 ans, sans doute leur fils, se marie à Vienne (Hernals) le 28 janvier 1878 | naissances, images 553 à 557 ; mariages, image 567 |
+| Nyitra | **Wilhelm**, marchand, né à Nagyemőke, † 8 avril 1883 ; **Betti née Michel**, 66 ans, † 15 octobre 1883. Sans doute les parents de Max et d'Antonie, mariés en 1875 et 1878 | décès de 1883 |
+| Nyitra | **Kathi**, de Nagyemőke, † 2 février 1884 ; **Cäcilie née Deutsch**, 76 ans, † 27 mars 1884 ; **Leni**, † 6 septembre 1884 | images 519, 520 et 524 |
 
 ### Sources et certitude
 
