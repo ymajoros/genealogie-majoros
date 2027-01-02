@@ -159,7 +159,7 @@ Le nom est très répandu et aucune date de naissance n'est donnée : **rien ne 
 
 ## Prochaines pistes
 
-1. ⭐ **Archives de la ville de Düren** : fiche domiciliaire de 1963-1967. Elle donnerait la date d'arrivée et l'adresse précédente.
+1. ⭐ **Archives de la ville de Düren** : registre des habitants et annuaires d'adresses, 1963-1968. Ils donneraient la date d'arrivée, l'adresse et le lieu précédent. Le service annonce des registres à partir de 1945, et l'accès est ouvert depuis 2018. [Lettre prête, non envoyée](archives-dueren-demande-brouillon-2027-01-02.md).
 2. **ÁBTL** : envoyer les [deux demandes prêtes](abtl-demandes-ferenc-brouillons-2027-01-02.md).
 3. **Institut für Ostrecht, Munich** : correspondance avec l'auteur en 1963-1964.
 4. **Bundesarchiv** : procédure d'asile à Zirndorf, 1963-1964.
