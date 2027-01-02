@@ -143,3 +143,17 @@ HTML rendu inline parsable, 20 hits/page sous `<div class="list-group-item ... r
 DEGOB.hu et Yad Vashem nécessitent navigateur réel (DNS bloqué et anti-curl).
 
 Sources principales consultées dans cette session : ~60 requêtes Hungaricana parallèles + 10 fiches *Czégek kézikönyve* / KÉ / KomáromiLapok / PMH.
+
+## Sources et certitude
+
+L'« hypothèse de travail » de la partie D (Ármin et Adolf frères ou cousins germains) **ne repose sur aucun acte** : elle vaut 1/5.
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Noté le 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Le négociant Krämer Herman, de Nyitra (1887), est notre Ármin | *Czégek kézikönyve*, 1887 | B | **1/5** | un second Herman Kramer, marchand de fer, vit dans le même comitat et convient mieux |
+| Adolf Kramer, de la maison de commerce puis de l'usine Ferrenit, existe à Nyitra | *Központi Értesítő*, 1896 et 1899 ; presse de 1922 à 1928 | B | **5/5** | plusieurs publications officielles et annonces d'époque |
+| Cet Adolf est un frère ou un cousin d'Ármin | le nom et le comitat | B | **1/5** | ni ses parents, ni sa date de naissance ne sont connus |
+| Krammer Izsák, de Szeged (1878), est notre Isák | [piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md) | A | voir la piste | noté là-bas, avec les pièces |
+| « Krämer Ignác », mari de Paula Lőwinger, est en réalité cet Izsák | Dunainé Bognár et Kanyó, 1996, p. 305 ; [décès de György, 1924](../../actes/archives-web/familysearch/Kramer_Gyorgy_deces_1924-01-22_Szeged_civil.md) | D, A | **4/5** | l'acte de 1924 donne Paula pour femme à Izsák ; aucun Ignác dans la liste de déportation de Szeged |
