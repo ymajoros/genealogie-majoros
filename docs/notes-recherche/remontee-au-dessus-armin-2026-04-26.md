@@ -6,7 +6,7 @@
 >
 > ✅ **Même jour, suite** : le mariage est trouvé ([23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)). Ármin, né vers 1837, venait de **Sopornya** ; sa mère est très probablement [Gizella Weiss](../../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md), née vers 1795 à Pereszlény. Les Kramer d'Ármin sont donc de la région de Szered, et rien ne les relie aux *szinóbányai Kramer* de Pest.
 
-> ✅ **Le même jour encore**, le [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) répond en grande partie à la question : la mère d'Ármin est **Gizella (Anna) Weiss** [◐ A · 4/5], son frère **Móricz** [◐ A · 4/5], et son père serait **Israel Kramer, de Paczolaj** [◐ A · 3/5]. Le reste de cette note date d'avril 2026.
+> ✅ **Le même jour encore**, le [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) répond en grande partie à la question : la mère d'Ármin est **Gizella (Anna) Weiss** [◐ A · 4/5], son frère **Móricz** [◐ A · 4/5], et son père est peut-être **Israel Kramer, de Paczolaj** [? A · 2/5], le mieux placé de cinq candidats. Le reste de cette note date d'avril 2026.
 
 **Question initiale** : peut-on remonter plus haut que **Krámer Ármin** (notre arrière-arrière-grand-père, ~1840-1900, mari de Brunn Jozefa) ? Existe-t-il un cousinage avéré avec les *szinóbányai Kramer* (anoblis 1906, blason armorié) ?
 
@@ -192,7 +192,7 @@ Le tableau remplace les appréciations d'avril 2026 (« modérée », « plausib
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
 | Gizella Weiss, veuve Kramer, est la mère d'Ármin | [décès du 18.12.1882](../../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md) | A | **3/5** | mêmes villages et âge possible ; aucun acte ne nomme son fils |
-| Le père d'Ármin est Philipp, Israel ou Joachim Kramer | [recensement de 1828](recensement-1828-kramer-weisz-braun-2027-01-02.md) | A | **1/5** chacun | Juifs nommés Kramer dans la région, rien de plus |
+| Le père d'Ármin est Israel, Moyses, Philipp, Josephus ou Joseph Kramer | [recensement de 1828](recensement-1828-kramer-weisz-braun-2027-01-02.md) | A | **2/5** pour Israel, **1/5** pour les autres | cinq Juifs nommés Kramer dans la région ; le frère d'Ármin naît dans le village d'Israel |
 | Le père d'Ármin est Salamon Kramer, de Dvory nad Žitavou | index FamilySearch, images non lues | C | **1/5** | un nom et une région ; un de ses enfants naît encore en 1876 |
 | Ármin est un fils d'Ignácz Kramer, des *szinóbányai* | [faire-part de 1881](../pistes-fermees/famille_szinobanyai_kramer_homonyme.md) | B | **0/5** | la famille nomme six enfants, sans Ármin |
 | Il est leur parent plus éloigné | proximité du nom et de la région | E | **1/5** | aucun document ; les prénoms des deux familles ne se ressemblent pas |

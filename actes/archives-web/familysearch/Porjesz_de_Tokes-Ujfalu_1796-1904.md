@@ -133,16 +133,20 @@ Ces actes d'état civil sont aux Archives d'État slovaques et ne sont pas en li
 | **Herman Schwarz**, son mari | † Kraszna, 12 juin 1903, 98 ans, né à **Pereszlény** ; fils de Salamon Schwarz et d'Anna Schlesinger | même bureau, 1903, n° 49 |
 | **Jakab Schwarcz**, leur fils | † Nyitra-Kolos, 15 novembre 1904, 66 ans ; mère « Porjesz Józsa » | Tőkésújfalu, décès, vol. 2, 1904, n° 71 |
 | **Amália Porjesz** | femme de Mark Blum, petit propriétaire à Kolos-Hradistye ; mère de Szidonia Singer, née là vers 1837, † Trencsén, 21 février 1898 | Trencsén, décès, vol. 1, 1898, n° 36 |
+| **Ármin Blum**, son fils | † Pereszlény, 30 novembre 1908, 78 ans, mari de Leni Fuchs ; fils de Mark Blum et d'Amália « Paricsz » | Pereszlény, décès, 1908, n° 54 |
 | **Jeanette Porges** | née à Emőke vers 1808 ; femme d'Izrael Richter, mercier à Nagybossány ; mère de Mózes, né en novembre 1831 | Bossány, naissances, vol. 2, 1901, n° 38 |
 | **Betti Poris** | † Nagytapolcsány, 29 mai 1913, 73 ans ; fille d'**Abrahám Poris**, veuve de Salamon Gemeiner | Nagytapolcsány, décès, vol. 6, 1913, n° 92 |
 | **Kálmán Poris** | épicier à Nagybossány, mari de Róza Wohlstein ; père de Bernard, né le 20 janvier 1866 | Selmecbánya, mariages, vol. 2, 1901, n° 39 |
 | **Mór Porges** | marchand à Nagytapolcsány, né à Nagybossány vers 1856, mari de Betti Richter | relevé, actes de ses enfants |
+| **Sarolta Porgesz** | † Nagyrippény, 22 septembre 1898, 63 ans, née à Tyerchova ; veuve du propriétaire Bernát Fuchs ; fille de **Jakab Porgesz**, marchand de bois à Várna (Trencsén), et de Roza Haas. Son fils Béla est né à **Paczolaj** le 31 janvier 1872 | Nagyrippény, décès, vol. 1, 1898, n° 44 ; Hidaskürt, mariages, vol. 1, 1900, n° 3 |
 
 Trois rapprochements, tous à vérifier :
 
 - **Alajos est sans doute le Lazar de 1828 [◐ A et C · 3/5]** : même village, et Lazar y est le seul Juif de ce nom. Le prénom aurait été magyarisé.
 - **Jozefin peut être une nièce ou une jeune sœur de Julie [? A et C · 2/5].** Elle a dix à dix-neuf ans de moins. Si elle est sa nièce, Alajos est un frère de Julie ; si elle est sa sœur, Alajos et Katalin Schlesinger sont aussi les parents de Julie. Aucun acte ne tranche.
 - **Betti serait une fille d'Ábrahám, celui de Tőkés-Ujfalu [? A et C · 2/5]** : le prénom du père et l'âge conviennent, et elle meurt dans la même région. Mais le village n'est pas dit, et l'Ábrahám d'Emőke convient aussi.
+
+**Sarolta est d'une autre famille [◐ C · 3/5]** : son père vit dans le comitat de Trencsén.
 
 **Une coïncidence à garder en tête.** Le mari de Jozefin vient de **Pereszlény**, le village de naissance de [Gizella Weiss](Recensement_1869_Kramer_Ujlak_Sopornya.md), mère d'Ármin Kramer. Les familles des deux grands-parents vivaient donc dans la même région, celle de Topoľčany.
 

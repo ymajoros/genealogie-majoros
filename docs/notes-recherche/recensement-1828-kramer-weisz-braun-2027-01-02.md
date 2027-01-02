@@ -24,21 +24,35 @@ Abraham et Bernard comptent aussi : Salamon est **enterré à Nemeskürt**, et u
 
 ## Le côté Kramer et Weisz
 
-**À Sopornya, aucun Kramer.** Trois foyers juifs seulement ferment la liste : n° 347 **Simon Weisz**, n° 348 **Samuel Weisz**, n° 349 Isac Svarcz. Chacun compte 2 personnes et loge dans une maison du seigneur ([page 36](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/D2682AC2B8284A0A534C72CA6CA226F9/), [page 37](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/E4753A89A6414DB2B169DBA06C045D49/)). Les parents d'Ármin y sont donc arrivés après 1828. Weisz est le nom de jeune fille de Gizella, sa mère : elle y avait peut-être de la famille [?].
+**À Sopornya, aucun Kramer.** Trois foyers juifs seulement ferment la liste : n° 347 **Simon Weisz**, n° 348 **Samuel Weisz**, n° 349 Isac Svarcz. Chacun compte 2 personnes et loge dans une maison du seigneur ([page 36](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/D2682AC2B8284A0A534C72CA6CA226F9/), [page 37](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/E4753A89A6414DB2B169DBA06C045D49/)). Les parents d'Ármin y sont donc arrivés après 1828. Weisz est le nom de jeune fille de Gizella, sa mère, et **Simon Weisz est né à Pereszlény**, comme elle, d'après le recensement de 1848 : elle y avait sans doute de la famille **[? A et C · 2/5]**. Voir [les Weisz de Sopornya](../../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md#des-weisz-de-pereszlény-à-sopornya).
 
 **À Ujlak** (Nyitraújlak), où la famille vivra de 1865 à 1891 au moins, aucun Kramer non plus parmi les pages lues. Deux foyers juifs ferment la liste : n° 187 Mendl Majdl, 10 personnes dont 4 valets, et n° 188 Jacob Vinter ([page 20](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/3FA33CDE78834D23923EBC7616A92A0D/)). Pages 16, 18 et 20 lues ; les précédentes, non.
 
-**À Pereszlény**, où Gizella est née vers 1795, cinq foyers juifs sont repérés, dont **Isac Weisz**, n° 58, avec 2 vaches ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/CB35307680D242873C610C0F5FC8B5E7/), [page 7](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/B0BFB06C98724574C57C66304FE5B6B9/)). Aucun Kramer.
+**À Pereszlény**, où Gizella est née vers 1795, cinq foyers juifs sont repérés (JewishGen en relève dix), dont **Isac Weisz**, n° 58, avec 2 vaches ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/CB35307680D242873C610C0F5FC8B5E7/), [page 7](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/B0BFB06C98724574C57C66304FE5B6B9/)). Aucun Kramer.
 
-**Trois Juifs nommés Kramer** dans le comitat. Chacun est à la tête d'un foyer de 2 personnes. Le [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) les départage : **Móricz Kramer, fils de Gizella, est né à Paczolaj**. Son père serait donc **Israel [◐ A · 3/5]** :
+**Cinq Juifs nommés Kramer** dans le comitat, et non trois.
+
+> **Correction du 2 janvier 2027.** Une première version de cette note n'en comptait que trois. La lecture automatique avait manqué **Moyses Kramár**, à Kis-Rippény. Nous avions aussi écrit que **Joseph Krammer**, à Alsó-Behintz, n'était pas marqué comme juif : l'image dit « Jos: Krammer Jud ». Enfin, le Kramer de Vozokány s'appelle **Josephus**, et non Joachim. Le relevé de JewishGen, interrogé sur tous les noms de même son, donne les cinq mêmes foyers et aucun autre dans le comitat.
+
+![Moyses Kramár et Joseph Krammer en 1828](../../actes/Recensement_1828_Kramer_Kis-Rippeny_n13_Also-Behintz_n19.jpg)
+
+Chacun est à la tête d'un foyer de 2 personnes :
 
 | Village | Foyer | Remarque |
 |---|---|---|
-| **Sárfő** (Nitrianska Blatnica) | n° 96, **Philipp Kramer** | [page 10](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/26CBEFBE1CD2400A65F7A0E6D465E946/) |
 | **Paczolaj** | n° 7, **Israel Kramer** | six foyers juifs sur dix. [page 2](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/C14DF6AE32B04FA7D584ACA24F3D9380/) |
-| **Vozokány** | n° 43, **Joachim Kramer** (« Josephus » selon la lecture automatique) | un **Michael Weisz** au n° 47. [page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/1D6058261164478C65BF5998D6E55EAC/) |
+| **Kis-Rippény** (Malé Ripňany) | n° 13, **Moyses Kramár** | logé chez autrui (*subinquilinus*) ; quatre autres Juifs, nos 14 à 17. [page 2](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/3FEC7D321B074E26CAC2471DDD0088BD/) |
+| **Alsó-Behintz** | n° 19, **Joseph Krammer** | logé chez autrui ; un autre Juif, Jacob Gemainer, n° 20. [page 2](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/AA6A6871C78B425FD6469399852B9BC1/) |
+| **Sárfő** (Nitrianska Blatnica) | n° 96, **Philipp Kramer** | [page 10](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/26CBEFBE1CD2400A65F7A0E6D465E946/) |
+| **Vozokány** | n° 43, **Josephus Kramer** | un **Michael Weisz** au n° 47. [page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/1D6058261164478C65BF5998D6E55EAC/) |
 
-Les trois villages sont dans la région de Topoľčany, comme Pereszlény. **Paczolaj est Obsolovce**, dans la commune de Horné Obdokovce, et **Vozokány est Végvezekény** (Vozokany). Les Kramer nés à Sárfő et à Vezekény forment en 1869 d'autres foyers. Joseph Krammer, à Alsó-Behintz, n'est pas marqué comme juif.
+Ces villages sont tous dans la région de Topoľčany, comme Pereszlény. **Paczolaj est Obsolovce**, dans la commune de Horné Obdokovce, et **Vozokány est Végvezekény** (Vozokany).
+
+**Lequel est le père d'Ármin ?** **Israel [? A · 2/5]** reste le mieux placé : Móricz, fils de Gizella, naît à Paczolaj vers 1839. Mais **Moyses [? A · 1/5]** vit à Rippény, où naît Ármin. La discussion est dans la [fiche du recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md).
+
+**À Nagy-Rippény**, aucun Kramer. Les 41 foyers sont lus. Huit sont juifs : Herschl Sonnenschein (n° 26), Samuel Schneider (35), Isacus Rosenbaum (36), Marcus Schneider (37), Löbl Goldschmid (38), Jacob Szklepar (39), Jacob Chudy (40) et Joseph Reichenthal (41) ([page 2](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/06F783812C2040C7A0B8441CB468CE7B/), [page 4](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/D2BCBCA74933420A70287B99DF9B0033/), [page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/FB33AAD926DC49B9EAA0F9F83A862102/)). Un Kramer y naît pourtant en 1833 : la famille est arrivée entre ces deux dates.
+
+**Non vérifiés.** La lecture automatique donne d'autres « Kramar » à Lapásgyarmat, Navojócz, Szobotist, Verbócz, Eözdöghe, Alsó-Szőllős et Zsitva-Födémes. JewishGen n'y relève aucun Juif de ce nom : ce sont sans doute des paysans slovaques. Le « Kramarovics » de Nagytapolcsány (n° 218) n'est pas marqué comme juif.
 
 ## Le nom Porész
 
@@ -70,7 +84,7 @@ Deux prénoms, le village, la religion et le métier concordent : le même nom s
 
 ## Suites possibles
 
-- Les **registres juifs de la région de Topoľčany** : chercher Herman (Rippény, 1833-1837) et Moritz (Paczolaj, vers 1839), fils d'Israel Kramer. L'index de FamilySearch ne donne rien. La collection slovaque n'a pas de registre juif de Topoľčany, de Rippény ni de Radošina ; celui de Bánovce, plus au nord, n'a que deux Kramer, sans lien connu ; celui de Horné Obdokovce, la commune de Paczolaj, est lu et ne contient aucun Kramer ([note](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md)).
+- Les **registres juifs de la région de Topoľčany** : chercher Herman (Rippény, 1833-1837) et Moritz (Paczolaj, vers 1839), fils d'Israel, de Moyses ou d'un autre Kramer. L'index de FamilySearch ne donne rien. La collection slovaque n'a pas de registre juif de Topoľčany, de Rippény ni de Radošina ; celui de Bánovce, plus au nord, n'a que deux Kramer, sans lien connu ; celui de Horné Obdokovce, la commune de Paczolaj, est lu et ne contient aucun Kramer ([note](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md)).
 - Les listes fiscales des Juifs du comitat (*taxa tolerantialis*, avant 1846), aux Archives d'État de Nitra : elles nomment les chefs de famille, parfois chaque année.
 - Le **cimetière juif de Zemianske Sady** (Nemeskürt), où Salamon Braun est enterré. Une pierre tombale donne d'ordinaire le prénom du père. [Le relevé de l'ESJF](https://www.esjf-cemeteries.org/survey/zemianske-sady-jewish-cemetery/) compte 8 à 10 pierres visibles, datées de 1865 à 1925, sur un terrain envahi par la végétation. Celle de Salamon (1861) n'est donc pas repérée.
 
@@ -85,10 +99,13 @@ Deux prénoms, le village, la religion et le métier concordent : le même nom s
 | Aucun Kramer juif à Ujlak en 1828 | pages 16, 18 et 20 lues, recherche par nom | A et C | **4/5** | même raison |
 | La famille d'Ármin est arrivée à Sopornya après 1828 | absence au recensement | A | **3/5** | une absence n'est qu'un indice |
 | Isac Braun est un proche de Salamon Braun | même village, même milieu | A | **2/5** | aucune parenté écrite |
-| Le mari de Gizella est Israel Kramer, de Paczolaj | page 2 ; [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) | A | **3/5** | seul Kramer juif du village, et le fils de Gizella y naît vers 1839 ; aucun acte ne le nomme |
-| Ce mari est Philipp ou Joachim | mêmes sources | A | **1/5** | leurs villages ont d'autres descendants, suivis en 1869 |
+| Cinq Juifs nommés Kramer sont chefs de foyer dans le comitat | cinq pages lues ; relevé de JewishGen | A et C | **4/5** | deux relevés indépendants concordent ; un nom très déformé reste possible |
+| Aucun Kramer à Nagy-Rippény en 1828 | pages 2, 4 et 6, lues en entier | A | **4/5** | les foyers sans impôt n'y figurent pas |
+| Le mari de Gizella est Israel Kramer, de Paczolaj | page 2 ; [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) | A | **2/5** | le fils de Gizella naît dans son village vers 1839 ; mais un autre Kramer vit à Rippény, et aucun acte ne le nomme |
+| Ce mari est Moyses, de Kis-Rippény | page 2 ; même recensement | A | **1/5** | le village d'Ármin ou son voisin ; mais il aurait donné son prénom à son fils |
+| Ce mari est Philipp, Josephus ou Joseph | mêmes sources | A | **1/5** chacun | même nom, même région |
 | Julie Braun est une Porjesz de Tőkés-Ujfalu | Kolos n° 129, Nagybossány n° 47 ; recensement de 1869, Sempte et Kolos-Hradist ; acte de 1925 | A | **4/5** | nom, village et époque concordent ; aucun Juif de ce nom dans les trois autres Ujfalu ; aucun acte ne nomme ses parents |
-| Le prénom de Joachim Kramer, à Vozokány | page 6 | A | **3/5** | l'image et la lecture automatique diffèrent (« Josephus ») |
+| Le Kramer de Vozokány s'appelle Josephus | page 6 ; lecture automatique ; JewishGen | A et C | **4/5** | trois lectures concordent ; nous avions d'abord lu « Joachim » |
 | « Paris Isac », n° 194 de Czajla, est Isak Porjes | pages 20 et 21 ; [décès de 1860](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) | A | **4/5** | prénom, village, religion et métier concordent ; le nom est écrit autrement |
 | « Paris Filip », n° 229 de Czajla, est Philip Porjes | pages 24 et 25 ; mariage de sa fille en 1857, décès de 1878 | A | **4/5** | mêmes raisons |
 | Philip est le fils d'Isak | mêmes pages | A | **3/5** | seuls foyers de ce nom au village, 26 ans d'écart ; aucun acte ne le dit |

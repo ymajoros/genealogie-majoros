@@ -30,7 +30,7 @@ La feuille compte sept personnes, toutes présentes.
 
 ### Ce que cette feuille apprend
 
-- **Ármin est né à Rippény [◐ A · 4/5]**, et non à Sopornya. L'initiale se lit « N. » plutôt que « K. » : ce serait **Nagy-Rippény** (Veľké Ripňany) **[◐ A · 3/5]**, sinon Kis-Rippény (Malé Ripňany), le village voisin.
+- **Ármin est né à Rippény [◐ A · 4/5]**, et non à Sopornya. L'initiale se lit « N. » plutôt que « K. » : ce serait **Nagy-Rippény** (Veľké Ripňany) **[◐ A · 3/5]**, sinon Kis-Rippény (Malé Ripňany), le village voisin. Un autre Kramer, **Victor**, y naît en 1833 (section 4).
 - **Il est né entre 1833 et 1837** : 1833 ici, 26 ans à son [mariage de 1863](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
 - **« Salamon », né en 1869, est Sámuel [◐ A · 4/5].** Sámuel est né à Nyitraújlak le [13 février 1869](Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) : il ne peut pas y avoir deux garçons cette année-là, sauf jumeaux. Dans cette famille, **Salamon et Sámuel désignent donc la même personne**. C'est exactement la difficulté qui gênait pour le [père de Jozefa](Braun_de_Schintau_Sempte_1825-1893.md), *Salamon* dans les registres et *Sámuel* en 1925.
 - **Regi n'y est pas.** Elle est née le 5 mars 1867 et aurait deux ans. Le formulaire fait inscrire aussi les absents : la feuille de Sárfő ci-dessous garde un fils parti depuis « 6 à 8 ans ». **Regi est donc probablement morte avant la fin de 1869 [◐ A · 3/5]**. Son acte de décès reste à trouver. Un indice contraire, faible : le registre des naissances ne note pas sa mort, alors qu'il le fait pour d'autres enfants.
@@ -78,48 +78,82 @@ Aucun acte ne le dit encore. Mais les indices s'ajoutent :
 
 **Móricz est donc le frère d'Ármin [◐ A · 4/5]**, et non plus seulement un voisin du même nom.
 
-## 3. Le père : probablement Israel Kramer, de Paczolaj [◐ A · 3/5]
+## 3. Le père : Israel Kramer, de Paczolaj, reste le mieux placé [? A · 2/5]
+
+> **Correction du 2 janvier 2027.** Cette fiche donnait Israel pour le père probable [◐ A · 3/5], parce que le comitat ne comptait, selon nous, que trois Juifs nommés Kramer en 1828. **Il y en a cinq.** La lecture automatique avait manqué « Kramár » à Kis-Rippény, et nous avions noté à tort que Joseph Krammer, d'Alsó-Behintz, n'était pas marqué comme juif.
 
 **Paczolaj est Obsolovce**, aujourd'hui dans la commune de Horné Obdokovce, près de Topoľčany. L'[inventaire des urbaires du comitat](https://www.minv.sk/swift_data/source/verejna_sprava/sa_nr_2016/sanr_pomocky/2020_05/sanr_inventarny_supis_nitrianska_zupa_i_urbarialia_1769_1848.pdf) donne les deux noms, et la liste des villages du recensement, chez FamilySearch, écrit aussi « Paczolaj (Obsolovce) ».
 
-Le [recensement de 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md) y compte **un seul Kramer : Israel, juif, foyer n° 7**. Móricz y naît onze ans plus tard. Les deux autres Kramer juifs du comitat en 1828 ont leurs propres descendants ailleurs, et les feuilles de 1869 les suivent :
+![Moyses Kramár et Joseph Krammer en 1828](../../Recensement_1828_Kramer_Kis-Rippeny_n13_Also-Behintz_n19.jpg)
 
-| En 1828 | En 1869, lu sur l'image | Conclusion |
+Les cinq chefs de foyer du [recensement de 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md), et ce que les feuilles de 1869, lues sur l'image, disent de leurs villages :
+
+| En 1828 | En 1869 | Père d'Ármin ? |
 |---|---|---|
-| **Philipp**, à **Sárfő** | maison 62 : **Izrael Kramer**, né en 1812 **à Sárfő**, sa femme Rosalia et leur fille Katalin ([`3:1:3QS7-899K-4KJ3`](https://www.familysearch.org/ark:/61903/3:1:3QS7-899K-4KJ3), film 005509903, image 489) | autre foyer ; cet Izrael, 16 ans en 1828, n'est pas celui de Paczolaj |
-| **Joachim**, à **Vozokány** (Végvezekény, Vozokany) | **József**, né en 1819 **à Vezekény**, établi à Kis-Rippény, maison 15 (film 005509899, image 586, [`3:1:3QSQ-G99K-3W31`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-3W31)) ; **Isák**, veuf, né en 1818 **à Vezekény**, établi à Sárfő, maison 87 (film 005509903, image 545, [`3:1:3QSQ-G99K-4VB8`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-4VB8)) | autre foyer |
-| **Israel**, à **Paczolaj** | **Móricz**, né en 1839 **à Paczolaj**, fils d'Anna | **le nôtre** |
+| **Israel**, à **Paczolaj**, n° 7 | **Móricz**, né en 1839 **à Paczolaj**, fils d'Anna | **[? A · 2/5]**, le mieux placé |
+| **Moyses**, à **Kis-Rippény**, n° 13 | deux enfants possibles, nés à Rippény : **Victor**, en 1833, et **Julia**, en 1841 (section 4) | **[? A · 1/5]** |
+| **Philipp**, à **Sárfő**, n° 96 | nés **à Sárfő** : **Izrael**, en 1812, maison 62, avec sa femme Rosalia et leur fille Katalin ([`3:1:3QS7-899K-4KJ3`](https://www.familysearch.org/ark:/61903/3:1:3QS7-899K-4KJ3), film 005509903, image 489) ; **Fülöp**, en 1836, à Nemes-Jácz ; **Mór**, en 1841, à Radosna | **[? A · 1/5]** : autre foyer |
+| **Josephus**, à **Vozokány** (Végvezekény), n° 43 | nés **à Vezekény** : **József**, en 1819, établi à Kis-Rippény, maison 15 (film 005509899, image 586, [`3:1:3QSQ-G99K-3W31`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-3W31)) ; **Isák**, veuf, en 1818, établi à Sárfő, maison 87 (film 005509903, image 545, [`3:1:3QSQ-G99K-4VB8`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-4VB8)) | **[? A · 1/5]** : autre foyer |
+| **Joseph**, à **Alsó-Behintz**, n° 19 | aucun Kramer né là parmi les feuilles lues | **[? A · 1/5]** |
+
+**Pour Israel.** Il vit dans le village où naît Móricz onze ans plus tard. Ármin et Jozefa nomment un fils **Isák** en 1878 : ce n'est pas le même prénom, mais les deux se confondent parfois.
+
+**Pour Moyses, et contre lui.** Il vit à Rippény, le village d'Ármin ou son voisin. Mais *Móricz* est souvent la forme civile de *Mózes*, et l'usage ashkénaze évite de donner à un fils le prénom de son père vivant. Un Moyses, père d'un Móricz, serait donc surprenant.
+
+**Ils étaient peut-être parents.** Paczolaj et Rippény sont à environ 5 km. Ármin peut être né chez un oncle ou un grand-père. Aucun acte ne le dit.
 
 **Ce qui manque.** Aucun acte ne nomme le mari d'Anna. En onze ans, un autre Kramer a pu s'installer à Paczolaj. En 1869, l'index n'y trouve plus aucun Kramer : les Juifs du village s'appellent alors Veinberger, Veisz, Betlheim et Bodanszki.
-
-**Un indice, sans plus.** Ármin et Jozefa nomment un fils **Isák** en 1878. Ce n'est pas le même prénom qu'Israel, mais les deux se confondent parfois.
 
 ### Le chemin de la famille
 
 | Vers | Lieu | Source |
 |---|---|---|
-| 1828 | **Paczolaj** : Israel Kramer, chef de foyer | recensement de 1828 |
+| 1828 | **Paczolaj**, si le père est Israel | recensement de 1828 |
 | 1833-1837 | **Rippény** : naissance d'Ármin | recensement de 1869 |
 | 1838-1839 | **Paczolaj** : naissance de Móricz | recensement de 1869, décès de 1882 |
 | 1863 | **Sopornya** : domicile d'Ármin à son mariage | registre de Szered |
 | 1865 | **Nyitraújlak** : naissance de Netti | registre de Nyitra |
 
+**Pourquoi Sopornya ?** Des Weisz venus de Pereszlény, le village d'Anna, y vivaient déjà : voir [sa fiche](Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md#des-weisz-de-pereszlény-à-sopornya).
+
 ## 4. Les autres Kramer juifs du comitat en 1869
 
-D'après l'index de JewishGen seul, sauf les trois foyers ci-dessus. Aucun lien établi avec nous.
+Lus sur l'image le 2 janvier 2027, sauf mention « index » (JewishGen seul). Aucun lien établi avec nous.
 
-| Village | Foyer |
+| Village | Foyer | Né(e) à | Source |
+|---|---|---|---|
+| **Csermend**, 34 | **Victor** (1833), débitant de tabac (*Trafikant*), Rosalia (1835, née à « Beed »), Moritz (1860), Samuel (1863), Maria (1866), Jakob (1869) | **Victor, Moritz et Samuel à « Gr. Rippin », Nagy-Rippény** ; les deux derniers à Csermend | film 005509897, image 558, [`3:1:3QSQ-G99K-33WN`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-33WN) |
+| **Kis-Rippény**, 13 | **Julia** (1841), femme de Dávid Vidder, aubergiste | **Rippény**, Kis ou Nagy : l'initiale est surchargée | film 005509899, image 582, [`3:1:3QSQ-G99K-37JH`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-37JH) ; elle est née Kramer d'après JewishGen (décès de son fils Samuel, Pest, 10 mars 1889) |
+| Kis-Rippény, 15 | József (1819), Amalia (1821), Fülöp, Regi, Eleonora, Samu, Herman (1863), Móricz (1865) | József à Vezekény | section 3 |
+| Végvezekény, 48 | Maria (1790), Izidor, József, Lipót (1822), Fülöp (1842)… | — | index |
+| Sárfő, 62 et 87 | Izrael (1812) ; Isák (1818) | Sárfő ; Vezekény | section 3 |
+| Radosna, 22 | Mór (1841), marchand de vaisselle de terre, Éva (1841, née à « Kosztolán »), Iszik (1869) | **Sárfő** | film 005509907, image 239, [`3:1:3QS7-L99K-45D`](https://www.familysearch.org/ark:/61903/3:1:3QS7-L99K-45D) |
+| Nemes-Jácz, 31/1 | Fülöp (1836), journalier, Mari (1833), et Julia Feldman (1800), veuve | **Sárfő** | film 005509904, image 328, [`3:1:3QSQ-G99K-49SM-J`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-49SM-J) |
+| Vicsáp, 15 | Rosalia (1805), veuve, chez l'aubergiste Bernát Weisz | **Nagybossány** (son village, pas celui de son mari) | film 005509904, image 24, [`3:1:3QSQ-G99K-H4L`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-H4L) |
+| Nagytapolcsány, 12 | Simon (1803), Rebeka (1814), Joachim (1853) | — | index |
+| Nyitra-Párutca, 8 | Herman (1822) et Rosi Haimberg : voir ci-dessous | — | index |
+| Érsekújvár | Joachim (1838), Ignácz (1826), Jakab (1823) | — | index |
+
+![Csermend, maison 34 : Victor Kramer et sa famille](../../Recensement_1869_Csermend_34_Kramer_Victor.jpg)
+
+### Victor Kramer, né à Nagy-Rippény en 1833
+
+**Il naît au même endroit et dans les mêmes années qu'Ármin.** C'est la première preuve qu'une famille juive Kramer vivait à Nagy-Rippény vers 1833. Elle n'y était pas en 1828 : les 41 foyers du village sont lus, et aucun des huit foyers juifs ne porte ce nom. Un proche d'Ármin, frère ou cousin ? C'est possible **[? A · 2/5]**. Il nomme son premier fils Moritz en 1860, du vivant de Móricz, ce qui parle plutôt pour un cousin.
+
+**Victor, « Figdor » et Fülöp sont le même homme [◐ A et C · 4/5].**
+
+| Source | Ce qu'elle dit |
 |---|---|
-| Kis-Rippény, n° 15 | József (1819), Amalia (1821), Fülöp, Regi, Eleonora, Samu, Herman (1863), Móricz (1865) |
-| Végvezekény, 48 | Maria (1790), Izidor, József, Lipót (1822), Fülöp (1842)… |
-| Sárfő, 62 et 87 | voir plus haut |
-| Radosna, 22/1 | Mór (1841), Eva, Izik (1869) |
-| Nemes-Jácz, 31/1 | Fülöp (1836), avec Julia Feldman (1800) |
-| Nagytapolcsány, 12 | Simon (1803), Rebeka (1814), Joachim (1853) |
-| Csermend, 34/1 | Victor (1833), Rosalia, Moritz, Samuel, Maria, Jakob |
-| Vicsáp, 15 | Rosalia (1805), avec Bernát Weisz |
-| Nyitra-Párutca, 8 | Herman (1822) et Rosi Haimberg : voir ci-dessous |
-| Érsekújvár | Joachim (1838), Ignácz (1826), Jakab (1823) |
+| Naissances de Nyitra (JewishGen) | Jakob, 17 septembre 1869, et Saly, 25 mai 1872, nés à Csermend, enfants de « **Figdor** » Kramer et de Saly, dite Kramer puis Weisz |
+| Mariage de **Samuel**, boucher, à Pöstyén, le 8 juillet 1895, n° 6, lu sur l'image ([`3:1:939F-YV9Q-26`](https://www.familysearch.org/ark:/61903/3:1:939F-YV9Q-26), film 004628579) | né à Nagy-Rippény, fils de **Fülöp** Kramer, aubergiste, et de Sali Kramer ; il épouse Léni Szamek, de **Csermend** |
+| Décès de **Fülöp**, aubergiste, Nagyrippény, 22 décembre 1902, 70 ans (JewishGen ; décès, vol. 1, 1902, n° 44) | mari de **Roza Weisz** ; **ses parents ne sont pas nommés** |
+| Décès de sa fille **Maria**, Nagyrippény, 21 juillet 1906, 39 ans (JewishGen ; vol. 2, 1906, n° 43) | déclaré par son frère **Mór** |
+
+Une discordance : Samuel a 25 ans en 1895, alors que la feuille de 1869 le fait naître en 1863. Les bans de ce mariage ont été publiés à Nagytapolcsány, à Nagyrippény et à **Pereszlény**, le village d'Anna. La raison n'est pas dite.
+
+**Un autre Kramer vit à Nagyrippény à la fin du siècle : Ignácz**, mari de Leni Heitler (ou Häutler), père d'Emma, née là le 2 décembre 1873, de Bernát et de Náthán (JewishGen, C). Ses parents ne sont pas connus.
+
+### Les Kramer de Nyitra et les Braun d'Ujlak
 
 **Les Kramer de la ville de Nyitra sont une autre famille [◐ A · 4/5].** Leur fille **Fani**, 20 ans, de Párutca, épouse Gottlieb Ehrenfeld le 8 septembre 1870 ; l'acte nomme ses parents, Herman et Rosi (n° 537, film 004542027, image 325, [`9398-95TY-V`](https://www.familysearch.org/ark:/61903/3:1:9398-95TY-V)). C'est elle, « Fanni, épouse Ehrnfeld », qui meurt à Nyitra le 29 janvier 1883, à 33 ans. Cet Herman, né en 1822 et déjà père en 1850, n'est pas Ármin.
 
@@ -131,6 +165,8 @@ D'après l'index de JewishGen seul, sauf les trois foyers ci-dessus. Aucun lien 
 - **Autres recensements de 1770 à 1850** : 78 « Kramer », aucun dans le comitat de Nyitra ; rien pour Paczolaj.
 - **Mariages du Burgenland** : aucun Kramer × Gerstl. Quatre mariages Kramer et 155 mariages Gerstl vérifiés. Celui de Móricz et d'Amalia, née à Weppersdorf, n'y est donc pas.
 - **Kramer en 1869** : 430 fiches, dont les 350 premières lues.
+- **« Kramer » et noms de même son en 1828** : 64 fiches dans toute la Hongrie. Dans le comitat de Nyitra, les cinq foyers de la section 3, et aucun autre.
+- **Par village, tous noms confondus** : Paczolaj (19 fiches), Pereszlény et Csermend ; aucun autre Kramer que ceux cités ici. Les relevés de 1771 et de 1774 n'y donnent que des prénoms suivis de celui du père.
 
 ## Recherches sans résultat (registres juifs, 2 janvier 2027)
 
@@ -153,7 +189,7 @@ D'après l'index de JewishGen seul, sauf les trois foyers ci-dessus. Aucun lien 
 |---|---|---|---|---|
 | Le foyer de la maison 54 est celui d'Ármin et de Jozefa | recensement de 1869, Ujlak ; naissances de 1865 et 1867 au même numéro | A | **5/5** | prénoms, métier, village et numéro de maison concordent |
 | Ármin est né à Rippény | même feuille | A | **4/5** | déclaré par le foyer lui-même ; une seule source |
-| C'est Nagy-Rippény, et non Kis-Rippény | l'initiale, comparée aux autres N et K du recenseur | A | **3/5** | elle ressemble plus à un N ; la lecture reste discutable |
+| C'est Nagy-Rippény, et non Kis-Rippény | l'initiale, comparée aux autres N et K du recenseur | A | **3/5** | elle ressemble plus à un N, et un Kramer y naît en 1833 ; mais d'autres Kramer vivent à Kis-Rippény en 1828 et en 1869 |
 | Ármin est né entre 1833 et 1837 | recensement de 1869 ; mariage de 1863 | A | **4/5** | deux âges déclarés, quatre ans d'écart |
 | « Salamon », né en 1869, est Sámuel | recensement ; mariage de 1924 | A | **4/5** | même année, même village, mêmes parents ; des jumeaux resteraient possibles |
 | Regi est morte avant la fin de 1869 | absente de la feuille | A | **3/5** | les absents devaient être inscrits ; mais une absence n'est qu'un indice, et son acte de naissance ne note pas de décès |
@@ -164,7 +200,13 @@ D'après l'index de JewishGen seul, sauf les trois foyers ci-dessus. Aucun lien 
 | **Elle est la mère d'Ármin** | les deux feuilles, le mariage de 1863, les décès de 1882 | A | **4/5** | plusieurs indices indépendants, aucun autre candidat ; aucun acte ne le dit |
 | Móricz est le frère d'Ármin | mêmes sources | A | **4/5** | découle de la ligne précédente |
 | Paczolaj est Obsolovce | inventaire d'archives ; liste des villages de FamilySearch | D | **4/5** | deux listes le disent ; la position, entre Rippény et Pereszlény, convient |
-| **Le père est Israel Kramer, de Paczolaj** | recensements de 1828 et de 1869 | A | **3/5** | seul Kramer juif du village en 1828, et Móricz y naît ; aucun acte ne le nomme |
+| **Le père est Israel Kramer, de Paczolaj** | recensements de 1828 et de 1869 | A | **2/5** | Móricz naît dans son village onze ans plus tard ; mais un Moyses Kramár vivait à Rippény, et aucun acte ne nomme le père. C'était 3/5 avant de trouver Moyses |
+| Le père est Moyses Kramár, de Kis-Rippény | recensement de 1828, page 2, n° 13 | A | **1/5** | le village d'Ármin ou son voisin ; mais il aurait nommé un fils Móricz, son propre prénom |
+| Le père est Philipp, Josephus ou Joseph Kramer | recensement de 1828 | A | **1/5** chacun | même nom, même région ; aucun lien avec Paczolaj ni avec Rippény |
+| Victor Kramer est né à Nagy-Rippény vers 1833 | recensement de 1869, Csermend, maison 34 ; décès de 1902 (70 ans) | A et C | **4/5** | déclaré par le foyer ; l'âge de 1902 concorde |
+| Victor, Figdor et Fülöp Kramer sont le même homme | recensement de 1869 et mariage de 1895, lus ; naissances et décès par JewishGen | A et C | **4/5** | village, trois enfants, âge et métier concordent ; l'âge de Samuel diffère |
+| Victor est un proche parent d'Ármin | mêmes sources | A | **2/5** | même nom, même village, mêmes années ; aucun acte ne le dit |
+| Julia, femme de Dávid Vidder, est née Kramer | index du décès de son fils, 1889 | C | **3/5** | une seule source, non vue |
 | Izrael Kramer, de Sárfő, est ce père | recensement de 1869, Sárfő, maison 62 | A | **0/5** | né en 1812 à Sárfő, encore marié à Rosalia en 1869, alors qu'Anna est veuve |
 | Les Kramer de la ville de Nyitra (Herman, né en 1822, et Rosi) sont une autre famille | recensement de 1869 (index) ; mariage n° 537 de 1870 ; décès de 1883 | A et C | **4/5** | Herman a dix ans de plus qu'Ármin et une fille née en 1850 ; une parenté plus lointaine reste possible |
 | Dávid Braun, d'Ujlak, est un parent de Jozefa | recensement de 1869, Ujlak, maison 195 | A | **1/5** | même nom seulement ; il est né à Ujlak |
