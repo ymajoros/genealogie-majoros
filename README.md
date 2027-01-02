@@ -529,6 +529,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 **Pédigrees consolidés** :
 - [docs/famille_kramer_zsigmond_arbre_2026-04-25.md](docs/famille_kramer_zsigmond_arbre_2026-04-25.md) — pédigree Kramer-Beck consolidé
 - [docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md](docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md) — découverte Brunn Jozefa = mère biologique
+- [docs/famille_gueur.md](docs/famille_gueur.md) — branche maternelle : ascendance Gueur et François sur actes, comparée à l'arbre de Françoise Gueur
 
 **Pistes ouvertes** :
 - [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md) — visiteuse Bruxelles 1980, identification

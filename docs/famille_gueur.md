@@ -15,18 +15,19 @@
 | 3 | **Camille Gueur** × **Irma Deulin** | **[✓]** mariés à Ransart le 24.11.1883 ; lui né à Châtelineau le 7.3.1859, elle à Ransart le 26.5.1858 ([fiche](../actes/archives-web/familysearch/Gueur_Deulin_mariage_1883-11-24_Ransart.md)) | **[◐]** décès de 1951 et 1941 |
 | 3 | **Jean Pillorget**, coiffeur, × **Louise Rougier** | **[✓]** lui né à Vilhonneur le 11.2.1870 ([fiche](../actes/archives-web/familysearch/Pillorget_Dufray_mariage_1868-05-21_Vilhonneur.md)), elle à L'Houmeau-Pontouvre le 9.10.1878 ([fiche](../actes/archives-web/familysearch/Rougier_Nivelle_Bouquet_Charente_1837-1908.md)) ; mariés avant août 1897 | leur mariage est introuvable (§4) ; **[◐]** décès de 1949 et 1935 |
 | 4 | **Jean Henri Joseph Gueur**, dessinateur, × **Désirée Eugénie Roisin** | **[✓]** parents de Camille ; lui né à Verviers, † Châtelineau 5.7.1885, **fils de Jean Laurent Joseph et de Catherine Demarche** ([fiche](../actes/archives-web/familysearch/Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md)) | **[◐]** mariages de 1852 (Dieudonnée Lambert) et 1857 ; parents de Désirée Roisin |
-| 4 | **Léandre Deulin**, négociant, × **Agnès Piérard** | **[✓]** mariés à Ransart le 12.9.1855, troisième mariage de Léandre ; lui né le 25.11.1818, elle le 7.11.1816 ([fiche](../actes/archives-web/familysearch/Deulin_Pierard_Dusart_Ransart_1810-1855.md)) | **[◐]** décès de 1906 et 1900 |
+| 4 | **Léandre Deulin**, négociant, × **Agnès Piérard** | **[✓]** mariés à Ransart le 12.9.1855, troisième mariage de Léandre ; lui né le 25.11.1818, elle le 7.11.1816 ([fiche](../actes/archives-web/familysearch/Deulin_Derbaix_Pierard_Dusart_Ransart_1804-1855.md)) | **[◐]** décès de 1906 et 1900 |
 | 4 | **Pierre Pillorget**, carrier, × **Marguerite Dufray** | **[✓]** mariés à Vilhonneur le 21.5.1868 ; lui né le 16.1.1846, elle le 10.12.1843, † 2.5.1894 ([fiche](../actes/archives-web/familysearch/Pillorget_Dufray_mariage_1868-05-21_Vilhonneur.md)) | |
 | 4 | **Pierre Rougier**, cultivateur, × **Jeanne Bouquet** | **[✓]** mariés à L'Houmeau-Pontouvre le 17.5.1864 ; lui né à Rancogne le 13.4.1841, elle à Saint-Mathieu le 26.1.1844, † 11.3.1908 ([fiche](../actes/archives-web/familysearch/Rougier_Nivelle_Bouquet_Charente_1837-1908.md)) | **[◐]** décès de Pierre, 1919 |
 | 5 | **Jean Laurent Joseph Gheur**, menuisier, × **Catherine Demarche** | **[✓]** mariés à Verviers le 9.12.1818 ; lui baptisé à Wandre le 21.4.1793 ([fiche](../actes/archives-web/familysearch/Gheur_Demarche_mariage_1818-12-09_Verviers.md)) | |
-| 5 | **Antoine Deulin**, rentier, × **Marie Thérèse Derbaix** | **[✓]** parents de Léandre ; elle † Ransart 27.1.1852 | **[◐]** mariage de 1804 |
-| 5 | **Lambert Piérard**, colporteur, × **Marie Joseph Dusart** | **[✓]** mariés à Ransart le 20.1.1810 ([fiche](../actes/archives-web/familysearch/Deulin_Pierard_Dusart_Ransart_1810-1855.md)) | |
+| 5 | **Antoine Deulin**, marchand de moutons puis rentier, × **Marie Thérèse Derbaix** | **[✓]** mariés à Ransart le 14.11.1804 ; elle † Ransart 27.1.1852 ([fiche](../actes/archives-web/familysearch/Deulin_Derbaix_Pierard_Dusart_Ransart_1804-1855.md)) | **[◐]** décès d'Antoine, 1863 |
+| 5 | **Lambert Piérard**, colporteur, × **Marie Joseph Dusart** | **[✓]** mariés à Ransart le 20.1.1810 ([fiche](../actes/archives-web/familysearch/Deulin_Derbaix_Pierard_Dusart_Ransart_1804-1855.md)) | |
 | 5 | **Pierre Pillorget**, carrier, × **Catherine Lanoix** | **[✓]** mariés à La Rochefoucauld le 17.10.1843 ; elle née le 10.1.1825 ; lui † à Gastu, Algérie, le 9.9.1865 ([fiche](../actes/archives-web/familysearch/Pillorget_Lanoix_mariage_1843-10-17_La_Rochefoucauld.md)) | |
 | 5 | **Pierre Dufray** × **Marie Monpion** | **[✓]** mariés à Vilhonneur le 13.2.1833 ; lui né le 2.12.1809, elle le 3.6.1814, † 16.4.1891 ([fiche](../actes/archives-web/familysearch/Dufray_Monpion_mariage_1833-02-13_Vilhonneur.md)) | **[◐]** décès de Pierre |
 | 5 | **François Rougier**, soldat puis cultivateur, × **Marie Nivelle** | **[✓]** mariés à Rancogne le 8.5.1837 ([fiche](../actes/archives-web/familysearch/Rougier_Nivelle_Bouquet_Charente_1837-1908.md)) | |
 | 5 | **Marie Bouquet**, mère de Jeanne | **[✓]** présente en 1864, à 43 ans | le père de Jeanne est inconnu |
 | 6 | **Jean Joseph Gheur** × **Anne Catherine Moureau** | **[✓]** † Wandre 15.9.1818 et 3.1.1816 | |
 | 6 | **Jean Demarche**, tondeur, × **Marie Louise Neujean** | **[✓]** présents au mariage de 1818 | |
+| 6 | **Pierre Joseph Deulin**, cultivateur, × **Jeanne Stassart** ; **André Derbaix**, censier, × **Marie Anne Pierart** | **[✓]** nommés en 1804 ; elle, Marie Anne, † Gosselies 16.7.1794 | |
 | 6 | **Jean Martin Piérard** × **Marie Catherine Heine** ; **Pierre Joseph Dusart**, laboureur, × **Marie Thérèse Chimique** | **[✓]** nommés en 1810 | |
 | 6 | **Pierre Pillorget** × **Antoinette Mayoux** ; **Jean Lanoix**, bâtier, × **Anne Reynaud** | **[✓]** nommés en 1843 | |
 | 6 | **Jean Dufray** × **Marguerite Chabroux** ; **Jean Monpion** × **Marie Melingue** | **[✓]** nommés en 1833 ; Jean Monpion encore présent en 1868, à 83 ans | |
@@ -71,6 +72,7 @@ Comparaison avec la version publique de l'arbre, vue le 2 janvier 2027.
 |---|---|
 | Léandre Deulin | **deux premiers mariages** : Augustine Coyet († 8.10.1844), puis Anne Marie Joseph Piérard († 24.6.1854), **sœur** d'Agnès ; d'où une dispense royale du 13.8.1855 pour épouser Agnès |
 | Pierre Pillorget père | **mort en Algérie**, à Gastu, département de Constantine ; l'arbre a la date sans le lieu |
+| Marie Anne Pierart, épouse Derbaix | **décès le 16.7.1794** à Gosselies |
 | Henriette Coupienne | **décès le 30.3.1885** à Moniat, commune de Waulsort |
 | Camille Gueur (1890) | **ingénieur civil des Mines**, sous les drapeaux en août 1918 |
 | François Rougier (1810) | **fusilier au 16ᵉ de ligne** à son mariage en 1837, puis cultivateur |
@@ -114,7 +116,7 @@ Ici l'acte lu est un autre acte, souvent le mariage. Il peut se tromper. Deux fo
 
 1. **Le mariage de Jean Pillorget et de Louise Rougier** (avant août 1897). Vérifié sans succès : les tables de Bordeaux de 1896 à septembre 1897, celles de Gond-Pontouvre de 1893 à 1898. Pistes : Angoulême, Vilhonneur, les communes de la banlieue de Bordeaux.
 2. **Le mariage de Jean Henri Joseph Gueur et de Dieudonnée Lambert** à Marcinelle, 17 juin 1852 **[◐]**. Le registre est sur FamilySearch (film 004435076), sans index ; il n'a pas été feuilleté.
-3. **Des mariages que l'arbre date, mais dont l'acte n'a pas été lu** : @@DEULIN@@François × Mine (Denée, 1805), Delacharlerie × Pirlot (Waulsort, 1797), Guilmin × Delsart (Chaumont, 1837).
+3. **Des mariages que l'arbre date, mais dont l'acte n'a pas été lu** : François × Mine (Denée, 1805), Delacharlerie × Pirlot (Waulsort, 1797), Guilmin × Delsart (Chaumont, 1837).
 4. **La naissance de Jeanne Bouquet** à Saint-Mathieu (Haute-Vienne), 26 janvier 1844.
 
 **Hors ligne ou d'accès réservé**
@@ -134,7 +136,7 @@ Ici l'acte lu est un autre acte, souvent le mariage. Il peut se tromper. Deux fo
 | Familles | Fiches |
 |---|---|
 | **Gueur** | [Gheur × Demarche, Verviers 1818 ; baptême à Wandre 1793](../actes/archives-web/familysearch/Gheur_Demarche_mariage_1818-12-09_Verviers.md) ; [Décès de Jean Henri Joseph Gueur, Châtelineau 1885](../actes/archives-web/familysearch/Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md) ; [Gueur × Deulin, Ransart 1883 ; naissance d'Irma 1858](../actes/archives-web/familysearch/Gueur_Deulin_mariage_1883-11-24_Ransart.md) ; [Naissance d'Ernest Gueur, Jumet 1884](../actes/archives-web/familysearch/Gueur_Ernest_naissance_1884-11-10_Jumet.md) ; [Gueur × Pillorget, 1890-1918](../actes/archives-web/familysearch/Gueur_Pillorget_1890-1918.md) |
-| **Deulin, Piérard, Dusart** | [Ransart, 1810-1855](../actes/archives-web/familysearch/Deulin_Pierard_Dusart_Ransart_1810-1855.md) |
+| **Deulin, Derbaix, Piérard, Dusart** | [Ransart, 1804-1855](../actes/archives-web/familysearch/Deulin_Derbaix_Pierard_Dusart_Ransart_1804-1855.md) |
 | **Pillorget, Lanoix, Dufray, Monpion** | [La Rochefoucauld 1825-1846](../actes/archives-web/familysearch/Pillorget_Lanoix_mariage_1843-10-17_La_Rochefoucauld.md) ; [Vilhonneur 1833-1894](../actes/archives-web/familysearch/Dufray_Monpion_mariage_1833-02-13_Vilhonneur.md) ; [Vilhonneur 1868-1870](../actes/archives-web/familysearch/Pillorget_Dufray_mariage_1868-05-21_Vilhonneur.md) |
 | **Rougier, Nivelle, Bouquet** | [Rancogne et Pontouvre, 1837-1908](../actes/archives-web/familysearch/Rougier_Nivelle_Bouquet_Charente_1837-1908.md) |
 | **François, Faÿ, Bazin, André** | [Ermeton 1803](../actes/archives-web/familysearch/Fay_Guilmin_mariage_1803-01-23_Ermeton.md) ; [Ermeton et Denée, 1832-1878](../actes/archives-web/familysearch/Francois_Fay_mariage_1846-02-28_Ermeton.md) ; [Fontaine-l'Évêque, 1860-1886](../actes/archives-web/familysearch/Francois_Bazin_Andre_Fontaine_1860-1886.md) |

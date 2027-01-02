@@ -1,4 +1,4 @@
-# Deulin, Piérard et Dusart — mariages à Ransart, 1810 et 1855
+# Deulin, Derbaix, Piérard et Dusart — mariages à Ransart, 1804, 1810 et 1855
 
 Registre des mariages de Ransart 1801-1866, film FamilySearch 004311975. Lus sur l'image le 2 janvier 2027.
 
@@ -29,9 +29,23 @@ Image [`3:1:S3HT-6SD9-D58`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6SD
 | Épouse | **Marie Joseph Dussart**, ménagère, née à Ransart le **29 mai 1786** |
 | Ses parents | **Pierre Joseph Dussart**, laboureur, présent et consentant, et **Marie Thérèse Chimique** (écrit « chumique »), à Ransart |
 
+## 3. Antoine Joseph Deulin × Marie Thérèse Victoire Derbaix — 23 brumaire an XIII (14 novembre 1804)
+
+Image [`3:1:S3HT-6SD9-48V`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6SD9-48V), page de gauche.
+
+| Champ | Valeur |
+|---|---|
+| Époux | **Antoine Joseph Deulin** (écrit « deulen »), **marchand de moutons**, 26 ans, né et domicilié à Ransart |
+| Ses parents | **Pierre Joseph Deulin**, cultivateur, et **Jeanne Joseph Stassart**, présents et consentants |
+| Épouse | **Marie Thérèse Victoire Derbaix**, ménagère, 25 ans, née et domiciliée à Gosselies |
+| Ses parents | **André Derbaix**, censier (le nom de la ferme se lit mal), présent et consentant ; feue **Marie Anne Joseph Pierart** (écrit « perart »), morte à Gosselies le **16 juillet 1794** |
+| Témoins | Pierre Joseph Deulin, cultivateur, 47 ans, frère de l'époux ; Paul Emmanuel Joseph Misonne, 29 ans, beau-frère de l'époux ; Théodore Stassart, cultivateur, 26 ans, parent de l'époux ; Auguste Joseph Misonne, cultivateur, 26 ans |
+
+Les deux époux ont signé.
+
 ## Ce que ces actes établissent
 
-1. **[✓] L'ascendance d'Agnès Piérard** sur deux générations, et celle de Léandre Deulin sur une.
+1. **[✓] L'ascendance d'Agnès Piérard** et celle de Léandre Deulin, sur deux générations chacune.
 2. **Léandre Deulin s'est marié trois fois.** Il a épousé deux sœurs Piérard l'une après l'autre, ce que la loi n'autorisait alors qu'avec une dispense du roi. Irma, la grand-mère de Lucien Gueur, naît du troisième mariage. L'arbre `fgssoc` ne connaît que celui-là : **les deux premiers n'y figurent pas**.
-3. **[✓] Les dates de l'arbre `fgssoc` sont exactes** pour les deux mariages et pour les quatre naissances.
+3. **[✓] Les dates de l'arbre `fgssoc` sont exactes** pour les trois mariages et pour les quatre naissances lues dans les actes de 1810 et de 1855. Il ne donne pas la mort de Marie Anne Pierart, en 1794.
 4. Lambert Piérard, colporteur en 1810, est bourgmestre de Ransart vers 1850 selon `fgssoc` **[◐]**. En 1855, le bourgmestre qui signe au registre (actes n° 4, 14) est Edouard Piérard, et sa signature ressemble de près à celle du frère de la mariée **[◐]**.
