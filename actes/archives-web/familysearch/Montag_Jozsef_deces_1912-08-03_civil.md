@@ -31,6 +31,8 @@ FamilySearch : index [`1:1:HTN9-BGW2`](https://www.familysearch.org/ark:/61903/1
 
 L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament la dit **sa femme**, et l'acte de mariage de décembre 1918 la cite **sans *néhai***, alors qu'il l'écrit pour József : elle vivait encore. L'hôpital, sans la famille, a probablement interverti les deux femmes.
 
+**[✓] Confirmé le 2 janvier 2027** : « Montag Józsefné Hajduska Zsófia » est morte à Budapest le **3 février 1933** ([note](../../../docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Elle était bien sa femme, et elle lui a survécu.
+
 **Les parents de József seraient donc Montag Lajos et Klein Róza. [◐]** L'autre lecture, un remariage avec une Klein Róza, suppose la mort ou le divorce de Zsófia avant 1912. L'acte de 1918 et l'annuaire de 1914 vont contre.
 
 **Ce qui trancherait** : l'acte de mariage de József et Zsófia (Zenta ou environs, vers 1883), ou la naissance de József (vers 1861).

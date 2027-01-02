@@ -77,7 +77,9 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[✓]** Patronyme **Montag** confirmé par lecture directe de l'acte de décès d'Ödön (1966) : « Montag József » écrit par le clerc — « Majoros » est une **magyarisation** adoptée par la génération d'Ödön (l'index FS « Majoros József » est secondaire). Image haute résolution : `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg`. Référence FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3).
 
-**[✓]** **Heiduska Zsófia** mentionnée comme mère d'Ödön sur l'acte de 1966 — FS [`1:1:6V1G-YBGW`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGW). Le rattachement au clan Heiduska de Zenta (taverne, chapellerie, boucheries kasher attestés par Pejin 2003) est cohérent mais non prouvé directement.
+**[✓]** **Heiduska Zsófia** mentionnée comme mère d'Ödön sur l'acte de 1966 — FS [`1:1:6V1G-YBGW`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGW). Le rattachement au clan Heiduska de Zenta (taverne, chapellerie, boucheries kasher attestés par Pejin 2003) n'est pas établi.
+
+**[✓]** **Zsófia meurt à Budapest le 3 février 1933, à 73 ans**, et repose au cimetière de Kozma utca (16/35/37), à côté de sa sœur **Berta** et de son beau-frère Schattelesz Fülöp. Un faire-part de 1917 la nomme parmi les frères et sœurs d'**Arthur Hajduska**. Son père est très probablement **Hajduska Fülöp [◐]** (vers 1835 – 9 avril 1912), de **Baja**, lui-même fils de **Hajduska Benő** et de **Scheffer Sári** : les actes de Berta et d'Arthur le nomment, et un arbre FamilySearch indépendant donne la même fratrie. Sa mère serait **Beer Jozefa [◐]**, nommée par l'acte de Berta. Voir la [note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md).
 
 → **Détails sur les clans Montag et Heiduska à Zenta** (extraits Pejin 2003, victimes de la Shoah 1944) : voir [docs/notes-recherche/details-historiques.md](docs/notes-recherche/details-historiques.md) §§A-B.
 
@@ -471,6 +473,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 *Branche Kramer-Beck, recherches de janvier 2027* :
 - [catalogue-microfilms-budapest-2027-01-02.md](docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md) — quel microfilm FamilySearch pour quel arrondissement et quelle année, avec les films non indexés
+- [zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md) — mort de Zsófia, sa sœur Berta, son frère Arthur, leur père Fülöp, de Baja
 - [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915, Ödön et Mária en 1934, 1947 et 1951, divorce de Ferenc en 1951
 - [zsigmond-kramer-annuaires-1896-1928.md](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) — Zsigmond année par année dans les annuaires, et ses cinq homonymes
 - [isak-kramer-szeged-piste-2027-01-02.md](docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md) — Isák = Krammer Izsák de Szeged ? piste non prouvée
@@ -522,7 +525,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 1. **Acte de mariage Kramer × Beck** (Komárom ou Budapest, avant décembre 1898). L'acte de naissance de Zsigmond est trouvé : Nyitra, n° 89, 24.12.1871 (§3.1).
 2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884. Écrire d'abord aux **Archives de Voïvodine, Novi Sad, fonds F.402** (copies israélites du Bács-Bodrog, 1844-1895) ; FamilySearch n'a que les registres catholiques. Détail : [fiche du testament de József](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md). La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
 3. **Décret de magyarisation Montag → Majoros = 26 août 1905** ✓ identifié dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság*) ; texte source à retrouver dans *Belügyi/Budapesti Közlöny 1905-08* (avec parents indiqués). Cf. §2.2.
-4. **Heiduska (Hajduska) Zsófia** — vivante en mai 1900 ; lieu de naissance, date de décès, relation au clan Heiduska de Zenta (Pejin 2003 + Arhiv Vojvodine).
+4. **Heiduska (Hajduska) Zsófia** — ✓ † 3.2.1933 ([note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Restent : son mariage vers 1883 et sa naissance vers 1860, à chercher d'abord dans les **registres israélites de Baja, filmés** (007951738 et 004432574), puis à Novi Sad (F.402).
 5. **Décès Maria Kramer ~1983** (Kormányhivatal BFKH + Chevra Kadisha Síp utca 12).
 6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md).
 7. **Acte de mariage Geelens × Parisis** (~1885 Verviers) pour confirmer Mathias Geelens × Marie Nokin comme parents.

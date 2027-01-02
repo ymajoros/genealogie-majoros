@@ -50,4 +50,5 @@ Mór Montag était donc mort avant 1880, et sa veuve s'était remariée. Pejin (
 - **FamilySearch** : pour Zenta, le catalogue ne propose que les registres **catholiques** (1826-1895). Rien d'israélite.
 - **Archives de Zenta** : l'inventaire d'Apró Erzsébet (*Anyakönyvi kutatások lehetőségei a Vajdaságban*, [*Turul* 85, 2012](https://epa.hu/03600/03610/00013/pdf/EPA03610_turul_2012_1_011-016.pdf)) y signale des registres israélites de 1802 à 1948, mais pour **deux autres localités**, pas pour la ville.
 - **Archives de Voïvodine, Novi Sad, fonds F.402** : copies des registres du comitat de Bács-Bodrog, culte israélite, **1844-1895, 19 localités**. **C'est la première adresse à interroger.** L'inventaire ne nomme pas les localités.
+- **Le mariage de József et Zsófia** (vers 1883) a pu se faire chez l'épouse : chercher d'abord à **Baja**, où les registres israélites sont filmés, puis demander **Kula** et **Újvidék** ([note](../../../docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)).
 - Le même article dit qu'un chercheur étranger peut écrire en hongrois ou en anglais. L'autorisation demande environ trente jours (état de 2012).
