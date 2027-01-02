@@ -5,4 +5,5 @@ pub mod fusion;
 pub mod gedcom;
 pub mod modele;
 pub mod page;
+pub mod releve;
 pub mod yaml;

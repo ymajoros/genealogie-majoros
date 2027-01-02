@@ -7,6 +7,7 @@
 #   - dépôt public : une personne vivante porte « vivant: oui », et son nom s'il est déjà public ; jamais de date ni de lieu ;
 #   - chaque fait, chaque union et chaque filiation porte une source et un score (« A 5/5 ») ;
 #   - une hypothèse à 1/5 ou 2/5 est une note sur la personne, jamais un lien ; une piste à 0/5 n'entre pas ;
+#   - les arbres de famille en ligne se greffent à part : section « releves », à la fin ;
 #   - dates : 1871-12-24, 1871-12, 1871, « vers 1837 », « avant 1898-03-29 », « après 1936 », « entre 1877 et 1880 ».
 
 meta:
@@ -246,6 +247,7 @@ sources:
   stembert-francotte: {titre: "Stembert et Francotte, Verviers : mariage du 31.5.1815, naissances et décès", fiche: actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-DX9W-4B"}
   # --- Gueur, Pillorget, François, Delacharlerie ---
   famille-gueur: {titre: "Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes", fiche: docs/famille_gueur.md, lien: "https://gw.geneanet.org/fgssoc"}
+  fgssoc: {titre: "Arbre en ligne de Françoise Gueur (Geneanet)", fiche: arbre/releves/README.md, lien: "https://gw.geneanet.org/fgssoc"}
   gueur-pillorget: {titre: "Camille Gueur × Jeanne Pillorget : naissances et mariage, 1890-1918", fiche: actes/archives-web/familysearch/Gueur_Pillorget_1890-1918.md, lien: "https://archives.bordeaux-metropole.fr/ark:/75241/vta8e4f6c90d87aa878/daoloc/0/161"}
   gueur-deulin-1883: {titre: "Mariage Gueur × Deulin, Ransart, 24.11.1883, n° 42 ; naissance d'Irma, 1858", fiche: actes/archives-web/familysearch/Gueur_Deulin_mariage_1883-11-24_Ransart.md, lien: "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y99S-8W5"}
   ernest-gueur-1884: {titre: "Extrait de naissance d'Ernest Gueur, Jumet, 10.11.1884", fiche: actes/archives-web/familysearch/Gueur_Ernest_naissance_1884-11-10_Jumet.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9SV-39FD-R"}
@@ -1326,9 +1328,9 @@ personnes:
     sexe: M
     parents: [{qui: [gueur-camille-1890, pillorget-jeanne-1897], source: [gueur-pillorget, famille-gueur], score: A 3/5, pourquoi: "tout concorde avec le mariage de 1918, mais aucun acte lu ne le dit ; un livret de famille suffirait"}]
     faits:
-      - {type: naissance, date: 1922, source: famille-gueur, score: E 2/5, pourquoi: "acte trop récent pour être en ligne"}
-      - {type: metier, valeur: horloger, source: famille-gueur, score: E 2/5}
-      - {type: deces, date: 1986, source: famille-gueur, score: E 2/5}
+      - {type: naissance, date: 1922, source: fgssoc, score: E 2/5, pourquoi: "acte trop récent pour être en ligne"}
+      - {type: metier, valeur: horloger, source: fgssoc, score: E 2/5}
+      - {type: deces, date: 1986, source: fgssoc, score: E 2/5}
   - id: gueur-camille-1890
     nom: Gueur
     prenom: Camille (fils)
@@ -1337,7 +1339,7 @@ personnes:
     faits:
       - {type: naissance, date: 1890-06-26, lieu: Mont-sur-Marchienne, source: gueur-pillorget, score: A 5/5}
       - {type: metier, date: 1918, lieu: Bordeaux, valeur: "ingénieur civil des Mines, sous les drapeaux", source: gueur-pillorget, score: A 5/5}
-      - {type: deces, date: 1943, lieu: Gilly, source: famille-gueur, score: E 2/5}
+      - {type: deces, date: 1943, lieu: Gilly, source: fgssoc, score: E 2/5}
   - id: pillorget-jeanne-1897
     nom: Pillorget
     prenom: Jeanne Marguerite Emma Gilberte
@@ -1345,7 +1347,7 @@ personnes:
     parents: [{qui: [pillorget-jean-1870, rougier-louise-1878], source: gueur-pillorget, score: A 5/5, pourquoi: "naissance et mariage concordent"}]
     faits:
       - {type: naissance, date: 1897-08-13, lieu: Bordeaux, precision: rue du Mirail, source: gueur-pillorget, score: A 5/5}
-      - {type: deces, date: 1993, lieu: Gerpinnes, source: famille-gueur, score: E 2/5}
+      - {type: deces, date: 1993, lieu: Gerpinnes, source: fgssoc, score: E 2/5}
   - id: gueur-camille-1859
     nom: Gueur
     prenom: Camille (père)
@@ -1354,7 +1356,7 @@ personnes:
     faits:
       - {type: naissance, date: 1859-03-07, lieu: Châtelineau, source: gueur-deulin-1883, score: A 3/5, pourquoi: "citée au mariage, qui se trompe pour Irma ; l'arbre dit le 6"}
       - {type: metier, date: 1890, lieu: Mont-sur-Marchienne, valeur: industriel, source: gueur-pillorget, score: A 5/5}
-      - {type: deces, date: 1951, source: famille-gueur, score: E 2/5}
+      - {type: deces, date: 1951, source: fgssoc, score: E 2/5}
   - id: deulin-irma-1858
     nom: Deulin
     prenom: Irma Marie Joseph
@@ -1362,7 +1364,7 @@ personnes:
     parents: [{qui: [deulin-leandre-1818, pierard-agnes-1816], source: gueur-deulin-1883, score: A 5/5, pourquoi: "deux actes concordent ; les parents sont présents au mariage"}]
     faits:
       - {type: naissance, date: 1858-05-26, lieu: Ransart, source: gueur-deulin-1883, score: A 5/5, pourquoi: "acte de naissance lu ; le « 20 » du mariage est une erreur"}
-      - {type: deces, date: 1941, source: famille-gueur, score: E 2/5}
+      - {type: deces, date: 1941, source: fgssoc, score: E 2/5}
   - id: gueur-ernest-1884
     nom: Gueur
     prenom: Ernest Jean Léandre
@@ -1408,13 +1410,13 @@ personnes:
     faits:
       - {type: naissance, date: 1818-11-25, lieu: Ransart, source: deulin-ransart, score: A 4/5, pourquoi: citée au mariage}
       - {type: metier, lieu: Ransart, valeur: "négociant (1855), propriétaire (1883)", source: [deulin-ransart, gueur-deulin-1883], score: A 5/5}
-      - {type: deces, date: 1906, source: famille-gueur, score: E 2/5}
-  - {id: pierard-agnes-1816, nom: Piérard, prenom: Marie Agnès, sexe: F, parents: [{qui: [pierard-lambert-1783, dusart-marie-joseph-1786], source: deulin-ransart, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: 1816-11-07, lieu: Ransart, source: deulin-ransart, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1900, source: famille-gueur, score: E 2/5}]}
+      - {type: deces, date: 1906, source: fgssoc, score: E 2/5}
+  - {id: pierard-agnes-1816, nom: Piérard, prenom: Marie Agnès, sexe: F, parents: [{qui: [pierard-lambert-1783, dusart-marie-joseph-1786], source: deulin-ransart, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: 1816-11-07, lieu: Ransart, source: deulin-ransart, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1900, source: fgssoc, score: E 2/5}]}
   - {id: coyet-augustine, nom: Coyet, prenom: Augustine, sexe: F, faits: [{type: deces, date: 1844-10-08, lieu: Ransart, source: deulin-ransart, score: A 4/5, pourquoi: "cité au mariage de 1855"}]}
   - {id: pierard-anne-marie, nom: Piérard, prenom: Anne Marie Joseph, sexe: F, parents: [{qui: [pierard-lambert-1783, dusart-marie-joseph-1786], source: deulin-ransart, score: A 4/5, pourquoi: "sœur d'Agnès : l'acte de 1855 dit la mariée belle-sœur du marié"}], faits: [{type: deces, date: 1854-06-24, lieu: Ransart, source: deulin-ransart, score: A 4/5, pourquoi: "cité au mariage de 1855"}]}
   - {id: pierard-edouard-1827, nom: Piérard, prenom: Edouard, sexe: M, parents: [{qui: [pierard-lambert-1783, dusart-marie-joseph-1786], source: deulin-ransart, score: A 4/5, pourquoi: "dit frère de la mariée en 1855"}], faits: [{type: naissance, date: vers 1827, source: deulin-ransart, score: A 3/5, pourquoi: "28 ans en 1855"}, {type: metier, date: 1855, valeur: négociant, source: deulin-ransart, score: A 5/5}]}
   - {id: deulin-louis-1813, nom: Deulin, prenom: Louis, sexe: M, parents: [{qui: [deulin-antoine-1778, derbaix-marie-therese-1779], source: deulin-ransart, score: A 4/5, pourquoi: "dit frère du marié en 1855"}], faits: [{type: naissance, date: vers 1813, source: deulin-ransart, score: A 3/5, pourquoi: "42 ans en 1855"}, {type: metier, date: 1855, lieu: Ransart, valeur: cultivateur, source: deulin-ransart, score: A 5/5}]}
-  - {id: deulin-antoine-1778, nom: Deulin, prenom: Antoine Joseph, sexe: M, parents: [{qui: [deulin-pierre-joseph-pere, stassart-jeanne], source: deulin-ransart, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: vers 1778, lieu: Ransart, source: deulin-ransart, score: A 3/5, pourquoi: "26 ans en 1804"}, {type: metier, date: 1804, lieu: Ransart, valeur: "marchand de moutons, puis rentier", source: deulin-ransart, score: A 5/5}, {type: deces, date: 1863, source: famille-gueur, score: E 2/5}]}
+  - {id: deulin-antoine-1778, nom: Deulin, prenom: Antoine Joseph, sexe: M, parents: [{qui: [deulin-pierre-joseph-pere, stassart-jeanne], source: deulin-ransart, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: vers 1778, lieu: Ransart, source: deulin-ransart, score: A 3/5, pourquoi: "26 ans en 1804"}, {type: metier, date: 1804, lieu: Ransart, valeur: "marchand de moutons, puis rentier", source: deulin-ransart, score: A 5/5}, {type: deces, date: 1863, source: fgssoc, score: E 2/5}]}
   - {id: derbaix-marie-therese-1779, nom: Derbaix, prenom: Marie Thérèse Victoire, sexe: F, parents: [{qui: [derbaix-andre, pierart-marie-anne], source: deulin-ransart, score: A 5/5, pourquoi: "père présent au mariage"}], faits: [{type: naissance, date: vers 1779, lieu: Gosselies, source: deulin-ransart, score: A 3/5, pourquoi: "25 ans en 1804"}, {type: deces, date: 1852-01-27, lieu: Ransart, source: deulin-ransart, score: A 4/5, pourquoi: cité au mariage de son fils}]}
   - {id: deulin-pierre-joseph-1757, nom: Deulin, prenom: Pierre Joseph (fils), sexe: M, parents: [{qui: [deulin-pierre-joseph-pere, stassart-jeanne], source: deulin-ransart, score: A 4/5, pourquoi: "dit frère de l'époux en 1804"}], faits: [{type: naissance, date: vers 1757, source: deulin-ransart, score: A 3/5, pourquoi: "47 ans en 1804"}, {type: metier, date: 1804, valeur: cultivateur, source: deulin-ransart, score: A 5/5}]}
   - {id: deulin-pierre-joseph-pere, nom: Deulin, prenom: Pierre Joseph (père), sexe: M, faits: [{type: metier, date: 1804, lieu: Ransart, valeur: cultivateur, source: deulin-ransart, score: A 5/5}]}
@@ -1437,7 +1439,7 @@ personnes:
     faits:
       - {type: naissance, date: 1870-02-11, lieu: Vilhonneur, precision: Puy du Four, source: pillorget-dufray-1868, score: A 3/5, pourquoi: "acte lu ; l'identité avec le coiffeur de Bordeaux vaut 3/5"}
       - {type: metier, date: 1897, lieu: Bordeaux, precision: rue du Mirail, valeur: coiffeur, source: gueur-pillorget, score: A 5/5}
-      - {type: deces, date: 1949, source: famille-gueur, score: E 2/5}
+      - {type: deces, date: 1949, source: fgssoc, score: E 2/5}
     notes:
       - {texte: "Il est peut-être le « Jean, Evariste » Pillorget de la classe 1890 d'Angoulême.", source: gueur-pillorget, score: A 2/5, pourquoi: "une signature « E. Pillorget » en 1918, et l'âge concorde ; mais il signe « J. » en 1897"}
   - id: rougier-louise-1878
@@ -1448,7 +1450,7 @@ personnes:
     faits:
       - {type: naissance, date: 1878-10-09, lieu: L'Houmeau-Pontouvre, source: rougier-charente, score: A 3/5, pourquoi: "acte lu ; l'identité avec la femme de Jean vaut 3/5"}
       - {type: metier, date: 1897, lieu: Bordeaux, valeur: coiffeuse, source: gueur-pillorget, score: A 5/5}
-      - {type: deces, date: 1935, source: famille-gueur, score: E 2/5}
+      - {type: deces, date: 1935, source: fgssoc, score: E 2/5}
   - {id: pillorget-pierre-1846, nom: Pillorget, prenom: Pierre (1846), sexe: M, parents: [{qui: [pillorget-pierre-1817, lanoix-catherine-1825], source: [pillorget-lanoix-1843, pillorget-dufray-1868], score: A 5/5, pourquoi: "deux actes concordent ; la mère est présente au mariage"}], faits: [{type: naissance, date: 1846-01-16, lieu: La Rochefoucauld, source: pillorget-lanoix-1843, score: A 5/5}, {type: metier, lieu: Vilhonneur, valeur: carrier, source: pillorget-dufray-1868, score: A 5/5}]}
   - {id: dufray-marguerite-1843, nom: Dufray, prenom: Marguerite, sexe: F, parents: [{qui: [dufray-pierre-1809, monpion-marie-1814], source: [pillorget-dufray-1868, dufray-monpion-1833], score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: 1843-12-10, lieu: Vilhonneur, source: pillorget-dufray-1868, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1894-05-02, lieu: Vilhonneur, source: dufray-monpion-1833, score: A 5/5}]}
   - {id: pillorget-pierre-1817, nom: Pillorget, prenom: Pierre (1817), sexe: M, parents: [{qui: [pillorget-pierre-pere, mayoux-antoinette], source: pillorget-lanoix-1843, score: A 5/5, pourquoi: "mère présente au mariage"}], faits: [{type: naissance, date: 1817-02-07, lieu: La Rochefoucauld, source: pillorget-lanoix-1843, score: A 4/5, pourquoi: citée au mariage}, {type: metier, date: 1843, valeur: carrier, source: pillorget-lanoix-1843, score: A 5/5}, {type: deces, date: 1865-09-09, lieu: Gastu, source: pillorget-dufray-1868, score: A 4/5, pourquoi: cité au mariage de son fils}]}
@@ -1464,7 +1466,7 @@ personnes:
   - {id: dufray-jean-1820, nom: Dufray, prenom: Jean (fils), sexe: M, parents: [{qui: [dufray-jean, chabroux-marguerite], source: pillorget-dufray-1868, score: A 3/5, pourquoi: "dit oncle de Marguerite en 1868 ; parents déduits"}], faits: [{type: naissance, date: vers 1820, source: pillorget-dufray-1868, score: A 3/5, pourquoi: "48 ans en 1868"}]}
   - {id: monpion-jean-1785, nom: Monpion, prenom: Jean, sexe: M, faits: [{type: naissance, date: vers 1785, source: pillorget-dufray-1868, score: A 3/5, pourquoi: "83 ans en 1868"}, {type: metier, date: 1868, valeur: propriétaire, source: pillorget-dufray-1868, score: A 5/5}, {type: deces, date: avant 1891-04-16, source: dufray-monpion-1833, score: A 4/5}]}
   - {id: melingue-marie, nom: Melingue, prenom: Marie, sexe: F, faits: [{type: deces, date: avant 1891-04-16, source: dufray-monpion-1833, score: A 4/5}]}
-  - {id: rougier-pierre-1841, nom: Rougier, prenom: Pierre, sexe: M, parents: [{qui: [rougier-francois-1810, nivelle-marie-1814], source: rougier-charente, score: A 5/5, pourquoi: "deux actes concordent"}], faits: [{type: naissance, date: 1841-04-13, lieu: Rancogne, source: rougier-charente, score: A 5/5, pourquoi: "le mariage dit le 14, jour de la déclaration"}, {type: metier, valeur: "cultivateur (1864), manœuvre (1908)", source: rougier-charente, score: A 5/5}, {type: deces, date: 1919, source: famille-gueur, score: E 2/5}]}
+  - {id: rougier-pierre-1841, nom: Rougier, prenom: Pierre, sexe: M, parents: [{qui: [rougier-francois-1810, nivelle-marie-1814], source: rougier-charente, score: A 5/5, pourquoi: "deux actes concordent"}], faits: [{type: naissance, date: 1841-04-13, lieu: Rancogne, source: rougier-charente, score: A 5/5, pourquoi: "le mariage dit le 14, jour de la déclaration"}, {type: metier, valeur: "cultivateur (1864), manœuvre (1908)", source: rougier-charente, score: A 5/5}, {type: deces, date: 1919, source: fgssoc, score: E 2/5}]}
   - {id: bouquet-jeanne-1844, nom: Bouquet, prenom: Jeanne, sexe: F, parents: [{qui: [bouquet-marie-1821], source: rougier-charente, score: A 5/5, pourquoi: "mère présente au mariage ; père inconnu, fille naturelle"}], faits: [{type: naissance, date: 1844-01-26, lieu: Saint-Mathieu, source: rougier-charente, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1908-03-11, lieu: L'Houmeau-Pontouvre, source: rougier-charente, score: A 5/5}]}
   - {id: rougier-marcel-1886, nom: Rougier, prenom: Marcel, sexe: M, parents: [{qui: [rougier-pierre-1841, bouquet-jeanne-1844], source: rougier-charente, score: A 4/5, pourquoi: "fils de Jeanne selon l'acte de 1908 ; il porte le nom de Pierre"}], faits: [{type: naissance, date: vers 1886, source: rougier-charente, score: A 3/5, pourquoi: "22 ans en 1908"}, {type: metier, date: 1908, valeur: imprimeur, source: rougier-charente, score: A 5/5}]}
   - {id: rougier-francois-1810, nom: Rougier, prenom: François (1810), sexe: M, parents: [{qui: [rougier-francois-pere, brouillet-jeanne], source: rougier-charente, score: A 5/5, pourquoi: présents au mariage}], faits: [{type: naissance, date: vers 1810-06, lieu: Marthon, source: rougier-charente, score: A 3/5, pourquoi: "26 ans et 11 mois en mai 1837, extrait délivré par le maire de Marthon ; l'arbre dit le 4.7.1810"}, {type: metier, valeur: "fusilier au 16e de ligne (1837), puis cultivateur", source: rougier-charente, score: A 5/5}]}
@@ -1483,18 +1485,14 @@ personnes:
     prenom: Janine
     sexe: F
     faits:
-      - {type: naissance, date: 1925, source: famille-gueur, score: E 2/5, pourquoi: "acte trop récent pour être en ligne"}
-      - {type: deces, date: 2006, source: famille-gueur, score: E 2/5}
-    notes:
-      - {texte: "Ses parents seraient Gaston François et Suzanne Delacharlerie. Seul l'arbre de famille le dit. Ce n'est pas un doute : aucun acte n'a été consulté. Son acte de naissance ou un livret de famille suffirait à relier la branche.", source: famille-gueur, score: E 2/5, voir: [francois-gaston-1886, delacharlerie-suzanne-1897]}
+      - {type: naissance, date: 1925, source: fgssoc, score: E 2/5, pourquoi: "acte trop récent pour être en ligne"}
+      - {type: deces, date: 2006, source: fgssoc, score: E 2/5}
   - id: francois-gaston-1886
     nom: François
     prenom: Gaston Maximilien Hippolyte Louis
     sexe: M
     parents: [{qui: [francois-hippolyte-1858, bazin-louise-1860], source: francois-bazin-andre, score: A 5/5, pourquoi: acte de naissance lu}]
     faits: [{type: naissance, date: 1886-09-10, lieu: Fontaine-l'Évêque, source: francois-bazin-andre, score: A 5/5}]
-    notes:
-      - {texte: "Il aurait épousé Suzanne Delacharlerie en 1923 et serait le père de Janine François. Seul l'arbre de famille le dit.", source: famille-gueur, score: E 2/5, voir: [delacharlerie-suzanne-1897, francois-janine-1925]}
   - id: francois-hippolyte-1858
     nom: François
     prenom: Hippolyte (fils)
@@ -1503,14 +1501,14 @@ personnes:
     faits:
       - {type: naissance, date: 1858-08-19, lieu: Denée, source: francois-fay-1846, score: A 5/5}
       - {type: metier, date: 1885, lieu: Forchies-la-Marche, valeur: instituteur communal, source: francois-bazin-andre, score: A 5/5}
-      - {type: deces, date: 1941, source: famille-gueur, score: E 2/5}
+      - {type: deces, date: 1941, source: fgssoc, score: E 2/5}
   - id: bazin-louise-1860
     nom: Bazin
     prenom: Louise
     sexe: F
     autres_noms: [André Louise (à sa naissance)]
     parents: [{qui: [bazin-celestin-1834, andre-christophorine-1829], source: francois-bazin-andre, score: A 5/5, pourquoi: "née hors mariage, légitimée en 1863 par deux actes concordants"}]
-    faits: [{type: naissance, date: 1860-10-02, lieu: Fontaine-l'Évêque, source: francois-bazin-andre, score: A 5/5}, {type: deces, date: 1922, source: famille-gueur, score: E 2/5}]
+    faits: [{type: naissance, date: 1860-10-02, lieu: Fontaine-l'Évêque, source: francois-bazin-andre, score: A 5/5}, {type: deces, date: 1922, source: fgssoc, score: E 2/5}]
   - {id: francois-hypolite-1818, nom: François, prenom: Hypolite Joseph (père), sexe: M, parents: [{qui: [francois-pierre-gregoire, mine-rosalie], source: francois-fay-1846, score: A 5/5, pourquoi: "père présent, trois actes concordent"}], faits: [{type: naissance, date: 1818-03-12, lieu: Denée, source: francois-fay-1846, score: A 4/5, pourquoi: citée au mariage}, {type: metier, lieu: Denée, valeur: journalier, source: francois-fay-1846, score: A 5/5}, {type: deces, date: 1878-08-01, lieu: Denée, source: francois-fay-1846, score: B 4/5, pourquoi: extrait officiel de 1883}]}
   - {id: fay-julie-1816, nom: Faÿ, prenom: Julie Joseph Gislaine, sexe: F, autres_noms: [Fahy, Fay], parents: [{qui: [fay-nicolas-1765, guilmin-marie-joseph-1779], source: [francois-fay-1846, fay-guilmin-1803], score: A 5/5, pourquoi: "mère présente au mariage"}], faits: [{type: naissance, date: 1816-11-08, lieu: Ermeton-sur-Biert, source: francois-fay-1846, score: A 4/5, pourquoi: citée au mariage}, {type: metier, date: 1846, valeur: couturière, source: francois-fay-1846, score: A 5/5}]}
   - {id: francois-constant-1809, nom: François, prenom: Constant Joseph, sexe: M, parents: [{qui: [francois-pierre-gregoire, mine-rosalie], source: francois-fay-1846, score: A 5/5}], faits: [{type: naissance, date: 1809-12-20, source: francois-fay-1846, score: A 4/5, pourquoi: citée à son mariage}], notes: [{texte: "Il se marie à Denée le 11 septembre 1832.", source: francois-fay-1846, score: A 5/5}]}
@@ -1537,10 +1535,8 @@ personnes:
     sexe: F
     parents: [{qui: [delacharlerie-auguste-1868, guilmin-laure-1873], source: delacharlerie-guilmin-1897, score: A 5/5, pourquoi: acte de naissance lu}]
     faits: [{type: naissance, date: 1897-10-24, lieu: Mont-sur-Marchienne, source: delacharlerie-guilmin-1897, score: A 5/5}]
-    notes:
-      - {texte: "Elle aurait épousé Gaston François en 1923 et serait la mère de Janine François. Seul l'arbre de famille le dit.", source: famille-gueur, score: E 2/5, voir: [francois-gaston-1886, francois-janine-1925]}
-  - {id: delacharlerie-auguste-1868, nom: Delacharlerie, prenom: Auguste Edouard Joseph, sexe: M, parents: [{qui: [delacharlerie-henri-frederic-1837, lambert-fanny-1835], source: [delacharlerie-lambert, delacharlerie-guilmin-1897], score: A 5/5, pourquoi: "deux actes concordent ; les parents sont présents au mariage"}], faits: [{type: naissance, date: 1868-09-04, lieu: Anseremme, source: delacharlerie-lambert, score: A 5/5}, {type: metier, date: 1897, lieu: Monceau-sur-Sambre, valeur: employé, source: delacharlerie-guilmin-1897, score: A 5/5}, {type: deces, date: 1900, source: famille-gueur, score: E 2/5}]}
-  - {id: guilmin-laure-1873, nom: Guilmin, prenom: Laure Euphrasie Marie, sexe: F, parents: [{qui: [guilmin-theodore-1840, legrand-elise-1843], source: delacharlerie-guilmin-1897, score: A 5/5, pourquoi: "parents vivants, qui reçoivent un acte respectueux"}], faits: [{type: naissance, date: 1873-01-06, lieu: Monceau-sur-Sambre, source: delacharlerie-guilmin-1897, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1951, source: famille-gueur, score: E 2/5}]}
+  - {id: delacharlerie-auguste-1868, nom: Delacharlerie, prenom: Auguste Edouard Joseph, sexe: M, parents: [{qui: [delacharlerie-henri-frederic-1837, lambert-fanny-1835], source: [delacharlerie-lambert, delacharlerie-guilmin-1897], score: A 5/5, pourquoi: "deux actes concordent ; les parents sont présents au mariage"}], faits: [{type: naissance, date: 1868-09-04, lieu: Anseremme, source: delacharlerie-lambert, score: A 5/5}, {type: metier, date: 1897, lieu: Monceau-sur-Sambre, valeur: employé, source: delacharlerie-guilmin-1897, score: A 5/5}, {type: deces, date: 1900, source: fgssoc, score: E 2/5}]}
+  - {id: guilmin-laure-1873, nom: Guilmin, prenom: Laure Euphrasie Marie, sexe: F, parents: [{qui: [guilmin-theodore-1840, legrand-elise-1843], source: delacharlerie-guilmin-1897, score: A 5/5, pourquoi: "parents vivants, qui reçoivent un acte respectueux"}], faits: [{type: naissance, date: 1873-01-06, lieu: Monceau-sur-Sambre, source: delacharlerie-guilmin-1897, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1951, source: fgssoc, score: E 2/5}]}
   - id: delacharlerie-henri-frederic-1837
     nom: Delacharlerie
     prenom: Henri Frédéric
@@ -1577,18 +1573,18 @@ personnes:
   - {id: delacharlerie-pierre, nom: Delacharlerie, prenom: Pierre, sexe: M, faits: [{type: deces, date: avant 1829-01-22, source: delacharlerie-coupienne, score: B 4/5}]}
   - {id: delobbe-magdelaine, nom: Delobbe, prenom: Magdelaine Joseph, sexe: F, autres_noms: [Deloblée, de Lobbe], faits: [{type: deces, date: avant 1829-01-22, source: delacharlerie-coupienne, score: B 4/5}]}
   - {id: lambert-louis-1782, nom: Lambert, prenom: Louis Antoine, sexe: M, parents: [{qui: [lambert-francois, parent-marie-josephe], source: delacharlerie-lambert, score: A 4/5, pourquoi: "parents morts, déclarés 89 ans après sa naissance"}], faits: [{type: naissance, date: vers 1782, lieu: Anseremme, source: delacharlerie-lambert, score: A 3/5, pourquoi: "89 ans en 1871"}, {type: metier, lieu: Anseremme, valeur: "brasseur, bourgmestre d'Anseremme", source: delacharlerie-lambert, score: A 5/5}, {type: deces, date: 1871-09-18, lieu: Anseremme, source: delacharlerie-lambert, score: A 5/5}]}
-  - {id: devigne-marie-catherine, nom: Devigne, prenom: Marie Catherine, sexe: F, faits: [{type: deces, date: 1844, source: famille-gueur, score: E 2/5, pourquoi: "l'acte de 1861 dit « 1834 », ce qui est impossible"}]}
+  - {id: devigne-marie-catherine, nom: Devigne, prenom: Marie Catherine, sexe: F, faits: [{type: deces, date: 1844, source: fgssoc, score: E 2/5, pourquoi: "l'acte de 1861 dit « 1834 », ce qui est impossible"}]}
   - {id: lambert-edouard-1817, nom: Lambert, prenom: Édouard, sexe: M, parents: [{qui: [lambert-louis-1782, devigne-marie-catherine], source: delacharlerie-lambert, score: A 4/5, pourquoi: "dit frère de la mariée en 1861"}], faits: [{type: naissance, date: vers 1817, source: delacharlerie-lambert, score: A 3/5, pourquoi: "44 ans en 1861"}, {type: metier, date: 1861, lieu: Dinant, valeur: avocat, source: delacharlerie-lambert, score: A 5/5}]}
   - {id: lambert-jules-1819, nom: Lambert, prenom: Jules, sexe: M, parents: [{qui: [lambert-louis-1782, devigne-marie-catherine], source: delacharlerie-lambert, score: A 4/5, pourquoi: "dit frère de la mariée en 1861"}], faits: [{type: naissance, date: vers 1819, source: delacharlerie-lambert, score: A 3/5, pourquoi: "42 ans en 1861"}, {type: metier, date: 1861, lieu: Anseremme, valeur: marchand brasseur, source: delacharlerie-lambert, score: A 5/5}]}
   - {id: lambert-auguste-1826, nom: Lambert, prenom: Auguste, sexe: M, parents: [{qui: [lambert-louis-1782, devigne-marie-catherine], source: delacharlerie-lambert, score: A 4/5, pourquoi: "dit frère de la mariée en 1861"}], faits: [{type: naissance, date: vers 1826, source: delacharlerie-lambert, score: A 3/5, pourquoi: "35 ans en 1861"}, {type: metier, date: 1861, lieu: Dinant, valeur: commissionnaire, source: delacharlerie-lambert, score: A 5/5}]}
   - {id: lambert-francois, nom: Lambert, prenom: François, sexe: M, faits: [{type: metier, valeur: cultivateur, source: delacharlerie-lambert, score: A 4/5}]}
   - {id: parent-marie-josephe, nom: Parent, prenom: Marie Josephe, sexe: F}
-  - {id: guilmin-theodore-1840, nom: Guilmin, prenom: Théodore François, sexe: M, parents: [{qui: [guilmin-francois-joseph, delsart-marie-joseph], source: guilmin-legrand, score: A 5/5, pourquoi: "mère présente au mariage"}], faits: [{type: naissance, date: 1840-12-19, lieu: Court-Saint-Étienne, source: guilmin-legrand, score: A 4/5, pourquoi: citée au mariage}, {type: metier, lieu: Monceau-sur-Sambre, valeur: "serrurier (1871), négociant (1897)", source: [guilmin-legrand, delacharlerie-guilmin-1897], score: A 5/5}, {type: deces, date: 1908, source: famille-gueur, score: E 2/5}]}
-  - {id: legrand-elise-1843, nom: Legrand, prenom: Élise Marie, sexe: F, parents: [{qui: [legrand-adolphe-1812, mouchart-rosalie-1813], source: guilmin-legrand, score: A 5/5, pourquoi: "le père, vivant, reçoit l'acte respectueux"}], faits: [{type: naissance, date: 1843-02-16, lieu: Monceau-sur-Sambre, source: guilmin-legrand, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1918, source: famille-gueur, score: E 2/5}]}
+  - {id: guilmin-theodore-1840, nom: Guilmin, prenom: Théodore François, sexe: M, parents: [{qui: [guilmin-francois-joseph, delsart-marie-joseph], source: guilmin-legrand, score: A 5/5, pourquoi: "mère présente au mariage"}], faits: [{type: naissance, date: 1840-12-19, lieu: Court-Saint-Étienne, source: guilmin-legrand, score: A 4/5, pourquoi: citée au mariage}, {type: metier, lieu: Monceau-sur-Sambre, valeur: "serrurier (1871), négociant (1897)", source: [guilmin-legrand, delacharlerie-guilmin-1897], score: A 5/5}, {type: deces, date: 1908, source: fgssoc, score: E 2/5}]}
+  - {id: legrand-elise-1843, nom: Legrand, prenom: Élise Marie, sexe: F, parents: [{qui: [legrand-adolphe-1812, mouchart-rosalie-1813], source: guilmin-legrand, score: A 5/5, pourquoi: "le père, vivant, reçoit l'acte respectueux"}], faits: [{type: naissance, date: 1843-02-16, lieu: Monceau-sur-Sambre, source: guilmin-legrand, score: A 4/5, pourquoi: citée au mariage}, {type: deces, date: 1918, source: fgssoc, score: E 2/5}]}
   - {id: guilmin-francois-joseph, nom: Guilmin, prenom: François Joseph, sexe: M, faits: [{type: deces, date: avant 1871-11-29, source: guilmin-legrand, score: A 5/5}]}
   - {id: delsart-marie-joseph, nom: Delsart, prenom: Marie Joseph, sexe: F, faits: [{type: domicile, date: 1871, lieu: Court-Saint-Étienne, source: guilmin-legrand, score: A 5/5}]}
-  - {id: legrand-adolphe-1812, nom: Legrand, prenom: Adolphe Joseph, sexe: M, parents: [{qui: [legrand-dieudonne, jaume-marie-francoise], source: guilmin-legrand, score: A 5/5, pourquoi: "mère présente au mariage"}], faits: [{type: naissance, date: 1812-05-17, lieu: Marchienne-au-Pont, source: guilmin-legrand, score: A 4/5, pourquoi: citée au mariage}, {type: metier, lieu: Monceau-sur-Sambre, valeur: "cultivateur (1842), meunier (1871)", source: guilmin-legrand, score: A 5/5}, {type: deces, date: 1879, source: famille-gueur, score: E 2/5}]}
-  - {id: mouchart-rosalie-1813, nom: Mouchart, prenom: Rosalie Victoire, sexe: F, parents: [{qui: [mouchart-emmanuel, andre-francoise], source: guilmin-legrand, score: A 4/5, pourquoi: les deux parents sont morts au mariage}], faits: [{type: naissance, date: 1813-03-07, lieu: Marchienne-au-Pont, source: guilmin-legrand, score: A 4/5, pourquoi: "citée au mariage ; l'arbre dit Monceau"}, {type: metier, date: 1842, valeur: fermière, source: guilmin-legrand, score: A 5/5}, {type: deces, date: 1851, source: famille-gueur, score: E 2/5}]}
+  - {id: legrand-adolphe-1812, nom: Legrand, prenom: Adolphe Joseph, sexe: M, parents: [{qui: [legrand-dieudonne, jaume-marie-francoise], source: guilmin-legrand, score: A 5/5, pourquoi: "mère présente au mariage"}], faits: [{type: naissance, date: 1812-05-17, lieu: Marchienne-au-Pont, source: guilmin-legrand, score: A 4/5, pourquoi: citée au mariage}, {type: metier, lieu: Monceau-sur-Sambre, valeur: "cultivateur (1842), meunier (1871)", source: guilmin-legrand, score: A 5/5}, {type: deces, date: 1879, source: fgssoc, score: E 2/5}]}
+  - {id: mouchart-rosalie-1813, nom: Mouchart, prenom: Rosalie Victoire, sexe: F, parents: [{qui: [mouchart-emmanuel, andre-francoise], source: guilmin-legrand, score: A 4/5, pourquoi: les deux parents sont morts au mariage}], faits: [{type: naissance, date: 1813-03-07, lieu: Marchienne-au-Pont, source: guilmin-legrand, score: A 4/5, pourquoi: "citée au mariage ; l'arbre dit Monceau"}, {type: metier, date: 1842, valeur: fermière, source: guilmin-legrand, score: A 5/5}, {type: deces, date: 1851, source: fgssoc, score: E 2/5}]}
   - {id: legrand-dieudonne, nom: Legrand, prenom: Dieudonné Joseph, sexe: M, faits: [{type: deces, date: avant 1842-12-28, source: guilmin-legrand, score: A 5/5}]}
   - {id: jaume-marie-francoise, nom: Jaume, prenom: Marie Françoise, sexe: F, faits: [{type: metier, date: 1842, valeur: propriétaire, source: guilmin-legrand, score: A 5/5}]}
   - {id: mouchart-emmanuel, nom: Mouchart, prenom: Emmanuel Joseph, sexe: M, faits: [{type: deces, date: avant 1842-12-28, source: guilmin-legrand, score: A 5/5}]}
@@ -1670,11 +1666,11 @@ unions:
   - {id: u-minon-coumont, epoux: [minon-jean-francois, coumont-jeanne], source: ascendants-geelens, score: A 5/5, pourquoi: "dit au décès de 1815"}
   - {id: u-parisis-puissant, epoux: [parisis-dieudonne, puissant-marie-therese], source: ascendants-geelens, score: A 5/5, pourquoi: "dit au décès de 1826, déclaré par son fils"}
   # --- Gueur, Deulin ---
-  - {id: u-gueur-francois, epoux: [gueur-lucien-1922, francois-janine-1925], faits: [{type: mariage, date: 1947, source: famille-gueur, score: E 2/5, pourquoi: "acte trop récent pour être en ligne"}]}
+  - {id: u-gueur-francois, epoux: [gueur-lucien-1922, francois-janine-1925], faits: [{type: mariage, date: 1947, source: fgssoc, score: E 2/5, pourquoi: "acte trop récent pour être en ligne"}]}
   - {id: u-gueur-pillorget, epoux: [gueur-camille-1890, pillorget-jeanne-1897], faits: [{type: mariage, date: 1918-08-27, lieu: Bordeaux, source: gueur-pillorget, score: A 5/5}]}
   - {id: u-gueur-deulin, epoux: [gueur-camille-1859, deulin-irma-1858], faits: [{type: mariage, date: 1883-11-24, lieu: Ransart, source: gueur-deulin-1883, score: A 5/5}]}
   - {id: u-gueur-lambert, epoux: [gueur-jean-henri-1821, lambert-dieudonnee], source: gueur-deces-1885, score: A 4/5, pourquoi: "déclaré par un neveu ; mariage de 1852 non lu"}
-  - {id: u-gueur-roisin, epoux: [gueur-jean-henri-1821, roisin-desiree], faits: [{type: mariage, date: 1857, lieu: Châtelineau, source: famille-gueur, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
+  - {id: u-gueur-roisin, epoux: [gueur-jean-henri-1821, roisin-desiree], faits: [{type: mariage, date: 1857, lieu: Châtelineau, source: fgssoc, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
   - {id: u-gheur-demarche, epoux: [gheur-jean-laurent-1793, demarche-catherine-1794], faits: [{type: mariage, date: 1818-12-09, lieu: Verviers, source: gheur-demarche-1818, score: A 5/5}]}
   - {id: u-deulin-coyet, epoux: [deulin-leandre-1818, coyet-augustine], source: deulin-ransart, score: A 5/5, pourquoi: "dit au mariage de 1855"}
   - {id: u-deulin-pierard-1, epoux: [deulin-leandre-1818, pierard-anne-marie], source: deulin-ransart, score: A 5/5, pourquoi: "dit au mariage de 1855 ; d'où la dispense royale"}
@@ -1691,7 +1687,7 @@ unions:
   # --- François, Delacharlerie ---
   - {id: u-francois-bazin, epoux: [francois-hippolyte-1858, bazin-louise-1860], faits: [{type: mariage, date: 1885-05-23, lieu: Fontaine-l'Évêque, source: francois-bazin-andre, score: A 5/5}]}
   - {id: u-francois-fay, epoux: [francois-hypolite-1818, fay-julie-1816], faits: [{type: mariage, date: 1846-02-28, lieu: Ermeton-sur-Biert, source: francois-fay-1846, score: A 5/5}]}
-  - {id: u-francois-mine, epoux: [francois-pierre-gregoire, mine-rosalie], faits: [{type: mariage, date: 1805, lieu: Denée, source: famille-gueur, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
+  - {id: u-francois-mine, epoux: [francois-pierre-gregoire, mine-rosalie], faits: [{type: mariage, date: 1805, lieu: Denée, source: fgssoc, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
   - {id: u-fay-guilmin, epoux: [fay-nicolas-1765, guilmin-marie-joseph-1779], faits: [{type: mariage, date: 1803-01-23, lieu: Ermeton-sur-Biert, source: fay-guilmin-1803, score: A 5/5}]}
   - {id: u-bazin-andre, epoux: [bazin-celestin-1834, andre-christophorine-1829], faits: [{type: mariage, date: 1863-02-18, lieu: Fontaine-l'Évêque, source: francois-bazin-andre, score: A 5/5}]}
   - {id: u-delacharlerie-guilmin, epoux: [delacharlerie-auguste-1868, guilmin-laure-1873], faits: [{type: mariage, date: 1897-06-05, lieu: Monceau-sur-Sambre, source: delacharlerie-guilmin-1897, score: A 5/5}]}
@@ -1701,9 +1697,9 @@ unions:
   - {id: u-delacharlerie-barbieux, epoux: [delacharlerie-frederic-1872, barbieux], faits: [{type: mariage, date: avant 1933-08-24, source: bondarenko-note, score: B 4/5, pourquoi: faire-part de 1933}]}
   - {id: u-delacharlerie-bondarenko, epoux: [delacharlerie-georges-1875, bondarenko-marie], faits: [{type: mariage, date: avant 1920, source: bondarenko-note, score: D 3/5, pourquoi: "l'arbre fgssoc cite le couple d'après le faire-part de Louis, mort en 1919"}, {type: mariage, date: avant 1933-08-24, source: [bondarenko-note, georges-delacharlerie-1875], score: B 4/5, pourquoi: "faire-part de 1933 et deux arbres ; acte de mariage non lu"}]}
   - {id: u-delacharlerie-coupienne, epoux: [delacharlerie-henri-joseph-1806, coupienne-henriette-1807], faits: [{type: mariage, date: 1832-04-26, lieu: Waulsort, source: delacharlerie-coupienne, score: A 5/5}]}
-  - {id: u-delacharlerie-pirlot, epoux: [delacharlerie-augustin-1765, pirlot-catherine], faits: [{type: mariage, date: 1797, lieu: Waulsort, source: famille-gueur, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
+  - {id: u-delacharlerie-pirlot, epoux: [delacharlerie-augustin-1765, pirlot-catherine], faits: [{type: mariage, date: 1797, lieu: Waulsort, source: fgssoc, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
   - {id: u-guilmin-legrand, epoux: [guilmin-theodore-1840, legrand-elise-1843], faits: [{type: mariage, date: 1871-11-29, lieu: Monceau-sur-Sambre, source: guilmin-legrand, score: A 5/5}]}
-  - {id: u-guilmin-delsart, epoux: [guilmin-francois-joseph, delsart-marie-joseph], faits: [{type: mariage, date: 1837, source: famille-gueur, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
+  - {id: u-guilmin-delsart, epoux: [guilmin-francois-joseph, delsart-marie-joseph], faits: [{type: mariage, date: 1837, source: fgssoc, score: E 2/5, pourquoi: "couple prouvé, date de l'arbre seulement"}]}
   - {id: u-legrand-mouchart, epoux: [legrand-adolphe-1812, mouchart-rosalie-1813], faits: [{type: mariage, date: 1842-12-28, lieu: Monceau-sur-Sambre, source: guilmin-legrand, score: A 5/5}]}
 
 # Contradictions trouvées entre les fiches, ou entre une fiche et un arbre. « retenu » dit ce que l'arbre affiche.
@@ -1953,3 +1949,9 @@ contradictions:
     versions: ["« frère de l'époux » : l'acte", "frère de l'épouse : il porte son nom"]
     retenu: "Frère de l'épouse, à 3/5."
     source: gheur-demarche-1818
+
+# Des arbres de famille en ligne, recopiés dans releves/ et greffés ici : ils complètent l'ascendance de « tete »
+# là où ce fichier s'arrête. Voir releves/README.md.
+releves:
+  - {fichier: arbre/releves/fgssoc-gueur.tsv, lieux: arbre/releves/lieux.yaml, tete: gueur-lucien-1922, source: fgssoc}
+  - {fichier: arbre/releves/fgssoc-francois.tsv, lieux: arbre/releves/lieux.yaml, tete: francois-janine-1925, source: fgssoc}

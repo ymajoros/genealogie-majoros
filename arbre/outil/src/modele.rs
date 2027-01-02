@@ -1,6 +1,8 @@
 //! L'arbre, lu et vérifié dans sa forme. `Arbre::lire` renvoie toutes les fautes d'un coup.
 
+use crate::controle::Endroit;
 use crate::date::{Date, SANS_DATE};
+use crate::releve::Greffe;
 use crate::yaml::Noeud;
 use indexmap::{IndexMap, IndexSet};
 use std::collections::{HashMap, HashSet, VecDeque};
@@ -87,7 +89,7 @@ pub struct Note {
     pub voir: Vec<String>,
 }
 
-#[derive(Debug, Clone)]
+#[derive(Debug, Clone, Default)]
 pub struct Personne {
     pub nom: Option<String>,
     pub prenom: Option<String>,
@@ -101,6 +103,14 @@ pub struct Personne {
     pub notes: Vec<Note>,
 }
 
+/// Une union vient d'arbre.yaml, d'un relevé, ou de ce que deux personnes ont un enfant.
+#[derive(Debug, Clone, Copy, PartialEq)]
+pub enum Origine {
+    Arbre,
+    Releve,
+    Deduite,
+}
+
 #[derive(Debug, Clone)]
 pub struct Union {
     pub id: String,
@@ -108,7 +118,7 @@ pub struct Union {
     pub faits: Vec<Fait>,
     pub preuve: Option<Preuve>,
     pub enfants: Vec<String>,
-    pub deduite: bool,
+    pub origine: Origine,
 }
 
 #[derive(Debug, Clone)]
@@ -160,6 +170,8 @@ pub struct Arbre {
     /// L'union des parents de chacun, et ses propres unions, par rang dans `unions`.
     pub famille_de: HashMap<String, usize>,
     pub unions_de: HashMap<String, Vec<usize>>,
+    /// Les relevés à greffer après la lecture : voir releve.rs.
+    pub releves: Vec<Greffe>,
 }
 
 /// Place d'un ancêtre : certitude du maillon le plus faible jusqu'au départ, et ce maillon.
@@ -385,7 +397,7 @@ impl Arbre {
             lieux: table("lieux").iter().map(|(k, _)| k.clone()).collect(),
             personnes: ids.collect(),
         };
-        l.cles(&d, &["meta", "lieux", "sources", "personnes", "unions", "contradictions"], "arbre.yaml");
+        l.cles(&d, &["meta", "lieux", "sources", "personnes", "unions", "contradictions", "releves"], "arbre.yaml");
 
         let vide = Noeud::Table(vec![]);
         let m = d.get("meta").unwrap_or(&vide);
@@ -446,7 +458,7 @@ impl Arbre {
             }
             let faits = l.faits(n, &FAITS_UNION, ou);
             let preuve = (n.get("score").is_some() || faits.is_empty()).then(|| l.preuve(n, ou, SEUIL_LIEN));
-            unions.push(Union { id, epoux, faits, preuve, enfants: vec![], deduite: false });
+            unions.push(Union { id, epoux, faits, preuve, enfants: vec![], origine: Origine::Arbre });
         }
         let contradictions = d.liste("contradictions").iter().map(|n| {
             let ou = &format!("contradiction « {} »", n.mot("sujet").unwrap_or_default());
@@ -461,26 +473,71 @@ impl Arbre {
             }
         }).collect();
 
+        let releves = d.liste("releves").iter().filter_map(|n| Greffe::lire(n, racine).map_err(|e| l.err.push(e)).ok()).collect();
+
         if !l.err.is_empty() {
             return Err(l.err); // la suite suppose des données bien formées
         }
-        let mut a = Arbre { meta, lieux, sources, personnes, contradictions, unions, famille_de: HashMap::new(), unions_de: HashMap::new() };
+        let mut a = Arbre { meta, lieux, sources, personnes, contradictions, unions, famille_de: HashMap::new(), unions_de: HashMap::new(), releves };
         a.familles();
         Ok(a)
     }
 
     /// Remplace des lieux par ceux d'un autre fichier, qui a leurs positions.
     pub fn situer(&mut self, texte: &str) -> Result<(), String> {
+        Noeud::lire(texte)?.entrees().iter().try_for_each(|(k, n)| self.ajouter_lieu(k, n))
+    }
+
+    pub fn ajouter_lieu(&mut self, cle: &str, n: &Noeud) -> Result<(), String> {
         let mut l = Lecture { err: vec![], sources: HashSet::new(), lieux: HashSet::new(), personnes: HashSet::new() };
-        for (k, n) in Noeud::lire(texte)?.entrees() {
-            let lieu = l.lieu(n, &format!("lieu {k}"));
-            self.lieux.insert(k.clone(), lieu);
-        }
+        let lieu = l.lieu(n, &format!("lieu {cle}"));
+        self.lieux.insert(cle.into(), lieu);
         if l.err.is_empty() { Ok(()) } else { Err(l.err.join("\n")) }
     }
 
+    /// Cette preuve ne vient-elle que d'un arbre de famille en ligne ? La page nomme alors sa source, sans score.
+    pub fn du_releve(&self, p: &Preuve) -> bool {
+        p.sources.iter().all(|s| self.releves.iter().any(|g| g.source == *s))
+    }
+
+    /// Le fait qui se trouve là.
+    pub fn fait_a(&self, e: &Endroit) -> Option<&Fait> {
+        match e {
+            Endroit::Vie(i, k) => self.personnes[i].faits.get(*k),
+            Endroit::Couple(u, k) => self.unions[*u].faits.get(*k),
+        }
+    }
+
+    /// Ôte un fait, et garde ce qu'il disait dans une note. Renvoie ces mots.
+    pub fn changer_en_note(&mut self, e: &Endroit, raison: &str) -> String {
+        let (f, qui, avec) = match e {
+            Endroit::Vie(i, k) => (self.personnes[i].faits.remove(*k), i.clone(), String::new()),
+            Endroit::Couple(u, k) => {
+                let u = &mut self.unions[*u];
+                let f = u.faits.remove(*k);
+                if u.faits.is_empty() {
+                    u.preuve.get_or_insert(f.preuve.clone());
+                }
+                let (qui, conjoint) = (u.epoux[0].clone(), u.epoux[1].clone());
+                (f, qui, format!(" avec {}", self.nom(&conjoint)))
+            }
+        };
+        let quand = [f.date.as_ref().map(|d| d.fr()), f.lieu.as_ref().map(|l| self.lieux[l].nom.clone())].into_iter().flatten().collect::<Vec<_>>().join(", ");
+        let texte = format!("{}{avec} : {quand}, selon cette source. Mais ces dates ne vont pas ensemble. {raison}.", f.libelle);
+        self.personnes[&qui].notes.push(Note { texte: texte.clone(), preuve: Some(Preuve { pourquoi: None, ..f.preuve }), voir: vec![] });
+        format!("{} : {texte}", self.nom(&qui))
+    }
+
+    /// Ôte ce que « familles » a déduit, avant de changer des filiations.
+    pub fn defaire_familles(&mut self) {
+        self.unions.retain(|u| u.origine != Origine::Deduite);
+        self.unions.iter_mut().for_each(|u| u.enfants.clear());
+        self.famille_de.clear();
+        self.unions_de.clear();
+    }
+
     /// Range chaque enfant dans l'union de ses parents ; en crée une quand arbre.yaml n'en dit rien.
-    fn familles(&mut self) {
+    pub fn familles(&mut self) {
         let cle = |ids: &[String]| ids.iter().cloned().collect::<std::collections::BTreeSet<_>>();
         let mut par_couple = HashMap::new();
         for (k, u) in self.unions.iter().enumerate() {
@@ -494,7 +551,7 @@ impl Arbre {
             let k = *par_couple.entry(cle(&couple)).or_insert(self.unions.len());
             if k == self.unions.len() {
                 let id = format!("f-{}", couple.join("-x-"));
-                self.unions.push(Union { id, epoux: couple, faits: vec![], preuve: None, enfants: vec![], deduite: true });
+                self.unions.push(Union { id, epoux: couple, faits: vec![], preuve: None, enfants: vec![], origine: Origine::Deduite });
             }
             self.unions[k].enfants.push(i.clone());
             self.famille_de.insert(i.clone(), k);

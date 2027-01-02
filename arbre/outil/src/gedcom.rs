@@ -20,7 +20,10 @@ fn majuscule(t: &str) -> String {
     c.next().map_or(String::new(), |p| p.to_uppercase().collect::<String>() + c.as_str())
 }
 
-fn explication(p: &Preuve) -> String {
+fn explication(a: &Arbre, p: &Preuve) -> String {
+    if a.du_releve(p) {
+        return p.pourquoi.as_ref().map_or(String::new(), |r| format!("{}.", majuscule(r)));
+    }
     let raison = p.pourquoi.as_ref().map_or(String::new(), |r| format!(" {}.", majuscule(r)));
     format!("Qualité {}, certitude {}/5.{raison}", p.score.qualite, p.score.certitude)
 }
@@ -111,8 +114,13 @@ impl Gedcom<'_> {
             if !page.is_empty() {
                 self.l(niveau + 1, "PAGE", page);
             }
-            self.l(niveau + 1, "NOTE", &explication(p));
-            self.l(niveau + 1, "QUAY", &quay(p.score).to_string());
+            let dit = explication(self.a, p);
+            if !dit.is_empty() {
+                self.l(niveau + 1, "NOTE", &dit);
+            }
+            if !self.a.du_releve(p) {
+                self.l(niveau + 1, "QUAY", &quay(p.score).to_string());
+            }
         }
     }
 
@@ -199,7 +207,7 @@ impl Gedcom<'_> {
             for f in &p.parents {
                 if let Some(pr) = &f.preuve {
                     let qui = f.qui.iter().map(|q| a.nom(q)).collect::<Vec<_>>().join(" et ");
-                    self.l(2, "NOTE", &format!("Filiation ({qui}). {}", explication(pr)));
+                    self.l(2, "NOTE", &format!("Filiation ({qui}). {}", explication(a, pr)));
                 }
             }
         }
@@ -209,11 +217,11 @@ impl Gedcom<'_> {
         for l in &p.liens {
             self.l(1, "ASSO", &self.ind(&l.a));
             self.l(2, "RELA", &l.lien.chars().take(25).collect::<String>());
-            self.l(2, "NOTE", &format!("{} de {}. {}", l.lien, a.nom(&l.a), explication(&l.preuve)));
+            self.l(2, "NOTE", &format!("{} de {}. {}", l.lien, a.nom(&l.a), explication(a, &l.preuve)));
             self.citations(2, &l.preuve, "");
         }
         for n in &p.notes {
-            let suite = n.preuve.as_ref().map_or(String::new(), |p| format!(" {}", explication(p)));
+            let suite = n.preuve.as_ref().map_or(String::new(), |p| format!(" {}", explication(a, p)));
             self.l(1, "NOTE", &format!("{}{suite}", n.texte));
         }
         for c in a.contradictions.iter().filter(|c| c.personnes.iter().any(|j| j == i)) {
@@ -258,7 +266,7 @@ impl Gedcom<'_> {
                 self.fait(f);
             }
             if let Some(p) = &u.preuve {
-                self.l(1, "NOTE", &format!("Union sans date connue. {}", explication(p)));
+                self.l(1, "NOTE", &format!("Union sans date connue. {}", explication(a, p)));
                 self.citations(1, p, "");
             }
         }

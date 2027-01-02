@@ -26,7 +26,8 @@ function s(tag, attrs, ...enfants) {
   e.append(...enfants);
   return e;
 }
-const cert = score => +score[2];
+/** La certitude d'un score. Sans score, rien à signaler : la source est nommée dans la fiche. */
+const cert = score => score ? +score[2] : 5;
 const sansAccents = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[łŁ]/g, "l").replace(/[øØ]/g, "o").toLowerCase();
 /** Un texte pour les grands écrans, un plus court pour le téléphone. */
 const selon = (long, court) => [h("span", { class: "large" }, long), h("span", { class: "etroit" }, court)];
