@@ -33,18 +33,18 @@
 5. **Les Kramer de Sopornya.** La veuve **Gizella Kramer, née Weiss**, domiciliée à Sopornya, meurt en 1882 à **Ujlak**, le village d'Ármin. Un Kramer de Sopornya est donc lié à Ujlak. Voir [son acte](Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md).
 6. **Aucun enfant** de ce couple à Szered : il est parti, ce qui convient.
 
-**La réserve.** L'acte ne nomme pas les parents. Et l'acte de 1925 appelle le père de Jozefa *Sámuel*, alors que les registres disent *Salamon*. L'acte de 1925 a été dressé 64 ans après la mort de ce père, sur la déclaration de sa petite-fille Róza : la confusion est plausible, pas prouvée.
+**La réserve.** L'acte ne nomme pas les parents. L'acte de 1925 appelle le père de Jozefa *Sámuel*, alors que les registres disent *Salamon*. Cette difficulté est levée : au [recensement de 1869](Recensement_1869_Kramer_Ujlak_Sopornya.md), leur propre fils **Sámuel** est inscrit **Salamon**. La famille employait les deux prénoms l'un pour l'autre.
 
 ## Ce que cela change
 
-- **Ármin est né vers 1837**, et non entre 1840 et 1850. Il venait de Sopornya, à une vingtaine de kilomètres d'Ujlak.
+- **Ármin est né entre 1833 et 1837**, et non entre 1840 et 1850. Il venait de Sopornya, à une vingtaine de kilomètres d'Ujlak ; il est **né à Rippény**, d'après le [recensement de 1869](Recensement_1869_Kramer_Ujlak_Sopornya.md).
 - **Jozefa venait de Sempte**, et non de Nagymácséd.
 - L'index de FamilySearch contient bien cet acte, sous « Herrman Kramer » et « Pepi Braun » ([`6NMD-WHDB`](https://www.familysearch.org/ark:/61903/1:1:6NMD-WHDB), [`6NMD-WHZ9`](https://www.familysearch.org/ark:/61903/1:1:6NMD-WHZ9)). Nous ne l'avions pas trouvé en avril 2026, parce que nous cherchions « Josefine » à Nyitra.
 
 ## Pistes
 
-- **Naissance d'Ármin**, vers 1837, et celle de Jozefa, vers 1840 : les naissances conservées de Szered commencent en 1845 dans les volumes vus.
-- **Le nom de jeune fille de Julie Braun** : « Porész » n'a été trouvé dans aucun registre de Szered ni de Galánta. Une [piste à Bösing](Braun_de_Schintau_Sempte_1825-1893.md), sans preuve.
+- **Naissance d'Ármin**, à Rippény, et celle de Jozefa, vers 1840, à Sempte ou non loin : les naissances conservées de Szered commencent en 1845 dans les volumes vus.
+- **Le nom de jeune fille de Julie Braun** : « Porész » n'a été trouvé dans aucun registre de Szered ni de Galánta. Le recensement de 1869 dit Julie née à **Ujfalu**, dans le comitat de Nyitra : voir [sa fiche](Braun_de_Schintau_Sempte_1825-1893.md).
 
 ## Sources et certitude
 
@@ -56,5 +56,5 @@
 | **Ce couple est Ármin et Jozefa** | cet acte, les naissances d'Ujlak, le décès de 1925 | A | **4/5** | prénoms, âge, date et villages concordent ; l'acte ne nomme pas les parents |
 | « Csoporna » est Sopornya | même acte, comparé aux autres pages du même rabbin | A | **4/5** | le rabbin distingue ce village de Csöpöny |
 | Jozefa est née vers 1840 | 23 ans en 1863, 85 ans en 1925 | A | **4/5** | deux âges indépendants concordent ; l'année exacte manque |
-| Ármin est né vers 1837 | 26 ans en 1863 | A | **3/5** | un seul âge déclaré |
+| Ármin est né entre 1833 et 1837, à Rippény | 26 ans en 1863 ; né en 1833 selon le recensement de 1869 | A | **4/5** | deux âges déclarés, quatre ans d'écart ; le village n'est donné qu'une fois |
 | Ármin venait de Sopornya | même acte | A | **4/5** | vaut autant que l'identité du couple ; c'est un domicile, pas forcément un lieu de naissance |

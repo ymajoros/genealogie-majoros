@@ -24,13 +24,13 @@ Abraham et Bernard comptent aussi : Salamon est **enterré à Nemeskürt**, et u
 
 ## Le côté Kramer et Weisz
 
-**À Sopornya, aucun Kramer.** Trois foyers juifs seulement ferment la liste : n° 347 **Simon Weisz**, n° 348 **Samuel Weisz**, n° 349 Isac Svarcz. Chacun compte 2 personnes et loge dans une maison du seigneur ([page 36](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/D2682AC2B8284A0A534C72CA6CA226F9/), [page 37](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/E4753A89A6414DB2B169DBA06C045D49/)). Les parents d'Ármin y seraient donc arrivés après 1828. Weisz est le nom de jeune fille de Gizella, sa mère probable : elle y avait peut-être de la famille [?].
+**À Sopornya, aucun Kramer.** Trois foyers juifs seulement ferment la liste : n° 347 **Simon Weisz**, n° 348 **Samuel Weisz**, n° 349 Isac Svarcz. Chacun compte 2 personnes et loge dans une maison du seigneur ([page 36](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/D2682AC2B8284A0A534C72CA6CA226F9/), [page 37](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/E4753A89A6414DB2B169DBA06C045D49/)). Les parents d'Ármin y sont donc arrivés après 1828. Weisz est le nom de jeune fille de Gizella, sa mère : elle y avait peut-être de la famille [?].
 
 **À Ujlak** (Nyitraújlak), où la famille vivra de 1865 à 1891 au moins, aucun Kramer non plus parmi les pages lues. Deux foyers juifs ferment la liste : n° 187 Mendl Majdl, 10 personnes dont 4 valets, et n° 188 Jacob Vinter ([page 20](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/3FA33CDE78834D23923EBC7616A92A0D/)). Pages 16, 18 et 20 lues ; les précédentes, non.
 
 **À Pereszlény**, où Gizella est née vers 1795, cinq foyers juifs sont repérés, dont **Isac Weisz**, n° 58, avec 2 vaches ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/CB35307680D242873C610C0F5FC8B5E7/), [page 7](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/B0BFB06C98724574C57C66304FE5B6B9/)). Aucun Kramer.
 
-**Trois Juifs nommés Kramer** dans le comitat. Chacun est à la tête d'un foyer de 2 personnes. Le mari de Gizella pourrait être l'un d'eux [?] :
+**Trois Juifs nommés Kramer** dans le comitat. Chacun est à la tête d'un foyer de 2 personnes. Le [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) les départage : **Móricz Kramer, fils de Gizella, est né à Paczolaj**. Son père serait donc **Israel [◐ A · 3/5]** :
 
 | Village | Foyer | Remarque |
 |---|---|---|
@@ -38,11 +38,11 @@ Abraham et Bernard comptent aussi : Salamon est **enterré à Nemeskürt**, et u
 | **Paczolaj** | n° 7, **Israel Kramer** | six foyers juifs sur dix. [page 2](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/C14DF6AE32B04FA7D584ACA24F3D9380/) |
 | **Vozokány** | n° 43, **Joachim Kramer** (« Josephus » selon la lecture automatique) | un **Michael Weisz** au n° 47. [page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/1D6058261164478C65BF5998D6E55EAC/) |
 
-Sárfő est dans la région de Topoľčany, comme Pereszlény. L'emplacement exact de Paczolaj et de Vozokány reste à vérifier : plusieurs villages ont porté ces noms. Joseph Krammer, à Alsó-Behintz, n'est pas marqué comme juif.
+Les trois villages sont dans la région de Topoľčany, comme Pereszlény. **Paczolaj est Obsolovce**, dans la commune de Horné Obdokovce, et **Vozokány est Végvezekény** (Vozokany). Les Kramer nés à Sárfő et à Vezekény forment en 1869 d'autres foyers. Joseph Krammer, à Alsó-Behintz, n'est pas marqué comme juif.
 
 ## Le nom Porész
 
-*Porész* est le nom de la mère de Jozefa dans l'acte de 1925. La recherche trouve deux « Poresz » dans le comitat : **Andreas** (n° 39) et **Josephus** (n° 42), à **Tőkés-Ujfalu** ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/)). Ils ne sont pas marqués comme juifs : **écartés**.
+*Porész* est le nom de la mère de Jozefa dans l'acte de 1925. La recherche trouve deux « Poresz » dans le comitat : **Andreas** (n° 39) et **Josephus** (n° 42), à **Tőkés-Ujfalu** ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/)). Ils ne sont pas marqués comme juifs : **écartés** comme parents. Mais le village compte : le [recensement de 1869](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) dit **Julie née à « Ujfalu », dans le comitat de Nyitra**. Or Tőkés-Ujfalu avait huit foyers juifs en 1828, nos 64 à 71 : Abr. Haszterman, Jakob Kozsu, Marc. « Pribaus » (lecture incertaine), Jacob Bernad, Samuel Bock, Jos. Veisz, Samuel Juk et Casp. Levi ([page 8](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/22322AAC0A144576178C2C11BBB68437/), [page 9](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/612763D1D29E4606B90B5A1196BB814D/)). Tous logent dans des maisons du seigneur. Julie pourrait venir de l'un d'eux **[? A · 2/5]**.
 
 **À Czajla, les Porjes s'appellent « Paris ».** Une première lecture les avait manqués, faute de chercher cette graphie. Deux foyers juifs, et deux seulement, portent ce nom dans le village :
 
@@ -51,21 +51,21 @@ Sárfő est dans la région de Topoľčany, comme Pereszlény. L'emplacement exa
 | n° 194, **« Paris Isac Jud. »** | 2 personnes, 1 fils ; *quaestor* de 6e classe, c'est-à-dire petit marchand, sans doute de bœufs (*boum*). [page 20](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/5F930F048B7F4EAF8EBEC85CC0FDFE2A/), [page 21](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/C7C58A5EE0784D7AE4337F2F341148CF/) | **Isak Porjes**, marchand, né à Czajla vers 1776, mort à Bösing en 1860 **[◐ A · 4/5]** |
 | n° 229, **« Paris Filip Jud. »** | 2 personnes ; *mercator* de 6e classe, en marchandises de tout genre. [page 24](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/B1F87B84CBC044D62C09817F28333C7F/), [page 25](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/1EA31B7D52C3462A783DDB0C48CCE7D3/) | **Philip Porjes**, né vers 1802, père de Catharina, mort à Bösing en 1878 **[◐ A · 4/5]** |
 
-Deux prénoms, le village, la religion et le métier concordent : le même nom s'écrit donc *Porjes*, *Porges*, *Poris* ou *Paris* selon le greffier. Cela rend plus crédible que **« Porész »** soit encore une de ses formes. Cela ne dit rien de Julie.
+Deux prénoms, le village, la religion et le métier concordent : le même nom s'écrit donc *Porjes*, *Porges*, *Poris* ou *Paris* selon le greffier. Cela rend plus crédible que **« Porész »** soit encore une de ses formes. Mais Julie est née dans le comitat de Nyitra, et Czajla est dans celui de Pozsony : elle ne vient pas de cette famille-là.
 
-**À Felső-Elefánt**, près de Nyitra, deux autres foyers juifs : n° 42 **Israel « Pariz »** et n° 47 **Jos. « Pariz »**, 2 personnes chacun ; Israel a une bête, Jos. loge dans la maison d'un noble ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/A320E9D7BEA1494E386C19E438E7DE23/), [page 7](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/73ABB18A878B44C9AD9989995DC30F49/)). Julie pourrait venir de là aussi bien que de Czajla **[? A · 1/5]**.
+**À Felső-Elefánt**, près de Nyitra, deux autres foyers juifs : n° 42 **Israel « Pariz »** et n° 47 **Jos. « Pariz »**, 2 personnes chacun ; Israel a une bête, Jos. loge dans la maison d'un noble ([page 6](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/A320E9D7BEA1494E386C19E438E7DE23/), [page 7](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/73ABB18A878B44C9AD9989995DC30F49/)). Rien ne les relie à Julie **[? A · 1/5]**.
 
 **Ailleurs.** Un Salamon Porjes vit à Hunsdorf, communauté juive du Szepes, trop loin pour nous ([page 3](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/24A80992BA75439ED6F1C73A5B0263D2/)). Les « Pariz » et « Paris » de Diószeg (nos 137, 222 et 225) et celui de Szets (n° 22) ne sont pas marqués comme juifs : écartés. Restent non lus : les Porjes que la lecture automatique donne à Varin, les Porges de Kunszentmárton et de Pridvorje, et « Parisz » à Rudno-Lehota.
 
 ## Suites possibles
 
-- Les **registres juifs de la région de Topoľčany** : chercher un fils Herman ou Moritz, vers 1837-1838, de Philipp, Israel ou Joachim Kramer. L'index de FamilySearch ne donne rien.
+- Les **registres juifs de la région de Topoľčany** : chercher Herman (Rippény, 1833-1837) et Moritz (Paczolaj, vers 1839), fils d'Israel Kramer. L'index de FamilySearch ne donne rien.
 - Les listes fiscales des Juifs du comitat (*taxa tolerantialis*, avant 1846), aux Archives d'État de Nitra : elles nomment les chefs de famille, parfois chaque année.
 - Le **cimetière juif de Zemianske Sady** (Nemeskürt), où Salamon Braun est enterré. Une pierre tombale donne d'ordinaire le prénom du père. [Le relevé de l'ESJF](https://www.esjf-cemeteries.org/survey/zemianske-sady-jewish-cemetery/) compte 8 à 10 pierres visibles, datées de 1865 à 1925, sur un terrain envahi par la végétation. Celle de Salamon (1861) n'est donc pas repérée.
 
 ## Sources et certitude
 
-[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Toutes les lignes viennent du même recensement (MNL OL, N 26), consulté le 2 janvier 2027.
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Sauf mention contraire, les lignes viennent du recensement de 1828 (MNL OL, N 26), consulté le 2 janvier 2027.
 
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
@@ -74,10 +74,12 @@ Deux prénoms, le village, la religion et le métier concordent : le même nom s
 | Aucun Kramer juif à Ujlak en 1828 | pages 16, 18 et 20 lues, recherche par nom | A et C | **4/5** | même raison |
 | La famille d'Ármin est arrivée à Sopornya après 1828 | absence au recensement | A | **3/5** | une absence n'est qu'un indice |
 | Isac Braun est un proche de Salamon Braun | même village, même milieu | A | **2/5** | aucune parenté écrite |
-| Le mari de Gizella est Philipp, Israel ou Joachim Kramer | nom et comitat | A | **1/5** | simple liste de candidats |
+| Le mari de Gizella est Israel Kramer, de Paczolaj | page 2 ; [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md) | A | **3/5** | seul Kramer juif du village, et le fils de Gizella y naît vers 1839 ; aucun acte ne le nomme |
+| Ce mari est Philipp ou Joachim | mêmes sources | A | **1/5** | leurs villages ont d'autres descendants, suivis en 1869 |
+| Julie Braun vient d'une des familles juives de Tőkés-Ujfalu | pages 8 et 9 ; recensement de 1869, Sempte | A | **2/5** | elle est née à « un » Ujfalu du comitat ; trois autres villages portent ce nom |
 | Le prénom de Joachim Kramer, à Vozokány | page 6 | A | **3/5** | l'image et la lecture automatique diffèrent (« Josephus ») |
 | « Paris Isac », n° 194 de Czajla, est Isak Porjes | pages 20 et 21 ; [décès de 1860](../../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) | A | **4/5** | prénom, village, religion et métier concordent ; le nom est écrit autrement |
 | « Paris Filip », n° 229 de Czajla, est Philip Porjes | pages 24 et 25 ; mariage de sa fille en 1857, décès de 1878 | A | **4/5** | mêmes raisons |
 | Philip est le fils d'Isak | mêmes pages | A | **3/5** | seuls foyers de ce nom au village, 26 ans d'écart ; aucun acte ne le dit |
 | Les « Pariz » de Felső-Elefánt sont des Porjes | page 6 | A | **2/5** | même nom entendu, même religion ; aucun lien écrit |
-| Les Poresz de Tőkés-Ujfalu sont parents de Jozefa | page 6 | A | **0/5** | foyers non juifs |
+| Andreas et Josephus Poresz, de Tőkés-Ujfalu, sont parents de Jozefa | page 6 | A | **0/5** | foyers non juifs ; seul le nom du village compte |

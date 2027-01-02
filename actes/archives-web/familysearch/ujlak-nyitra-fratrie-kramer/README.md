@@ -41,11 +41,12 @@ Les sept entrées ont été lues **sur l'image**. Parents à chaque fois : **Her
 - **Sali est une fille** : colonne *weiblich* cochée, nomination et non circoncision. L'hypothèse « Sali = Salamon » tombe, et donc « Sali = Sámuel ».
 - **Sali est devenue Róza / Rozália** : l'[acte de mariage de Kramer Rozália en 1920](../Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) donne les mêmes parents et la même date de naissance, 15 juillet 1873.
 - **Un huitième enfant, Sámuel**, né à Nyitraújlak le 13 février 1869 d'après son [acte de mariage de 1924](../Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md). Son entrée n'est pas au registre : les pages de la lettre K ont été lues, et elle n'y figure pas (2 janvier 2027).
+- **Le [recensement de 1869](../Recensement_1869_Kramer_Ujlak_Sopornya.md)** montre la famille à Ujlak, maison 54 : Herman, Pepi, Neti et « Salamon », né en 1869, qui est Sámuel. **Regi n'y est pas.**
 - **Netti** se marie à Ujlak le 17 décembre 1891 avec Altmann Hermann ([acte](../Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md)).
 - **Le « Temes » de l'index** (Regi, Adolf) est une erreur d'indexation : les deux actes sont dans le registre de Nyitra, à Ujlak comme les autres.
 - **Métier du père** : *Oeconom* (cultivateur, régisseur) en 1865-1867, boulanger à partir de 1871, *Handelsmann* (marchand) en 1878.
 - **Décès en bas âge** : la colonne des remarques n'en signale pour aucun des sept, alors qu'elle le fait pour d'autres enfants du registre. Indice faible de survie.
-- **[?]** La sage-femme Regine Braun, d'Ujlak, peut être une parente de Josefine Braun.
+- **La sage-femme Regine Braun**, d'Ujlak, est sans doute la femme de **Dávid Braun**, marchand au n° 195 en 1869, né à Ujlak [◐ A · 3/5]. Aucun lien connu avec Josefine, qui vient de Sempte.
 - **Homonyme** : la page de Regi porte aussi l'entrée 239, Netti Kramer, 23.5.1867, fille de Herman Kramer, **marchand de fer à Pár n° 8**, et de la née Weinberger. C'est un autre couple.
 
 Le PDF de Netti, téléchargé avant les autres, est resté dans le dossier parent sous son nom d'origine (Folder 004542024, image 64).
@@ -63,7 +64,7 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../../docs/SOURCES-ET-CERTITUDE.m
 | Le métier du père change : cultivateur, puis boulanger, puis marchand | les entrées de 1865 à 1881 | A | 5/5 | colonne remplie à chaque naissance |
 | Le « Temes » de l'index est une erreur | les images, toutes dans le registre de Nyitra | A contre C | 5/5 | l'image l'emporte sur l'index |
 | Aucun des sept ne meurt en bas âge | colonne des remarques, vide pour eux et remplie pour d'autres | A | 2/5 | argument du silence dans une colonne tenue irrégulièrement |
-| La sage-femme Regine Braun est une parente de Josefine | rapprochement de noms | B | 1/5 | Braun est très répandu à Ujlak ; rien ne les relie |
+| La sage-femme Regine Braun est une parente de Josefine | rapprochement de noms | B | 1/5 | elle est sans doute la femme d'un Braun né à Ujlak ; rien ne la relie à Sempte |
 | La Netti Kramer du 23 mai 1867, même page, est une sœur | entrée 239 | A | 0/5 | autres parents : Herman Kramer marchand de fer et une née Weinberger |
 
 ## Liens externes
