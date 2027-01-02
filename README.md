@@ -24,7 +24,7 @@ Trois lignées se rencontrent chez le père de Yannick :
 | Kramer – Beck | Nyitraújlak (SK) & Komárom (SK/HU) → Budapest | Kramer Zsigmond (épicier, puis employé privé ; 24.12.1871 – 16.5.1928 Budapest) × Beck Sarolta († 3.7.1937 Budapest), ⚭ 29.3.1898 Budapest |
 | Smalstys – Geelens | Kamajai (LT) & Verviers (BE) | Jurgis Smalstys-Smolskis (1881-1919), délégué au Grand Seimas de Vilnius |
 
-La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncées le 30 avril 1918 dans *Az Est*). La jonction Majoros ↔ Smolski se fait à Budapest le 26 juillet 1948 ([mention en marge](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)).
+La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncées le 30 avril 1918 dans *Az Est*). La jonction Majoros ↔ Smolski se fait à Budapest le 26 juillet 1948 **[✓ A · 5/5]** ([mention en marge](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)).
 
 ### 1.1. Arbre synthétique
 
@@ -337,17 +337,17 @@ Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pes
 
 ### 4.3. Germaine « Maine » Geelens (1888 – 1960)
 
-**[✓]** Née à Verviers le **27 octobre 1888** ([acte n° 1141](actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md)), institutrice belge pratiquant les méthodes d'Ovide Decroly. Rencontre Jurgis vers 1910 à la Nouvelle Université de Bruxelles. À Moscou 1917-1918. Témoignage publié post-1919 : *L'armée de l'ordre en Lituanie*. Procès 1922 contre Petras Valasinavičius. Retour définitif en Belgique 1926 avec sa fille Jurgita (CArCoB PP 23).
+**[✓ A · 5/5]** Née à Verviers le **27 octobre 1888** ([acte n° 1141](actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md)). **[✓]** Institutrice belge pratiquant les méthodes d'Ovide Decroly. Rencontre Jurgis vers 1910 à la Nouvelle Université de Bruxelles. À Moscou 1917-1918. Témoignage publié post-1919 : *L'armée de l'ordre en Lituanie*. Procès 1922 contre Petras Valasinavičius. Retour définitif en Belgique 1926 avec sa fille Jurgita (CArCoB PP 23).
 
-**[✓]** **Veuve de Jurgis** selon l'acte de naissance de Jurgita, qui le fait mourir le 5 juillet 1919 (le 6 dans les autres sources). L'acte de mariage n'est pas trouvé. Son décès en 1960 vient des arbres familiaux.
+**[◐ A · 4/5]** **Veuve de Jurgis** selon l'acte de naissance de Jurgita, qui le fait mourir le 5 juillet 1919 (le 6 dans les autres sources). L'acte de mariage n'est pas trouvé. Son décès en 1960 vient des arbres familiaux **[? E · 2/5]**.
 
-**[✓]** **Parents** : **Mathieu Joseph Geelens**, dit Joseph (Verviers 8.6.1855 – après le 9.2.1920), négociant puis commissionnaire en draperies × **Eugénie Parisis** (Verviers 29.8.1860 – ?), institutrice communale. Mariés à Verviers le **24 août 1886** ([acte n° 218](actes/archives-web/familysearch/Geelens_Parisis_mariage_1886-08-24_Verviers.md)). Leurs décès, vers 1933 et 1934 selon l'arbre `michelmajoros`, ne sont pas trouvés.
+**[✓ A · 5/5]** **Parents** : **Mathieu Joseph Geelens**, dit Joseph (Verviers 8.6.1855 – après le 9.2.1920), négociant puis commissionnaire en draperies × **Eugénie Parisis** (Verviers 29.8.1860 – ?), institutrice communale. Mariés à Verviers le **24 août 1886** ([acte n° 218](actes/archives-web/familysearch/Geelens_Parisis_mariage_1886-08-24_Verviers.md)). Leurs décès, vers 1933 et 1934 selon l'arbre `michelmajoros` **[? E · 2/5]**, ne sont pas trouvés.
 
 **Fratrie** :
-- **[✓] Alberte** Maria Mathilde Eugénie GEELENS, l'aînée (Verviers 9.6.1887 – ?), enseignante selon l'arbre `michelmajoros` ([acte n° 576](actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md#sa-sœur-et-son-frère)).
-- **[✓] Maurice Joseph Adrien Marie GEELENS** (Verviers 1.7.1890 – Paris 14e 19.10.1926, 36 ans) : [naissance, acte n° 693](actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md#sa-sœur-et-son-frère) ; décès, Archives de Paris, registres du 14e 1926, n° 5381, indexé Geneanet `colgnecac75d` #117325.
+- **[✓ A · 5/5] Alberte** Maria Mathilde Eugénie GEELENS, l'aînée (Verviers 9.6.1887 – ?), enseignante selon l'arbre `michelmajoros` ([acte n° 576](actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md#sa-sœur-et-son-frère)).
+- **[✓ A · 5/5] Maurice Joseph Adrien Marie GEELENS** (Verviers 1.7.1890 – Paris 14e 19.10.1926, 36 ans) : [naissance, acte n° 693](actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md#sa-sœur-et-son-frère) ; décès, Archives de Paris, registres du 14e 1926, n° 5381, indexé Geneanet `colgnecac75d` #117325 **[◐ C · 3/5]**.
 
-**[✓] Les quatre grands-parents et les huit arrière-grands-parents de Germaine** sont prouvés par des actes lus sur l'image (2 janvier 2027) :
+**[✓ A · 5/5] Les quatre grands-parents et les huit arrière-grands-parents de Germaine** : chaque filiation est nommée par un acte lu sur l'image (2 janvier 2027).
 
 | Couple | Lui | Elle | Mariage |
 |---|---|---|---|
@@ -358,15 +358,19 @@ Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pes
 | **Jean Joseph Parisis × Anne Barbe Gustin** | teinturier, cabaretier, tisserand, boulanger ; Bolland 8.2.1792 – Verviers 23.12.1862 | Thimister 3.12.1796 – Verviers 20.5.1866 | [Thimister 14.8.1819](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
 | **Mathieu Joseph Stembert × Marie Jeanne Joseph Francotte** | tisserand ; Verviers 1.6.1795 – 3.6.1861 | tisserande ; Stembert 18.5.1797 – Verviers 30.8.1852 | [Verviers 31.5.1815](actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md) |
 
-**[✓] Jean Joseph Parisis était chevalier de la Légion d'honneur** : les actes de 1850 et de 1862 le disent. **[◐]** Voltigeur au 8ᵉ régiment de la Garde impériale, il aurait reçu la croix le 14 septembre 1813, après Dresde, et été blessé à Leipzig. Deux relevés modernes concordent, mais le dossier d'époque n'a pas été vu ([détail](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md)).
+**Les dates du tableau valent 5/5, sauf** :
+- **[◐ A · 4/5]** les naissances des huit arrière-grands-parents, prises dans leurs actes de mariage, et le jour de naissance de Mathias fils (25 février 1827), où l'acte se contredit ;
+- **[◐ B · 4/5]** les décès de 1852 et de 1866, lus sur des extraits officiels et non sur le registre.
 
-**[✓] La génération suivante**, nommée dans les mariages des arrière-grands-parents :
+**[✓ A · 5/5] Jean Joseph Parisis était chevalier de la Légion d'honneur** : les actes de 1850 et de 1862 le disent. **[◐ D · 3/5]** Voltigeur au 8ᵉ régiment de la Garde impériale, il aurait reçu la croix le 14 septembre 1813, après Dresde, et été blessé à Leipzig. Deux relevés modernes concordent, mais le dossier d'époque n'a pas été vu ([détail](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md)).
+
+**La génération suivante**, nommée dans les mariages des arrière-grands-parents. **[✓ A · 5/5]** pour les parents présents à la noce ; **[◐ A · 4/5]** pour ceux qui étaient déjà morts : Mathy Gelens, Marie Catherine Delflys, Marie Joseph Baltus et Jean Joseph Nokin.
 - **Mathy Gelens** († Aubel 14.7.1787) × **Marie Catherine Delflys** († Aubel 1795) ; **Jacques Fryns** × **Marie Joseph Baltus** († Hombourg 25.4.1798) ;
 - **Jean Joseph Nokin** († Verviers 3.10.1795) × **Catherine Joseph Bairin** ; **Jean François Guyot** × **Marie Joseph Polis** ;
 - **Dieudonné Ferdinand Parisis** × **Marie Thérèse Fransen** ; **Antoine Gustin** × **Anne Marie Mignot** ;
-- **Guillaume Paschal Joseph Stembert** (né vers le 21.4.1764, † Verviers 4.5.1836, fils de **Martin Joseph Stembert** et de **Gertrude Fairon** : [décès](actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md#son-père-guillaume-paschal-joseph-stembert)) × **Marie Catherine Bouillard** († avant 1836) ; **Toussaint Joseph Francotte** × **Jeanne Hubertine Gilson**.
+- **Guillaume Paschal Joseph Stembert** (né vers le 21.4.1764, † Verviers 4.5.1836, fils de **Martin Joseph Stembert** et de **Gertrude Fairon** **[◐ A · 4/5]**, [décès](actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md#son-père-guillaume-paschal-joseph-stembert)) × **Marie Catherine Bouillard** († avant 1836) ; **Toussaint Joseph Francotte** × **Jeanne Hubertine Gilson**.
 
-**[?]** **Plus haut**, seulement dans les arbres Geneanet, sans acte vu : Joseph Nokin (1717-1786) × Angéline Le Muse ; Jean Pierre Guyot × Geniton Coumont ; Jacques Polis × Marie Joseph Bertholome ; Gérard Bairin × Elisabeth Delvaux ; Jean François Stembert († 1774) × Marie Isabelle Aldenhof. Détails : [note Geneanet](docs/notes-recherche/geneanet_fgssoc_2026-04-25.md), corrigée le 2 janvier 2027.
+**[? E · 2/5]** **Plus haut**, seulement dans les arbres Geneanet, sans acte vu : Joseph Nokin (1717-1786) × Angéline Le Muse ; Jean Pierre Guyot × Geniton Coumont ; Jacques Polis × Marie Joseph Bertholome ; Gérard Bairin × Elisabeth Delvaux ; Jean François Stembert († 1774) × Marie Isabelle Aldenhof. Détails : [note Geneanet](docs/notes-recherche/geneanet_fgssoc_2026-04-25.md), corrigée le 2 janvier 2027.
 
 ## 5. Ferenc Imre Majoros (Budapest 1923 – Köln 2008)
 
@@ -385,7 +389,7 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 **[✓]** **Attaché à la légation de Hongrie à Varsovie 1948** — CArCoB PP 23.
 
-**[✓]** **Mariage à Budapest le 26 juillet 1948** avec Jurgita Smolski ([mention en marge de son acte de naissance](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)). **Divorce 1951** (acte primaire conservé par Michel ; motif : adultère du 13.9.1950). La même année, Ferenc donne procuration au Dr Ofner Sándor pour le procès ; il est employé et vit Pozsonyi út 3 ([actes notariés](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
+**[✓ A · 5/5]** **Mariage à Budapest le 26 juillet 1948** avec Jurgita Smolski ([mention en marge de son acte de naissance](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)). **[✓]** **Divorce 1951** (acte primaire conservé par Michel ; motif : adultère du 13.9.1950). La même année, Ferenc donne procuration au Dr Ofner Sándor pour le procès ; il est employé et vit Pozsonyi út 3 ([actes notariés](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
 
 **[✓ témoignage direct]** **Demi-frère Gabor**, né ~juin 1951, fils de Ferenc et d'une autre femme. Vraisemblablement hérité de l'appartement de Pozsonyi út 3. Existence et descendance à investiguer (registre foncier BFL ; actes de naissance hongrois protégés 90 ans → accessibles 2041).
 
@@ -399,7 +403,7 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_smolski_jurgita.pdf)** (5 boîtes, déposées 2012-2013 par Michel Majoros) et **[Maitron — SMOLSKI Georgette dite Jurgita](https://maitron.fr/spip.php?article242204)**.
 
-**[✓]** Née 8.2.1920 Verviers, après la mort de son père ([acte n° 82](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)), † 15.1.2012. Père Jurgis Smalstys, mère Germaine Geelens. Son mariage lui avait fait perdre la nationalité belge : elle déclare la garder à Varsovie, le 20 novembre 1948, et la recouvre en 1961.
+**[✓ A · 5/5]** Née 8.2.1920 Verviers, après la mort de son père ([acte n° 82](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)), † 15.1.2012 **[◐ D · 3/5]** ([Maitron](actes/archives-web/maitron-Smolski-Georgette.md)). Père Jurgis Smalstys, mère Germaine Geelens. Son mariage lui avait fait perdre la nationalité belge : elle déclare la garder à Varsovie, le 20 novembre 1948, et la recouvre en 1961.
 
 **[✓]** **Études** : ULB dès 1937 (histoire), Étudiants socialistes unifiés ; aide à l'Espagne républicaine (CArCoB PP 23).
 
@@ -496,10 +500,10 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 | [FS `QVV9-GP6Z`](https://www.familysearch.org/ark:/61903/1:1:QVV9-GP6Z) (accès restreint) | Ladislas Kantor | Cartão imigração SP 1947 | [`Kantor_Ladislas_DEE_1947.md`](actes/archives-web/Kantor_Ladislas_DEE_1947.md) |
 | [Geneanet `fgssoc`](https://gw.geneanet.org/fgssoc) | Branche maternelle Yannick | Arbre 4 391 ind. (10.5.2026) | [`geneanet-fgssoc-Yannick-Majoros.md`](actes/archives-web/geneanet-fgssoc-Yannick-Majoros.md) |
 | [Geneanet `michelmajoros`](https://gw.geneanet.org/michelmajoros) | Lignée Majoros | Arbre 31 ind, sources Jurjita Smolski | (consulté en ligne) |
-| [Geneanet `pbaudon`](https://gw.geneanet.org/pbaudon) | Stembert-Parisis-Francotte | 13 772 individus, sourcé acte par acte ; mariages de 1815 et 1850 vérifiés (§4.3) | (consulté en ligne) |
-| [Geneanet `mdelbrouck`](https://gw.geneanet.org/mdelbrouck) | Geelens-Nokin | Joseph Geelens 1855 commissionnaire en draperie : **confirmé** par les actes (§4.3) | (consulté en ligne) |
-| [Médaillés de Sainte-Hélène, fiche 16938](https://www.geneanet.org/cercles/view/colgnecmstehelene/16938) ; [Degroide, *Mille Belges honorés de la Légion d'Honneur*, 2026, p. 190](https://les-soldats-belges-de-napoleon.fr/documents/LH-volume%204.pdf) | Jean Joseph Parisis | 8ᵉ voltigeurs de la Garde, Légion d'honneur 1813 | résumé dans la [fiche Parisis × Gustin](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
-| FamilySearch, état civil de Verviers, Aubel, Thimister et Liège | Geelens, Parisis, Nokin, Stembert | 37 actes lus sur l'image, 1815-1920 | 13 fiches dans [`familysearch/`](actes/archives-web/familysearch/), liées au §4.3 |
+| [Geneanet `pbaudon`](https://gw.geneanet.org/pbaudon) | Stembert-Parisis-Francotte | 13 772 individus, sourcé acte par acte ; mariages de 1815 et 1850 vérifiés (§4.3) ; qualité **E** | (consulté en ligne) |
+| [Geneanet `mdelbrouck`](https://gw.geneanet.org/mdelbrouck) | Geelens-Nokin | Joseph Geelens 1855 commissionnaire en draperie : **confirmé** par les actes (§4.3) ; qualité **E** | (consulté en ligne) |
+| [Médaillés de Sainte-Hélène, fiche 16938](https://www.geneanet.org/cercles/view/colgnecmstehelene/16938) ; [Degroide, *Mille Belges honorés de la Légion d'Honneur*, 2026, p. 190](https://les-soldats-belges-de-napoleon.fr/documents/LH-volume%204.pdf) | Jean Joseph Parisis | 8ᵉ voltigeurs de la Garde, Légion d'honneur 1813 ; qualité **D** | résumé dans la [fiche Parisis × Gustin](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
+| FamilySearch, état civil de Verviers, Aubel, Thimister et Liège | Geelens, Parisis, Nokin, Stembert | 37 actes lus sur l'image, 1815-1920 : 35 de qualité **A**, 2 extraits de qualité **B** | 13 fiches dans [`familysearch/`](actes/archives-web/familysearch/), liées au §4.3 |
 | [Wikipedia EN — Jurgis Smolskis](https://en.wikipedia.org/wiki/Jurgis_Smolskis) | Jurgis | Biographie politique | [`wikipedia-en-Jurgis_Smolskis.md`](actes/archives-web/wikipedia-en-Jurgis_Smolskis.md) |
 | [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/wiki/Ferenc_Majoros) | Ferenc | Carrière universitaire | [`wikipedia-de-Ferenc_Majoros.md`](actes/archives-web/wikipedia-de-Ferenc_Majoros.md) |
 | [Maitron](https://maitron.fr/spip.php?article242204) | Jurgita | Notice biographique | [`maitron-Smolski-Georgette.md`](actes/archives-web/maitron-Smolski-Georgette.md) |
@@ -594,7 +598,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 4. **Heiduska (Hajduska) Zsófia** — ✓ † 3.2.1933 ([note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Son père est prouvé par le [faire-part de 1912](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md). Restent : sa mère, son mariage vers 1883 et sa naissance vers 1860, absents des registres israélites de **Baja** (mariages 1881-1883, naissances 1858-1860, lus en entier), donc à chercher à Novi Sad (F.402 : Kula, Újvidék, Zenta). Autre piste : le **dossier de succession de József**, Budapest Ve arrondissement, n° 1912. Pv. V. 569 (BFL).
 5. **Décès Maria Kramer ~1983** (Kormányhivatal BFKH + Chevra Kadisha Síp utca 12).
 6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md).
-7. **Branche belge** — ✓ mariage Geelens × Parisis trouvé (Verviers, 24 août 1886) : Mathias Geelens et Marie Nokin sont bien les parents ([acte](actes/archives-web/familysearch/Geelens_Parisis_mariage_1886-08-24_Verviers.md)). Restent : les **décès de Mathieu Joseph Geelens et d'Eugénie Parisis** (vers 1933-1934) et de **Germaine** (1960), à demander à l'état civil ; le **mariage de Germaine et de Jurgis** (avant juillet 1919, lieu inconnu) ; le **dossier Léonore de Jean Joseph Parisis** (brevet n° 40367 ; base en panne le 2 janvier 2027).
+7. **Branche belge** — **[✓ A · 5/5]** mariage Geelens × Parisis trouvé (Verviers, 24 août 1886) : Mathias Geelens et Marie Nokin sont bien les parents ([acte](actes/archives-web/familysearch/Geelens_Parisis_mariage_1886-08-24_Verviers.md)). Restent : les **décès de Mathieu Joseph Geelens et d'Eugénie Parisis** (vers 1933-1934) et de **Germaine** (1960), à demander à l'état civil ; le **mariage de Germaine et de Jurgis** (avant juillet 1919, lieu inconnu) ; le **dossier Léonore de Jean Joseph Parisis** (brevet n° 40367 ; base en panne le 2 janvier 2027).
 8. **Conversion du 25 novembre 1938** — registres de la paroisse luthérienne de la place Deák (certificats n° 1543-1544/1938) : parrains, lieu de naissance, et sort de Ferenc.
 9. **Service d'Ödön pendant la Première Guerre** — 62e régiment d'infanterie, puis auditeur militaire en avril 1916 [◐] ; restent les dates et le lieu du front. Certificat n° 3328/1936, Hadtörténelmi Levéltár (Budapest).
 10. **Commerce de Zsigmond** — re-télécharger *Központi Értesítő* 1897 (`pg=338`) et Tolnay 1898 (p. 383) ; chercher au registre des sociétés (BFL) si le négociant en alcools est bien le nôtre.
