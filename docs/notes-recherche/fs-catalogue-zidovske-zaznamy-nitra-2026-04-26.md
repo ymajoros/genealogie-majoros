@@ -74,7 +74,7 @@ Images 349 à 399, noms des mariés et de leurs parents lus le 2 janvier 2027. *
 | Date | Acte | Remarque |
 |---|---|---|
 | 6 octobre 1874 | n° 17 : Leopold Blum × Rosi Weiss, née à Bossány, fille d'Herman et de **Rahel Porjes** ([`3:1:9398-95BZ-5`](https://www.familysearch.org/ark:/61903/3:1:9398-95BZ-5), image 352) | le nom de Julie Braun, près de son village : voir [les Porjesz de Tőkés-Ujfalu](../../actes/archives-web/familysearch/Porjesz_de_Tokes-Ujfalu_1796-1904.md) |
-| 1875 | **Adolf Kramer**, 28 ans, veuf, de Kis-Rippény n° 15, fils de **Wilhelm et de Marie Freund** × Jetti Frischer ([`3:1:9398-95R1-B`](https://www.familysearch.org/ark:/61903/3:1:9398-95R1-B), image 357) | Rippény est le village natal d'Ármin ; aucun lien connu |
+| 1875 | **Adolf Kramer**, 28 ans, veuf, de Kis-Rippény n° 15, fils de **Wilhelm et de Marie Freund** × Jetti Frischer ([`3:1:9398-95R1-B`](https://www.familysearch.org/ark:/61903/3:1:9398-95R1-B), image 357) | Rippény est le village natal d'Ármin, et un Moyses Kramár vit à Kis-Rippény en [1828](recensement-1828-kramer-weisz-braun-2027-01-02.md) ; aucun lien connu |
 | 1881 | n° 23 : Philipp Schwarz, de Nagysurány × **Cäcilia Kramer**, née à Nyitra, fille d'**Herman et de Rosalie Weinberger** ([`3:1:9398-95T4-2`](https://www.familysearch.org/ark:/61903/3:1:9398-95T4-2), image 391) | le couple homonyme de Pár, [déjà connu](cousinage-kramer-nyitra-2026-04-26.md) |
 
 Des Braun s'y marient aussi, tous d'autres parents que Salamon et Julie, ou que Samú : Bernhard, fils d'Emanuel et de Marie Reitman (1874, n° 19) ; Max (1875, n° 1) et Antonie (1878, n° 22), dont la mère est Betti Michel et le père Wilhelm ou Wolf ; Bertha, fille de Philip et Katti (1875, n° 2) ; Marie, née à Beczkó, fille de Daniel et Netti (image 397).
