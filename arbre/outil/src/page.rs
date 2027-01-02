@@ -38,9 +38,9 @@ fn si(d: &mut Map<String, Value>, cle: &str, v: Option<impl Into<Value>>) {
     }
 }
 
-fn preuve(d: &mut Map<String, Value>, p: Option<&Preuve>, x: &Decalage) {
+fn preuve(a: &Arbre, d: &mut Map<String, Value>, p: Option<&Preuve>, x: &Decalage) {
     if let Some(p) = p {
-        mettre(d, "s", p.score.to_string());
+        si(d, "s", (!a.du_releve(p)).then(|| p.score.to_string()));
         mettre(d, "src", x.ids(&p.sources));
         si(d, "w", p.pourquoi.clone());
     }
@@ -50,7 +50,7 @@ fn fait(a: &Arbre, f: &Fait, dessins: &Dessins, x: &Decalage) -> Value {
     let mut d = Map::new();
     mettre(&mut d, "k", f.genre.as_str());
     mettre(&mut d, "t", f.libelle);
-    preuve(&mut d, Some(&f.preuve), x);
+    preuve(a, &mut d, Some(&f.preuve), x);
     si(&mut d, "d", f.date.as_ref().map(|d| d.fr()));
     si(&mut d, "j", f.date.as_ref().map(|d| d.milieu()));
     si(&mut d, "y", f.date.as_ref().and_then(|d| d.annees()).map(|(a, b)| if a == b { a.into() } else { Value::from(vec![a, b]) }));
@@ -137,13 +137,15 @@ pub fn donnees(a: &Arbre, dessins: &Dessins, x: &Decalage) -> Map<String, Value>
             mettre(&mut d, "via", x.id(&s.via));
             (force, maillon) = (s.force, s.maillon.as_ref());
         }
+        // Par un relevé, la parenté n'a pas de score.
+        let force = force.filter(|f| *f >= SEUIL_LIEN);
         si(&mut d, "force", force);
-        si(&mut d, "maillon", maillon.map(|(enfant, parent)| format!("{} → {}", a.nom(enfant), a.nom(parent))));
+        si(&mut d, "maillon", maillon.filter(|_| force.is_some()).map(|(enfant, parent)| format!("{} → {}", a.nom(enfant), a.nom(parent))));
         if !p.parents.is_empty() {
             mettre(&mut d, "par", p.parents.iter().map(|f| {
                 let mut o = Map::new();
                 mettre(&mut o, "q", x.ids(&f.qui));
-                preuve(&mut o, f.preuve.as_ref(), x);
+                preuve(a, &mut o, f.preuve.as_ref(), x);
                 Value::Object(o)
             }).collect::<Vec<_>>());
         }
@@ -170,14 +172,14 @@ pub fn donnees(a: &Arbre, dessins: &Dessins, x: &Decalage) -> Map<String, Value>
             let mut o = Map::new();
             mettre(&mut o, "a", x.id(&l.a));
             mettre(&mut o, "t", l.lien.as_str());
-            preuve(&mut o, Some(&l.preuve), x);
+            preuve(a, &mut o, Some(&l.preuve), x);
             Value::Object(o)
         }).collect::<Vec<_>>()));
         si(&mut d, "f", (!p.faits.is_empty()).then(|| p.faits.iter().map(|f| fait(a, f, dessins, x)).collect::<Vec<_>>()));
         si(&mut d, "no", (!p.notes.is_empty()).then(|| p.notes.iter().map(|n| {
             let mut o = Map::new();
             mettre(&mut o, "t", n.texte.as_str());
-            preuve(&mut o, n.preuve.as_ref(), x);
+            preuve(a, &mut o, n.preuve.as_ref(), x);
             si(&mut o, "voir", (!n.voir.is_empty()).then(|| x.ids(&n.voir)));
             Value::Object(o)
         }).collect::<Vec<_>>()));
@@ -188,7 +190,7 @@ pub fn donnees(a: &Arbre, dessins: &Dessins, x: &Decalage) -> Map<String, Value>
         let mut d = Map::new();
         mettre(&mut d, "e", x.ids(&u.epoux));
         mettre(&mut d, "c", x.ids(&u.enfants));
-        preuve(&mut d, u.preuve.as_ref(), x);
+        preuve(a, &mut d, u.preuve.as_ref(), x);
         si(&mut d, "f", (!u.faits.is_empty()).then(|| u.faits.iter().map(|f| fait(a, f, dessins, x)).collect::<Vec<_>>()));
         d.into()
     }).collect();

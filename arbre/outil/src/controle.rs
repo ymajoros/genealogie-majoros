@@ -1,16 +1,31 @@
 //! Les données se tiennent-elles ? Filiations, dates, et vie privée.
 
 use crate::date::annee_du_jour;
-use crate::modele::{Arbre, SEUIL_LIEN};
+use crate::modele::{Arbre, Origine, SEUIL_LIEN};
 use std::collections::{HashMap, HashSet};
 
 const DUREE_DE_VIE: i64 = 110; // au-delà, une personne sans décès connu n'est plus vivante
+
+/// Où se trouve un fait : dans une vie, ou dans une union (rang dans `unions`) ; puis son rang.
+#[derive(Debug, Clone, PartialEq, Eq, Hash, PartialOrd, Ord)]
+pub enum Endroit {
+    Vie(String, usize),
+    Couple(usize, usize),
+}
+
+/// Des dates qui se contredisent, et les faits qui les donnent.
+#[derive(Debug)]
+pub struct Faute {
+    pub qui: String,
+    pub texte: String,
+    pub faits: Vec<Endroit>,
+}
 
 /// Renvoie la liste des erreurs, vide si tout va bien.
 pub fn controler(a: &Arbre, aujourdhui: i64) -> Vec<String> {
     let mut err = filiations(a);
     if err.is_empty() {
-        err = dates(a, aujourdhui);
+        err = dates(a, aujourdhui).into_iter().map(|f| format!("{} : {}", f.qui, f.texte)).collect();
         err.extend(vie_privee(a, aujourdhui));
     }
     err
@@ -19,7 +34,7 @@ pub fn controler(a: &Arbre, aujourdhui: i64) -> Vec<String> {
 fn filiations(a: &Arbre) -> Vec<String> {
     let mut err = vec![];
     // Une union sans score propre doit tenir par une date sûre ou par un enfant commun.
-    for u in a.unions.iter().filter(|u| !u.deduite && u.preuve.is_none()) {
+    for u in a.unions.iter().filter(|u| u.origine == Origine::Arbre && u.preuve.is_none()) {
         if u.enfants.is_empty() && !u.faits.iter().any(|f| f.preuve.score.certitude >= SEUIL_LIEN) {
             err.push(format!("union {} : sous {SEUIL_LIEN}/5 et sans enfant commun, elle doit rester une note", u.id));
         }
@@ -69,73 +84,78 @@ fn apres(tot: Option<i64>, tard: Option<i64>, marge: i64) -> bool {
 }
 
 /// Aucune borne possible ne doit contredire l'ordre d'une vie.
-fn dates(a: &Arbre, aujourdhui: i64) -> Vec<String> {
-    let mut err = vec![];
-    let bornes = |types: &[&str]| -> HashMap<&str, (Option<i64>, Option<i64>)> {
-        a.personnes.keys().map(|i| {
-            let date = a.faits(i, types).find_map(|f| f.date.as_ref());
-            (i.as_str(), date.map_or((None, None), |d| d.intervalle()))
+pub fn dates(a: &Arbre, aujourdhui: i64) -> Vec<Faute> {
+    type Bornes = ((Option<i64>, Option<i64>), Option<Endroit>);
+    let mut fautes = vec![];
+    let mut dire = |qui: &str, texte: String, faits: &[&Option<Endroit>]| {
+        fautes.push(Faute { qui: qui.into(), texte, faits: faits.iter().filter_map(|e| (*e).clone()).collect() });
+    };
+    // La première date de chacun, et le fait qui la donne.
+    let bornes = |types: &[&str]| -> HashMap<&str, Bornes> {
+        a.personnes.iter().map(|(i, p)| {
+            let fait = p.faits.iter().enumerate().filter(|(_, f)| types.contains(&f.genre.as_str())).find_map(|(k, f)| Some((k, f.date.as_ref()?)));
+            (i.as_str(), fait.map_or(((None, None), None), |(k, d)| (d.intervalle(), Some(Endroit::Vie(i.clone(), k)))))
         }).collect()
     };
     let (nes, morts) = (bornes(&["naissance", "bapteme"]), bornes(&["deces"]));
-    let trop_jeune = |parent: &str, jour: Option<i64>| matches!((jour, nes[parent].0), (Some(j), Some(n)) if j < n + ans(13));
+    let trop_jeune = |parent: &str, jour: Option<i64>| matches!((jour, nes[parent].0.0), (Some(j), Some(n)) if j < n + ans(13));
 
     for (i, p) in &a.personnes {
-        let (ne, mort) = (nes[i.as_str()], morts[i.as_str()]);
-        for f in &p.faits {
+        let ((ne, ou_ne), (mort, ou_mort)) = (&nes[i.as_str()], &morts[i.as_str()]);
+        for (k, f) in p.faits.iter().enumerate() {
             let Some(d) = &f.date else { continue };
-            let (debut, fin) = d.intervalle();
+            let ((debut, fin), ici) = (d.intervalle(), &Some(Endroit::Vie(i.clone(), k)));
             if debut.is_some_and(|j| j > aujourdhui) {
-                err.push(format!("{i} : {} dans le futur, {}", f.genre, d.texte));
+                dire(i, format!("{} dans le futur, {}", f.genre, d.texte), &[ici]);
             }
             if f.genre != "naissance" && apres(ne.0, fin, 0) {
-                err.push(format!("{i} : {} {} avant la naissance", f.genre, d.texte));
+                dire(i, format!("{} {} avant la naissance", f.genre, d.texte), &[ici, ou_ne]);
             }
             if !["deces", "inhumation"].contains(&f.genre.as_str()) && apres(debut, mort.1, 0) {
-                err.push(format!("{i} : {} {} après le décès", f.genre, d.texte));
+                dire(i, format!("{} {} après le décès", f.genre, d.texte), &[ici, ou_mort]);
             }
         }
         if apres(mort.0, ne.1, ans(112)) {
-            err.push(format!("{i} : plus de 112 ans à son décès"));
+            dire(i, "plus de 112 ans à son décès".into(), &[ou_ne, ou_mort]);
         }
         for (q, _) in a.parents(i) {
-            let mere = a.personnes[q].sexe == "F";
+            let (mere, (ne_q, ou_ne_q), (mort_q, ou_mort_q)) = (a.personnes[q].sexe == "F", &nes[q.as_str()], &morts[q.as_str()]);
             if trop_jeune(q, ne.1) {
-                err.push(format!("{i} : {q} aurait moins de 13 ans à sa naissance"));
+                dire(i, format!("{q} aurait moins de 13 ans à sa naissance"), &[ou_ne, ou_ne_q]);
             }
-            if apres(ne.0, nes[q.as_str()].1, ans(if mere { 55 } else { 85 })) {
-                err.push(format!("{i} : {q} serait trop âgé{} à sa naissance", if mere { "e" } else { "" }));
+            if apres(ne.0, ne_q.1, ans(if mere { 55 } else { 85 })) {
+                dire(i, format!("{q} serait trop âgé{} à sa naissance", if mere { "e" } else { "" }), &[ou_ne, ou_ne_q]);
             }
             // Un père peut mourir avant la naissance, pas une mère.
-            if apres(ne.0, morts[q.as_str()].1, if mere { 0 } else { 300 }) {
-                err.push(format!("{i} : naissance après la mort de {q}"));
+            if apres(ne.0, mort_q.1, if mere { 0 } else { 300 }) {
+                dire(i, format!("naissance après la mort de {q}"), &[ou_ne, ou_mort_q]);
             }
         }
     }
-    for u in &a.unions {
-        let mut mariage = None;
-        for f in &u.faits {
+    for (rang, u) in a.unions.iter().enumerate() {
+        let (qui, mut mariage) = (format!("union {}", u.id), None);
+        for (k, f) in u.faits.iter().enumerate() {
             let Some(d) = &f.date else { continue };
-            let (debut, fin) = d.intervalle();
+            let ((debut, fin), ici) = (d.intervalle(), &Some(Endroit::Couple(rang, k)));
             if debut.is_some_and(|j| j > aujourdhui) {
-                err.push(format!("union {} : {} dans le futur, {}", u.id, f.genre, d.texte));
+                dire(&qui, format!("{} dans le futur, {}", f.genre, d.texte), &[ici]);
             }
             for e in &u.epoux {
                 if trop_jeune(e, fin) {
-                    err.push(format!("union {} : {e} aurait moins de 13 ans au {}", u.id, f.genre));
+                    dire(&qui, format!("{e} aurait moins de 13 ans au {}", f.genre), &[ici, &nes[e.as_str()].1]);
                 }
-                if apres(debut, morts[e.as_str()].1, 0) {
-                    err.push(format!("union {} : {} après la mort de {e}", u.id, f.genre));
+                if apres(debut, morts[e.as_str()].0.1, 0) {
+                    dire(&qui, format!("{} après la mort de {e}", f.genre), &[ici, &morts[e.as_str()].1]);
                 }
             }
             if f.genre == "mariage" {
                 mariage = debut;
             } else if apres(mariage, fin, 0) {
-                err.push(format!("union {} : divorce avant le mariage", u.id));
+                dire(&qui, "divorce avant le mariage".into(), &[ici]);
             }
         }
     }
-    err
+    fautes
 }
 
 /// Toute personne nommée doit être morte, ou née il y a plus de DUREE_DE_VIE ans.
@@ -162,12 +182,19 @@ fn vie_privee(a: &Arbre, aujourdhui: i64) -> Vec<String> {
         }
     }
     let mut change = true;
-    while change { // un parent a au moins 13 ans de plus que son enfant
+    while change {
         change = false;
+        // Un parent a au moins 13 ans de plus que son enfant.
         for i in a.personnes.keys() {
             let Some(&an) = nee.get(i.as_str()) else { continue };
             for (q, _) in a.parents(i) {
                 change |= baisser(&mut nee, q, an - 13);
+            }
+        }
+        // Des époux ont vécu en même temps.
+        for (e, autre) in a.unions.iter().flat_map(|u| u.epoux.iter().flat_map(|e| u.epoux.iter().map(move |autre| (e, autre)))) {
+            if let Some(&an) = nee.get(e.as_str()) {
+                change |= baisser(&mut nee, autre, an + DUREE_DE_VIE - 14);
             }
         }
     }

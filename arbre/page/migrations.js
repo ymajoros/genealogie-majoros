@@ -143,16 +143,16 @@ function barreFrise() {
   const dit = `${nomEpoque(carte.epoque)} : ${pluriel(gens.size, "personne")}, ${gens.size ? (lieux.size > 1 ? `${lieux.size} lieux` : "1 lieu") : "aucun lieu"}`;
   const temps = h("div", { class: ici < 0 ? "temps" : "temps une" },
     h("div", { class: "barres", "aria-hidden": "true" }, DIZAINES.map(d => h("i", { class: d === carte.epoque && "la", style: `height:${Math.round(100 * compte.get(d).size / max)}%` }))),
-    h("div", { class: "annees", "aria-hidden": "true" }, DIZAINES.map((d, k) => d % 50 === 0 && k && k < DIZAINES.length - 1 && h("span", { style: `left:${100 * (k + .5) / DIZAINES.length}%` }, d))),
+    h("div", { class: "annees", "aria-hidden": "true" }, DIZAINES.map((d, k) => d % 50 === 0 && k && k < DIZAINES.length - 1 && h("span", { class: d % 100 && "demi", style: `left:${100 * (k + .5) / DIZAINES.length}%` }, d))),
     h("input", { type: "range", min: 0, max: DIZAINES.length - 1, value: Math.max(0, ici), "data-foyer": "temps", "aria-label": "Époque", "aria-valuetext": dit, oninput: e => { pause(); allerEpoque(DIZAINES[+e.target.value]); } }));
   const viser = e => { const r = temps.getBoundingClientRect(); allerEpoque(DIZAINES[Math.min(DIZAINES.length - 1, Math.max(0, Math.floor((e.clientX - r.left) / r.width * DIZAINES.length)))]); };
   temps.addEventListener("pointerdown", e => { pause(); e.preventDefault(); frise = true; viser(e); });
   const jouer = () => {
     if (carte.lecture) return pause();
     fermer();
-    const suivre = () => { const k = DIZAINES.indexOf(carte.epoque) + 1; allerEpoque(k < DIZAINES.length ? DIZAINES[k] : null); return k < DIZAINES.length; };
+    const suivre = () => { const d = DIZAINES.slice(DIZAINES.indexOf(carte.epoque) + 1).find(d => compte.get(d).size); allerEpoque(d ?? null); return d != null; };
     if (ici === DIZAINES.length - 1) carte.epoque = null;
-    lire(suivre, 2200); suivre();
+    lire(suivre, Math.max(900, Math.min(2200, 60000 / DIZAINES.length))); suivre();
   };
   return [h("div", { class: "puces", role: "group", "aria-label": "Branche" }, puce(toutes, D.familles ? "Les deux familles" : "Toute la famille", null, {}),
     (D.familles || []).map((x, k) => puce(f === k && carte.branche == null, x.nom, f == null ? 3 * k : null, { famille: k })), branches.map(([b, k]) => puce(carte.branche === k, b, k, { famille: f, branche: k }))),

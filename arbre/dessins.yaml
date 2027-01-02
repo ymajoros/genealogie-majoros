@@ -16,7 +16,7 @@ metiers:
       <ellipse class="o" cx="35.5" cy="15" rx="3.5" ry="6.8" transform="rotate(34 35.5 15)"/><path class="r" d="M19 30.500h10V35H19z"/>
   - dessin: ferme
     nom: Fermiers
-    mots: [fermier, censier]
+    mots: [fermier, censier, tenancier]
     svg: >-
       <path class="r" d="M9 40V22l5-9h20l5 9v18z"/><path class="n" d="M5.5 23l7-12.500h23l7 12.5-3.5 1.500L33 14H15L9 24.500z"/>
       <path class="w" d="M18 40V28h12v12z"/><path d="M18 28l12 12M30 28L18 40M6 40h36"/><path class="w" d="M21 17.500h6v5h-6z"/>
@@ -28,7 +28,7 @@ metiers:
       <path d="M37 23.500v13M30.5 30h13M5 41c4-2 6 1 10 0s6-2 10 0 7 1 18 0"/>
   - dessin: fourche
     nom: Journaliers
-    mots: [journali, manœuvre, manoeuvre]
+    mots: [journali, manœuvre, manoeuvre, manouvrier]
     svg: >-
       <path class="M" d="M36 7L20 27M12 7l16 20"/><path class="g" d="M21.5 22l6 5c-2 8-9 13-17 14-1-8 4-15 11-19z"/><path d="M36 7l-4-2M25 31l7-6M25 31l6 11M28.5 28l6.5 11M32 25l6 11"/>
   - dessin: arrosoir
@@ -55,6 +55,12 @@ metiers:
     svg: >-
       <path class="c" d="M11 27h26v12H11z"/><path class="p" d="M10 27c0-6 6-8 14-8s14 2 14 8c-2 5-5.5 4-7 1-2 5-5 5-7 0-2 5-5 5-7 0-1.5 3-5 4-7-1z"/>
       <circle class="r" cx="24" cy="15" r="4"/><path d="M24 11c1-3 3-4 5-4M6 39.500h36"/>
+  - dessin: couperet
+    nom: Bouchers
+    mots: [boucher]
+    svg: >-
+      <path class="g" d="M6 9h27v17H13c-5 0-7-3-7-8z"/><circle class="w" cx="28" cy="14" r="2"/><path class="M" d="M33 14h10"/><path class="p" d="M10 37c0-6 7-7 13-6 7 1 14 0 15 6 1 5-7 7-14 7s-14-2-14-7z"/>
+      <circle class="w" cx="18" cy="37" r="3"/><path d="M26 36c3 1 6 1 8 0M25 40c3 1 5 1 7 0"/>
   - dessin: moulin
     nom: Meuniers
     mots: [meunier]
@@ -99,13 +105,13 @@ metiers:
   # --- le fil et le drap
   - dessin: metier-a-tisser
     nom: Tisserands
-    mots: [tisserand]
+    mots: [tisserand, sargier]
     svg: >-
       <path d="M14 12v14M18 12v14M22 12v14M26 12v14M30 12v14M34 12v14"/><path class="r" d="M11 26h26v10H11z"/><path class="O" d="M11 31h26"/><path class="M" d="M9 7v36M39 7v36"/>
       <path class="m" d="M5 7.500h38V13H5zM5 35.500h38V41H5z"/><path class="o" d="M13 20c5-4 17-4 22 0-5 4-17 4-22 0z"/><path d="M20 20h8"/>
   - dessin: rouet
     nom: Fileuses et filatures
-    mots: [fileu, directeur de filature, filature]
+    mots: [fileu, directeur de filature, filature, fitoupier]
     svg: >-
       <path class="M" d="M11 43l5-11M37 43l-5-13"/><path class="m" d="M5 33l36-6v4L5 37z"/><circle cx="18" cy="20" r="13"/><circle class="o" cx="18" cy="20" r="2.5"/>
       <path d="M18 7v26M5 20h26M9 11l18 18M27 11L9 29"/><path class="M" d="M37 27V9"/><path class="w" d="M37 6c4 3 5 9 2 14h-4c-3-5-2-11 2-14z"/><path d="M30 15l6 2"/>
@@ -195,13 +201,13 @@ metiers:
     svg: >-
       <path class="r" d="M5 29h38v13H5z"/><path d="M5 35.500h38M14 29v6.500M27 29v6.500M38 29v6.500M9 35.500V42M20 35.500V42M33 35.500V42"/><path class="g" d="M6 24L21 8l7 13z"/><path d="M25 14.500l5-2"/><path class="o" d="M29 10.500l12-5 2 4.5-12 5z"/>
   - dessin: toit
-    nom: Couvreurs
-    mots: [couvreur]
+    nom: Couvreurs et ardoisiers
+    mots: [couvreur, ardoisier]
     svg: >-
       <path class="c" d="M10 29h28v13H10z"/><path class="g" d="M31 8h6v12h-6z"/><path class="r" d="M4 30L24 9l20 21z"/><path d="M18 15.500c2 2 4 2 6 0 2 2 4 2 6 0M13 22c2 2 4 2 5.5 0 2 2 4 2 5.5 0 2 2 4 2 5.5 0 2 2 4 2 5.5 0"/><path class="b" d="M20 33h8v9h-8z"/>
   - dessin: pioche
     nom: Carriers
-    mots: [carrier]
+    mots: [carrier, carreyeur]
     svg: >-
       <path class="M" d="M10 41L31 13"/><path class="g" d="M14 6c12-2 24 5 29 20l-4 1C33 18 26 12 14 10z"/><path class="g" d="M23 42l3-9 9-3 8 6v6z"/><path d="M30 36l4 1 2 5"/>
   - dessin: cle
@@ -209,6 +215,12 @@ metiers:
     mots: [serrurier]
     svg: >-
       <path class="o" d="M16 5a11 11 0 1 0 5 20.800L37 42h6v-7l-5-1-1-5-5-1-6-6A11 11 0 0 0 16 5zm-2 6a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/><path d="M25 26l11 11"/>
+  - dessin: enclume
+    nom: Maréchaux et forgerons
+    mots: [maréchal, forgeron]
+    svg: >-
+      <path class="n" d="M7 22h34v5c-6 0-10 2-11 6l4 8H15l4-8c-1-4-7-5-12-11z"/><path class="m" d="M12 41h24v4H12z"/>
+      <path class="M" d="M18 17L36 6"/><path class="g" d="M10 15l9-5 4 7-9 5z"/>
   - dessin: lanterne
     nom: Ferblantiers
     mots: [ferblantier]
@@ -241,8 +253,8 @@ metiers:
       <path class="w" d="M35 9c-3-4 2-7 4-4 3-3 7 1 4 4z"/><path class="r" d="M5 42V24l10 6v-6l10 6v-6l6 4V11h8v31z"/><path class="o" d="M10 34h4v4h-4zM19 34h4v4h-4zM28 34h4v4h-4z"/><path d="M3 42h42M31 16h8"/>
   # --- la route et le commerce
   - dessin: chariot
-    nom: Voituriers et charretiers
-    mots: [voiturier, charretier]
+    nom: Voituriers, charretiers et charrons
+    mots: [voiturier, charretier, charron]
     svg: >-
       <path class="o" d="M9 18c1-8 9-10 13-7 6-4 13 0 13 7z"/><path class="m" d="M5 18h33l-3 11H9z"/><path d="M7 23.500h30M37 21l8-5"/><circle class="m" cx="15" cy="33" r="8"/><circle class="m" cx="31" cy="34" r="7"/><circle class="o" cx="15" cy="33" r="2"/><circle class="o" cx="31" cy="34" r="2"/>
       <path d="M15 25v16M7 33h16M31 27v14M24 34h14"/>
@@ -283,6 +295,12 @@ metiers:
     svg: >-
       <path class="m" d="M4 26h18v16H4zM26 26h18v16H26z"/><path class="o" d="M15 8h18v18H15z"/><path d="M4 30h18M4 38h18M26 30h18M26 38h18M15 12h18M15 22h18M17 22l14-10"/>
   # --- les services
+  - dessin: berceau
+    nom: Accoucheuses
+    mots: [accoucheuse, sage-femme]
+    svg: >-
+      <path class="m" d="M7 22h34l-4 14H11z"/><path class="M" d="M9 42c9-5 21-5 30 0"/><path class="w" d="M10 22c1-5 5-7 10-6l18 3v3z"/><path class="b" d="M22 17l16 3-3 9H20z"/>
+      <circle class="p" cx="15" cy="17" r="4.500"/><path class="m" d="M7 22C4 12 9 6 16 6c-3 3-4 6-4 9z"/>
   - dessin: coiffeur
     nom: Coiffeurs
     mots: [coiffeu, coiffure]
@@ -300,8 +318,8 @@ metiers:
     svg: >-
       <path d="M4 26h5M39 26h5M17 9c-2-2 1-3 0-5M25 9c-2-2 1-3 0-5M33 9c-2-2 1-3 0-5"/><path class="n" d="M8 21h32v12c0 6-4 9-9 9H17c-5 0-9-3-9-9z"/><path class="g" d="M6 17h36v5H6z"/><path class="r" d="M20 17c0-5 8-5 8 0z"/>
   - dessin: lettre
-    nom: Facteurs
-    mots: [facteur]
+    nom: Facteurs et messagers
+    mots: [facteur, messager]
     svg: >-
       <rect class="w" x="5" y="11" width="38" height="27" rx="2"/><path d="M5 37l14-13M43 37L29 24M5 12l19 16 19-16"/><circle class="r" cx="24" cy="27" r="5"/>
   - dessin: tram
@@ -327,8 +345,8 @@ metiers:
       <path class="b" d="M7 24L4 10h7l9 12z"/><path class="w" d="M4 25c7-5 24-6 33-4 5 1 8 3 8 5s-4 5-9 5H14c-5 0-8-2-10-6z"/><path class="g" d="M21 28l-9 14h7l15-14z"/><path d="M20 25h.1M25 24.500h.1M30 24.500h.1M37 21l-1 5h8"/>
   # --- le papier et la loi
   - dessin: registre
-    nom: Employés et commis
-    mots: [employé, commis de commerce, agent commercial]
+    nom: Employés, commis et receveurs
+    mots: [employé, commis de commerce, agent commercial, receveur, régisseur]
     svg: >-
       <path class="w" d="M24 17C18 13 11 13 4 14v25c7-1 14-1 20 4 6-5 13-5 20-4V14c-7-1-14-1-20 3z"/><path d="M24 17v26M9 20h10M9 25.500h10M9 31h10M29 25.500h10M29 31h10"/><path class="b" d="M42 3c-8 1-13 7-14 15l4 1c6-3 11-9 10-16z"/><path d="M27 23c2-6 5-10 10-14"/>
   - dessin: boulier
@@ -347,10 +365,40 @@ metiers:
     svg: >-
       <path class="O" d="M24 7v31M9 13h30"/><path d="M10 13L4 27M10 13l7 14M38 13l-7 14M38 13l6 14"/><path class="o" d="M3 27h15c0 5-3.5 7-7.5 7S3 32 3 27zM30 27h15c0 5-3.5 7-7.5 7S30 32 30 27z"/><path class="m" d="M14 38h20v5H14z"/><circle class="o" cx="24" cy="7" r="3"/>
   - dessin: mairie
-    nom: Bourgmestres et conseillers
-    mots: [bourgmestre, conseiller municipal, maire]
+    nom: Bourgmestres, mayeurs et conseillers
+    mots: [bourgmestre, conseiller municipal, maire, mayeur, maïeur, maëur, maître de ville, agent municipal]
     svg: >-
       <path d="M24 13V4"/><path class="r" d="M24 4h9l-2 3 2 3h-9z"/><path class="n" d="M4 23l20-11 20 11z"/><path class="c" d="M8 23h32v19H8z"/><path class="w" d="M12 26h4v13h-4zM32 26h4v13h-4z"/><path class="m" d="M20 42V31c0-5 8-5 8 0v11z"/><path d="M4 42h40"/>
+  - dessin: parchemin
+    nom: Échevins
+    mots: [échevin]
+    svg: >-
+      <path class="c" d="M12 8h26v27H12z"/><path class="c" d="M12 8c-6 0-6 8 0 8M38 35c6 0 6-8 0-8"/><path d="M17 15h16M17 20h16M17 25h10"/>
+      <path class="r" d="M30 33l-3 10 5-3 5 3-3-10z"/><circle class="r" cx="32" cy="31" r="5.5"/><circle class="o" cx="32" cy="31" r="2"/>
+  - dessin: blason
+    nom: Seigneurs et hommes de fief
+    mots: [seigneur, seigner, sieur, homme de fief, fieffé, fief, possesseur]
+    svg: >-
+      <path class="b" d="M8 7h32v17c0 10-7 15-16 19C15 39 8 34 8 24z"/><path class="o" d="M8 20L24 9l16 11v8L24 17 8 28z"/>
+      <circle class="w" cx="16" cy="13" r="2.5"/><circle class="w" cx="32" cy="13" r="2.5"/><circle class="w" cx="24" cy="31" r="3"/>
+  - dessin: hallebarde
+    nom: Baillis, officiers et sergents
+    mots: [bailli, bailly, lieutenant, gouverneur, capitaine, sergent, garde]
+    svg: >-
+      <path class="M" d="M24 45V16"/><path class="g" d="M24 3l4 13h-8z"/><path class="g" d="M26 15c5-4 10-4 14-2-1 7-1 10 1 15-5 1-11-1-15-6z"/>
+      <path class="g" d="M22 16H11l5 4 6 1z"/><path class="o" d="M21 14h6v9h-6z"/><path class="r" d="M22 24l-5 8 5-1zM26 24l5 8-5-1z"/>
+  - dessin: porte
+    nom: Bourgeois
+    mots: [bourgeois]
+    svg: >-
+      <path class="g" d="M6 42V13h4v3h4v-3h4v8h12v-8h4v3h4v-3h4v29z"/><path class="m" d="M18 42V32a6 6 0 0 1 12 0v10z"/><path d="M24 26.500V42M18 35h12"/>
+      <path class="n" d="M11 23h2v5h-2zM35 23h2v5h-2z"/><path class="r" d="M24 21V7l8 3-8 3"/>
+  - dessin: eglise
+    nom: Mambours, marguilliers et sacristains
+    mots: [mambour, sacristain, égliseur, marguillier, administrateur de la table des pauvres]
+    svg: >-
+      <path class="c" d="M20 43V25h22v18z"/><path class="r" d="M18 26l5-9h16l5 9z"/><path class="c" d="M7 43V19h13v24z"/><path class="n" d="M5.500 20l8-13 8 13z"/>
+      <path d="M13.500 7V2M11.500 4h4"/><path class="m" d="M10.500 43v-7a3 3 0 0 1 6 0v7z"/><circle class="b" cx="13.500" cy="26" r="2.500"/><path class="b" d="M26 31h3v6h-3zM34 31h3v6h-3z"/>
   - dessin: urne
     nom: Délégués
     mots: [délégué, député]
@@ -403,8 +451,8 @@ metiers:
     svg: >-
       <path class="w" d="M19 6h10v13l11 18c2 3 0 5-3 5H11c-3 0-5-2-3-5l11-18z"/><path class="v" d="M14.5 27h19L40 37c2 3 0 5-3 5H11c-3 0-5-2-3-5z"/><path d="M17 6h14"/><circle class="w" cx="20" cy="35" r="2"/><circle class="w" cx="28" cy="32" r="1.6"/><circle class="w" cx="27" cy="38" r="1.4"/>
   - dessin: marteaux
-    nom: Ingénieurs des mines
-    mots: [ingénieur civil des mines, mineur]
+    nom: Mines et charbonnages
+    mots: [ingénieur civil des mines, mineur, charbonnier]
     svg: >-
       <path class="M" d="M9 42L33 13M39 42L15 13"/><path class="n" d="M28 9l7-5 10 10-6 6z"/><path class="n" d="M20 9l-7-5C7 7 4 11 3 17l6 3z"/>
   - dessin: horloge

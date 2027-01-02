@@ -178,7 +178,7 @@ basculer("b-metiers", () => {
     } }, h("span", { class: "rond" }, dessin(m)), h("span", {}, D.dessins[m].t), h("small", {}, pluriel(qui.length, "personne")));
     return b;
   }));
-  return ["Les métiers", [h("p", { class: "sous" }, `Les métiers que disent les actes. Touchez un dessin pour voir qui. Aucun métier connu pour ${sans} personnes : leur rond porte leurs initiales.`), tuiles]];
+  return ["Les métiers", [h("p", { class: "sous" }, `Les métiers que disent les actes et les arbres de famille. Touchez un dessin pour voir qui. Aucun métier connu pour ${sans} personnes : leur rond porte leurs initiales.`), tuiles]];
 });
 basculer("b-legende", () => {
   const trait = c => s("svg", { viewBox: "0 0 96 26" }, s("path", { class: `trait t${c}`, d: "M0 13 H96" }), ...(c && c < 5 ? [etiquetteCert(48, 13, c)] : []));
@@ -186,7 +186,7 @@ basculer("b-legende", () => {
   return ["Légende", [
     h("h3", {}, "Traits entre parents et enfants"),
     ligne(5, "Certain, 5/5 : trait épais."), ligne(4, "Très probable, 4/5 : trait fin, avec le score."),
-    ligne(3, "Incertain, 3/5 : tirets, avec un point d'interrogation."), ligne(0, "Personnes vivantes : trait fin, sans score."),
+    ligne(3, "Incertain, 3/5 : tirets, avec un point d'interrogation."), ligne(0, "Sans score : personnes vivantes, et ancêtres repris d'un arbre de famille en ligne, que leur fiche nomme."),
     h("p", {}, "En dessous de 3/5, pas de trait. L'hypothèse est une note, et la carte porte la mention « piste »."),
     h("h3", {}, "Scores"),
     h("p", {}, "La lettre dit la qualité de la source, de A (acte original) à E (arbre en ligne sans source). Le chiffre dit la certitude du fait, de 0 à 5."),

@@ -1,0 +1,311 @@
+# Les lieux des relevés : voir README.md dans ce dossier. Positions : GeoNames (CC BY 4.0).
+#
+# Un lieu du relevé est reconnu par son nom avant la première virgule, sans accents, chiffres ni parenthèses :
+# « Gilly, 6060, Province de Hainaut » donne Gilly. Les lieux d'arbre.yaml servent aussi.
+#   lieux     : ceux qui ne sont pas dans arbre.yaml ;
+#   graphies  : ce que le relevé écrit autrement ;
+#   precises  : ce que le relevé écrit de plus précis ; ses mots restent dans la fiche.
+
+lieux:
+  Agris: {nom: "Agris (Charente), France", position: [45.7744, 0.3340]}
+  Andenne: {nom: "Andenne, Belgique", position: [50.4894, 5.0951]}
+  Anderlues: {nom: "Anderlues, Belgique", position: [50.4070, 4.2714]}
+  Angoulême: {nom: "Angoulême (Charente), France", position: [45.6500, 0.1535]}
+  Anhée: {nom: "Anhée, Belgique", position: [50.3104, 4.8783]}
+  Anthée: {nom: "Anthée, Belgique", position: [50.2402, 4.7620]}
+  Asnières-sur-Nouère: {nom: "Asnières-sur-Nouère (Charente), France", position: [45.7107, 0.0473]}
+  Baasrode: {nom: "Baasrode, Belgique", position: [51.0380, 4.1546]}
+  Bachy: {nom: "Bachy (Nord), France", position: [50.5508, 3.2598]}
+  Baudour: {nom: "Baudour, Belgique", position: [50.4830, 3.8332]}
+  Bellac: {nom: "Bellac (Haute-Vienne), France", position: [46.1221, 1.0493]}
+  Bettignies: {nom: "Bettignies (Nord), France", position: [50.3340, 3.9731]}
+  Bienne-lez-Happart: {nom: "Bienne-lez-Happart, Belgique", position: [50.3521, 4.2162]}
+  Bierges: {nom: "Bierges, Belgique", position: [50.7114, 4.5866]}
+  Biesmerée: {nom: "Biesmerée, Belgique", position: [50.2978, 4.6804]}
+  Biez: {nom: "Biez, Belgique", position: [50.7250, 4.7040]}
+  Bioul: {nom: "Bioul, Belgique", position: [50.3315, 4.7962]}
+  Blanmont: {nom: "Blanmont, Belgique", position: [50.6216, 4.6421]}
+  Bolinne: {nom: "Bolinne, Belgique", position: [50.6007, 4.9289]}
+  Bonsin: {nom: "Bonsin, Belgique", position_probable: [50.3734, 5.3809]}
+  Bossut-Gottechain: {nom: "Bossut-Gottechain, Belgique", position: [50.7582, 4.6951]}
+  Boussois: {nom: "Boussois (Nord), France", position: [50.2891, 4.0412]}
+  Boussoit: {nom: "Boussoit, Belgique", position: [50.4595, 4.0824]}
+  Bouvignes-sur-Meuse: {nom: "Bouvignes-sur-Meuse, Belgique", position: [50.2738, 4.8979]}
+  Bouëx: {nom: "Bouëx (Charente), France", position: [45.6160, 0.3186]}
+  Braine-le-Comte: {nom: "Braine-le-Comte, Belgique", position: [50.6098, 4.1466]}
+  Buggenhout: {nom: "Buggenhout, Belgique", position: [51.0159, 4.2017]}
+  Buvrinnes: {nom: "Buvrinnes, Belgique", position: [50.3887, 4.2054]}
+  Caudebec: {nom: "Caudebec (Seine-Maritime), France"}
+  Cellefrouin: {nom: "Cellefrouin (Charente), France", position: [45.8910, 0.3905]}
+  Champniers: {nom: "Champniers (Charente), France", position: [45.7145, 0.2044]}
+  Charneux: {nom: "Charneux, Belgique", position_probable: [50.6694, 5.8049]}
+  Charras: {nom: "Charras (Charente), France", position: [45.5425, 0.4159]}
+  Chasseneuil-sur-Bonnieure: {nom: "Chasseneuil-sur-Bonnieure (Charente), France", position: [45.8167, 0.4500]}
+  Chaumont-Gistoux: {nom: "Chaumont-Gistoux, Belgique", position: [50.6775, 4.7212]}
+  Chazelles: {nom: "Chazelles (Charente), France", position: [45.6475, 0.3672]}
+  Chièvres: {nom: "Chièvres, Belgique", position: [50.5879, 3.8071]}
+  Châtelet: {nom: "Châtelet, Belgique", position: [50.4034, 4.5283]}
+  Clermont-sur-Berwinne: {nom: "Clermont-sur-Berwinne, Belgique", position: [50.6593, 5.8846]}
+  Conneux: {nom: "Conneux, Belgique", position_probable: [50.2504, 5.0601]}
+  Corroy-le-Grand: {nom: "Corroy-le-Grand, Belgique", position: [50.6631, 4.6740]}
+  Cortil-Noirmont: {nom: "Cortil-Noirmont, Belgique", position: [50.5811, 4.6434]}
+  Crupet: {nom: "Crupet, Belgique", position: [50.3496, 4.9613]}
+  Cuesmes: {nom: "Cuesmes, Belgique", position: [50.4362, 3.9232]}
+  Céroux-Mousty: {nom: "Céroux-Mousty, Belgique", position: [50.6609, 4.5207]}
+  Dalhem: {nom: "Dalhem, Belgique", position: [50.7132, 5.7277]}
+  Dampremy: {nom: "Dampremy, Belgique", position: [50.4171, 4.4309]}
+  Denderbelle: {nom: "Denderbelle, Belgique", position: [51.0014, 4.0907]}
+  Denderwindeke: {nom: "Denderwindeke, Belgique", position: [50.7973, 4.0251]}
+  Doiceau: {nom: "Doiceau, Belgique", position: [50.7278, 4.6641]}
+  Dréhance: {nom: "Dréhance, Belgique", position: [50.2371, 4.9439]}
+  Embourg: {nom: "Embourg, Belgique", position: [50.5904, 5.6068]}
+  Erquelinnes: {nom: "Erquelinnes, Belgique", position: [50.3069, 4.1113]}
+  Esplechin: {nom: "Esplechin, Belgique", position: [50.5736, 3.3043]}
+  Fagnolle: {nom: "Fagnolle, Belgique", position_probable: [50.1053, 4.5660]}
+  Falaën: {nom: "Falaën, Belgique", position: [50.2788, 4.7938]}
+  Feluy: {nom: "Feluy, Belgique", position: [50.5626, 4.2510]}
+  Feuillade: {nom: "Feuillade (Charente), France", position: [45.6072, 0.4711]}
+  Fleurignac: {nom: "Fleurignac (Charente), France", position: [45.7673, 0.4373]}
+  Fleurus: {nom: "Fleurus, Belgique", position: [50.4835, 4.5501]}
+  Floreffe: {nom: "Floreffe, Belgique", position: [50.4345, 4.7596]}
+  Fléron: {nom: "Fléron, Belgique", position: [50.6152, 5.6806]}
+  Fosses-la-Ville: {nom: "Fosses-la-Ville, Belgique", position: [50.3952, 4.6962]}
+  Fourmies: {nom: "Fourmies (Nord), France", position: [50.0153, 4.0478]}
+  Frameries: {nom: "Frameries, Belgique", position: [50.4058, 3.8960]}
+  Freyr: {nom: "Freyr, Belgique", position: [50.2262, 4.8879]}
+  Galmaarden: {nom: "Galmaarden, Belgique", position: [50.7539, 3.9712]}
+  Garat: {nom: "Garat (Charente), France", position: [45.6264, 0.2626]}
+  Gembloux: {nom: "Gembloux, Belgique", position: [50.5615, 4.6989]}
+  Genappe: {nom: "Genappe, Belgique", position: [50.6117, 4.4515]}
+  Genly: {nom: "Genly, Belgique", position: [50.3895, 3.9124]}
+  Genouillac: {nom: "Genouillac (Charente), France", position_probable: [45.8529, 0.5713]}
+  Gentinnes: {nom: "Gentinnes, Belgique", position: [50.5784, 4.6071]}
+  Genval: {nom: "Genval, Belgique", position: [50.7216, 4.4938]}
+  Givry: {nom: "Givry, Belgique", position: [50.3783, 4.0293]}
+  Gommegnies: {nom: "Gommegnies (Nord), France", position: [50.2716, 3.7063]}
+  Goupillières: {nom: "Goupillières (Seine-Maritime), France", position_probable: [49.5861, 0.9836]}
+  Gouy-lez-Piéton: {nom: "Gouy-lez-Piéton, Belgique", position: [50.4907, 4.3289]}
+  Gozée: {nom: "Gozée, Belgique", position: [50.3346, 4.3527]}
+  Grand-Leez: {nom: "Grand-Leez, Belgique", position: [50.5839, 4.7751]}
+  Graux: {nom: "Graux, Belgique", position: [50.3249, 4.7181]}
+  Grez-Doiceau: {nom: "Grez-Doiceau, Belgique", position: [50.7390, 4.6983]}
+  Grimminge: {nom: "Grimminge, Belgique", position: [50.7943, 3.9520]}
+  Grosage: {nom: "Grosage, Belgique", position: [50.5456, 3.7575]}
+  Hamois: {nom: "Hamois, Belgique", position: [50.3402, 5.1562]}
+  Hargnies: {nom: "Hargnies (Ardennes), France", position: [50.0195, 4.7909]}
+  Harmignies: {nom: "Harmignies, Belgique", position: [50.4061, 4.0173]}
+  Hastière-par-delà: {nom: "Hastière-par-delà, Belgique", position: [50.2150, 4.8295]}
+  Haut-Fays: {nom: "Haut-Fays, Belgique", position: [50.0016, 5.0175]}
+  Haut-le-Wastia: {nom: "Haut-le-Wastia, Belgique", position: [50.3051, 4.8417]}
+  Hennuyères: {nom: "Hennuyères, Belgique", position: [50.6386, 4.1693]}
+  Hermeton-sur-Meuse: {nom: "Hermeton-sur-Meuse, Belgique", position: [50.1975, 4.8169]}
+  Herstal: {nom: "Herstal, Belgique", position: [50.6641, 5.6235]}
+  Heure: {nom: "Heure, Belgique", position: [50.2940, 5.2970]}
+  Ittre: {nom: "Ittre, Belgique", position: [50.6440, 4.2648]}
+  Javerlhac: {nom: "Javerlhac (Dordogne), France", position: [45.5697, 0.5606]}
+  Jeneffe: {nom: "Jeneffe, Belgique", position: [50.3546, 5.2414]}
+  Jeumont: {nom: "Jeumont (Nord), France", position: [50.2966, 4.1011]}
+  Jurbise: {nom: "Jurbise, Belgique", position: [50.5310, 3.9094]}
+  La Reid: {nom: "La Reid, Belgique", position: [50.4891, 5.7910]}
+  La Tâche: {nom: "La Tâche (Charente), France", position: [45.8683, 0.3541]}
+  Landelies: {nom: "Landelies, Belgique", position: [50.3800, 4.3508]}
+  Lasne-Chapelle-Saint-Lambert: {nom: "Lasne-Chapelle-Saint-Lambert, Belgique", position: [50.6930, 4.5011]}
+  Latinne: {nom: "Latinne, Belgique", position: [50.6252, 5.1646]}
+  Le Dorat: {nom: "Le Dorat (Haute-Vienne), France", position: [46.2145, 1.0816]}
+  Lebbeke: {nom: "Lebbeke, Belgique", position: [51.0046, 4.1346]}
+  Les Avins: {nom: "Les Avins, Belgique", position: [50.4156, 5.3002]}
+  Les Pins: {nom: "Les Pins (Charente), France", position: [45.8190, 0.3906]}
+  Lesve: {nom: "Lesve, Belgique", position: [50.3770, 4.7778]}
+  Leuven: {nom: "Leuven, Belgique", position: [50.8796, 4.7009]}
+  Ligny: {nom: "Ligny, Belgique", position_probable: [50.5124, 4.5774]}
+  Limal: {nom: "Limal, Belgique", position: [50.6948, 4.5754]}
+  Limelette: {nom: "Limelette, Belgique", position: [50.6843, 4.5719]}
+  Lobbes: {nom: "Lobbes, Belgique", position: [50.3526, 4.2672]}
+  Loonbeek: {nom: "Loonbeek, Belgique", position: [50.8094, 4.6097]}
+  Lorgies: {nom: "Lorgies (Pas-de-Calais), France", position: [50.5688, 2.7903]}
+  Lustin: {nom: "Lustin, Belgique", position: [50.3788, 4.8987]}
+  Lyon: {nom: "Lyon, France", position: [45.7491, 4.8479]}
+  Léglise: {nom: "Léglise, Belgique", position_probable: [49.7999, 5.5365]}
+  Mairieux: {nom: "Mairieux (Nord), France", position: [50.3150, 3.9913]}
+  Malderen: {nom: "Malderen, Belgique", position: [51.0208, 4.2464]}
+  Marche-en-Famenne: {nom: "Marche-en-Famenne, Belgique", position: [50.2268, 5.3442]}
+  Marche-lez-Écaussinnes: {nom: "Marche-lez-Écaussinnes, Belgique", position: [50.5460, 4.1818]}
+  Maredret: {nom: "Maredret, Belgique", position: [50.2996, 4.7492]}
+  Marillac-le-Franc: {nom: "Marillac-le-Franc (Charente), France", position: [45.7333, 0.4333]}
+  Massignac: {nom: "Massignac (Charente), France", position: [45.7796, 0.6543]}
+  Maubeuge: {nom: "Maubeuge (Nord), France", position: [50.2788, 3.9727]}
+  Maurage: {nom: "Maurage, Belgique", position: [50.4565, 4.0970]}
+  Mazerolles: {nom: "Mazerolles (Charente), France", position_probable: [45.7476, 0.5333]}
+  Melen: {nom: "Melen, Belgique", position: [50.6462, 5.7359]}
+  Merbes-le-Château: {nom: "Merbes-le-Château, Belgique", position: [50.3245, 4.1649]}
+  Mons: {nom: "Mons, Belgique", position: [50.4541, 3.9523]}
+  Mont-Sainte-Geneviève: {nom: "Mont-Sainte-Geneviève, Belgique", position: [50.3746, 4.2366]}
+  Montbron: {nom: "Montbron (Charente), France", position: [45.6673, 0.5000]}
+  Montignies-lez-Lens: {nom: "Montignies-lez-Lens, Belgique", position: [50.5642, 3.9427]}
+  Morlanwelz: {nom: "Morlanwelz, Belgique", position: [50.4550, 4.2452]}
+  Mornac: {nom: "Mornac (Charente), France", position: [45.6802, 0.2720]}
+  Mortier: {nom: "Mortier, Belgique", position: [50.6843, 5.7433]}
+  Mortroux: {nom: "Mortroux, Belgique", position: [50.7116, 5.7529]}
+  Morville: {nom: "Morville, Belgique", position_probable: [50.2343, 4.7413]}
+  Mouchin: {nom: "Mouchin (Nord), France", position: [50.5164, 3.2963]}
+  Mousty: {nom: "Mousty, Belgique", position: [50.6611, 4.5641]}
+  Namur: {nom: "Namur, Belgique", position: [50.4669, 4.8675]}
+  Neerijse: {nom: "Neerijse, Belgique", position: [50.8172, 4.6236]}
+  Nil-Saint-Vincent: {nom: "Nil-Saint-Vincent, Belgique", position: [50.6421, 4.6801]}
+  Nodebais: {nom: "Nodebais, Belgique", position: [50.7728, 4.7369]}
+  Noirchain: {nom: "Noirchain, Belgique", position: [50.4028, 3.9259]}
+  Obaix: {nom: "Obaix, Belgique", position: [50.5300, 4.3609]}
+  Ohain: {nom: "Ohain, Belgique", position: [50.6989, 4.4698]}
+  Oisquercq: {nom: "Oisquercq, Belgique", position: [50.6701, 4.2198]}
+  Onhaye: {nom: "Onhaye, Belgique", position: [50.2415, 4.8407]}
+  Opprebais: {nom: "Opprebais, Belgique", position: [50.6800, 4.7979]}
+  Oret: {nom: "Oret, Belgique", position: [50.3002, 4.6172]}
+  Orgedeuil: {nom: "Orgedeuil (Charente), France", position: [45.6910, 0.4923]}
+  Ottignies: {nom: "Ottignies, Belgique", position: [50.6653, 4.5668]}
+  Perwez: {nom: "Perwez, Belgique", position: [50.6243, 4.8135]}
+  Petit-Rechain: {nom: "Petit-Rechain, Belgique", position: [50.6149, 5.8342]}
+  Petit-Roeulx-lez-Braine: {nom: "Petit-Roeulx-lez-Braine, Belgique", position: [50.6257, 4.0938]}
+  Peyrat-de-Bellac: {nom: "Peyrat-de-Bellac (Haute-Vienne), France", position: [46.1418, 1.0369]}
+  Pranzac: {nom: "Pranzac (Charente), France", position: [45.6694, 0.3543]}
+  Péruwelz: {nom: "Péruwelz, Belgique", position: [50.5082, 3.5937]}
+  Ramegnies: {nom: "Ramegnies, Belgique", position: [50.5442, 3.6348]}
+  Rancennes: {nom: "Rancennes (Ardennes), France", position: [50.1159, 4.8191]}
+  Rebecq: {nom: "Rebecq, Belgique", position: [50.6660, 4.1320]}
+  Rivières: {nom: "Rivières (Charente), France", position: [45.7531, 0.3610]}
+  Ronquières: {nom: "Ronquières, Belgique", position: [50.6085, 4.2208]}
+  Rouen: {nom: "Rouen (Seine-Maritime), France", position: [49.4431, 1.0993]}
+  Rougnac: {nom: "Rougnac (Charente), France", position: [45.5359, 0.3583]}
+  Ruffec: {nom: "Ruffec (Charente), France", position: [46.0288, 0.1984]}
+  Saint-Adjutory: {nom: "Saint-Adjutory (Charente), France", position: [45.7658, 0.4742]}
+  Saint-Amand: {nom: "Saint-Amand, Belgique", position: [50.5061, 4.5499]}
+  Saint-Barbant: {nom: "Saint-Barbant (Haute-Vienne), France", position: [46.1701, 0.8497]}
+  Saint-Germain-de-Montbron: {nom: "Saint-Germain-de-Montbron (Charente), France", position: [45.6235, 0.4200]}
+  Saint-Gildas-des-Bois: {nom: "Saint-Gildas-des-Bois (Loire-Atlantique), France", position_probable: [47.5162, -2.0366]}
+  Saint-Junien-les-Combes: {nom: "Saint-Junien-les-Combes (Haute-Vienne), France", position: [46.0866, 1.1230]}
+  Saint-Mary: {nom: "Saint-Mary (Charente), France", position: [45.8328, 0.3889]}
+  Saint-Pardoux-la-Rivière: {nom: "Saint-Pardoux-la-Rivière (Dordogne), France", position: [45.4944, 0.7459]}
+  Saint-Projet: {nom: "Saint-Projet (Charente), France", position: [45.7379, 0.3608]}
+  Saint-Remy: {nom: "Saint-Remy, Belgique", position: [50.6956, 5.7040]}
+  Saint-Sauveur-Marthon: {nom: "Saint-Sauveur (Marthon, Charente), France", position_probable: [45.6147, 0.4429]}
+  Sainte-Colombe: {nom: "Sainte-Colombe (Charente), France", position_probable: [45.8334, 0.3178]}
+  Saive: {nom: "Saive, Belgique", position: [50.6532, 5.6852]}
+  Samme: {nom: "Samme, Belgique", position_probable: [50.6471, 4.2149]}
+  Sars-la-Buissière: {nom: "Sars-la-Buissière, Belgique", position: [50.3398, 4.2094]}
+  Sart-lez-Spa: {nom: "Sart-lez-Spa, Belgique", position: [50.5286, 5.8842]}
+  Sautour: {nom: "Sautour, Belgique", position: [50.1698, 4.5588]}
+  Seneffe: {nom: "Seneffe, Belgique", position: [50.5314, 4.2630]}
+  Senenne: {nom: "Senenne, Belgique"}
+  Serinchamps: {nom: "Serinchamps, Belgique", position: [50.2313, 5.2302]}
+  Sers: {nom: "Sers (Charente), France", position: [45.5977, 0.3226]}
+  Soignies: {nom: "Soignies, Belgique", position: [50.5790, 4.0713]}
+  Soiron: {nom: "Soiron, Belgique", position: [50.5913, 5.7909]}
+  Sombreffe: {nom: "Sombreffe, Belgique", position: [50.5286, 4.6009]}
+  Sosoye: {nom: "Sosoye, Belgique", position: [50.2955, 4.7821]}
+  Soulme: {nom: "Soulme, Belgique", position: [50.1883, 4.7362]}
+  Sovet: {nom: "Sovet, Belgique", position: [50.2969, 5.0353]}
+  Spontin: {nom: "Spontin, Belgique", position: [50.3226, 5.0059]}
+  Stave: {nom: "Stave, Belgique", position: [50.2801, 4.6591]}
+  Steenokkerzeel: {nom: "Steenokkerzeel, Belgique", position: [50.9185, 4.5099]}
+  Taponnat: {nom: "Taponnat (Charente), France", position: [45.7791, 0.4089]}
+  Tellin: {nom: "Tellin, Belgique", position: [50.0804, 5.2164]}
+  Teralfene: {nom: "Teralfene, Belgique", position: [50.8920, 4.0990]}
+  Theux: {nom: "Theux, Belgique", position: [50.5332, 5.8125]}
+  Thuin: {nom: "Thuin, Belgique", position: [50.3393, 4.2860]}
+  Thumaide: {nom: "Thumaide, Belgique", position: [50.5415, 3.6301]}
+  Tilff: {nom: "Tilff, Belgique", position: [50.5643, 5.5764]}
+  Tourinnes-la-Grosse: {nom: "Tourinnes-la-Grosse, Belgique", position: [50.7830, 4.7444]}
+  Tubize: {nom: "Tubize, Belgique", position: [50.6906, 4.2009]}
+  Valence: {nom: "Valence (Charente), France", position_probable: [45.8899, 0.3074]}
+  Vars: {nom: "Vars (Charente), France", position: [45.7621, 0.1240]}
+  Vellereille-les-Brayeux: {nom: "Vellereille-les-Brayeux, Belgique", position: [50.3795, 4.1511]}
+  Vieux-Genappe: {nom: "Vieux-Genappe, Belgique", position: [50.6085, 4.4410]}
+  Villers-en-Fagne: {nom: "Villers-en-Fagne, Belgique", position: [50.1461, 4.5841]}
+  Vilvoorde: {nom: "Vilvoorde, Belgique", position: [50.9281, 4.4294]}
+  Vodelée: {nom: "Vodelée, Belgique", position: [50.1702, 4.7327]}
+  Vouthon: {nom: "Vouthon (Charente), France", position: [45.6692, 0.4585]}
+  Wagnelée: {nom: "Wagnelée, Belgique", position: [50.5233, 4.5333]}
+  Walhain: {nom: "Walhain, Belgique", position: [50.6168, 4.6948]}
+  Wanfercée-Baulet: {nom: "Wanfercée-Baulet, Belgique", position: [50.4729, 4.5875]}
+  Warchin: {nom: "Warchin, Belgique", position: [50.6093, 3.4240]}
+  Warisoulx: {nom: "Warisoulx, Belgique", position: [50.5369, 4.8670]}
+  Wavre: {nom: "Wavre, Belgique", position: [50.7172, 4.6014]}
+  Ways: {nom: "Ways, Belgique", position: [50.6111, 4.4645]}
+  Weillen: {nom: "Weillen, Belgique", position: [50.2608, 4.8266]}
+  Yvrac: {nom: "Yvrac (Charente), France", position: [45.7503, 0.4491]}
+  Zandbergen: {nom: "Zandbergen, Belgique", position: [50.8028, 3.9664]}
+  Écaussinnes: {nom: "Écaussinnes, Belgique", position: [50.5500, 4.1667]}
+
+graphies:
+  "Andelues": Anderlues
+  "Caudeberc": Caudebec
+  "Céroux": Céroux-Mousty
+  "Chapelle Saint-Lambert": Lasne-Chapelle-Saint-Lambert
+  "Chasseneuil-sur-Bonnieur": Chasseneuil-sur-Bonnieure
+  "Chaumont": Chaumont-Gistoux
+  "Dahlem": Dalhem
+  "Ecaussines": Écaussinnes
+  "Gomegnies": Gommegnies
+  "Goupillères": Goupillières
+  "Grand-Lez": Grand-Leez
+  "Grez": Grez-Doiceau
+  "H/M": Hermeton-sur-Meuse
+  "HL": Hastière-Lavaux
+  "HPD": Hastière-par-delà
+  "Hermeton / Meuse": Hermeton-sur-Meuse
+  "L!ège": Liège
+  "L'Eglise": Léglise
+  "Marche-lez-Ecaussinne": Marche-lez-Écaussinnes
+  "Montignies-sur-Sambre": Montigny-sur-Sambre
+  "Pontouvre": L'Houmeau-Pontouvre
+  "Rebecq Rognon": Rebecq
+  "Saint-Germain-de-Monbron": Saint-Germain-de-Montbron
+  "Saint-Projet-Saint-Constant": Saint-Projet
+  "Soulme-Doische": Soulme
+  "Tourinne-La Grosse": Tourinnes-la-Grosse
+  "Tourinnes Beauvechain": Tourinnes-la-Grosse
+  "Velreille-lez-Brayeux": Vellereille-les-Brayeux
+  "Yvrac-et-Malleyrand": Yvrac
+
+precises:
+  "Haut-le-Wastia / Senenne": Haut-le-Wastia
+  "Bioul ?": Bioul
+  "Bruxelles, Saints Michel et Gudule.": Bruxelles
+  "Cense de Moriensart à Céroux, 1341, Brabant wallon, Belgique": Céroux-Mousty
+  "Champniers. Chez Marquis": Champniers
+  "Champniers. Les Rossignols": Champniers
+  "Chantegros-Javerlhac, 24300, Dordogne": Javerlhac
+  "Corroy-le-Grand ?": Corroy-le-Grand
+  "Feuillade au village du Billat": Feuillade
+  "Galvert Saint-Mary": Saint-Mary
+  "Gilly ?": Gilly
+  "Angoulême ?": Angoulême
+  "La Rochefoucauld \"Chez Lasnier": La Rochefoucauld
+  "La Rochefoucauld Paroisse de Saint-Cybard": La Rochefoucauld
+  "La Rochefoucauld Prsse Sait Florent": La Rochefoucauld
+  "La Rochefoucauld. Basse Ville": La Rochefoucauld
+  "Leuven, église des Mineurs. 3000, Flandre.": Leuven
+  "Obaix ? / Saint-Amand ?": Obaix
+  "Onhaye/Stave Wattine, 5646, Province de Namur, région wallonne, Belgique": Onhaye
+  "Liège (Notre Dame aux Fonds)": Liège
+  "Liège (Saint Jean- Baptiste)": Liège
+  "Liège (Saint Thomas)": Liège
+  "Marnac 16600": Mornac
+  "Marthon. La Grange aux Faures": Marthon
+  "Moriensart": Céroux-Mousty
+  "Mornac, Bois Marceau": Mornac
+  "Mortier (Chenestre)": Mortier
+  "Ransart (Saint-Martin)": Ransart
+  "Rivières (F) \"Chez Lasnier": Rivières
+  "Rivières, les Houillères": Rivières
+  "Rivières. La Ramisse": Rivières
+  "Ronquières ?": Ronquières
+  "Saint Projet Eglise Saint-Pierre de la Basse Ville": Saint-Projet
+  "Saint Remy (Housse)": Saint-Remy
+  "Saint-Adjutory, village de Majolie": Saint-Adjutory
+  "Saint-Germain de Montbron / Rochepine": Saint-Germain-de-Montbron
+  "Saint-Gérard- Maison, 5640, Province de Namur, Région wallonne, Belgique": Saint-Gérard
+  "Saint-Projet, Basse Ville": Saint-Projet
+  "Saint-Projet. Chez Lasnier": Saint-Projet
+  "Vilhonneur \"au Pinier\"": Vilhonneur
+  "Vilhonneur, Moulin de Rochebertier": Vilhonneur
+  "Vilhonneur, au Maine Laquet": Vilhonneur
