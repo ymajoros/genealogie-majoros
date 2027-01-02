@@ -80,7 +80,7 @@ C'est donc très probablement **elle, et non Zsófia, la gagnante du gros lot de
 
 1. **Registres israélites de Baja, 1853-1895, filmés par FamilySearch** ([catalogue 243455](https://www.familysearch.org/search/catalog/243455)), lus en partie le 2 janvier 2027 :
    - **Mariages 1881, 1882 et 1883, lus en entier, et 1884 nos 1 à 10 : Montag × Hajduska n'y est pas** (film 007951738, images 285 à 300).
-   - **Naissances 1858 (nos 7 à 65), 1859 et 1860 (en entier) et 1861 (nos 1 à 6) : ni Zsófia ni Berta n'y sont** (film 004432574, images 222 à 254). Les nos 1 à 6 de 1858 (image 221) restent à lire. Les deux sœurs sont donc très probablement **nées ailleurs**, ce qui va avec l'hypothèse de Kula.
+   - **Naissances 1858, 1859 et 1860, lues en entier, et 1861, nos 1 à 6 : ni Zsófia ni Berta n'y sont** (film 004432574, images 221 à 254). Les deux sœurs sont donc très probablement **nées ailleurs**, ce qui va avec l'hypothèse de Kula.
    - Une **Katharina née Hajduska**, femme d'Ignatz Joseph Deutsch, a trois enfants à Baja : Ester le 20 avril 1858 (n° 18), un enfant le 18 juin 1859 (n° 34), Josef le 31 janvier 1861 (1861, n° 5). Une parente possible. Ce n'est pas Katalin, la sœur de Fülöp, veuve **Rosenberg** en 1912, sauf remariage.
    - Restent : les mariages d'avant 1881 et, en 1884, après le n° 10, et les naissances après 1861, pour Béla et Arthur.
 2. **Archives de Voïvodine, Novi Sad, F.402**, piste désormais la plus probable : Kula, Újvidék et Zenta, dans une seule demande, avec la naissance d'Ödön (3 avril 1884). **[Brouillon prêt](archives-voivodine-demande-brouillon-2027-01-02.md), non envoyé.**
