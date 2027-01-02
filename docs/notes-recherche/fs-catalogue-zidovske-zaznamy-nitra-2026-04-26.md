@@ -35,8 +35,8 @@ Relevé des étiquettes et lecture sur l'image, 2 janvier 2027. Les volumes s'ou
 | **2112** | 4542027, 300-468 env. | ville de Nitra et tout le district, dont **Veľké Zálužie (Ujlak)** et Horné Obdokovce | M 1856-1895 (1866 manque) ; quelques N et D | **M 1856-1885 en entier** (1874-1881 : colonnes des noms) |
 | **2113** | 4542027, 470-490 | communauté d'**Assakürt (Nové Sady)** : Zemianske Sady (**Nemeskürt**), Čab, Lukáčovce, Žirany… | M 1861-85, D 1857-85 | **en entier, sauf les mariages nos 1 à 14, absents** |
 | **2118** | 4542028, 20-317 | Nitra, Výčapy-Opatovce, **Veľké Zálužie (Ujlak)**, Kolíňany… | D 1886-1903 | **en entier : Ármin n'y est pas** |
-| **2119** | 4542028, 320-650 env. | Nitra et villages, dont **Veľké Zálužie (Ujlak)** | D 1856-1895 (1866 manque), M 1869-70 (copie), N 1871-72 | D 1856-1885 ; M en entier |
-| 2120 | 4542028 | Koniarovce, Jelšovce, Hrušovany, Výčapy | N, M et D 1874-85 | non |
+| **2119** | 4542028, 320-648 | Nitra et villages, dont **Veľké Zálužie (Ujlak)** | D 1856-1895 (1866 manque), M 1869-70 (copie), N 1871-72 | D 1856-1885 ; M en entier |
+| 2120 | 4542028, 650-676 | Koniarovce, Jelšovce, Nitra, Hrušovany, **Výčapy-Opatovce (Vicsáp)**, Šurianky, Bádice, Sokolníky | N, M et D 1874-85 (mariages de 1879 et décès de 1875 absents) | **en entier** : aucun Kramer, Braun ni Porjesz |
 
 Un index par nom et par localité ferme le film 4542028 (Inv. 2121, images 678 à 705 environ, naissances de 1851 à 1881) : il est partiel. Lettre K (image 692) : aucun Kramer. Lettre P : un seul nom, Pach. La première page de la lettre B n'est pas lue. Un volume de décès de 1867 à 1871 est marqué « soumis à restriction » quand on l'ouvre depuis la liste ; il n'a pas été essayé autrement.
 
@@ -86,7 +86,8 @@ Lus sur l'image le 2 janvier 2027 : Inv. 2088 en entier, et Inv. 2119, images 50
 | Lieu | Braun | Source |
 |---|---|---|
 | Nagyemőke | **Moritz** et Theresia Dukesz : sept enfants, de 1854 à 1863 | naissances, images 552 à 555 |
-| Nagyemőke | **Bernhard** et Regina Fuchs : six enfants, de 1855 à 1865, dont Leopold, mort le 12 avril 1872 | naissances, images 552 à 556 ; décès, image 570 |
+| Nagyemőke | **Bernhard** et Regina Fuchs : six enfants, de 1855 à 1865, dont Leopold, mort le 12 avril 1872. En 1869, maison 116 : « Braun Bernát », marchand, né en 1821, et « Fuchs Teréz », née en 1823, tous deux nés au village | naissances, images 552 à 556 ; décès, image 570 ; recensement, film 005509926, image 238, [`3:1:3QSQ-G99V-NTK2`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99V-NTK2) |
+| Nagyemőke, 1869 | **Fány**, née en 1848, femme de Philip Seidler (maison 86) ; **la veuve de Jakab**, Katalin Haas, bouchère (*mészárosnő*), née vers 1810, et sa fille Hany, née en 1857 (maison 93). Un **Ignatz**, né en 1840, et Rosa Fried ne sont connus que par JewishGen, à une maison « 78 » qui est catholique sur l'image | recensement, film 005509926, images 173 et 191, lues ; maisons 78 à 98 lues, les autres Juifs d'après JewishGen |
 | Nagyemőke | **Herman** et Maria Mautner : sept enfants, de 1857 à 1868. **Alois**, 24 ans, sans doute leur fils, se marie à Vienne (Hernals) le 28 janvier 1878 | naissances, images 553 à 557 ; mariages, image 567 |
 | Nyitra | **Wilhelm**, marchand, né à Nagyemőke, † 8 avril 1883 ; **Betti née Michel**, 66 ans, † 15 octobre 1883. Sans doute les parents de Max et d'Antonie, mariés en 1875 et 1878 | décès de 1883 |
 | Nyitra | **Kathi**, de Nagyemőke, † 2 février 1884 ; **Cäcilie née Deutsch**, 76 ans, † 27 mars 1884 ; **Leni**, † 6 septembre 1884 | images 519, 520 et 524 |
