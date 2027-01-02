@@ -131,6 +131,15 @@
 - `SZTNH_KozpontiErtesito_1892_2-1612054939__pages973-973.pdf` — fondation 1892 firme Kramer J. succursale Szinóbánya.
 - `SZTNH_KozpontiErtesito_1895-1612054939__pages345-345.pdf` — Leó associé en 1895.
 
+### Ferenc Majoros (ajouts du 2 janvier 2027)
+
+Décisions du gouvernement, MNL OL XIX-A-83-b. Captures d'écran partielles de la visionneuse.
+
+- `MNL_OL_XIX-A-83-b_3155-1959_negociation_Hongrie-Autriche_Majoros_Ferenc.jpg` — procès-verbal du 16 mai 1959 ([pg=40](https://library.hungaricana.hu/hu/view/MNL_OL_XIX_A_83_b_252_3151_3208/?pg=40&layout=s)).
+- `MNL_OL_XIX-A-83-b_3210-1961_delegation_Mexique_Majoros_Ferenc.jpg` — délégation à Guadalajara ([pg=116](https://library.hungaricana.hu/hu/view/MNL_OL_XIX_A_83_b_287_3201_3250/?pg=116&layout=s)).
+- `MNL_OL_XIX-A-83-b_3304-1963_delegation_Tokyo_Majoros_Ferenc.jpg` — délégation à Tokyo ([pg=157](https://library.hungaricana.hu/hu/view/MNL_OL_XIX_A_83_b_330_3281_3320/?pg=157&layout=s)).
+- `MNL_OL_XIX-A-83-b_3304-1963_proposition_avis_BM_manquant.jpg` — proposition du ministère : avis de l'Intérieur et des Affaires étrangères non reçus ([pg=159](https://library.hungaricana.hu/hu/view/MNL_OL_XIX_A_83_b_330_3281_3320/?pg=159&layout=s)).
+
 ---
 
 ## À exporter
