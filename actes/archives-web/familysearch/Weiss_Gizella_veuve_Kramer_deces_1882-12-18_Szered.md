@@ -33,11 +33,19 @@ L'acte ne nomme ni son mari, ni ses enfants.
 
 ## Les autres Kramer de Sopornya
 
-**[◐] Moritz Kramer**, frère probable d'Ármin. Marchand à **Sopornya, n° 359**, il meurt le **27 mars 1882**, à 43 ans (45 selon l'autre copie), d'hydropisie (Szered, n° 7 de 1882, [`3:1:939F-YJST-ZK`](https://www.familysearch.org/ark:/61903/3:1:939F-YJST-ZK)). Il est donc né vers 1838. Sa femme, **Amalie Gerstl**, se remarie le 29 octobre 1883 avec Markus Spielman : elle habite alors Sopornya n° 248 (registre de Nyitra, n° 38 de 1883). Trois enfants dans l'index : Pepi, née le 20 décembre 1870, Katharina, morte en 1874, et Babett, morte en 1877.
+**[◐] Moritz Kramer**, frère probable d'Ármin. Marchand à **Sopornya, n° 359**, il meurt le **27 mars 1882**, à 43 ans (45 selon l'autre copie), d'hydropisie (Szered, n° 7 de 1882, [`3:1:939F-YJST-ZK`](https://www.familysearch.org/ark:/61903/3:1:939F-YJST-ZK)). Il est donc né vers 1838. Sa femme, **Amalie Gerstl**, se remarie le 29 octobre 1883 avec Markus Spielman : elle habite alors Sopornya n° 248 (registre de Nyitra, n° 38 de 1883). Trois enfants connus :
+- **Pepi**, née le 20 décembre 1870 (index) ;
+- **Katharina**, morte en février 1874 (index) ;
+- **Babett**, morte de la scarlatine le **16 octobre 1877**, à 4 ans et 3 mois, à Sopornya n° 358 ([`939F-YXSJ-CP`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-CP), n° 43, lu sur l'image).
 
-**[?] Simon Kramer**, 28 ans, épouse Resi Grünzweig à Szered le 30 janvier 1865 ([`3:1:939F-YXSD-NT`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-NT)). Il a le même âge qu'Ármin, mais il vient de « Tót Lengyel ». Rien ne le relie à Sopornya.
+![Décès de Babett Kramer, n° 43 de 1877](../../Deces_Kramer_Babett_1877-10-16_Sopornya_acte43.jpg)
+
+Son mariage avec Amalie Gerstl n'est pas à Szered : il nommerait peut-être ses parents.
+
+**[✗] Simon Kramer**, 28 ans, de « Tót Lengyel », épouse Resi Grünzweig à Szered le 30 janvier 1865 ([`939F-YXSD-NT`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-NT)). Petit marchand, il meurt à Szered le 5 avril 1870, et l'acte le dit né à **Kanizsa** ([`939F-YXSJ-Q3`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-Q3)). Ce n'est pas la même famille.
 
 ## Pistes
 
-- **Son mari**, mort avant décembre 1882 : décès de Szered depuis 1840.
+- **Son mari**, mort avant décembre 1882. **Il n'est pas aux décès de Szered** : listes de 1840 à 1846, puis registres de 1851 à 1882 (pour certaines pages de 1866 à 1877, l'index seul a été consulté). Restent les années 1847-1850, sans liste de noms, celles d'avant 1840, et les autres communautés.
+- **La naissance d'Ármin**, vers 1837 : Szered n'a pas gardé de registre de naissances entre 1834 et 1839. De 1840 à 1846, aucun enfant Kramer, et Sopornya n'apparaît pas encore dans les listes : le village dépendait peut-être d'une autre communauté.
 - **Son mariage et sa naissance**, vers 1795 à Pereszlény : avant les registres conservés.

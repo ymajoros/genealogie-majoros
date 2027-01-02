@@ -47,6 +47,7 @@ La réserve tient à cet écart. Une naissance oubliée au registre, vers 1873, 
 
 ## Pistes
 
-- **Mariage de Lipót et Mari**, vers 1850-1854 : il n'est pas à Komárom. Chercher à **Dunaszerdahely**, village de la mariée. Il dirait d'où vient Lipót.
+- **Mariage de Lipót et Mari**, vers 1850-1854 : il n'est ni à Komárom, ni à **Dunaszerdahely** (Inv. 756, novembre 1850 à janvier 1854), ni à Nagymegyer (1852-1856). Le registre de Dunaszerdahely saute de janvier 1854 à novembre 1856, et trois autres copies (Inv. 761, 762, 762a) n'ont pas été lues.
+- **Les Rausnitz de Lakszakállas**, village proche de Komárom : **Sali**, 25 ans, fille de la veuve Mari Rausnitz, s'y marie le 20 septembre 1853, avec **Elias** Rausnitz pour témoin ([`9Q97-Y39Z-G93`](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y39Z-G93)) ; **Pepi** se marie le 17 octobre 1853. Parenté possible, pas démontrée.
 - **Naissance de Mari**, vers 1830, à Dunaszerdahely.
 - **Les Dukesz d'Érsekújvár** : enfants de Rosi, cousins germains de Mária.

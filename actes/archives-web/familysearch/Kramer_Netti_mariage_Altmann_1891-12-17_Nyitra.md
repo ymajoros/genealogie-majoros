@@ -34,7 +34,7 @@
 
 ![Naissance de Róza Altmann, n° 566](../../Naissance_Altmann_Roza_1895-11-24_Budapest_II_acte566.jpg)
 
-Les deux actes ont été lus sur l'image. D'autres enfants sont possibles : l'index ne montre que ces deux-là, et les naissances d'avant octobre 1895 sont dans les registres juifs d'Óbuda ou de Pest. Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
+Les deux actes ont été lus sur l'image. D'autres enfants sont possibles, peut-être une **Aranka** : l'index ne montre que ces deux-là, et les naissances d'avant octobre 1895 sont dans les registres juifs d'Óbuda ou de Pest. Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
 
 ## Netti est « Altmann Árminné Kramer Anna », morte le 27 février 1924 [✓]
 
@@ -45,4 +45,6 @@ Son [acte de décès](Kramer_Netti_Anna_deces_1924-02-27_civil.md) (Budapest IX.
 
 En avril 2026, nous avions classé cette tombe comme « branche distincte », à cause de sa parcelle : à tort, les tombes suivent l'ordre des décès.
 
-**[?]** Un **Altmann Hermann**, 1852 – 11 novembre 1918, 66 ans, repose aussi à Kozma (43/51/9). L'âge convient à peu près au mari, et celui-ci était bien mort avant février 1924.
+## Son mari meurt le 10 novembre 1918 [✓]
+
+L'[acte de décès](Altmann_Armin_deces_1918-11-10_civil.md) (Budapest V., n° 672) nomme Altmann Ármin, 66 ans, ouvrier d'usine retraité, mari de Kramer Netti, fils de feu Altmann Ignácz et de feue Spitzer Régi. Il repose à Kozma (43/51/9), sous le nom de Hermann. La déclarante, **Altmann Aranka**, est peut-être une troisième fille : l'acte ne dit pas leur lien.
