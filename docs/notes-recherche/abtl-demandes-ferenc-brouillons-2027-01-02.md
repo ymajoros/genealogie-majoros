@@ -62,7 +62,7 @@ Limites et détails utiles :
 > **Kérem különösen az alábbi iratok megismerését:**
 > 1. a „Medúza" fedőnevű objektum-dosszié (ÁBTL 3.2.5. O-8-016/3/2, OD-2810/51; a raktári jegyzék szerint O-8-016/3, 26. doboz) 1963. december 10-i londoni jelentése (35–57. o.), amelyet Pál István idéz (Szakmai Szemle, 2024/3–4. szám, 11. o., 20. jegyzet), valamint a dosszié minden további, nagyapámra vonatkozó része;
 > 2. a nevére 1963 után nyitott bármely dosszié, nyilvántartó karton vagy vizsgálati irat, ideértve a külföldön maradásával (disszidálásával) kapcsolatos iratokat;
-> 3. a londoni hírszerző rezidentúra O-8-41/65 jelzettel idézett dossziéjának (a 3.2.5. állag raktári jegyzékében nem szerepel, feltehetően a 3.2.6. állag része; I–II. kötet) nagyapámra vonatkozó részei, különösen az 1963. június 1. és 1964. május 31. közötti munkáról szóló beszámoló (236. o.), amelyet Ungváry Krisztián idéz (Századok, 2013/6. szám, 1551. o., 171. jegyzet), valamint a BM III/I. Csoportfőnökség 1963. évi munkájáról szóló jelentés (ÁBTL 1.11.4. 67-2840/1963), ha nagyapámat említi;
+> 3. a londoni hírszerző rezidentúra dossziéjának (ÁBTL 3.2.6. O-8-41/I–II, 48–49. doboz; a szakirodalomban O-8-41/65), elsősorban a II. kötetnek (1962–1965) a nagyapámra vonatkozó részei, különösen az 1963. június 1. és 1964. május 31. közötti munkáról szóló beszámoló (236. o.), amelyet Ungváry Krisztián idéz (Századok, 2013/6. szám, 1551. o., 171. jegyzet), valamint a BM III/I. Csoportfőnökség 1963. évi munkájáról szóló jelentés (ÁBTL 1.11.4. 67-2840/1963), ha nagyapámat említi;
 > 4. a tokiói magyar külképviseletre vonatkozó O-8-167/1 jelzetű (178. doboz) és az angliai magyar emigrációra vonatkozó, „Dower" fedőnevű O-8-002/6 jelzetű (6. doboz) dosszié 1963–1964. évi, nagyapámra vonatkozó részei, ha vannak ilyenek;
 > 5. az 1948–1951 közötti külügyi szolgálatára, illetve varsói tartózkodására vonatkozó iratok;
 > 6. a törvény 9. § (2) bekezdése alapján a róla jelentő vagy vele foglalkozó, állambiztonsággal együttműködő személyek és hivatásos alkalmazottak azonosító adatai.
@@ -106,12 +106,12 @@ Limites et détails utiles :
 
 ## En français, pour relecture
 
-- **Demande 1** : en tant que petit-fils, je demande tous les documents sur mon grand-père : les pages du rapport de Londres du 10 décembre 1963, le dossier de travail du poste de renseignement de Londres (O-8-41/65, sans doute en 3.2.6), les dossiers sur la légation de Tokyo (O-8-167/1) et sur l'émigration hongroise en Angleterre (O-8-002/6), le rapport annuel du renseignement pour 1963, tout dossier ouvert à son nom après son départ, son passage aux Affaires étrangères et à Varsovie, et l'identité des agents et officiers qui s'occupaient de lui. Je ne connais aucune interdiction écrite de sa part. Je demande des copies numériques, le coût et le délai à l'avance, et s'il faut des traductions.
+- **Demande 1** : en tant que petit-fils, je demande tous les documents sur mon grand-père : les pages du rapport de Londres du 10 décembre 1963, le dossier de travail du poste de renseignement de Londres (3.2.6, O-8-41/I-II, cartons 48-49, surtout le volume II), les dossiers sur la légation de Tokyo (O-8-167/1) et sur l'émigration hongroise en Angleterre (O-8-002/6), le rapport annuel du renseignement pour 1963, tout dossier ouvert à son nom après son départ, son passage aux Affaires étrangères et à Varsovie, et l'identité des agents et officiers qui s'occupaient de lui. Je ne connais aucune interdiction écrite de sa part. Je demande des copies numériques, le coût et le délai à l'avance, et s'il faut des traductions.
 - **Demande 2** : au titre de l'accès public, je demande le dossier sur la légation de Londres, six volumes, et d'abord le volume 3 (carton 26, 1957-1967). Combien de pages, les volumes 1 et 6 ont-ils aussi des pièces de 1963-1964, quel prix, quel formulaire ? À défaut du volume entier, les pièces d'août 1963 à décembre 1964.
 
 ## À vérifier avant l'envoi
 
 1. ~~La cote complète `O-8-016/3/2` et `OD-2810/51`.~~ ✓ Confirmée par un autre article de Pál (*Betekintő* 2016/1, note 52).
 2. La phrase « je ne connais aucune interdiction écrite » n'engage que le signataire : la garder seulement si elle est vraie pour lui.
-3. La cote `O-8-41/65`, reprise d'Ungváry. Elle **n'est pas** dans l'inventaire 3.2.5 ; elle est sans doute en 3.2.6. À vérifier dans l'inventaire `3_2_6.pdf`.
+3. ~~La cote `O-8-41/65`, reprise d'Ungváry.~~ ✓ Retrouvée dans l'inventaire de la série 3.2.6, p. 16 : `O-8-41/I` et `O-8-41/II`.
 4. Le hongrois, par un lecteur natif si possible.

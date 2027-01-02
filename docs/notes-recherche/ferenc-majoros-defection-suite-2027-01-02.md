@@ -101,9 +101,16 @@ La cote de Pál, **O-8-016/3/2**, désigne donc probablement une partie du volum
 |---|---|
 | **O-8-167/1**, carton 178, légation hongroise de Tokyo, 1960-1967 | Il couvre la conférence. Le chef et le suppléant de la délégation étaient de cette légation. |
 | **O-8-002/6** « Dower », carton 6, émigration hongroise en Angleterre, 1963-1964 | Volume ouvert le 30 septembre 1963, en pleine période de la défection. |
-| **O-8-41/65**, poste de renseignement de Londres, deux volumes, cité par Ungváry | Il contient un rapport du 1er juin 1963 au 31 mai 1964 (p. 236). |
+| **O-8-41/II** (série 3.2.6), carton 49, poste de renseignement de Londres ; Ungváry le cite « O-8-41/65 » | Il contient sans doute le rapport du 1er juin 1963 au 31 mai 1964 (p. 236), la période de l'affaire. |
 
-**Correction sur O-8-41/65.** Une première version de cette note le plaçait dans la série 3.2.5. **L'inventaire ne le contient pas** : O-8-041 y est un dossier américain. Il est plus probablement dans la série voisine **3.2.6**, « Rezidentúra-dossziék (8-dossziék) », celle des postes de renseignement **[◐ C · 3/5]**. Son inventaire, `3_2_6.pdf`, n'est pas encore lu.
+**Où est O-8-41/65 ?** Dans la série voisine **3.2.6**, « Rezidentúra-dossziék », celle des postes de renseignement **[◐ B · 4/5]**. Une première version de cette note le plaçait à tort en 3.2.5. L'[inventaire 3.2.6](https://lir.abtl.hu/ords/r/abtl/liron/archival-structure-browser) (`3_2_6.pdf`, p. 16, état de 2021) donne deux volumes, tous deux « Londoni rezidentúra » :
+
+| Cote 3.2.6 | Carton | Ouvert – clos | Années des pièces |
+|---|---|---|---|
+| O-8-41/I | 48 | 31.3.1958 – 1.11.1965 | 1957-1962, 1965 |
+| **O-8-41/II** | **49** | **8.9.1961 – 2.12.1965** | **1962-1965** |
+
+L'inventaire y annonce des rapports sur l'émigration hongroise en Angleterre et sur le travail du poste. Ungváry cite la page 236 sans dire le volume (note 171) ; les dates désignent le **volume II** **[◐ B · 4/5]**. Le « /65 » est probablement l'année de clôture.
 
 ### Ce que montre le catalogue public
 
@@ -112,6 +119,7 @@ Consulté le 2 janvier 2027, sans compte.
 - **La série existe bien** : [3.2.5, « Operatív dossziék (O-8-dossziék) »](https://lir.abtl.hu/ords/r/abtl/liron/archival-structure-browser), 89 mètres de rayonnages, dans le fonds du renseignement extérieur (BM III/I).
 - **Les dossiers n'y sont pas listés.** D'après la [FAQ](https://lir.abtl.hu/ords/r/abtl/liron/faq), seuls les chercheurs inscrits les voient. Un résultat nul ne veut donc rien dire.
 - **L'inventaire joint à la fiche** (`3_2_5.pdf`, 56 pages) est ouvert à tous. Lu : aucun dossier au nom de Ferenc, ni sur les transfuges ou la direction de l'aviation civile. Le dossier « Aero », sur l'aviation hongroise, commence en 1966.
+- **Inventaire de la série 3.2.6** (`3_2_6.pdf`, 27 pages) : lu aussi. Il ne nomme pas Ferenc. Les dossiers du poste de Tokyo n'y commencent qu'en 1973.
 - **Recherche de personnes** : 55 fiches pour « Majoros », **ni Ferenc ni Ödön**. Environ 10 % des fiches seulement sont publiques : leur absence ne prouve rien.
 
 ## « Majoros Ferencné » (B-97156) : correction
@@ -152,7 +160,7 @@ Le nom est très répandu et aucune date de naissance n'est donnée : **rien ne 
 ## Prochaines pistes
 
 1. ⭐ **Archives de la ville de Düren** : fiche domiciliaire de 1963-1967. Elle donnerait la date d'arrivée et l'adresse précédente.
-2. **ÁBTL** : lire l'inventaire `3_2_6.pdf`, puis envoyer les [deux demandes prêtes](abtl-demandes-ferenc-brouillons-2027-01-02.md).
+2. **ÁBTL** : envoyer les [deux demandes prêtes](abtl-demandes-ferenc-brouillons-2027-01-02.md).
 3. **Institut für Ostrecht, Munich** : correspondance avec l'auteur en 1963-1964.
 4. **Bundesarchiv** : procédure d'asile à Zirndorf, 1963-1964.
 5. **Archives de l'université de Cologne** : dossier du personnel, 1967, avec un curriculum.
@@ -186,7 +194,8 @@ Les documents d'époque **s'accordent** avec Pál, mais ne le confirment pas dir
 | Distinction d'avril 1960, exposés de 1960 et 1962 | extraits Arcanum | C | 3/5 | lecture automatique, pages non vues |
 | « Medúza » a six volumes | inventaire de l'ÁBTL, série 3.2.5, p. 2 | B | 4/5 | dressé par l'archive, mais « provisoire » (*ideiglenes*) |
 | Le rapport de 1963 est dans le volume 3 | inventaire et cote de Pál | B | 3/5 | numéro et années concordent ; pièce non vue |
-| O-8-41/65 est dans la série 3.2.6 | intitulé de la série ; absent de l'inventaire 3.2.5 | C | 3/5 | déduction ; inventaire 3.2.6 non lu |
+| O-8-41/65 est O-8-41/I-II, série 3.2.6 | inventaire de l'ÁBTL, p. 16, lu sur l'image | B | 4/5 | même numéro, même poste, deux volumes ; Ungváry n'indique pas la série |
+| Le rapport de 1963-1964 est dans le volume II | années de l'inventaire ; Ungváry, note 171 | B | 4/5 | le volume I saute de 1962 à 1965 ; pièce non vue |
 | Ferenc n'a pas de fiche à l'ÁBTL | recherche de personnes, zéro résultat | C | 1/5 | 10 % des fiches seulement sont publiques, et Pál cite un rapport qui le nomme |
 | B-97156 date de mars 1962 | page du registre et trois fiches voisines, lues sur l'image | A | 3/5 | la ligne elle-même n'est pas datée |
 | B-97156 concerne la famille | même page | A | 1/5 | seulement un nom très répandu |
