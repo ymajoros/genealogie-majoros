@@ -66,13 +66,29 @@ Témoins : David Weiss et David Adler. Officiant : Joseph Hönig.
 
 Une Porjes vivait donc à Bossány vers 1846, à l'endroit où Jacob Puriesz était recensé en 1828. Herman Weiss s'est peut-être remarié **[? A · 2/5]** : un Salamon Weiss, né à Kis-Bossány en 1850, marié à Vicsáp le 12 décembre 1877, est fils d'un Herman Weiss et de **Hani Süsz** (image 369, [`3:1:9398-95TC-7`](https://www.familysearch.org/ark:/61903/3:1:9398-95TC-7)).
 
+## Pepi Porges et Herman Schwarz, au registre de Bánovce
+
+![Mariages de Leopold et de Betti Schwarz, enfants de Pepi Porges, nos 4 et 5 de 1880](../../Mariages_Schwarz_enfants_de_Pepi_Porges_1880-11-30_Banovce_actes4-5.jpg)
+
+Le registre juif de **Bánovce nad Bebravou** (Bán, en allemand *Baan*), 1851-1885, est en ligne (film 005363605). Trois actes y nomment le couple, qui vit à **Klein-Chlivin** (Malé Chlievany), au n° 1 en 1880 :
+
+| Date | Acte | Image |
+|---|---|---|
+| **5 avril 1863** | n° 22 : naissance de **Josef**. Circoncis le 12 par J. Richter ; témoin : L. Trnka | 436, [`3:1:33S7-811T-937J`](https://www.familysearch.org/ark:/61903/3:1:33S7-811T-937J) |
+| **30 novembre 1880** | n° 4 : mariage de **Leopold Schwarz**, 28 ans, avec Julie Heiman, 23 ans, de Kalnicz | 517, [`3:1:33S7-811T-937F`](https://www.familysearch.org/ark:/61903/3:1:33S7-811T-937F) |
+| **30 novembre 1880** | n° 5 : mariage de **Betti Schwarz**, 20 ans, avec Adolf Heiman, 24 ans, frère de Julie | la même |
+
+C'est très probablement le couple que l'index de JewishGen fait mourir à Kraszna en 1902 et 1903 (voir plus bas) **[◐ A et C · 4/5]**. Pepi est un diminutif courant de Josefa, et le bureau de Nagyszlatina, qui a enregistré ces décès, est dans le ressort de ce registre (mariage n° 14 de 1874).
+
+**Pepi est donc née vers 1816-1822, et non vers 1810 [◐ A et C · 3/5].** Elle a un fils en 1863, et son fils Jakab est né vers 1838. Les 92 ans de son acte de décès sont sans doute exagérés.
+
 ## Ce que l'index de JewishGen ajoute [C · 3/5 au plus]
 
 Ces actes d'état civil sont aux Archives d'État slovaques et ne sont pas en ligne. Nous n'avons lu que le [relevé de JewishGen](https://www.jewishgen.org/databases/hungary/), consulté le 2 janvier 2027. **Ils restent à vérifier sur l'original.**
 
 | Personne | Ce que dit le relevé | Référence |
 |---|---|---|
-| **Jozefin Porjesz** | † Kraszna, 17 septembre 1902, 92 ans, née à **Nyitra-Kolos** ; femme de Herman Schwarz ; fille d'**Alajos Porjesz**, cabaretier à Nyitra-Kolos, et de **Katalin Schlesinger** | Nagyszlatina, décès, vol. 2, 1902, n° 69 |
+| **Jozefin Porjesz** (Pepi) | † Kraszna, 17 septembre 1902, « 92 ans », née à **Nyitra-Kolos** ; femme de Herman Schwarz ; fille d'**Alajos Porjesz**, cabaretier à Nyitra-Kolos, et de **Katalin Schlesinger** | Nagyszlatina, décès, vol. 2, 1902, n° 69 |
 | **Herman Schwarz**, son mari | † Kraszna, 12 juin 1903, 98 ans, né à **Pereszlény** ; fils de Salamon Schwarz et d'Anna Schlesinger | même bureau, 1903, n° 49 |
 | **Jakab Schwarcz**, leur fils | † Nyitra-Kolos, 15 novembre 1904, 66 ans ; mère « Porjesz Józsa » | Tőkésújfalu, décès, vol. 2, 1904, n° 71 |
 | **Amália Porjesz** | femme de Mark Blum, petit propriétaire à Kolos-Hradistye ; mère de Szidonia Singer, née là vers 1837, † Trencsén, 21 février 1898 | Trencsén, décès, vol. 1, 1898, n° 36 |
@@ -81,11 +97,12 @@ Ces actes d'état civil sont aux Archives d'État slovaques et ne sont pas en li
 | **Kálmán Poris** | épicier à Nagybossány, mari de Róza Wohlstein ; père de Bernard, né le 20 janvier 1866 | Selmecbánya, mariages, vol. 2, 1901, n° 39 |
 | **Mór Porges** | marchand à Nagytapolcsány, né à Nagybossány vers 1856, mari de Betti Richter | relevé, actes de ses enfants |
 
-Trois rapprochements, tous à vérifier :
+Quatre rapprochements, tous à vérifier :
 
 - **Alajos est sans doute le Lazar de 1828 [◐ A et C · 3/5]** : même village, et Lazar y est le seul Juif de ce nom. Le prénom aurait été magyarisé.
-- **Jozefin, née vers 1810, pourrait être une sœur de Julie [? C · 2/5].** Alajos et Katalin Schlesinger seraient alors ses parents.
+- **Jozefin peut être une nièce ou une jeune sœur de Julie [? A et C · 2/5].** Elle a dix à dix-neuf ans de moins. Si elle est sa nièce, Alajos est un frère de Julie ; si elle est sa sœur, Alajos et Katalin Schlesinger sont aussi les parents de Julie. Aucun acte ne tranche.
 - **Betti serait une fille d'Ábrahám [? A et C · 2/5]** : le prénom du père et l'âge conviennent, le village n'est pas dit.
+- **Une famille Porjes vit à Emőke sur deux générations.** Jeanette y est née vers 1808. **Simon** y naît le **2 juin 1853**, fils d'**Abraham Lebl Porjes**, épicier (*Greißler*), et de **Juliana Fuchs** (registre de Nyitra, Inv. 2090, lettre P, n° 14, film 4542025, image 580, [`3:1:9398-9T9K-W6`](https://www.familysearch.org/ark:/61903/3:1:9398-9T9K-W6)). Cet Abraham n'est sans doute pas celui de 1869, qui aurait alors 57 ans **[? A · 1/5]**.
 
 **Une coïncidence à garder en tête.** Le mari de Jozefin vient de **Pereszlény**, le village de naissance de [Gizella Weiss](Recensement_1869_Kramer_Ujlak_Sopornya.md), mère d'Ármin Kramer. Les familles des deux grands-parents vivaient donc dans la même région, celle de Topoľčany.
 
@@ -108,14 +125,20 @@ Trois rapprochements, tous à vérifier :
 | Un Lazar Puresz, juif, vit à Kolos en 1828 | recensement, n° 129, deux pages | A | **5/5** | même lecture sur les deux feuilles |
 | Un Jacob Puriesz, juif, vit à Nagybossány en 1828 | recensement, n° 47 | A | **5/5** | lu sur l'image |
 | Rahel Porjes est la mère de Rosi Weiss, née à Bossány | mariage n° 17 de 1874 | A | **5/5** | l'acte nomme les deux parents |
-| Porjesz, Porjes, Puresz et Puriesz sont un seul nom | les quatre sources ci-dessus ; « Paris » à [Czajla](Braun_de_Schintau_Sempte_1825-1893.md) | A | **4/5** | même petite région, même religion, même son ; aucun acte n'emploie deux formes pour une même personne ici |
+| Porjesz, Porjes, Puresz et Puriesz sont un seul nom | les quatre sources ci-dessus ; « Paris » à [Czajla](Braun_de_Schintau_Sempte_1825-1893.md) | A | **4/5** | même petite région, même religion, même son ; Pepi *Porges* (1863, 1880) est très probablement Jozefin *Porjesz* (1902) |
 | « Porész », en 1925, est ce nom | décès de Jozefa | A | **4/5** | une seule source, de seconde main ; la forme « Puresz » de 1828 est presque identique |
 | **L'Ujfalu de Julie est Tőkés-Ujfalu** | recensements de 1828 et de 1869 | A | **4/5** | une famille juive de son nom en vient, et aucune dans les trois autres Ujfalu ; le recensement de 1869 ne précise pas lequel |
 | **Julie est une Porjesz de Tőkés-Ujfalu** | les mêmes, et l'acte de 1925 | A | **4/5** | nom, village et époque concordent ; aucun acte ne nomme ses parents |
 | Ábrahám est son frère | recensement de 1869 | A | **2/5** | âge et village seulement |
 | Rahel, Jacob et Lazar sont ses proches | 1828 et 1874 | A | **2/5** | nom rare, villages voisins ; aucune parenté écrite |
 | Alajos, père de Jozefin, est le Lazar de 1828 | relevé JewishGen ; recensement de 1828 | A et C | **3/5** | seul Juif de ce nom au village ; le prénom diffère |
-| Alajos Porjesz et Katalin Schlesinger sont les parents de Julie | relevé JewishGen | C | **2/5** | ils ont une fille vers 1810, mais à Kolos ; rien ne les dit parents de Julie |
+| Pepi Porges est la mère de Josef, Leopold et Betti Schwarz | naissance n° 22 de 1863 ; mariages nos 4 et 5 de 1880 | A | **5/5** | trois actes nomment les deux parents |
+| Elle est la Jozefin Porjesz morte en 1902 | les mêmes ; relevé JewishGen | A et C | **4/5** | mêmes noms des deux époux, même région ; l'acte de 1902 n'est pas lu |
+| Elle est née vers 1816-1822 | les mêmes | A et C | **3/5** | déduit de l'âge de ses enfants ; contredit les 92 ans de 1902 |
+| Jozefin est une nièce ou une jeune sœur de Julie | les mêmes ; recensements de 1828 et de 1869 | A et C | **2/5** | nom rare et villages voisins ; aucune parenté écrite |
+| Alajos Porjesz et Katalin Schlesinger sont les parents de Julie | les mêmes | A et C | **1/5** | possible seulement si Jozefin est sa sœur, et l'écart d'âge va de dix à dix-neuf ans |
+| Simon Porjes naît à Emőke en 1853, d'Abraham Lebl et de Juliana Fuchs | naissance n° 14 de la lettre P, Inv. 2090 | A | **5/5** | lu sur l'image |
+| Cet Abraham Lebl est l'Ábrahám de 1869 | le même acte ; recensement | A | **1/5** | même prénom, mais courant ; il aurait 57 ans, et rien ne relie les deux villages |
 | Betti Poris est fille de l'Ábrahám de 1869 | relevé JewishGen ; recensement | A et C | **2/5** | prénom et âge ; lieu non dit |
 | Herman Weiss, mari de Rahel, épouse ensuite Hani Süsz | mariages de 1874 et de 1877 | A | **2/5** | même nom et même lieu, mais le nom est très courant |
 | Kolos est Klíž, Kolos-Hradist est Klížske Hradište | Wikipédia en slovaque et en hongrois | D | **3/5** | source de seconde main ; les villages voisins concordent |
@@ -129,12 +152,14 @@ Trois rapprochements, tous à vérifier :
 - **Recensement des Juifs de 1848**, relevé de JewishGen : personne de cette famille dans le comitat.
 - **Pierres tombales.** Sur cemetery.sk, aucun « Porges », et un seul « Porjesz » (József, Košice, 1942), sans lien. Sur cintoriny.sk, rien à Bošany, Klátova Nová Ves, Klížske Hradište, Topoľčany ni Partizánske.
 - **Mariages juifs de Nyitra de 1874 à 1881**, lus sur l'image : aucune autre Porjes.
-- **Index de FamilySearch** : aucun des décès civils cités plus haut.
+- **Index slovaque de FamilySearch**, environ 400 mentions de Porges, Porjesz et de leurs variantes : aucun des décès civils cités plus haut, et aucun Porjesz né à Tőkés-Ujfalu. La collection n'a pas de registre juif de Topoľčany, de Partizánske ni de Hlohovec.
+- **Naissances juives de Nyitra de 1850 à 1870** (Inv. 2090, lettre P, images 580 à 582), lues sur l'image : Simon est le seul Porjes.
 
-**Écartés.** Betty « Poresz », femme de Samuel Löff, vient de Holleschau, en Moravie. Farkas « Puriesz », né vers 1800, vit à Szentes. Eduard Porjes, à Nyitra-Párutca en 1875, est de la famille de Bösing.
+**Écartés.** Betty « Poresz », femme de Samuel Löff, vient de Holleschau, en Moravie. Farkas « Puriesz », né vers 1800, vit à Szentes. Eduard Porjes, à Nyitra-Párutca en 1875, est de la famille de Bösing. Un Lazar Porges, mari de July, a deux filles à Nové Mesto nad Váhom en 1839 et 1841 (Inv. 1613, film 004528736, images [631](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y396-DGH) et [642](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y396-DPX)) : même prénom que le Lazar de Kolos, mais une autre ville **[? A · 1/5]**. Resi Porges, mariée en 1867 à Trencsén-Teplitz, est fille de Pinkus Porges, de Gbellan, près de Žilina (registre de Bánovce, image 499, [`3:1:33S7-811T-93C4`](https://www.familysearch.org/ark:/61903/3:1:33S7-811T-93C4)). Abraham Porjes, mort en 1868 à 102 ans, est de Szenc (index seulement).
 
 ## Pistes
 
 - **Les registres juifs et civils de Topoľčany, de Bošany et de Tőkésújfalu**, aux Archives d'État slovaques : les actes de 1902 et de 1904 cités plus haut nomment des parents.
-- **Les naissances Porjesz d'Emőke**, de 1848 à 1855 (registre de Nyitra, film 4542025) : un Abraham, aussi dit Löbl, épicier. Relevé seulement ; non vérifié sur l'image, et peut-être un autre Abraham.
+- **Les naissances d'Emőke avant 1850.** Le relevé de JewishGen place celles des enfants d'Abraham Lebl entre 1848 et 1855. Seule celle de 1853 est vérifiée : le registre qui commence en 1850 n'en a pas d'autre.
+- **Les naissances juives de Prievidza, de 1852 à 1892**, en ligne et non lues.
 - **Avant 1800.** Un « Isaac Puriz », juif, vit à Bán, dans le comitat de Trencsén, en 1808 ; des « Pories » à Illava et à Pruzsina de 1800 à 1836 ; un Lebl Porjesz est boucher à Ozor en 1795 (relevés de JewishGen). Origine possible de la famille **[? C · 1/5]**.

@@ -68,7 +68,7 @@ Deux prénoms, le village, la religion et le métier concordent : le même nom s
 
 ## Suites possibles
 
-- Les **registres juifs de la région de Topoľčany** : chercher Herman (Rippény, 1833-1837) et Moritz (Paczolaj, vers 1839), fils d'Israel Kramer. L'index de FamilySearch ne donne rien. La collection slovaque n'a pas de registre juif de Topoľčany, de Rippény ni de Radošina ; celui de Horné Obdokovce, la commune de Paczolaj, est lu et ne contient aucun Kramer ([note](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md)).
+- Les **registres juifs de la région de Topoľčany** : chercher Herman (Rippény, 1833-1837) et Moritz (Paczolaj, vers 1839), fils d'Israel Kramer. L'index de FamilySearch ne donne rien. La collection slovaque n'a pas de registre juif de Topoľčany, de Rippény ni de Radošina ; celui de Bánovce, plus au nord, n'a que deux Kramer, sans lien connu ; celui de Horné Obdokovce, la commune de Paczolaj, est lu et ne contient aucun Kramer ([note](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md)).
 - Les listes fiscales des Juifs du comitat (*taxa tolerantialis*, avant 1846), aux Archives d'État de Nitra : elles nomment les chefs de famille, parfois chaque année.
 - Le **cimetière juif de Zemianske Sady** (Nemeskürt), où Salamon Braun est enterré. Une pierre tombale donne d'ordinaire le prénom du père. [Le relevé de l'ESJF](https://www.esjf-cemeteries.org/survey/zemianske-sady-jewish-cemetery/) compte 8 à 10 pierres visibles, datées de 1865 à 1925, sur un terrain envahi par la végétation. Celle de Salamon (1861) n'est donc pas repérée.
 
