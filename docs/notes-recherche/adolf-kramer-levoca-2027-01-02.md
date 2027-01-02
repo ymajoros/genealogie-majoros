@@ -157,9 +157,12 @@ Ce que l'image ajoute à l'index :
    cotes exactes des feuilles.
 2. ✅ **Fait le même jour** : les **feuilles elles-mêmes, lues sur Slovakiana** (§ 4quater) —
    Kežmarok 0321/0336, Poprad 0720/0073 et 0720/0074.
-3. **Le mariage du 12 juillet 1908**, désormais daté au jour près. À chercher à **Nyírkarász**
-   (Szabolcs, Hongrie), d'où vient Johanna, ou dans le Spiš. C'est la pièce qui donnerait son nom
-   de jeune fille, et peut-être les parents d'Adolf.
+3. **Le mariage du 12 juillet 1908**, désormais daté au jour près. **Cherché sans succès** le
+   2 janvier 2027 dans l'index FamilySearch de l'état civil hongrois (voir
+   [la fiche d'acte, § 5](../../actes/archives-web/slovakiana/Kramer_Adolf_recensement_1930-12-01_Kezmarok_Poprad.md)).
+   Reste à lire **le registre des mariages de Nyírkarász pour 1908** image par image, et les
+   registres du **Szepes**. C'est la pièce qui donnerait le nom de jeune fille de Johanna **et les
+   parents d'Adolf** — donc les 5/5 qui manquent.
 4. **Alžbeta Kramerová, née le 5 juillet 1913 à Doľany** : absente de toutes les bases de victimes.
    Son sort est inconnu.
 5. **Štátny archív v Levoči** et **v Poprade** : registres des habitants, état civil juif, et les
