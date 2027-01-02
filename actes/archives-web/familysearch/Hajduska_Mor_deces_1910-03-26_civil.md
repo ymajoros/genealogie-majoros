@@ -28,7 +28,8 @@ FamilySearch : index [`1:1:6JSZ-WK9N`](https://www.familysearch.org/ark:/61903/1
 ## Ce que cela apporte
 
 - **Un second acte nomme un Hajduska Benő**, avec un autre déclarant.
-- **Benő était déjà père vers 1824.** En 1828, il pouvait tenir son foyer. C'est un des indices qui le rapprochent du **Benjamin Hajduska** de Topolya ([recensement de 1828](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
+- **Benő était déjà père vers 1824.** En 1828, il pouvait tenir son foyer. C'est un des indices qui le rapprochent du **Benjamin Hajduska** de Topolya ([recensement de 1828](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)), avec la [naissance à Topolya](Baron_Armin_naissance_1891-03-28_Szabadka.md) d'une fille de Fülöp.
+- **Pas de première femme Naschitz [✗ C · 0/5].** L'index donne une Ida Hajduska, morte en 1927, fille de Mór et d'une Naschitz ([`1:1:6V1P-LYQB`](https://www.familysearch.org/ark:/61903/1:1:6V1P-LYQB)). C'est la fille d'un autre Mór, mort à Békés en 1872 : son [faire-part](https://dspace.oszk.hu/handle/20.500.12346/261969), lu sur l'image, nomme sa veuve Naschitz et leur fille Ida.
 
 ## Sources et certitude
 
