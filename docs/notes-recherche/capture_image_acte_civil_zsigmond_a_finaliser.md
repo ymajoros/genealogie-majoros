@@ -4,7 +4,7 @@
 
 ## Ce qui a été établi cette nuit
 
-- L'image **chargée correctement dans le viewer FamilySearch** (avec session active de yannick.majoros@gmail.com via claude-in-chrome).
+- L'image **chargée correctement dans le viewer FamilySearch** (avec la session FamilySearch de Yannick, via Claude in Chrome).
 - Sub-volume identifié : **Hungary, Civil Registration > Pest-Pilis-Solt-Kis-Kun > Budapest (VII. Kerület) > Deaths (Halottak) 1928 (jan)** — un seul volume pour toute l'année 1928, 342 images.
 - ARK de la première image du sub-volume : `S3HT-D553-RMT`
 - ARK de l'image affichée à i=155 (sub-volume) : `S3HT-D553-56T`

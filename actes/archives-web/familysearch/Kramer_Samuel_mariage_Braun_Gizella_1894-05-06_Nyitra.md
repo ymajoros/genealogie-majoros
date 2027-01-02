@@ -73,3 +73,17 @@ Le père, **Kramer Samu**, israélite, 36 ans, est ***főpincér*** (chef de sal
 - **Naissances de Vilma et de Gyula**, vers 1896 et 1899 : lieu inconnu. L'acte dirait où vivait la famille entre Budapest et Nyitra.
 - **Sort de László** après 1935 : inconnu. Il avait 34 ans en 1944.
 - **Parents de Jakab Braun**, de Nagymácséd : s'il était fils de Salamon Braun de Sempte, Sámuel et Gizella étaient cousins germains. Les registres de Galánta, lus le 2 janvier 2027, ne montrent pas cette famille ; ceux de Szered couvrent mieux Mácséd.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Krámer Samu épouse Braun Gizella le 6 mai 1894 à Nyitra | registre juif de Nyitra, acte n° 14, image `3:1:9398-9599-4T` lue | A | 5/5 | acte direct, lu sur l'image ; registre non indexé |
+| C'est notre Sámuel, né à Ujlak, fils d'Ármin et de Braun Jozefa | le même acte (parents, lieu de naissance, 25 ans) et son [remariage de 1924](Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md), qui le dit divorcé et né le 13 février 1869 | A | 5/5 | deux actes indépendants, mêmes parents, même village, âges cohérents |
+| Ármin vivait encore en mai 1894 | le même acte : il est témoin | A | 5/5 | présence directe |
+| Gizella est la femme dont il divorce | son [acte de décès de 1926](https://www.familysearch.org/ark:/61903/3:1:S3HT-DR7S-43K), qui la dit *elvált* de Krámer Sámuel, avec les mêmes parents | A | 5/5 | deux actes concordants |
+| Les six enfants sont les leurs | actes de Nyitra, Kaposvár, Salgótarján et Budapest, tous lus sur l'image | A | 5/5 | chaque acte nomme les deux parents |
+| Sámuel vivait encore en février 1938 | actes de son fils László (1935) et de son fils Gyula (1938) : *néhai* pour la mère seule | A | 4/5 | argument du silence, constant dans ces registres mais indirect |
+| Sámuel et Gizella étaient cousins | noms Braun des deux côtés, témoin Braun Vilmos | B | 2/5 | faisceau de noms communs, très répandus ; aucun acte ne les relie |

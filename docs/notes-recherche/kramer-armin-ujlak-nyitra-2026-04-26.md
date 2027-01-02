@@ -173,3 +173,16 @@ L'index FS dit explicitement « Ujlak, Nyitra » — donc le **comitat de Nyitra
 | Folder | 004542024 Item 6, 133 images, Nitra 1850-1895 |
 | Trouvaille initiale | Yannick (FS session 26.4.2026 matin) |
 | Consolidation | docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md (ce fichier) |
+
+## Sources et certitude
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Noté le 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Sept enfants d'Herman Kramer et de Josefine Braun naissent à Ujlak, de 1865 à 1881 | [registre juif de Nyitra](../../actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md), sept entrées lues sur l'image | A | **5/5** | actes directs ; le « Temes » de l'index est une erreur |
+| Sámuel, né le 13.2.1869, est un huitième enfant | [mariage de 1924](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) | A | **5/5** | l'acte donne les deux parents et Nyitraújlak ; sa naissance n'a pas été lue au registre |
+| « Ujlak » est Nyitraújlak, aujourd'hui Veľké Zálužie | naissance de Mária, 1898, et mariage de Zsigmond, 1898 | A | **5/5** | deux actes écrivent « Nyitraújlak » en toutes lettres |
+| Ármin vient de Sopornya | [mariage de 1863](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md) | A | **4/5** | écrit dans l'acte ; repose sur l'identité du couple, elle-même à 4/5 |
+| Herman Kramer, marchand de fer à Pár, mari d'une Weinberger, est un autre homme | registre juif de Nyitra, n° 239, 23.5.1867, image lue | A | **5/5** | autre épouse, autre métier et autre village, alors que Jozefa vit jusqu'en 1925 |
+| Ce marchand de fer est le frère ou le cousin d'Ármin | le nom de famille et le comitat | A | **1/5** | aucun acte ne les relie ; Kramer est un nom courant |

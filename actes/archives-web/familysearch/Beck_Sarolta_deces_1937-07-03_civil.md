@@ -34,3 +34,14 @@
 - **Domicile** V. Pozsonyi út 3, chez sa fille et son gendre : l'adresse reste celle des Majoros en 1948 et en 1966.
 
 Source attachée sur FamilySearch aux fiches [GXXH-YFJ](https://www.familysearch.org/tree/person/details/GXXH-YFJ) (Zsigmond) et [G5QQ-JFY](https://www.familysearch.org/tree/person/details/G5QQ-JFY) (Sarolta) par Katalin Demeter, 11 mars 2024.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Beck Sarolta meurt le 3 juillet 1937, Budapest V., Pozsonyi út 3 | acte civil n° 226, image ARK `S3HT-6L6S-PV4` lue | A | 5/5 | acte direct, lu sur l'image ; le faire-part du *Pesti Napló* du lendemain et la base de Kozma concordent |
+| Ses parents sont Beck Lipót et Rauschnitz Mária | le même acte, déclaré par son fils László | A | 4/5 | information de seconde main, mais confirmée par son [acte de mariage de 1898](Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) et par le registre de Komárom |
+| Elle avait 64 ans, donc née vers 1873 | le même acte | A | 2/5 | âge déclaré par un fils ; le registre de Komárom ne donne qu'une fille possible, née le 13 août 1868 |
+| Son fils László est « dr. » et vit à Budapest en 1937 | le même acte (déclarant) | A | 5/5 | il signe lui-même |

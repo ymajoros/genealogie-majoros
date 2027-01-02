@@ -180,3 +180,17 @@ Sans ces deux éléments, la question du cousinage reste ouverte.
 3. **W.E. Eckstein** → message Geni demandant les parents d'Ignaz Kramer (1789-1881)
 4. **MNL OL** → demande copie diplôme d'anoblissement Kramer von Szinóbánya 1906 (qui contient ascendance attestée)
 5. **MNL Komárom-Esztergom Megyei Levéltára** → matrikel israélite Komárom, demande email (`mnl.kel@mnl.gov.hu` à vérifier)
+
+## Sources et certitude
+
+Le tableau remplace les appréciations d'avril 2026 (« modérée », « plausible »), qui ne reposaient sur aucun acte.
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Noté le 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Gizella Weiss, veuve Kramer, est la mère d'Ármin | [décès du 18.12.1882](../../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md) | A | **3/5** | mêmes villages et âge possible ; aucun acte ne nomme son fils |
+| Le père d'Ármin est Philipp, Israel ou Joachim Kramer | [recensement de 1828](recensement-1828-kramer-weisz-braun-2027-01-02.md) | A | **1/5** chacun | Juifs nommés Kramer dans la région, rien de plus |
+| Le père d'Ármin est Salamon Kramer, de Dvory nad Žitavou | index FamilySearch, images non lues | C | **1/5** | un nom et une région ; un de ses enfants naît encore en 1876 |
+| Ármin est un fils d'Ignácz Kramer, des *szinóbányai* | [faire-part de 1881](../pistes-fermees/famille_szinobanyai_kramer_homonyme.md) | B | **0/5** | la famille nomme six enfants, sans Ármin |
+| Il est leur parent plus éloigné | proximité du nom et de la région | E | **1/5** | aucun document ; les prénoms des deux familles ne se ressemblent pas |

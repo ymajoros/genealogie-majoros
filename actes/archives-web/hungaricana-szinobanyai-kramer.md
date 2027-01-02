@@ -3,7 +3,7 @@
 **Source** : https://library.hungaricana.hu/
 **Requête** : `Kramer szinóbányai` → **84 hits** (≈583 hits avec query élargie)
 **Date de capture** : 2026-04-22
-**Outil** : Claude-in-Chrome (compte Hungaricana `yannick.majoros@gmail.com`)
+**Outil** : Claude-in-Chrome (compte Hungaricana de Yannick)
 **Caveat CDN et downloads** :
 - Les fac-similés JPEG pleine résolution ne sont pas accessibles en curl direct (CDN exige token de session signé).
 - Les **canvas PDF.js** rendus par le viewer peuvent être capturés via `canvas.toBlob()` + anchor `download` **une fois par session Chrome** (Chrome limite à un download programmatique par « user gesture »).

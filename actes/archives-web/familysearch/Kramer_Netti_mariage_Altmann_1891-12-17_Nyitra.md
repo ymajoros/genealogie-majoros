@@ -34,7 +34,7 @@
 
 ![Naissance de Róza Altmann, n° 566](../../Naissance_Altmann_Roza_1895-11-24_Budapest_II_acte566.jpg)
 
-Les deux actes ont été lus sur l'image. D'autres enfants sont possibles : l'index ne montre que ces deux-là, et les naissances d'avant octobre 1895 sont dans les registres juifs d'Óbuda ou de Pest. Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
+Les deux actes ont été lus sur l'image. D'autres enfants sont possibles, peut-être une **Aranka** : l'index ne montre que ces deux-là, et les naissances d'avant octobre 1895 sont dans les registres juifs d'Óbuda ou de Pest. Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
 
 ## Netti est « Altmann Árminné Kramer Anna », morte le 27 février 1924 [✓]
 
@@ -45,4 +45,19 @@ Son [acte de décès](Kramer_Netti_Anna_deces_1924-02-27_civil.md) (Budapest IX.
 
 En avril 2026, nous avions classé cette tombe comme « branche distincte », à cause de sa parcelle : à tort, les tombes suivent l'ordre des décès.
 
-**[?]** Un **Altmann Hermann**, 1852 – 11 novembre 1918, 66 ans, repose aussi à Kozma (43/51/9). L'âge convient à peu près au mari, et celui-ci était bien mort avant février 1924.
+## Son mari meurt le 10 novembre 1918 [✓]
+
+L'[acte de décès](Altmann_Armin_deces_1918-11-10_civil.md) (Budapest V., n° 672) nomme Altmann Ármin, 66 ans, ouvrier d'usine retraité, mari de Kramer Netti, fils de feu Altmann Ignácz et de feue Spitzer Régi. Il repose à Kozma (43/51/9), sous le nom de Hermann. La déclarante, **Altmann Aranka**, est peut-être une troisième fille : l'acte ne dit pas leur lien.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Netti Kramer épouse Altmann Hermann le 17 décembre 1891 à Nyitraújlak | registre juif de Nyitra, acte n° 36, image `3:1:9398-959M-VF` lue | A | 5/5 | acte direct, lu sur l'image ; registre non indexé, trouvé page à page |
+| Elle est la fille d'Ármin Kramer et de Braun Jozefin, née à Ujlak vers 1865 | le même acte (parents nommés, 26 ans, née à Ny. Ujlak) | A | 5/5 | parents identiques à ceux de Zsigmond, âge conforme à sa naissance du 7 mai 1865 |
+| Ármin et Jozefa vivaient à Ujlak en décembre 1891 et sont témoins | le même acte : *a szülők* | A | 5/5 | mention directe |
+| Róza (1895) et Gizella (1902) sont leurs filles | actes de naissance de Budapest II., images lues | A | 5/5 | les deux actes nomment les deux parents, avec le lieu de naissance de la mère |
+| Aranka Altmann est une troisième fille | [acte de décès de son mari](Altmann_Armin_deces_1918-11-10_civil.md), où elle déclare sans dire son lien | A | 2/5 | un prénom et un rôle de déclarante ; une autre parente reste possible |
+| Il n'y a pas d'autres enfants | index FamilySearch, naissances de Budapest | C | 1/5 | les naissances d'avant octobre 1895 sont dans des registres juifs non indexés : ne pas trouver ne prouve rien |

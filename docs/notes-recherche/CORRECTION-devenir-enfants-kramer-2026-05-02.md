@@ -73,19 +73,41 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 
 → **À ne plus présenter comme « probable sœur d'Ármin »**. ~~Présenter plutôt comme « possible parente de Brunn Jozefa via signature funéraire ».~~ Aucun lien connu.
 
+## D. Regi et Adolf : candidats de Budapest écartés (2 janvier 2027)
+
+Chaque Kramer Regina ou Adolf de Budapest d'âge voisin a été comparé à nos deux enfants d'Ujlak : Regi, née le 5.3.1867, et Adolf, né le 12.8.1881.
+
+| Candidat | Ce que dit l'acte | Verdict |
+|---|---|---|
+| Kramer Regina × Fuchs József | mère de 38 ans en 1897, née à Devecser ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HY-D1W9-PL1)) | ✗ |
+| Kramer Regina × Engel Dávid Frigyes | une fille née en 1877 ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HY-6967-PQM)) | ✗ |
+| Kramer Regina × Wallner Jenő | 22 ans en 1896, née à Nyírbátor ([acte](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y3S9-31GC)) | ✗ |
+| Kramer Regina × Fischof Simon | une fille morte à 69 ans en 1911 ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HT-69Z3-J1P)) | ✗ |
+| Kramer Regina, célibataire | 27 ans en 1906, née à Rawa Ruska ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HT-D489-VRF)) | ✗ |
+| Kramer Regina × Guttmann Fülöp | 26 ans en 1898, née à Dunaszerdahely | ✗ |
+| Kramer Adolf × Weidlinger Janka, vinaigrier à Bia | 37 ans en octobre 1904, donc né vers 1867 | ✗ |
+| Kramer Regina, † 21.4.1915 à 50 ans (Kozma 43/21/40) | **acte retrouvé le 2 janvier 2027** en lisant les images du registre non indexé du Vᵉ : fille de **Kramer Dávid** et de **Hoch Rozália**, V. Falk Miksa u. 17 ([fiche](../../actes/archives-web/familysearch/Kramer_Regina_deces_1915-04-21_civil.md)) | ✗ |
+| Kramer Regina × Lévai Lajos | **acte lu sur l'image le 2.1.2027** : leur fille Margit, 26 ans, habitait **Zenta (Bács-Bodrog)** ; le père est dit *néhai*, **la mère non — elle vivait encore** ([fiche](../../actes/archives-web/familysearch/Levai_Margit_deces_1924-06-29_civil.md)) | [?] seule candidate restante |
+
+**Registres lus sans résultat pour Regi** (décès de Budapest, 19-28 avril 1915, images non indexées) : **VI.** film 004430662, images 822-830 (actes 781-834) ; **IX.** film 004429749, images 277-285 (actes 1183-1230) ; **V.** film 004429774, images 165-169 (actes 211-238) — c'est là qu'est l'acte 222 ci-dessus.
+
+**Il ne reste donc qu'une candidate**, la mère de Lévai Margit. Recherché sans résultat le 2 janvier 2027 : le mariage Lévai Lajos × Kramer Regina, la naissance de Margit (1898) et le décès de la mère ne sont pas dans l'index FamilySearch ; seul l'acte de décès de Margit l'est. Rien non plus dans Arcanum, à l'OSZK ni dans les bases d'archives de Hungaricana.
+
+Le cimetière de Kozma n'a aucun Kramer Adolf né vers 1881. La naissance de **Sámuel** (13.2.1869) manque aussi au registre de Szered : aucun Kramer entre 1867 et août 1869.
+
 ## Récapitulatif corrigé du devenir des 7 enfants Krámer Ujlak
 
 | # | Enfant | Né | Devenir | Statut |
 |---|---|---|---|---|
-| 1 | **Netti** | 7.5.1865 | ⚭ **Altmann Hermann (Ármin)**, Ujlak, 17.12.1891 ; très probablement « Altmann Árminné Kramer Anna » †27.2.1924 (Kozma 41/33/37) | ✅ [mariage](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) ; ◐ décès |
-| 2 | **Regi** | 5.3.1867 | inconnu (NON = Krámer Róza, qui est Sali) | ❌ hypothèse réfutée le 1.1.2027 |
+| 1 | **Netti** | 7.5.1865 | ⚭ **Altmann Hermann (Ármin)**, Ujlak, 17.12.1891 ; = « Altmann Árminné Kramer Anna » †27.2.1924 (Kozma 41/33/37) | ✅ [mariage](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) ; ✅ [décès](../../actes/archives-web/familysearch/Kramer_Netti_Anna_deces_1924-02-27_civil.md) |
+| 2 | **Regi** | 5.3.1867 | inconnu ; sept Regina de Budapest écartées sur acte, une candidate restante | ❌ hypothèses réfutées les 1.1 et 2.1.2027 |
 | 3 | **Sigmund/Zsigmond** ⭐ | 24.12.1871 | = notre Zsigmond †16.5.1928 (Kozma 15/31/20) | ✅ acte civil 1928 |
 | 4 | **Sali** | 15.7.1873 | = Perlhäfter Fábiánné Kramer Róza / Rozália †20.12.1933 (Kozma 38/B/59/7) | ✅ [premier mariage, 1898](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md) ; [acte de mariage 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
 | 5 | **Julie** | 1.1.1877 | = Frank Mórné Krámer Júlia †21.10.1962 (Kozma 38/D/33/26) | ✅ Kozma + faire-part |
 | 6 | **Isák** | 11.12.1878 | inconnu (NON = Krämer Izsák Hoffmann †1957) ; **presque certainement Krammer Izsák de Szeged**, déporté en 1944 | ◐ [presque certain](isak-kramer-szeged-piste-2027-01-02.md) |
-| 7 | **Adolf** | 12.8.1881 | inconnu (NON = Krámer Ármin Deutsch †1927) | ❌ hypothèse réfutée par acte civil |
+| 7 | **Adolf** | 12.8.1881 | **[◐] très probablement l'Adolf Kramer né en 1881 à Nyitraújlak, de Levoča**, marié à Johanna Elefant, déporté le 29.5.1942 ; trois fils morts à Auschwitz (NON = Krámer Ármin Deutsch †1927) | ◐ [note du 2.1.2027](adolf-kramer-levoca-2027-01-02.md) |
 
-→ **État au 2 janvier 2027 : 5 enfants sur 8 identifiés à l'âge adulte** : Netti, Sámuel (né en 1869, absent de ce tableau), Zsigmond, Róza/Sali, Júlia. Isák l'est presque certainement. Regi et Adolf restent inconnus.
+→ **État au 2 janvier 2027, en fin de journée : 5 enfants sur 8 prouvés à l'âge adulte** — Netti, Sámuel (né en 1869, absent de ce tableau), Zsigmond, Róza/Sali, Júlia — **et 2 de plus très probables** : Isák, à Szeged, et Adolf, à Levoča. **Seule Regi reste inconnue.**
 
 ## Bonus — confirmation indépendante
 
@@ -101,8 +123,9 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 
 ### Pour Adolf 1881 Ujlak
 
+- ⭐ **2 janvier 2027** : [Adolf Kramer de Levoča, déporté en 1942](adolf-kramer-levoca-2027-01-02.md) — identification très probable, à confirmer par l'index JewishGen du recensement de 1930
 - Slovenský národný archív Nitra : matricules juifs Ujlak post-1900
-- Recensements Tchécoslovaquie 1921, 1930
+- Štátny archív v Levoči : état civil juif et registres des habitants
 - Listes électorales Ujlak 1925-1938
 - Cimetière juif Veľké Zálužie
 

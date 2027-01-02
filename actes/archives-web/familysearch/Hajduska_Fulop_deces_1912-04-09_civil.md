@@ -1,6 +1,6 @@
 # Décès de Hajduska Fülöp, Baja, 9 avril 1912
 
-**Statut : [✓] c'est le père d'Arthur, de Berta et de Zsófia Hajduska**, donc le grand-père maternel d'Ödön Majoros.
+**Statut : [✓ A · 5/5] c'est le père d'Arthur, de Berta et de Zsófia Hajduska**, donc le grand-père maternel d'Ödön Majoros.
 
 | Champ | Lecture sur l'image |
 |---|---|
@@ -21,14 +21,36 @@ FamilySearch : index [`1:1:6JYP-2778`](https://www.familysearch.org/ark:/61903/1
 
 ## Pourquoi c'est le père de Zsófia
 
+**[✓] La preuve directe** : son [faire-part](../oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md) du 10 avril 1912 range « Montag Józsefné, née Hajduska Zsófia » parmi ses enfants, et Montag József parmi ses gendres. La maison mortuaire est à la même adresse que dans l'acte. Les indices suivants avaient mené au même résultat.
+
 1. **Le déclarant est son fils Arthur, de Budapest.** L'acte de décès d'Arthur (Budapest II., 4 octobre 1917, n° 1580 [lecture incertaine], [image](https://www.familysearch.org/ark:/61903/3:1:S3HY-6P4W-X58)) le dit fils de feu Hajduska Fülöp et de feue Weinberger Nóra. Les deux parents sont bien morts avant lui, en 1912 et en 1910.
 2. **Le faire-part d'Arthur** (*Pesti Hírlap*, 6 octobre 1917) cite parmi ses sœurs « Montag Józsefné » née Hajduska Zsófia, et Berta.
 3. **L'acte de décès de Berta** (Budapest XIV., 26 juillet 1949, n° 684, 90 ans, [image](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94V-QZXG)) la dit fille de feu Hajduska Fülöp et de feue **Beer Jozefa**.
 
-Zsófia porte le même nom de naissance que ces deux enfants de Fülöp. Aucun acte ne nomme encore ses parents directement.
+Le faire-part donne 75 ans révolus et le 10 avril à 1 heure du matin ; l'acte, 77 ans et le 9 avril à midi. On garde ici la date de l'acte.
 
 ![Acte 684](../../Hajduska_Berta_deces_1949-07-26_Budapest_XIV_acte684.jpg)
 
-## Et sa mère ?
+## Ses parents
 
-**Beer Jozefa [◐].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa.
+**Benő, son père [◐ A · 4/5].** Seul l'acte de Fülöp le dit directement. L'[acte de Mór](Hajduska_Mor_deces_1910-03-26_civil.md), son frère presque certain, mort en 1910 à la même adresse, nomme aussi Hajduska Benő. Ce Benő est probablement le **Benjamin Hajduska** recensé à Topolya en 1828 **[◐ A · 3/5]** ([note](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
+
+**Sári Scheffer, sa mère [◐ A · 3/5].** L'acte de Mór nomme une autre femme, Katalin Fischer. Ce serait la première épouse de Benő.
+
+## Et la mère de Zsófia ?
+
+**Beer Jozefa [◐ A · 3/5].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa. Le faire-part ne nomme pas les mères.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Fülöp Hajduska meurt à Baja le 9.4.1912 | état civil, Baja, n° 158, lu sur l'image | A | **4/5** | acte direct, mais le faire-part dit le 10 à 1 heure du matin |
+| Il est né entre 1834 et 1837 | le même acte (77 ans) ; faire-part (75 ans révolus) | A | **4/5** | âges déclarés, proches mais différents |
+| Il est le père d'Arthur et de Berta | actes de décès de 1917 et de 1949, lus sur l'image ; faire-part de 1912 | A | **5/5** | les deux actes le nomment, et Arthur déclare sa mort |
+| Il est le père de Zsófia | faire-part de 1912, lu sur l'image ; faire-part d'Arthur, 1917 (extrait) | B | **5/5** | la famille la nomme parmi ses enfants, avec son mari József Montag |
+| Benő Hajduska est son père | le même acte ; acte de Mór, 1910 | A | **4/5** | un seul acte le dit, de seconde main ; celui de Mór va dans le même sens |
+| Sári Scheffer est sa mère | le même acte | A | **3/5** | un seul acte, de seconde main ; celui de Mór nomme une autre femme |
+| Jozefa Beer est la mère de Zsófia | acte de décès de Berta, 1949 | A | **3/5** | vrai pour Berta ; déduit pour Zsófia, d'âge voisin |

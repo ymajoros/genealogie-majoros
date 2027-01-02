@@ -25,18 +25,30 @@
 
 ## Ce que l'acte établit
 
-1. **[✓] Les parents de Jozefa : Braun Sámuel et Porész Juliánna**, tous deux morts avant le 11 novembre 1925. C'est une génération de plus, et la première fois que nous remontons au-dessus du couple Ármin × Jozefa.
-2. **[✓] C'est bien notre Jozefa.** La déclarante signe « Perlhefterné » : c'est sa fille Róza (Sali), [remariée en 1920 à Perlhäfter Fábián](Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md). La date et l'âge sont ceux de la tombe de Kozma utca (40/66/20).
+1. **[◐ A · 3/5] Les parents de Jozefa : Braun Sámuel et Porész Juliánna** (« Braun » et « Juliánna » valent 4/5, « Sámuel » et « Porész » 3/5), tous deux morts avant le 11 novembre 1925. C'est une génération de plus, et la première fois que nous remontons au-dessus du couple Ármin × Jozefa.
+2. **[✓ A · 5/5] C'est bien notre Jozefa.** La déclarante signe « Perlhefterné » : c'est sa fille Róza (Sali), [remariée en 1920 à Perlhäfter Fábián](Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md). La date et l'âge sont ceux de la tombe de Kozma utca (40/66/20).
 3. **Braun, et non Brunn.** L'acte écrit Braun, comme les sept naissances d'Ujlak et les actes de mariage de ses enfants. « Brunn » ne vient que de notre lecture de l'[acte de décès de Zsigmond](Kramer_Zsigmond_dec_1928_civil.md).
 4. **Née vers 1840**, d'après l'âge déclaré. L'acte ne dit pas où ; son [mariage de 1863](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md) la dit de **Sempte** (Schintau).
 
 ## Ce qui reste incertain
 
-- **[?] Le nom « Porész ».** Il est lisible, mais rare. Ce peut être une déformation de *Porges* ou *Porgesz*, nom juif attesté dans les registres slovaques. Les recherches dans l'index avec ces deux formes n'ont donné aucune Juliánna mariée à un Braun Sámuel. Le nom ne se trouve pas non plus dans les registres de Galánta, lus page à page.
-- **[◐] « Sámuel » serait Salamon.** À Sempte, le couple s'appelle **Salamon et Julie Braun**. Voir [les Braun de Sempte](Braun_de_Schintau_Sempte_1825-1893.md).
+- **[◐ A · 3/5] Le nom « Porész ».** Il est lisible, mais rare. Ce peut être une déformation de *Porges* ou *Porgesz*, nom juif attesté dans les registres slovaques. Les recherches dans l'index avec ces deux formes n'ont donné aucune Juliánna mariée à un Braun Sámuel. Le nom ne se trouve pas non plus dans les registres de Galánta, lus page à page.
+- **[◐ A · 3/5] « Sámuel » serait Salamon.** À Sempte, le couple s'appelle **Salamon et Julie Braun**. Voir [les Braun de Sempte](Braun_de_Schintau_Sempte_1825-1893.md).
 - **[?] Les prénoms.** Sámuel (né en 1869) et Júlia (née en 1877) portent ceux de ces grands-parents. Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort : Braun Sámuel serait alors mort avant 1869 et Juliánna avant 1877. Or Salamon Braun meurt en 1861 et Julie en décembre 1873.
 
 ## Piste
 
 - ✅ Le **mariage d'Ármin et de Jozefa** est trouvé : [23 novembre 1863, à Sempte](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
 - ~~Nagymácséd~~ : nous pensions que sa famille en venait, parce que son fils Sámuel y a pris femme, une [Braun Gizella](Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Elle vient de Sempte, à une dizaine de kilomètres.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Kramer Árminné, née Braun Jozefin, meurt à Budapest IX. le 10.11.1925, à 85 ans | état civil, acte n° 3651, lu sur l'image | A | **5/5** | acte direct, déclaré par sa fille |
+| C'est la femme de notre Ármin | même acte ; tombe de Kozma utca 40/66/20 | A | **5/5** | la déclarante est sa fille Róza ; la date et l'âge sont ceux de la tombe |
+| Sa mère se prénommait Juliánna | même acte ; « Julie » à Sempte | A | **4/5** | dit par une petite-fille, mais concordant avec les registres |
+| Son père se prénommait Sámuel | même acte | A | **3/5** | dit par une petite-fille, 64 ans après la mort probable de ce père ; les registres disent *Salamon* |
+| Sa mère était née « Porész » | même acte | A | **3/5** | lisible, mais un seul acte le dit, et la graphie n'est retrouvée nulle part ailleurs chez des Juifs |

@@ -27,10 +27,18 @@
 
 1. **[✓] Netti est bien « Altmann Árminné Kramer Anna »**, de la tombe de Kozma utca (41/33/37). Les parents et le mari sont les siens ([mariage de 1891](Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md)), et la commune de rattachement est celle où elle est née. L'identification n'était que probable.
 2. **[✓] Elle est morte avant sa mère.** Jozefa meurt le 10 novembre 1925. L'acte ne met *néhai* que devant le nom du père, ce qui concorde.
-3. **[✓] Son mari était déjà mort.** Cela renforce la piste de l'**Altmann Hermann** mort le 11 novembre 1918 et enterré à Kozma (43/51/9).
+3. **[✓] Son mari était déjà mort.** Il est mort le 10 novembre 1918, à la même rue ([acte](Altmann_Armin_deces_1918-11-10_civil.md)).
 4. **[✓] La famille était restée rattachée à Nyitraújlak.** Netti vivait à Budapest depuis trente ans, mais le traité de Trianon avait fait d'elle une citoyenne tchécoslovaque. La même chose a pu arriver à ses frères et sœurs.
 5. **L'âge est faux d'un an** : née le 7 mai 1865, elle avait 58 ans.
 
-## Piste
+## Sources et certitude
 
-- **Décès d'Altmann Hermann ou Ármin**, 11 novembre 1918 : son acte dirait s'il était le mari de Netti.
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| « Özv. Altmann Árminné Krammer Anna » meurt le 27 février 1924 | acte civil n° 1009, Budapest IX., image `3:1:S3HY-6FF4-9R` lue | A | 5/5 | acte direct, lu sur l'image ; registre non indexé |
+| C'est Netti, née à Ujlak le 7 mai 1865 | le même acte : parents Krammer Ármin et Braun Jozefin, mari Altmann Ármin, rattachement à **Nyitraújlak** | A | 5/5 | quatre éléments concordent avec son [mariage de 1891](Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) ; aucun autre candidat |
+| Son père était mort, sa mère vivante en février 1924 | le même acte : *néhai* devant le père seul | A | 4/5 | information de seconde main, mais conforme à la mort de Jozefa en novembre 1925 |
+| Elle repose à Kozma utca, 41/33/37 | base du cimetière de Budapest, fiche 95773 | B | 5/5 | nom, date et qualité de veuve concordent avec l'acte |
+| Elle avait 57 ans | le même acte | A | 0/5 | âge déclaré faux d'un an : elle en avait 58 |

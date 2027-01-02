@@ -43,3 +43,17 @@ Lecture sûre.
   - **Netti**, née vers 1837, morte le 23 juin 1909, épouse de Haufmán Ede ;
   - **Szerén**, née vers 1872, morte le 7 juillet 1901 à Miskolc, épouse de Schvarcz Ede.
 - **Témoignage** : Michel a-t-il entendu parler d'une « tante Júlia » ou d'une famille Frank à Pozsonyi út ?
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Frank Mórné Kramer Júlia meurt le 21 octobre 1962 | acte n° 1211, image `3:1:33SQ-GPBX-9MFY` lue en haute définition | A | 5/5 | acte direct, lu sur l'image |
+| Elle est née à Nyitra-Ujlak le 1er janvier 1877, fille d'Ármin et de Braun Jozefa | le même acte | A | 5/5 | date, lieu et parents sont ceux de Julie au [registre d'Ujlak](ujlak-nyitra-fratrie-kramer/README.md) |
+| Elle habitait Pozsonyi út 3, l'immeuble d'Ödön et de Mária Majoros | le même acte | A | 5/5 | domicile déclaré ; la même adresse revient en 1937, 1948 et 1966 |
+| Elle vivait dans le même foyer que les Majoros | le même acte, qui ne donne pas l'appartement | A | 3/5 | même immeuble prouvé, même logement seulement probable |
+| Elle a épousé Frank Mór à Budapest en 1900 | le même acte (lieu et année du mariage) | A | 4/5 | de seconde main ; l'acte de mariage reste introuvable dans les registres accessibles |
+| Son mari est Frank Móricz, mort le 1er octobre 1933 | [son acte de décès](Frank_Moricz_deces_1933-10-01_civil.md) : épouse Kramer Júlia, signant « Frank Mórné » | A | 4/5 | faisceau serré, mais cet acte ne donne ni parents ni âge de l'épouse |
+| Le couple n'a pas eu d'enfants | recherches dans la collection 1452460 et en plein texte | C | 1/5 | l'index de Budapest est partiel : ne pas trouver ne prouve rien |
