@@ -98,14 +98,14 @@ Sur la même page (CSOM_Tan_23 p.305) apparaissent :
 
 → **Lőwinger Zsófia** (probable sœur de Paula) × **Krammer Izsák** : 2 sœurs Lőwinger ont épousé 2 Krämer/Krammer à Szeged.
 
-> **Mise à jour du 2 janvier 2027.** L'[acte de décès de György](../../actes/archives-web/familysearch/Kramer_Gyorgy_deces_1924-01-22_Szeged_civil.md) (Szeged, 1924), fils de Kramer **Izsák**, nomme sa mère Lőwinger **Paula**. La liste de déportation de Szeged donne 1886 à la femme d'Izsák, l'année de naissance de Paula, et ne cite aucun Ignác. Les deux couples n'en font donc presque certainement qu'un : « Ignác » est Izsák. Voir la [piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md).
+> **Mise à jour du 2 janvier 2027.** L'[acte de décès de György](../../actes/archives-web/familysearch/Kramer_Gyorgy_deces_1924-01-22_Szeged_civil.md) (Szeged, 1924), fils de Kramer **Izsák**, nomme sa mère Lőwinger **Paula**. La liste de déportation de Szeged donne 1886 à la femme d'Izsák, l'année de naissance de Paula, et ne cite aucun Ignác. L'[acte de naissance de Zoltán](../../actes/archives-web/familysearch/Kramer_Zoltan_naissance_1910-12-07_civil.md) (Budapest, 1910) nomme sa mère Lőwinger **Jozefa**. Les deux couples n'en font donc qu'un : « Ignác » est Izsák, et le prénom Zsófia est une erreur du livre mémorial. Voir la [piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md).
 
 ### Lien avec notre famille ?
 
 ⚠️ **Inconcluant** :
 - Le **côté maternel** (Lőwinger) est de Nyitraújlak — donc cousins de la communauté juive Lőwinger d'Ujlak, pas nécessairement Krámer
 - Le **mari Krämer Ignác** : origine non documentée. Possible parent éloigné de notre Ármin.
-- ~~Notre Isák Krámer 1878 (Kozma id 242276) ≠ Krammer Izsák Szeged 1878~~ : **objection retirée le 2 janvier 2027**. Elle supposait que notre Isák était l'époux de Hoffmann Mindel, ce qui est réfuté. Le Krammer Izsák de Szeged redevient un candidat sérieux, non prouvé : voir [la piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md).
+- ~~Notre Isák Krámer 1878 (Kozma id 242276) ≠ Krammer Izsák Szeged 1878~~ : **objection retirée le 2 janvier 2027**. Elle supposait que notre Isák était l'époux de Hoffmann Mindel, ce qui est réfuté. Le Krammer Izsák de Szeged est presque certainement notre Isák : voir [la piste de Szeged](isak-kramer-szeged-piste-2027-01-02.md).
 
 ### Action
 

@@ -16,4 +16,4 @@
 
 - **[✓]** La mère s'appelle **Paula**. L'index FamilySearch a lu « Gyula », un prénom d'homme, à cause de la surcharge.
 - L'acte ne dit ni le lieu de naissance des parents, ni leur âge.
-- Le livre mémorial de Szeged cite une seule Paula née Lőwinger parmi les Kramer : Paula Jozefina, née à **Nyitraújlak** le 16 décembre 1886. La liste de déportation donne justement **1886** pour la femme d'Izsák. Voir la [piste de Szeged](../../../docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md).
+- Le livre mémorial de Szeged cite une seule Paula née Lőwinger parmi les Kramer : Paula Jozefina, née à **Nyitraújlak** le 16 décembre 1886. La liste de déportation donne justement **1886** pour la femme d'Izsák, et l'[acte de naissance de Zoltán](Kramer_Zoltan_naissance_1910-12-07_civil.md), frère de György, l'appelle Jozefa. Voir la [piste de Szeged](../../../docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md).
