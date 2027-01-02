@@ -5,6 +5,8 @@
 **Auteur** : Michel Majoros
 **Date de capture** : 2026-04-19
 
+> Les documents liés à cette page ont été lus le 2 janvier 2027 : le rapport de Germaine Geelens de l'été 1919 et la version du colonel Glovackis. Résumé et comparaison : [Jurgis, les sources d'époque](Smolskis_Jurgis_sources_d_epoque.md#la-mort-juillet-1919).
+
 ---
 
 ## Mémoire balte
