@@ -1,4 +1,4 @@
-# Archives de Voïvodine : demande sur Zenta, Kula et Újvidék, brouillon
+# Archives de Voïvodine : demande sur Zenta, Kula, Topolya et Újvidék, brouillon
 
 **Statut : brouillon. Rien n'a été envoyé.** Dépôt public : les données du demandeur restent entre crochets. Le texte serbe est à faire relire par une personne de langue serbe avant l'envoi.
 
@@ -24,7 +24,7 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 > **Архив Војводине**
 > Жарка Васиљевића 2А, 21101 Нови Сад
 >
-> **Предмет: Захтев за истраживање података о пореклу породице – Ф. 402, Збирка матичних књига Војводине, јеврејска вероисповест (Сента, Кула, Нови Сад, Суботица)**
+> **Предмет: Захтев за истраживање података о пореклу породице – Ф. 402, Збирка матичних књига Војводине, јеврејска вероисповест (Сента, Кула, Бачка Топола, Нови Сад, Суботица)**
 >
 > Поштовани,
 >
@@ -39,12 +39,12 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 >
 > **2. Венчање – период од 1880. до 1884. године**
 > Montag József и Hajduska (Heiduska, Hajduschka) Zsófia
-> Могућа места: Сента, Кула, Нови Сад, Суботица
+> Могућа места: Сента, Кула, Бачка Топола, Нови Сад, Суботица
 > Венчање није уписано у јеврејским матичним књигама у Баји од 1881. до почетка 1884. године.
 >
 > **3. Рођење – Hajduska Zsófia, период од 1857. до 1862. године**
 > Отац: Hajduska Fülöp (Philipp), трговац; мајка: вероватно Beer Jozefa
-> Могућа места: Кула, Нови Сад, Сента
+> Могућа места: Кула, Бачка Топола, Нови Сад, Сента
 > Молим Вас да у истим књигама проверите и рођење њених сестара: Berta и Cilli (Cäcilia).
 >
 > **4. Рођење – Montag József, период од 1859. до 1863. године**
@@ -52,7 +52,7 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 > Могуће место: Сента
 >
 > Пре почетка истраживања молим Вас да ми одговорите на следећа питања:
-> – да ли су у фонду Ф. 402 сачуване јеврејске матичне књиге за Сенту, Кулу, Нови Сад и Суботицу, и за које године;
+> – да ли су у фонду Ф. 402 сачуване јеврејске матичне књиге за Сенту, Кулу, Бачку Тополу, Нови Сад и Суботицу, и за које године;
 > – ако нису, да ли знате где се чувају први примерци;
 > – колика је цена истраживања и дигиталних копија, колики је рок и како се плаћа из иностранства;
 > – да ли је потребно попунити посебан образац или приложити доказ о сродству.
@@ -72,7 +72,7 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 > **Archives de Voïvodine**
 > Žarka Vasiljevića 2A, 21101 Novi Sad
 >
-> **Objet : demande de recherche généalogique – F.402, Collection des registres de Voïvodine, culte israélite (Senta, Kula, Novi Sad, Subotica)**
+> **Objet : demande de recherche généalogique – F.402, Collection des registres de Voïvodine, culte israélite (Senta, Kula, Bačka Topola, Novi Sad, Subotica)**
 >
 > Madame, Monsieur,
 >
@@ -87,12 +87,12 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 >
 > **2. Mariage – de 1880 à 1884**
 > Montag József et Hajduska (Heiduska, Hajduschka) Zsófia
-> Lieux possibles : Senta, Kula, Novi Sad, Subotica
+> Lieux possibles : Senta, Kula, Bačka Topola, Novi Sad, Subotica
 > Le mariage n'est pas inscrit dans les registres israélites de Baja de 1881 au début de 1884.
 >
 > **3. Naissance – Hajduska Zsófia, de 1857 à 1862**
 > Père : Hajduska Fülöp (Philipp), marchand ; mère : probablement Beer Jozefa
-> Lieux possibles : Kula, Novi Sad, Senta
+> Lieux possibles : Kula, Bačka Topola, Novi Sad, Senta
 > Merci de vérifier aussi, dans les mêmes livres, la naissance de ses sœurs Berta et Cilli (Cäcilia).
 >
 > **4. Naissance – Montag József, de 1859 à 1863**
@@ -100,7 +100,7 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 > Lieu possible : Senta
 >
 > Avant toute recherche, pourriez-vous me dire :
-> – si le fonds F.402 conserve les registres israélites de Senta, Kula, Novi Sad et Subotica, et pour quelles années ;
+> – si le fonds F.402 conserve les registres israélites de Senta, Kula, Bačka Topola, Novi Sad et Subotica, et pour quelles années ;
 > – sinon, où se trouvent les premiers exemplaires ;
 > – le prix de la recherche et des copies numériques, le délai et le mode de paiement depuis l'étranger ;
 > – s'il faut remplir un formulaire ou joindre une preuve de parenté.
@@ -116,6 +116,7 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 
 ## À adapter avant l'envoi
 
+- **Pourquoi Topolya** (Bačka Topola) : un Benjamin Hajduska, probablement le grand-père de Zsófia, y vit en 1828 ([note](recensement-1828-montag-hajduska-2027-01-02.md)).
 - **Lien de parenté** : Ödön est l'**arrière-grand-père** de Yannick et le **grand-père** de Michel. La lettre est écrite pour Yannick (*прадеда*) ; pour Michel, mettre *деда*.
 - **Preuves de parenté** : ne les joindre que si les Archives les demandent.
 - **Zenta d'abord** : les Archives de Zenta (Istorijski arhiv Senta) gardent le testament de 1900. L'inventaire de 2012 n'y signale pas les registres israélites de la ville, mais une question courte peut partir en même temps.

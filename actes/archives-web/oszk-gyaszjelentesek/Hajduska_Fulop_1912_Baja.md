@@ -35,7 +35,7 @@ L'adresse est celle de l'[acte de décès](../familysearch/Hajduska_Fulop_deces_
 1. **[✓] Zsófia est la fille de Fülöp.** Jusqu'ici, on le déduisait de sa parenté avec Berta et Arthur.
 2. **[✓] József vivait encore en avril 1912**, quatre mois avant sa mort.
 3. **[✓] Cinq enfants**, les mêmes que dans l'arbre FamilySearch. Deux mariages sont nouveaux : **Cilli** avec Baron Herman, mort avant 1912, et **Béla** avec Korn Róza.
-4. **[✓] Fülöp avait une sœur, Katalin**, veuve Rosenberg, et très probablement un frère, **Mór [◐]**, mort avant 1912.
+4. **[✓] Fülöp avait une sœur, Katalin**, veuve Rosenberg, et un frère, **Mór [◐ A · 4/5]**, mort à Baja le 26 mars 1910 ([acte](../familysearch/Hajduska_Mor_deces_1910-03-26_civil.md)).
 5. **Le « René » et le Lefkovits du faire-part de 1917 ne sont pas ici.** « René » est peut-être une mauvaise lecture automatique de « Béla » [?].
 
 **Ce qu'il ne dit pas** : le nom de la mère. Pour Zsófia, Beer Jozefa reste **[◐]**.

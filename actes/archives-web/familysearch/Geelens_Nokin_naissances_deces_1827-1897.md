@@ -11,6 +11,19 @@ Les grands-parents paternels de Germaine Geelens, [mariés](Geelens_Nokin_mariag
 
 ## Ce que les actes établissent
 
-1. **[✓] Marie Nokin est morte en 1897, pas en 1892.** Geneanet (`fgssoc`) donnait le bon jour et la mauvaise année. 1892 est l'année où meurt son mari.
-2. **[✓] Mathieu Joseph déclare la mort de sa mère** : « Joseph Geelens », commissionnaire en draperie, 41 ans, fils. L'autre déclarant est un neveu, Hubert Deby, employé à Ensival.
+1. **[✓ A · 5/5] Marie Nokin est morte en 1897, pas en 1892.** Geneanet (`fgssoc`) donnait le bon jour et la mauvaise année. 1892 est l'année où meurt son mari.
+2. **[✓ A · 5/5] Mathieu Joseph déclare la mort de sa mère** : « Joseph Geelens », commissionnaire en draperie, 41 ans, fils. L'autre déclarant est un neveu, Hubert Deby, employé à Ensival.
 3. **Une petite incohérence à Aubel.** L'acte de naissance de Mathias porte la date du 25, mais dit l'enfant né « hier le vingt cinq ». Il a sans doute été dressé le 26. La marge et l'acte de mariage confirment le 25. La fin de l'acte n'a pas été lue.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Mathias naît à Aubel, fils de Mathias Geelens et de Jeanne Marie Fryns | naissance n° 13 de 1827 | A | **5/5** | acte direct ; les parents sont les mêmes au mariage et au décès |
+| Il naît le 25.2.1827 | le même acte ; mariage de 1854 | A | **4/5** | l'acte se contredit d'un jour, et sa fin n'a pas été lue |
+| Marie naît à Verviers le 24.11.1827, fille de Joseph Nokin et de Jeanneton Guyot | naissance n° 651 de 1827 | A | **5/5** | acte direct, confirmé par le mariage |
+| Mathias meurt le 9.5.1892 | décès n° 371 de 1892 | A | **5/5** | acte direct, rappelé au mariage de Maria en 1893 |
+| Marie meurt le 19.4.1897 | décès n° 281 de 1897 | A | **5/5** | acte direct, déclaré par son fils ; en 1893, elle est présente au mariage de Maria |
+| Marie meurt en 1892 | arbre Geneanet `fgssoc` | E | **0/5** | écarté par son acte de décès |
