@@ -8,7 +8,7 @@
 - **FamilySearch**, film 004628634 :
   - Inv. 1993 (mariages 1863-1877), image 4 sur 23 : [`3:1:939F-YXSD-K2`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-K2)
   - Inv. 1991 (mariages 1840-1895), image 29 sur 165 : [`3:1:939F-YXS6-6G`](https://www.familysearch.org/ark:/61903/3:1:939F-YXS6-6G)
-- Lu sur les deux images le 2 janvier 2027. L'image ci-dessus réunit deux captures, à remplacer par les pages complètes.
+- Lu sur les deux images le 2 janvier 2027. L'image ci-dessus réunit les deux pages complètes.
 
 ## Transcription
 

@@ -4,7 +4,7 @@
 
 - **Registre** : Budapest, IXᵉ arrondissement, duplicata (*halotti anyakönyvi másodpéldány*), décès de juin à décembre 1925, acte n° **3651**
 - **FamilySearch** : image [`3:1:S3HT-DTZ3-BLY`](https://www.familysearch.org/ark:/61903/3:1:S3HT-DTZ3-BLY), film 004429751, image 500 sur 660. L'index ne trouve pas cet acte : il a été cherché par la date.
-- Lu sur l'image le 2 janvier 2027. L'image ci-dessus est une capture recadrée, à remplacer par la page complète.
+- Lu sur l'image le 2 janvier 2027. C'est le 4ᵉ acte de la page.
 
 ## Transcription
 

@@ -10,7 +10,7 @@ Trouvé et lu sur l'image le 2 janvier 2027. L'acte n'est pas indexé sur Family
 - **ARK image** : [`3:1:S3HY-D1Z7-NQX`](https://www.familysearch.org/ark:/61903/3:1:S3HY-D1Z7-NQX) (film 4429775, image 115 ; image 360 sur 590 du volume « 1898 (jan) »)
 - Second exemplaire du registre, recopié vers 1950 : les signatures sont des copies (*s. k.*), pas des autographes
 - Archive d'origine : Budapest Főváros Levéltára
-- Image locale : captures d'écran recadrées, à remplacer par l'image complète
+- Image locale : page complète ; c'est le 3ᵉ acte
 
 ## Lecture
 
