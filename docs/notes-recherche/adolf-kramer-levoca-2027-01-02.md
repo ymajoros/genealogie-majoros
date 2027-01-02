@@ -68,3 +68,16 @@ Si Adolf avait un fils né en janvier 1912, il s'est marié vers 1910-1911, à t
 2. ⭐ **Slovakiana**, feuilles de recensement 1930/1939/1940 numérisées ([slovakiana.sk](https://www.slovakiana.sk/scitacie-harky)) : classées par commune, rue et maison, **sans index des noms** — Levoča compte 5 071 feuilles. Utilisable seulement avec une adresse, que le point 1 donnerait.
 3. **Štátny archív v Levoči** : état civil juif de Levoča et registres des habitants ; **Štátny archív v Nitre** pour Nyitraújlak après 1895.
 4. Le **mariage Kramer × Elefant**, vers 1910-1911, sans doute dans le Spiš.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Un Adolf Kramer né en 1881 à Nyitraújlak est déporté de Spišská Nová Ves vers Izbica le 29 mai 1942 | [Yad Vashem 5354404](https://collections.yadvashem.org/en/names/5354404), d'après les listes de transport slovaques | C | 4/5 | lecture indirecte d'une liste officielle d'époque, non vue sur l'image |
+| Cet homme est notre Adolf, huitième enfant d'Ármin et de Braun Jozefa | le nom, l'année et le village de naissance, rien d'autre | C | 3/5 | **aucun document ne nomme ses parents** ; un homonyme du même village reste concevable |
+| Sa femme est Johanna Elefant, née en 1890, de Poprad | fiches de leurs trois fils à Yad Vashem et à l'USHMM | C | 4/5 | trois fiches indépendantes donnent le même couple ; l'acte de mariage n'est pas retrouvé |
+| Ladislaus (1912), Stefan (1914) et Emmerich (1917) sont leurs fils, morts à Auschwitz en 1942 | Yad Vashem 14923615, 5382882, 5382651 ; USHMM 12504639 | C | 4/5 | deux bases, données de transport concordantes ; images non vues |
+| Olga Kramerová (1909) est leur fille | rapprochement de nom et de lieu | C | 1/5 | ni filiation ni date ne la rattachent au couple |
+| La firme « Kramer Adolf és Fiai » de Nitra est la sienne | presse et annuaires hongrois, extraits Arcanum | B | 0/5 | entreprise de Nitra attestée dès 1914, sans lien avec le boulanger d'Ujlak, et vivante après 1942 |

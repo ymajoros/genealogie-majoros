@@ -21,3 +21,14 @@
 - L'acte ne donne ni le lieu de naissance ni les parents d'Izsák.
 
 Voir la [piste de Szeged](../../../docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md).
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Kramer Zoltán naît à Budapest le 7 décembre 1910, de Kramer Izsák et Lőwinger Jozefa | acte n° 2482, image `3:1:3QS7-894V-S6CF` lue | A | 5/5 | acte direct, déclaré par le père ; registre non indexé |
+| C'est le Krammer Zoltán de Szeged, fils d'Izsák | livre mémorial de Szeged (même nom, même père, même date de naissance) | D | 4/5 | un travail postérieur, mais la date et le prénom du père coïncident exactement |
+| La mère est Lőwinger Paula Jozefina, née à Nyitraújlak le 16 décembre 1886 | cet acte (Jozefa, 23 ans), le [décès de György](Kramer_Gyorgy_deces_1924-01-22_Szeged_civil.md) (Paula) et le livre mémorial | A et D | 4/5 | l'âge concorde au jour près ; la date de naissance ne vient que du livre mémorial |
+| Izsák est notre Isák, né à Ujlak le 11 décembre 1878 | âge de 31 ans révolus au 9 décembre 1910 ; liste de déportation et livre mémorial, qui donnent 1878 | A et D | 4/5 | la fourchette d'âge ne laisse qu'une semaine de jeu autour du 11 décembre 1878, mais **aucun acte ne nomme ses parents** |

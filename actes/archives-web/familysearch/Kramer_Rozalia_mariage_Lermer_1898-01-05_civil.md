@@ -82,3 +82,18 @@ Mariage n° 1495, **11 décembre 1932** ([`3:1:S3HT-DT37-YMM`](https://www.famil
 - **Imre Berényi**, né le 15 octobre 1905 : mariage, enfants, décès.
 - **Lenke**, née en 1901 : mariage ou décès.
 - **Salamon** : acte de décès, Budapest, avril 1916.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Lermer Salamon épouse Kramer Rozália le 5 janvier 1898, Budapest VII. | acte n° 10, image `3:1:S3HY-DT97-3VB` lue | A | 5/5 | acte direct, lu sur l'image ; registre non indexé |
+| C'est Sali, née à Ujlak le 15 juillet 1873, fille d'Ármin et de Braun Jozefa | le même acte (date et lieu de naissance, parents) | A | 5/5 | jour pour jour la Sali du registre de Nyitra, mêmes parents |
+| Ármin et Jozefa vivaient en janvier 1898 | le même acte : aucun parent n'est dit *néhai* | A | 4/5 | argument du silence, confirmé par le mariage de Zsigmond deux mois plus tard |
+| Les neuf enfants sont les leurs | index FamilySearch par parents ; cinq actes lus sur l'image | A et C | 4/5 | les actes lus prouvent cinq enfants ; les quatre autres ne sont vus que dans l'index |
+| Mária Margit (1907) est la fille de Róza | son [mariage de 1933](https://www.familysearch.org/ark:/61903/3:1:S3HT-DRV9-L8S) : mère Kramer Rozália, et même adresse que Róza trois jours avant sa mort | A | 5/5 | nom de la mère et domicile concordent |
+| Mária vivait encore en 1953, sous le nom de Timár | mention marginale du 21 avril 1953 | A | 4/5 | un changement de nom suppose une vivante, mais l'acte ne le dit pas |
+| Imre a survécu à la guerre | mentions marginales de 1938 et du 11 décembre 1945 (nom Berényi) | A | 4/5 | même raisonnement : la mention de 1945 le suppose vivant |
+| Salamon meurt le 11 avril 1916 | base du cimetière de Kozma (*Lerner* Salamon, né en 1873) | B | 3/5 | nom proche et année de naissance exacte ; l'acte civil reste introuvable |
