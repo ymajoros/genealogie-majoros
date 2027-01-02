@@ -11,10 +11,10 @@ acte, dont celle de 1915.
 
 ## Ce qui a changé : elle manque au recensement de 1869
 
-La session « Transcriptions FamilySearch » a lu le **recensement de 1869** de Nyitraújlak
-(état au 31 décembre 1869), maison 54, logement 2 — la maison où Regi est née :
+Le **recensement de 1869** de Nyitraújlak (état au 31 décembre 1869), maison 54, logement 2 — la maison où Regi est née :
 [`3:1:3QSQ-G99V-VFS1`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99V-VFS1), film
-005509921, image 78. Le foyer compte **sept personnes, sept présentes, aucune absente** : Kramer
+005509921, image 78 — a été lu sur image et transcrit dans
+[la fiche du recensement](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md). Le foyer compte **sept personnes, sept présentes, aucune absente** : Kramer
 Herman (1833, maître boulanger), sa femme Pepi (1842), Neti (1863 [*sic*, pour 1865]), Salamon
 (1869, c'est-à-dire Sámuel), et une servante.
 
@@ -22,7 +22,10 @@ Herman (1833, maître boulanger), sa femme Pepi (1842), Neti (1863 [*sic*, pour 
 déclare explicitement zéro absent. L'explication la plus simple est qu'elle est **morte entre
 mars 1867 et décembre 1869**, à moins de trois ans.
 
-**[◐ A · 3/5]** : une absence n'est pas une preuve. Elle pourrait avoir été placée chez des
+**[◐ A · 3/5]** : une absence n'est pas une preuve. Une réserve de plus : **la colonne des
+remarques de son acte de naissance ne signale aucun décès**, alors que ces registres portaient
+parfois la mention. Elle ne l'a pas toujours, loin de là, et son silence ne prouve rien non
+plus — mais il empêche de monter au-dessus de 3/5. Elle pourrait avoir été placée chez des
 parents sans que la feuille le dise, ou avoir été oubliée. Mais le foyer est petit, le compte est
 bouclé, et aucune trace d'elle n'apparaît ensuite nulle part.
 
@@ -72,6 +75,6 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../SOURCES-ET-CERTITUDE.md).
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
 | Regi naît à Ujlak le 5 mars 1867, fille d'Ármin et de Jozefa | acte du registre juif de Nyitra, image lue | A | 5/5 | acte direct, parents nommés |
-| Elle n'est pas au foyer de ses parents fin 1869 | recensement de 1869, image lue par la session « Transcriptions FamilySearch » | A | 4/5 | le document est sûr ; il est lu par une autre session et pas encore dans le dépôt |
-| **Elle est morte entre mars 1867 et décembre 1869** | la même absence, dans une feuille qui déclare zéro absent | A | **3/5** | une absence n'est pas une preuve : l'acte de décès reste à trouver |
+| Elle n'est pas au foyer de ses parents fin 1869 | [recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md), image lue | A | 5/5 | le foyer est identifié par les prénoms, le village, le métier et le n° 54 ; sept présents, aucun absent |
+| **Elle est morte entre mars 1867 et décembre 1869** | la même absence, dans une feuille qui déclare zéro absent | A | **3/5** | une absence n'est pas une preuve, et la colonne des remarques de son acte de naissance ne signale pas de décès : l'acte reste à trouver |
 | Elle n'a pas d'acte de décès indexé | collection FamilySearch 1787825 | C | — | les décès de Nyitra ne sont indexés qu'à partir de 1871 : l'absence d'index ne dit rien |

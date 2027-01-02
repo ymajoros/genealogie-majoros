@@ -8,11 +8,11 @@
 > | « Joseph Geelens » de `mdelbrouck` « serait » Mathieu Joseph | **[✓] c'est lui** : il signe « J. Geelens » |
 > | Marie Nokin † 19.4.1892 | **[✗]** † 19.4.**1897** ([acte n° 281](../../actes/archives-web/familysearch/Geelens_Nokin_naissances_deces_1827-1897.md)). « ~1897 » était juste ; 1892 est l'année de la mort de son mari |
 > | Mathias Geelens père né « ~1764 » | **[✗]** né à Aubel le **8.6.1753** ([actes](../../actes/archives-web/familysearch/Geelens_Fryns_Aubel_1823-1842.md)) |
-> | Jeanneton Guyot née « ~1806 » | **[✗]** née à Dison le **7.2.1803** ([actes](../../actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md)) |
+> | Jeanneton Guyot née « ~1806 » | **[✗]** née à Dison le **17.2.1803** ([actes](../../actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md)) |
 > | Germaine née en 1887 ou 1888 | **[✓]** née le **27.10.1888** ([acte n° 1141](../../actes/archives-web/familysearch/Geelens_Germaine_naissance_1888-10-27_Verviers.md)) |
 > | Mariage Ferenc × Jurgita « 1948 Verviers » | **[✗]** **Budapest, 26.7.1948** ([mention en marge](../../actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)) |
-> | Mère de Guillaume Paschal Joseph Stembert : « Pétronille FAIRON » | l'acte de décès de 1836 écrit **Gertrude** Fairon ([fiche](../../actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md)) |
-> | Générations plus anciennes (Nokin, Guyot, Polis, Bairin, Stembert) | **[?]** aucun acte vu au-delà des parents nommés dans les actes ci-dessus |
+> | Mère de Guillaume Paschal Joseph Stembert : « Pétronille FAIRON » | **[✓]** Pétronille, selon deux baptêmes (1764 et 1766) ; la « Gertrude » de son acte de décès est une erreur ([fiche](../../actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md)) |
+> | Générations plus anciennes (Nokin, Guyot, Polis, Bairin, Stembert) | retrouvées dans les actes : **[✓]** Guyot, **[◐]** Polis, Bairin, Stembert × Aldenhove et Nokin × Le Muse ([fiche](../../actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md)) |
 
 ## Identification du compte fgssoc
 
@@ -167,7 +167,7 @@ Jozsef KRAMER × ?              Joseph MONTAG × Zsofia HEIDUSKA
                                                       │ ⚭ (1) 1948 Verviers
                                                       Yurgita SMOLSKI (1920-2012)
                                                       │
-                                                      └── Michel MAJOROS (1950)
+                                                      └── Michel MAJOROS
                                                                   │
                                                                   Yannick MAJOROS
 ```
@@ -185,12 +185,6 @@ L'arbre fgssoc indique **« Jozsef KRAMER »** comme père de Zsigmond Kramer. M
 > Ferenç MAJOROS marié 1948 Verviers à Yurgita SMOLSKI — **Divorce en 1951**.
 
 ✓ Confirme la date de divorce 1951 (cohérent avec mémoire `project_ferenc_divorce_gabor.md`).
-
-### Mariage Françoise × Michel
-
-> Married May 26, 1976 (Wednesday), Uccle.
-
-Françoise Gueur née 1952, mariée 26.5.1976 Uccle à **Michel Majoros** (1950), divorcés. Trois fils : Yannick, Nathanaël et Karim Majoros. C'est Françoise qui maintient l'arbre fgssoc.
 
 ## Liste des branches fgssoc
 

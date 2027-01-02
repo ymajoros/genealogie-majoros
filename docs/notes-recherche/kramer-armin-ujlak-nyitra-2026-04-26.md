@@ -117,7 +117,7 @@ L'index FS contient une **2ᵉ Netti Kramer née 23 mai 1867 Nyitra**, parents *
 
 2. **Acte de mariage Ármin × Brunn Jozefa** : ~1862-1864 (avant Netti 1865) à Nyitra ou Komárom. Probable dans la même collection FS 1554443 (Item 6 de folder 004542024 — couvre aussi mariages 1850-1895).
 
-3. **Parents d'Ármin** : si Ármin est né ~1830-1840 à Ujlak ou ailleurs en Nyitra, son acte de naissance + ses parents sont à chercher dans la même collection registres juifs Nyitra.
+3. **Parents d'Ármin** : si Ármin est né ~1830-1840 à Ujlak ou ailleurs en Nyitra, son acte de naissance + ses parents sont à chercher dans la même collection registres juifs Nyitra. ➡ **2 janvier 2027** : il est né à Rippény entre 1833 et 1837, fils de Gizella Weiss et sans doute d'Israel Kramer, de Paczolaj ([recensement de 1869](../../actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md)).
 
 ### Lien avec les szinóbányai Kramer ?
 
