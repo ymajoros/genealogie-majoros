@@ -22,12 +22,26 @@
 
 ## Ce que l'acte établit
 
-1. **[✓] La filiation** : fille de Germaine Geelens et de Georges (Jurgis) Smolski.
-2. **[✓] Le mariage avec Ferenc a eu lieu à Budapest, le 26 juillet 1948.** Le dépôt hésitait entre Varsovie et Budapest ; une note disait Verviers.
-3. **[✓] Elle était à Varsovie le 20 novembre 1948**, où Ferenc était attaché de légation.
-4. **[✓] Son grand-père Mathieu Joseph Geelens vivait encore** : même âge, même signature qu'à son [mariage](Geelens_Parisis_mariage_1886-08-24_Verviers.md).
+1. **[✓ A · 5/5] La filiation** : fille de Germaine Geelens et de Georges (Jurgis) Smolski.
+2. **[✓ A · 5/5] Le mariage avec Ferenc a eu lieu à Budapest, le 26 juillet 1948.** Le dépôt hésitait entre Varsovie et Budapest ; une note disait Verviers.
+3. **[✓ A · 5/5] Elle était à Varsovie le 20 novembre 1948**, où Ferenc était attaché de légation.
+4. **[✓ A · 5/5] Son grand-père Mathieu Joseph Geelens vivait encore** : même âge, même signature qu'à son [mariage](Geelens_Parisis_mariage_1886-08-24_Verviers.md).
 5. **La mort de Jurgis est datée du 5 juillet 1919**, et non du 6 comme partout ailleurs. L'acte rapporte une nouvelle venue de loin, sept mois après : il ne suffit pas à corriger la date.
 
 ## Piste
 
 **L'acte de mariage de Budapest, 26 juillet 1948** : l'arrondissement n'est pas dit.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Jurgita naît à Verviers le 8.2.1920 | naissance n° 82 de 1920 | A | **5/5** | acte direct, lu sur l'image |
+| Elle est la fille de Germaine Geelens et de Georges (Jurgis) Smolski | le même acte | A | **5/5** | l'acte nomme les deux parents, et le grand-père est témoin |
+| Jurgis est né à « Komai », Kamajai | le même acte | A | **4/5** | information de seconde main, conforme aux autres sources du dépôt |
+| Jurgis est mort le 5 juillet 1919, et non le 6 | le même acte | A | **2/5** | nouvelle rapportée sept mois après ; les autres sources disent le 6 |
+| Elle épouse Ferenc Majoros à Budapest le 26.7.1948 | mention en marge, d'après son acte du 20.11.1948 | A | **5/5** | mention officielle, sur sa propre déclaration quatre mois après ; l'acte de mariage n'a pas été lu |
+| Elle est à Varsovie le 20.11.1948 | la même mention | A | **5/5** | le ministre de Belgique y reçoit sa déclaration |
+| Mathieu Joseph Geelens est en vie le 9.2.1920 | le même acte | A | **5/5** | il est témoin et il signe |
