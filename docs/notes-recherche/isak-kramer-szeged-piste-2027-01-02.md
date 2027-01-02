@@ -52,7 +52,7 @@ Les [annuaires](zsigmond-kramer-annuaires-1896-1928.md) en citent deux. Aucun n'
 
 ## Ce qui trancherait
 
-1. L'**acte de mariage Kramer Izsák × Lőwinger Paula Jozefina**, avant décembre 1910 : lieu de naissance et parents des deux époux. L'index FamilySearch ne le donne pas, ni sous Paula ni sous Jozefa, alors que les mariages de Buda (Iᵉʳ et IIᵉ) y sont indexés. Il a sans doute eu lieu à Nyitraújlak, selon l'usage du mariage chez l'épouse. L'état civil de Nyitraújlak après 1895 est en Slovaquie (Štátny archív v Nitre).
+1. L'**acte de mariage Kramer Izsák × Lőwinger Paula Jozefina**, avant décembre 1910 : lieu de naissance et parents des deux époux. L'index FamilySearch ne le donne pas, ni sous Paula ni sous Jozefa, alors que les mariages de Buda (Iᵉʳ et IIᵉ) y sont indexés. Il n'est pas au registre juif de Nyitra, lu jusqu'en 1904 (Ujlak compris). Il a sans doute eu lieu à Nyitraújlak après cette date, selon l'usage du mariage chez l'épouse. L'état civil de Nyitraújlak après 1895 est en Slovaquie (Štátny archív v Nitre).
 2. ~~L'acte de naissance de Zoltán~~ : trouvé, il ne donne ni lieu de naissance ni parents d'Izsák.
 3. L'**acte de naissance de György**, en 1914 ou en janvier 1915, sans doute au registre du IIᵉ (films 007251807 et 007251806, non indexés). Il ne donnerait que l'âge des parents, pas leur origine.
 4. ~~La liste de déportation de Szeged~~ : lue, elle ne donne ni lieu de naissance ni nom de mère pour les Krammer.

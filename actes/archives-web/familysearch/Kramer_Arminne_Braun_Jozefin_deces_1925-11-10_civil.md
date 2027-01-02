@@ -38,3 +38,4 @@
 ## Piste
 
 - Le **mariage d'Ármin et de Jozefa**, avant mai 1865, dirait d'où elle vient. Il n'est pas au registre juif de la ville de Nyitra, lu de 1859 à février 1866. Il a sans doute été célébré dans la communauté de la mariée.
+- **[?] Nagymácséd** (Veľká Mača, près de Galánta) : son fils Sámuel y a pris femme, une [Braun Gizella](Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md), et d'autres Braun de ce village se marient à Ujlak en 1888 et 1893. La famille de Jozefa vient peut-être de là.

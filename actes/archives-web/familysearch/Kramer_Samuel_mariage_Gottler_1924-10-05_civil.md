@@ -41,7 +41,7 @@ Le couple avait donc quitté la Szabolcs utca pour Rákospalota. Sámuel ne semb
 
 ## Pistes
 
-- **Premier mariage de Sámuel**, dissous avant 1924 : épouse et enfants inconnus. Ces enfants seraient des cousins germains de Mária et de László.
+- ~~Premier mariage de Sámuel~~ : trouvé. Il avait épousé **Braun Gizella** à Nyitra le 6 mai 1894 ; six enfants connus ([acte et enfants](Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md)).
 - **Acte de naissance**, Ujlak, février 1869 : registre juif de Nyitra, naissances 1850-1869, Folder 004542024. L'index par parents ne l'avait pas renvoyé en avril 2026 : feuilleter la page de février 1869.
-- **Décès de Sámuel** : non trouvé à Kozma utca. Chercher **après avril 1929, à Rákospalota d'abord**.
+- **Décès de Sámuel** : non trouvé à Kozma utca. Chercher **après février 1938** : à cette date, l'acte de décès de son fils Gyula ne le dit pas mort.
 - Un « Krámer Sámuel, V. Wekerle Sándor u. 18 » figure dans un annuaire de 1929, puis comme commerçant dans deux [actes notariés](../../../docs/notes-recherche/actes-notaries-famille-2027-01-02.md) de 1930 et 1933. Notre Sámuel vivait à Rákospalota en avril 1929 : **probablement un homonyme**.

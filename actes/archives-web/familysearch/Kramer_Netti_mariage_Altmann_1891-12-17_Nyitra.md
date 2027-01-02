@@ -1,0 +1,49 @@
+# Netti Kramer × Hermann (Ármin) Altmann — mariage, 17 décembre 1891, Nyitraújlak
+
+![Acte n° 36](../../Mariage_Kramer_Netti_Altmann_1891-12-17_Nyitraujlak_acte36.jpg)
+
+- **Registre** : communauté israélite de Nyitra, mariages (*Esketési anyakönyv*), page 23a, acte n° **36** de 1891
+- **FamilySearch** : image [`3:1:9398-959M-VF`](https://www.familysearch.org/ark:/61903/3:1:9398-959M-VF), film 004542027, image 585 sur 756. Aucun index ne donne cet acte : il a été trouvé en lisant le registre page à page.
+- Lu sur l'image le 2 janvier 2027. L'image ci-dessus réunit deux captures (page de gauche, page de droite) ; à remplacer par la page complète.
+
+## Transcription
+
+| | Époux | Épouse |
+|---|---|---|
+| Nom | **Altmann Hermann** | **Kramer Netti** |
+| Né(e) à | Vág-Vecse | **Ny. Ujlak** |
+| Parents | Altmann Ignácz, Spitzer Regi (Vág-Vecse) | **Kramer Herm., Braun Jozefin (Ny. Ujlak)** |
+| Domicile | **Budapest** | Nyitra-Ujlak |
+| Âge, état | 38 ans, célibataire | **26 ans**, célibataire |
+
+- **Date et lieu** : **17 décembre 1891**, à Nyitra-Ujlak. Bans à Nyitra et à Ny. Ujlak.
+- **Témoins** : *a szülők* (les parents). **Rabbin** : Rosner Lázár.
+
+## Ce que l'acte établit
+
+1. **[✓] C'est l'aînée de la fratrie.** Les parents sont ceux de Zsigmond, et 26 ans en décembre 1891 donnent une naissance en 1865 : Netti est née à Ujlak le 7 mai 1865.
+2. **[✓] Elle part pour Budapest.** Son mari y habite déjà, et leurs enfants y naissent.
+3. **[✓] Ármin et Jozefa vivent encore à Ujlak en décembre 1891**, et sont témoins.
+
+## Deux filles, cousines germaines de Mária et de László
+
+| Enfant | Naissance | Acte | Ce qu'il dit des parents |
+|---|---|---|---|
+| **Róza** | **24 novembre 1895**, Budapest | II., n° 566 du 1er décembre 1895, [`3:1:S3HT-DRY9-3QY`](https://www.familysearch.org/ark:/61903/3:1:S3HT-DRY9-3QY) | Altmann Herman, 42 ans, *kékfestőgyári munkás* (ouvrier d'une fabrique d'indiennes), né à Vágvecse ; Kramer Netti, 30 ans, née à Ujlak (Nyitra) |
+| **Gizella** | **23 juin 1902**, Budapest | II., n° 1947 du 29 juin 1902, [`3:1:S3HY-XCD3-NGX`](https://www.familysearch.org/ark:/61903/3:1:S3HY-XCD3-NGX) | Altmann Herman, 48 ans, ouvrier d'usine ; Kramer Netti, 37 ans, née à Nyitraújlak ; **III. Mókus u. 15** (Óbuda) |
+
+![Naissance de Róza Altmann, n° 566](../../Naissance_Altmann_Roza_1895-11-24_Budapest_II_acte566.jpg)
+
+Les deux actes ont été lus sur l'image. D'autres enfants sont possibles : l'index ne montre que ces deux-là, et les naissances d'avant octobre 1895 sont dans les registres juifs d'Óbuda ou de Pest. Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
+
+## Netti est très probablement « Altmann Árminné Kramer Anna », morte le 27 février 1924 [◐]
+
+La base du cimetière de **Kozma utca** donne **Altmann Árminné Kramer Anna**, 1867 – **27 février 1924**, 57 ans, parcelle 41, rang 33, tombe 37 (fiche 95773).
+
+- **Ármin = Herman, prouvé chez les Altmann** : dans l'acte de naissance de Róza, le père s'appelle « Altmann Herman » dans le texte et signe « **Altmann Ármin** ». C'est le même couple de prénoms que chez son beau-père, Hermann ou Ármin Kramer.
+- **Anna** est une forme hongroise courante de Netti.
+- L'âge s'écarte d'un ou deux ans (1866-1867 au lieu de 1865), ce qui est banal.
+
+L'acte de décès, qui nommerait ses parents, trancherait. En avril 2026, nous avions classé cette tombe comme « branche distincte », à cause de sa parcelle : à tort, les tombes suivent l'ordre des décès.
+
+**[?]** Un **Altmann Hermann**, 1852 – 11 novembre 1918, 66 ans, repose aussi à Kozma (43/51/9). L'âge convient à peu près au mari. Rien d'autre ne le relie à Netti.

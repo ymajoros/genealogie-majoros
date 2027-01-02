@@ -1,5 +1,13 @@
 # Catalogue FS « Židovské záznamy 1843-1945 » Nitra — analyse complète (26.4.2026 soir)
 
+> ✅ **Corrigé le 2 janvier 2027 : les cinq films se lisent en ligne**, avec un compte FamilySearch. Les films 4542027 (mariages) et 4542028 (décès), notés « physique seulement » plus bas, aussi. L'index ne couvre presque rien de ces deux films : il faut les lire page à page.
+>
+> **Mariages de Nyitra, film 4542027** : images 400-423 (1882-1885) et 563-633 (1886-1904), lues en entier. Trouvés : [Netti en 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) et [Sámuel en 1894](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Aucun mariage de Regi, de Zsigmond, de Sali, de Júlia, d'Isák ou d'Adolf.
+>
+> **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320.
+>
+> **Villages** : film 4542025, images 512-771 (naissances 1850-1871, mariages 1852-1871) ; film 4542026, images 4 et suivantes (Lefantovce, Chyndice, Klasov, Čeľadice…).
+
 ## Découverte
 
 Les registres juifs (Židovské záznamy) de **Nitra** (formerly Nyitra, Hungary) sont catalogués sur FamilySearch sous l'entrée **koha:1187486** :

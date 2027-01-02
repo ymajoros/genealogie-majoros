@@ -39,7 +39,7 @@ Recherche FS `q.fatherGivenName=Herman + q.motherGivenName=Josefine + q.motherSu
 
 | Ord | Enfant (index FS) | Date naissance | Lieu (index) | Notes |
 |---|---|---|---|---|
-| 1 | **Kramer Netti** | 7 mai 1865 | Ujlak, **Nyitra** | aînée — destin inconnu |
+| 1 | **Kramer Netti** | 7 mai 1865 | Ujlak, **Nyitra** | aînée ; ⚭ [Altmann Hermann, 17.12.1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) |
 | 2 | **Kramer Regi(na)** | 5 mars 1867 | Ujlak, **Temes** ⚠️ | destin inconnu ; ce n'est pas Róza |
 | 3 | **Kramer Sigmund** | **24 décembre 1871** | Ujlak, **Nyitra** | ⭐ = notre Zsigmond — nouvelle date précise (Kozma DB disait 1872) |
 | 4 | **Krámer Sali** | 15 juillet 1873 | Ujlak, **Nyitra** | = **Róza / Rozália**, ⚭ Perlhäfter 1920, †1933 |
@@ -93,7 +93,7 @@ Chaque acte a été vérifié individuellement avant téléchargement par lectur
 
 **Détail-clé Adolf 1881** : profession père lue clairement = « Bäcker » (boulanger) — cohérent avec le métier d'Ármin. Maison à Ujlak n° 193.
 
-Devenir de **Netti Kramer 1865** : inconnu. Hypothèses :
+Devenir de **Netti Kramer 1865** : trouvé le 2 janvier 2027, elle se marie à Ujlak [en 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md). Hypothèses d'avril 2026 :
 - Décédée en bas âge (avant 1867 — voir ci-dessous)
 - Mariée et survie ailleurs (à chercher dans Hungary CR)
 
