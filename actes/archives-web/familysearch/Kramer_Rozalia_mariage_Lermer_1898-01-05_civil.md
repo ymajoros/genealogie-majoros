@@ -72,7 +72,7 @@ Mariage n° 1495, **11 décembre 1932** ([`3:1:S3HT-DT37-YMM`](https://www.famil
 
 1. **[✓] Le premier mari de Róza est Lermer Salamon.** La date et le lieu de naissance de la mariée sont ceux de Sali au registre d'Ujlak, et les parents sont les mêmes.
 2. **[✓] Mária Lermer est bien la fille de notre Róza.** Les noms des parents concordent, et le domicile aussi : Mária habite **Thék Endre u. 37** le 17 décembre 1933 ; c'est l'adresse de Róza à sa [mort, trois jours plus tard](Kramer_Roza_deces_1933-12-20_civil.md). Le numéro 37, pâle sur l'acte de décès, est confirmé.
-3. **[◐] Salamon est mort le 11 avril 1916.** Le cimetière Kozma a un **Lerner Salamon** né en 1873 (42/43/14). L'orthographe Lerner apparaît aussi sur la naissance de László. L'acte civil reste à trouver ; Róza était veuve en novembre 1920.
+3. **[◐] Salamon est mort le 11 avril 1916.** Le cimetière Kozma a un **Lerner Salamon** né en 1873 (42/43/14). L'orthographe Lerner apparaît aussi sur la naissance de László. L'acte civil reste à trouver : il n'est ni dans le VII (film 4429792, décès enregistrés du 9 au 15 avril 1916 environ), ni dans le VI (film 4429979, actes 871 à 912, enregistrés du 9 au 14 avril 1916). Róza était veuve en novembre 1920.
 4. **[✓] Ármin et Jozefa vivaient encore en janvier 1898**, comme au [mariage de Zsigmond](Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) en mars.
 5. **La famille vivait dans la Százház utca.** En trois mois, on y trouve Róza (n° 21), son fiancé (n° 43) et Zsigmond (n° 39). Le cabaretier Kramer Zsigmond de 1898 est aux n° 23 et 24. Voir [les annuaires](../../../docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md).
 

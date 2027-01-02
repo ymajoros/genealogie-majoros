@@ -57,5 +57,5 @@ L'index de cette collection est partiel pour Budapest : ce silence ne prouve pas
 
 ## Pistes
 
-- **Mariage de 1900**, Budapest : registres non indexés, à lire image par image. Voir le [catalogue des microfilms de Budapest](../../../docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md).
+- **Mariage de 1900**, Budapest : introuvable dans les registres de 1900 du V, du VI, du VII et du IX, lus en entier. Restent 1899 et 1901, et deux arrondissements hors ligne. Voir le [catalogue des microfilms de Budapest](../../../docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md).
 - **Registres de Pestszenterzsébet** (catalogue FamilySearch 1572989) : enfants nés ou mariés sur place.

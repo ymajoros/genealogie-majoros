@@ -36,7 +36,7 @@ Lecture sûre.
 
 ## Pistes
 
-- **Mariage Frank Mór × Kramer Júlia**, Budapest, 1900 : acte à retrouver. Il donnera les parents de Frank Mór et les témoins. Recherche FamilySearch du 1er janvier 2027 (collection 1452460, « Frank Mór » avec conjointe « Kramer Júlia », 51 résultats, page 1 sur 3 vue) : **pas de mariage**, seul le présent acte de décès réunit les deux noms.
+- **Mariage Frank Mór × Kramer Júlia**, Budapest, 1900 : acte **introuvable** dans les registres accessibles de 1900 (V, VI, VII et IX lus en entier, II, III et VIII indexés ; voir le [catalogue des microfilms de Budapest](../../../docs/notes-recherche/catalogue-microfilms-budapest-2027-01-02.md)). L'année ou le lieu sont peut-être inexacts. L'acte donnerait les parents de Frank Mór et les témoins. Recherche FamilySearch du 1er janvier 2027 (collection 1452460, « Frank Mór » avec conjointe « Kramer Júlia », 51 résultats, page 1 sur 3 vue) : **pas de mariage**, seul le présent acte de décès réunit les deux noms.
 - **Son mari** : très probablement **Frank Móricz**, mort le 1er octobre 1933 à Pestszenterzsébet, époux d'une Kramer Júlia qui signe « Frank Mórné ». Voir [son acte de décès](Frank_Moricz_deces_1933-10-01_civil.md).
 - **Enfants Frank**, nés vers 1900-1920 : cousins germains de Mária. Voir [la recherche sur Marishka](../../../docs/recherche_Marishka_Hongrie_annees_80.md). **Aucun n'est connu.** Les trois enfants Frank repérés le 1er janvier sont **écartés** (fiches ouvertes le 2 janvier 2027) : ils sont trop âgés pour être ceux de Júlia, née en 1877.
   - **Miksa**, né vers 1875, mort le 1er juillet 1944, époux de Schwarcz Irma ;
