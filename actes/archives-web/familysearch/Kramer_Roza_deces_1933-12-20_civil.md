@@ -34,3 +34,15 @@
 ## Piste
 
 - L'exemplaire original (*első példány*), aux archives de Budapest, porte la correction signalée ; il peut montrer le texte d'origine.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Perlhefter Fábiánné Krammer Róza meurt le 20 décembre 1933 | acte n° 2349, image `3:1:S3HY-X49S-CZ3` lue (encre pâle, contraste renforcé) | A | 5/5 | acte direct, lu sur l'image |
+| C'est notre Róza (Sali) | le même acte : parents Krammer Ármin et Braun Jozefa, mari Perlhefter Fábián | A | 5/5 | parents et mari identiques à ceux de son [mariage de 1920](Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
+| Jozefa était morte en décembre 1933 | le même acte : *néhai* devant la mère | A | 4/5 | de seconde main, mais conforme à la tombe de Kozma (†10.11.1925) |
+| Elle avait 62 ans, donc née vers 1871 | le même acte, sur déclaration écrite d'un tiers | A | 0/5 | contredit par deux actes : elle avait 60 ans |
+| Elle habitait VIII. Thék Endre u. 37 | le même acte, et le [mariage de sa fille Mária](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md) trois jours plus tôt | A | 5/5 | deux actes, même adresse |

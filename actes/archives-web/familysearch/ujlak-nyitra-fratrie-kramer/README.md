@@ -50,6 +50,22 @@ Les sept entrées ont été lues **sur l'image**. Parents à chaque fois : **Her
 
 Le PDF de Netti, téléchargé avant les autres, est resté dans le dossier parent sous son nom d'origine (Folder 004542024, image 64).
 
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../../docs/SOURCES-ET-CERTITUDE.md). Ce tableau ne note que la fratrie ; les parents sont traités dans leurs propres fiches.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Sept enfants de Hermán Kramer × Josefine Braun naissent à Ujlak entre 1865 et 1881 | registre juif de Nyitra, sept entrées lues sur l'image le 1er janvier 2027 | A | 5/5 | actes directs, tenus par la communauté au fil des naissances |
+| Les dates de naissance des sept | les mêmes entrées | A | 5/5 | inscrites dans les jours qui suivent, avec cérémonie datée |
+| Sali est une fille, et c'est la Róza des actes de Budapest | colonne *weiblich* cochée, nomination et non circoncision ; [mariage de 1920](../Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md), même date et mêmes parents | A | 5/5 | deux actes, au jour près |
+| Sámuel (13 février 1869) est un huitième enfant | son [mariage de 1924](../Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) ; son entrée manque au registre | A | 4/5 | l'acte de 1924 est direct et précis, mais l'entrée de naissance n'a pas été retrouvée |
+| Le métier du père change : cultivateur, puis boulanger, puis marchand | les entrées de 1865 à 1881 | A | 5/5 | colonne remplie à chaque naissance |
+| Le « Temes » de l'index est une erreur | les images, toutes dans le registre de Nyitra | A contre C | 5/5 | l'image l'emporte sur l'index |
+| Aucun des sept ne meurt en bas âge | colonne des remarques, vide pour eux et remplie pour d'autres | A | 2/5 | argument du silence dans une colonne tenue irrégulièrement |
+| La sage-femme Regine Braun est une parente de Josefine | rapprochement de noms | B | 1/5 | Braun est très répandu à Ujlak ; rien ne les relie |
+| La Netti Kramer du 23 mai 1867, même page, est une sœur | entrée 239 | A | 0/5 | autres parents : Herman Kramer marchand de fer et une née Weinberger |
+
 ## Liens externes
 
 - [Notes de recherche complètes](../../../../docs/notes-recherche/kramer-armin-ujlak-nyitra-2026-04-26.md)

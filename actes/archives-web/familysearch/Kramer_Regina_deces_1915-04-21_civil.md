@@ -40,3 +40,14 @@ L'index FamilySearch ne contient aucun décès de Kramer Regina en 1915 à Budap
 - **VI.** (film 004430662), images 822 à 830, actes 781 à 834 : aucun Kramer ;
 - **IX.** (film 004429749), images 277 à 285, actes 1183 à 1230 : aucun Kramer ;
 - **V.** (film 004429774), images 165 à 169, actes 211 à 238 : **acte 222, celui-ci**.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Kramer Regina meurt le 21 avril 1915, Budapest V., à 50 ans | acte n° 222, film 004429774 image 166, lu sur l'image | A | 5/5 | acte direct, lu sur l'image ; registre non indexé, trouvé en lisant les pages |
+| Ses parents sont Kramer Dávid et Hoch Rozália | le même acte | A | 4/5 | information de seconde main (déclarante : Galbán Frigyesné), mais sans équivoque à la lecture |
+| **Ce n'est pas notre Regi**, née en 1867 d'Ármin et de Braun Jozefa | les deux noms de parents | A | 0/5 | filiation incompatible ; l'hypothèse est écartée |
+| La fiche 43/21/40 du cimetière de Kozma est cette Regina | base du cimetière et l'acte (date et âge) | B | 4/5 | date et âge concordent ; la base ne donne pas la filiation |

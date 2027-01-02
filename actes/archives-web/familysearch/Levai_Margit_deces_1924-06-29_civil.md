@@ -36,3 +36,16 @@
 
 - **Archives de Voïvodine / Istorijski arhiv Senta** : état civil israélite et registre des habitants de Zenta — naissance de Margit (vers 1898), mariage **Lévai Lajos × Kramer Regina** (avant 1898), décès de Lajos (avant 1924) et de **Regina** (après 1924). Aucun n'est dans FamilySearch.
 - Le mariage de Margit avec **dr. Vig Károly** et le décès de celui-ci, à Zenta ou à Budapest.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Özv. Vig Károlyné Lévai Margit meurt le 29 juin 1924 à Budapest I., à 26 ans | acte n° 1206, image `3:1:S3HT-6LKZ-8Q1` lue | A | 5/5 | acte direct, lu sur l'image |
+| Ses parents sont feu Lévai Lajos et Kramer Regina | le même acte | A | 4/5 | information de seconde main, mais constante dans ce registre |
+| Sa mère, Kramer Regina, vivait encore en juin 1924 | le même acte : *néhai* devant le père seul | A | 4/5 | argument du silence, appliqué systématiquement dans ce registre |
+| La famille était domiciliée à Zenta (Bács-Bodrog) | le même acte (domicile de la défunte) | A | 5/5 | domicile déclaré, distinct du lieu du décès |
+| Cette Kramer Regina est notre Regi, née à Ujlak en 1867 | rien d'autre que le nom et le prénom | C | 1/5 | aucune date ni filiation ; elle reste la dernière candidate non écartée, sans le moindre indice positif |
+| Le lien avec les Majoros de Zenta | coïncidence de lieu | E | 1/5 | Zenta est un gros bourg : une coïncidence ne fait pas une parenté |
