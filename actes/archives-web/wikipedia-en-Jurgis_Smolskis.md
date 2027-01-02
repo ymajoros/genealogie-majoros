@@ -4,6 +4,12 @@
 **Date de capture** : 2026-04-19
 **Outil** : Chrome extension (get_page_text)
 
+> **Comparée aux sources d'époque le 2 janvier 2027** ([fiche](Smolskis_Jurgis_sources_d_epoque.md), [registres](kamajai/README.md)) :
+> - **confirmé par les actes** : le baptême sous le nom de Smolski, les treize enfants, Jurgis aîné des cinq survivants ;
+> - **confirmé par la presse** : la révolution de 1905, la maison détruite au canon, la troupe de théâtre, Moscou en 1917-1918 ;
+> - **non confirmé** : l'université de Saint-Pétersbourg de 1900 à 1905 (absent des listes de 1901-1902 et de 1903-1904), le mariage à Moscou (pas d'acte) ;
+> - **contredit** : la peine de Valasinavičius, légère selon d'autres auteurs.
+
 ---
 
 ## Infobox

@@ -21,7 +21,7 @@
 ## Ce que l'acte établit
 
 1. **[✓ A · 5/5] La date traditionnelle est exacte** : 3 mai 1881.
-2. **[✓ A · 5/5] Ses parents** sont Juozapas (Józef) et Karolina Gryžaitė.
+2. **[✓ A · 5/5] Ses parents** sont Juozapas (Józef) et Karolina Gryžaitė, [mariés à Svėdasai en 1878](Smolski_Jozef_et_Gryzas_Karolina_1849-1878.md).
 3. **[✓ A · 5/5] Il est baptisé sous le nom de Smolski**, et non Smalstys, comme le dit sa biographie. Les deux formes désignent la même famille : voir [la fratrie](Smalstys_fratrie_1880-1898.md#un-seul-nom-deux-formes).
 4. La marraine porte le nom de sa mère : sans doute une tante **[◐ A · 3/5]**.
 

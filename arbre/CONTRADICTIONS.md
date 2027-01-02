@@ -223,24 +223,33 @@ Sources : [Les Beck de Komárom, registre juif, 1854-1894](../actes/archives-web
 
 ## 24. Jour de la mort de Jurgis
 
-- 6.7.1919 : Wikipédia et les autres récits
+- nuit du 5 au 6.7.1919 : rapport de sa veuve, été 1919
+- 6.7.1919, le matin : Wikipédia et les autres récits
 - 5.7.1919 : acte de naissance de sa fille, sept mois après
 
-**Retenu** : Le 6, à 3/5.
+**Retenu** : Le 6, à 4/5 : la nuit du 5 au 6 explique les deux dates.
 
-Sources : [Wikipédia (anglais), Jurgis Smolskis](../actes/archives-web/wikipedia-en-Jurgis_Smolskis.md) ; [Naissance de Georgette Germaine (Jurgita) Smolski, Verviers, 8.2.1920, n° 82, et mentions en marge](../actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md).
+Sources : [Jurgis Smolskis : presse, témoins et listes officielles, 1917-2024](../actes/archives-web/Smolskis_Jurgis_sources_d_epoque.md) ; [Wikipédia (anglais), Jurgis Smolskis](../actes/archives-web/wikipedia-en-Jurgis_Smolskis.md) ; [Naissance de Georgette Germaine (Jurgita) Smolski, Verviers, 8.2.1920, n° 82, et mentions en marge](../actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md).
 
-## 25. Napoleonas Smalstys et le rang de Jurgis
+## 25. Les parents de Juozapas Smalstys
 
-- Napoleonas né en 1880 : baptême
-- né entre 1885 et 1887 : âges de 1925 et de 1927
-- Jurgis, aîné des survivants de 13 enfants : Wikipédia ; 12 baptêmes trouvés
+- Wincenty et Elżbieta Matuzanis : baptême de 1849, mariage de 1876 ; le décès de 1927 nomme aussi Vincentas
+- Piotr et Grasylda Czerska : mariage de 1878, à Svėdasai, où l'époux a « 40 ans »
 
-**Retenu** : Les baptêmes. Napoleonas est donc l'aîné.
+**Retenu** : Wincenty et Elżbieta, à 4/5. L'acte de 1927 nomme ensemble Vincentas et Karolina.
+
+Sources : [Mariage de Józef et Karolina (Svėdasai, 1878, n° 9) et leurs baptêmes (1849, n° 4 ; 1855, n° 40)](../actes/archives-web/kamajai/Smolski_Jozef_et_Gryzas_Karolina_1849-1878.md) ; [Mariages de 1848 (n° 17), de 1858 (n° 8) et de 1876 (n° 6), Kamajai](../actes/archives-web/kamajai/Smalstys_mariages_1848-1876.md) ; [Décès de Karolina (1925, n° 86) et de Juozapas (1927, n° 16), Kamajai](../actes/archives-web/kamajai/Smalstys_Juozapas_et_Karolina_deces_1925-1927.md).
+
+## 26. Les deux Napoleon Smalstys
+
+- né en 1880, mort à trois semaines : baptême et décès
+- né en 1884, vivant en 1927 : baptême, carte de passeport
+
+**Retenu** : Deux frères. Jurgis est donc l'aîné des survivants, comme le dit Wikipédia.
 
 Sources : [Baptêmes de la fratrie Smalstys, Kamajai, 1880-1898](../actes/archives-web/kamajai/Smalstys_fratrie_1880-1898.md) ; [Décès de Karolina (1925, n° 86) et de Juozapas (1927, n° 16), Kamajai](../actes/archives-web/kamajai/Smalstys_Juozapas_et_Karolina_deces_1925-1927.md) ; [Wikipédia (anglais), Jurgis Smolskis](../actes/archives-web/wikipedia-en-Jurgis_Smolskis.md).
 
-## 26. Naissance de Marytė Smalstytė
+## 27. Naissance de Marytė Smalstytė
 
 - 1888 : acte
 - 1890 : arbre familial
@@ -249,16 +258,16 @@ Sources : [Baptêmes de la fratrie Smalstys, Kamajai, 1880-1898](../actes/archiv
 
 Sources : [Baptêmes de la fratrie Smalstys, Kamajai, 1880-1898](../actes/archives-web/kamajai/Smalstys_fratrie_1880-1898.md).
 
-## 27. Âge de Salomea Matiukas
+## 28. Âge de Salomea Matiukas
 
 - 18 ans en 1876
 - 22 ans en 1877
 
 **Retenu** : « Vers 1858 », l'âge du mariage.
 
-Sources : [Mariages de 1848 (n° 17) et de 1876 (n° 6), Kamajai](../actes/archives-web/kamajai/Smalstys_mariages_1848-1876.md).
+Sources : [Mariages de 1848 (n° 17), de 1858 (n° 8) et de 1876 (n° 6), Kamajai](../actes/archives-web/kamajai/Smalstys_mariages_1848-1876.md).
 
-## 28. Mathias Geelens, père à 73 ans
+## 29. Mathias Geelens, père à 73 ans
 
 - né le 8.6.1753 : mariage de 1823, décès de 1833
 - né vers 1764 : Geneanet, d'après un index qui a lu 69 ans au lieu de 79
@@ -267,7 +276,7 @@ Sources : [Mariages de 1848 (n° 17) et de 1876 (n° 6), Kamajai](../actes/archi
 
 Sources : [Mathias Geelens et Anne Marie Fryns, Aubel, 1823-1842](../actes/archives-web/familysearch/Geelens_Fryns_Aubel_1823-1842.md) ; [Naissances et décès de Mathias Geelens et de Marie Nokin, 1827-1897](../actes/archives-web/familysearch/Geelens_Nokin_naissances_deces_1827-1897.md).
 
-## 29. Jour de naissance de Mathias Geelens fils
+## 30. Jour de naissance de Mathias Geelens fils
 
 - acte daté du 25 février 1827
 - enfant né « hier le vingt cinq », dans le même acte
@@ -276,7 +285,7 @@ Sources : [Mathias Geelens et Anne Marie Fryns, Aubel, 1823-1842](../actes/archi
 
 Sources : [Naissances et décès de Mathias Geelens et de Marie Nokin, 1827-1897](../actes/archives-web/familysearch/Geelens_Nokin_naissances_deces_1827-1897.md) ; [Mariage Geelens × Nokin, Verviers, 27.4.1854, n° 46](../actes/archives-web/familysearch/Geelens_Nokin_mariage_1854-04-27_Verviers.md).
 
-## 30. Mère de Jacques Fryns fils
+## 31. Mère de Jacques Fryns fils
 
 - frère de la mariée, 23 ans en mai 1823 : né vers 1800
 - Marie Joseph Baltus, mère de la mariée, morte le 25.4.1798
@@ -285,7 +294,7 @@ Sources : [Naissances et décès de Mathias Geelens et de Marie Nokin, 1827-1897
 
 Sources : [Mathias Geelens et Anne Marie Fryns, Aubel, 1823-1842](../actes/archives-web/familysearch/Geelens_Fryns_Aubel_1823-1842.md).
 
-## 31. Mère de Guillaume Paschal Joseph Stembert
+## 32. Mère de Guillaume Paschal Joseph Stembert
 
 - Gertrude Fairon : acte de décès de 1836
 - Pétronille Fairon : baptêmes de 1764 et de 1766, décès de son frère en 1835, Geneanet
@@ -294,7 +303,7 @@ Sources : [Mathias Geelens et Anne Marie Fryns, Aubel, 1823-1842](../actes/archi
 
 Sources : [Stembert et Francotte, Verviers : mariage du 31.5.1815, naissances et décès](../actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md).
 
-## 32. Âges de Catherine Bairin et de Jean François Guyot
+## 33. Âges de Catherine Bairin et de Jean François Guyot
 
 - 78 et 48 ans en 1823 : acte de mariage
 - nés en 1752 et 1780 : Geneanet
@@ -304,7 +313,7 @@ Sources : [Stembert et Francotte, Verviers : mariage du 31.5.1815, naissances et
 
 Sources : [Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872](../actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md) ; [Ascendants de Germaine Geelens au-delà des arrière-grands-parents, 1736-1847](../actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md).
 
-## 33. Jour de naissance de Jeanneton Guyot
+## 34. Jour de naissance de Jeanneton Guyot
 
 - 17.2.1803 : acte de naissance (28 pluviôse an XI) et extrait de 1823
 - 7.2.1803 : mariage de 1823
@@ -313,7 +322,7 @@ Sources : [Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872](../actes/archiv
 
 Sources : [Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872](../actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md).
 
-## 34. Âge de Jeanne Coumont
+## 35. Âge de Jeanne Coumont
 
 - 65 ans en février 1803
 - 85 ans en avril 1815
@@ -322,7 +331,7 @@ Sources : [Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872](../actes/archiv
 
 Sources : [Ascendants de Germaine Geelens au-delà des arrière-grands-parents, 1736-1847](../actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md).
 
-## 35. Mort de Marie Nokin
+## 36. Mort de Marie Nokin
 
 - 19.4.1897 : acte
 - 19.4.1892 : arbre fgssoc
@@ -331,7 +340,7 @@ Sources : [Ascendants de Germaine Geelens au-delà des arrière-grands-parents, 
 
 Sources : [Naissances et décès de Mathias Geelens et de Marie Nokin, 1827-1897](../actes/archives-web/familysearch/Geelens_Nokin_naissances_deces_1827-1897.md).
 
-## 36. Mort de Jean Joseph Parisis
+## 37. Mort de Jean Joseph Parisis
 
 - 23.12.1862 au soir : acte du 24
 - 24.12.1862 : deux relevés de légionnaires
@@ -340,7 +349,7 @@ Sources : [Naissances et décès de Mathias Geelens et de Marie Nokin, 1827-1897
 
 Sources : [Jean Joseph Parisis et Anne Barbe Gustin, Thimister et Verviers, 1819-1866](../actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md).
 
-## 37. Dates corrigées par un acte lu (arbre fgssoc)
+## 38. Dates corrigées par un acte lu (arbre fgssoc)
 
 - mariage Gheur × Demarche : 9.12.1818, pas 9.1
 - mariage Legrand × Mouchart : 28.12.1842, pas le 18
@@ -353,7 +362,7 @@ Sources : [Jean Joseph Parisis et Anne Barbe Gustin, Thimister et Verviers, 1819
 
 Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md) ; [Mariage Gheur × Demarche, Verviers, 9.12.1818, folio 55 ; baptême de 1793](../actes/archives-web/familysearch/Gheur_Demarche_mariage_1818-12-09_Verviers.md) ; [Guilmin et Legrand à Monceau-sur-Sambre : mariages de 1842 et de 1871](../actes/archives-web/familysearch/Guilmin_Legrand_Monceau_1842-1871.md) ; [Mariage François × Fay, Ermeton-sur-Biert, 28.2.1846, et actes liés](../actes/archives-web/familysearch/Francois_Fay_mariage_1846-02-28_Ermeton.md) ; [Mariage Pillorget × Lanoix, La Rochefoucauld, 17.10.1843, et naissances liées](../actes/archives-web/familysearch/Pillorget_Lanoix_mariage_1843-10-17_La_Rochefoucauld.md) ; [Delacharlerie et Lambert à Anseremme : quatre actes, 1835-1871](../actes/archives-web/familysearch/Delacharlerie_Lambert_Anseremme_1835-1871.md) ; [Delacharlerie et Coupienne à Waulsort : cinq actes, 1829-1904](../actes/archives-web/familysearch/Delacharlerie_Coupienne_Waulsort_1829-1904.md).
 
-## 38. Dates encore ouvertes entre fgssoc et un acte de seconde main
+## 39. Dates encore ouvertes entre fgssoc et un acte de seconde main
 
 - Jean Laurent Joseph Gheur : 20 ou 21.4.1793
 - Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée
@@ -368,7 +377,7 @@ Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes
 
 Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md).
 
-## 39. Mariage de Jean Pillorget et de Louise Rougier
+## 40. Mariage de Jean Pillorget et de Louise Rougier
 
 - Bordeaux, 20.6.1896 : arbre fgssoc
 - absent des tables de Bordeaux, de Gond-Pontouvre et d'Angoulême
@@ -377,7 +386,7 @@ Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes
 
 Sources : [Camille Gueur × Jeanne Pillorget : naissances et mariage, 1890-1918](../actes/archives-web/familysearch/Gueur_Pillorget_1890-1918.md) ; [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md).
 
-## 40. Mort de Marie Catherine Devigne
+## 41. Mort de Marie Catherine Devigne
 
 - 10.10.1834 : mariage de sa fille Fanny, née en 1835
 - 1844 : arbre fgssoc
@@ -386,7 +395,7 @@ Sources : [Camille Gueur × Jeanne Pillorget : naissances et mariage, 1890-1918]
 
 Sources : [Delacharlerie et Lambert à Anseremme : quatre actes, 1835-1871](../actes/archives-web/familysearch/Delacharlerie_Lambert_Anseremme_1835-1871.md) ; [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md).
 
-## 41. Mort d'Augustin Delacharlerie
+## 42. Mort d'Augustin Delacharlerie
 
 - 21.1.1829 : extrait de son acte du 22
 - 25.1.1829 : mariage de son fils, et arbre monrezo.be
@@ -395,7 +404,7 @@ Sources : [Delacharlerie et Lambert à Anseremme : quatre actes, 1835-1871](../a
 
 Sources : [Delacharlerie et Coupienne à Waulsort : cinq actes, 1829-1904](../actes/archives-web/familysearch/Delacharlerie_Coupienne_Waulsort_1829-1904.md).
 
-## 42. Mort de Louis Delacharlerie à Kazan
+## 43. Mort de Louis Delacharlerie à Kazan
 
 - 23.7.1919 : arbre fgssoc
 - 27.3.1919 : arbre monrezo.be
@@ -404,7 +413,7 @@ Sources : [Delacharlerie et Coupienne à Waulsort : cinq actes, 1829-1904](../ac
 
 Sources : [Marie Bondarenko et la fratrie Delacharlerie (faire-part de 1933, deux arbres en ligne)](../docs/recherche_Marie_Bondarenko.md).
 
-## 43. Frère de qui ? Remi Demarche, témoin en 1818
+## 44. Frère de qui ? Remi Demarche, témoin en 1818
 
 - « frère de l'époux » : l'acte
 - frère de l'épouse : il porte son nom

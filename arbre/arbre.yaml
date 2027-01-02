@@ -74,6 +74,7 @@ lieux:
   Izbica: Izbica, Pologne
   Varsovie: Varsovie, Pologne
   Kamajai: Kamajai, Lituanie
+  Malaišiai: Malaišiai, Lituanie
   Kaunas: Kaunas, Lituanie
   Pakriaunys: Pakriaunys, Lituanie
   Svėdasai: Svėdasai, Lituanie
@@ -207,7 +208,9 @@ sources:
   jurgis-bapteme-1881: {titre: "Baptême de Jurgis Smolski, Kamajai, 5.5.1881, n° 74", fiche: actes/archives-web/kamajai/Smolski_Jurgis_bapteme_1881-05-05.md, lien: "https://www.epaveldas.lt/preview?id=1301%2F1%2F8"}
   smalstys-fratrie: {titre: "Baptêmes de la fratrie Smalstys, Kamajai, 1880-1898", fiche: actes/archives-web/kamajai/Smalstys_fratrie_1880-1898.md}
   smalstys-deces: {titre: "Décès de Karolina (1925, n° 86) et de Juozapas (1927, n° 16), Kamajai", fiche: actes/archives-web/kamajai/Smalstys_Juozapas_et_Karolina_deces_1925-1927.md, lien: "https://www.epaveldas.lt/preview?id=1301%2F1%2F24"}
-  smalstys-mariages: {titre: "Mariages de 1848 (n° 17) et de 1876 (n° 6), Kamajai", fiche: actes/archives-web/kamajai/Smalstys_mariages_1848-1876.md, lien: "https://www.epaveldas.lt/preview?id=1301%2F1%2F1"}
+  smalstys-mariages: {titre: "Mariages de 1848 (n° 17), de 1858 (n° 8) et de 1876 (n° 6), Kamajai", fiche: actes/archives-web/kamajai/Smalstys_mariages_1848-1876.md, lien: "https://www.epaveldas.lt/preview?id=1301%2F1%2F1"}
+  smolski-gryzas-1878: {titre: "Mariage de Józef et Karolina (Svėdasai, 1878, n° 9) et leurs baptêmes (1849, n° 4 ; 1855, n° 40)", fiche: actes/archives-web/kamajai/Smolski_Jozef_et_Gryzas_Karolina_1849-1878.md, lien: "https://eais.archyvai.lt/repo-ext/view/267505983"}
+  jurgis-epoque: {titre: "Jurgis Smolskis : presse, témoins et listes officielles, 1917-2024", fiche: actes/archives-web/Smolskis_Jurgis_sources_d_epoque.md}
   wiki-jurgis: {titre: "Wikipédia (anglais), Jurgis Smolskis", fiche: actes/archives-web/wikipedia-en-Jurgis_Smolskis.md, lien: "https://en.wikipedia.org/wiki/Jurgis_Smolskis"}
   jewishgen-1930: {titre: "JewishGen : recensement tchécoslovaque de 1930 et registres juifs de Pest (index)", fiche: docs/notes-recherche/jewishgen-recensement-1930-2027-01-02.md}
   # --- Jurgita et Verviers ---
@@ -941,16 +944,20 @@ personnes:
     faits:
       - {type: naissance, date: 1881-05-03, lieu: Kamajai, source: jurgis-bapteme-1881, score: A 5/5}
       - {type: bapteme, date: 1881-05-05, lieu: Kamajai, source: jurgis-bapteme-1881, score: A 5/5}
+      - {type: metier, date: 1905, lieu: Kamajai, valeur: "meneur de la révolution de 1905", source: jurgis-epoque, score: B 5/5, pourquoi: "trois témoins ou contemporains indépendants"}
       - {type: metier, date: 1905, valeur: "délégué au Grand Seimas de Vilnius", source: wiki-jurgis, score: D 3/5}
-      - {type: deces, date: 1919-07-06, lieu: Pakriaunys, valeur: abattu par un soldat, source: wiki-jurgis, score: D 3/5, pourquoi: "l'acte de naissance de sa fille dit le 5 juillet"}
+      - {type: deces, date: 1919-07-06, lieu: Pakriaunys, valeur: abattu par un sous-officier, source: [jurgis-epoque, wiki-jurgis], score: B 4/5, pourquoi: "« dans la nuit du 5 au 6 », écrit sa veuve la même année"}
+    notes:
+      - {texte: "Étudiant à Saint-Pétersbourg de 1900 à 1905 selon ses biographes, mais absent des listes officielles de 1901-1902 et de 1903-1904.", source: jurgis-epoque, score: D 2/5}
   - id: smalstys-juozapas-1848
     nom: Smalstys
     prenom: Juozapas (Józef)
     sexe: M
     autres_noms: [Smolskis Juozapas, Smolski Józef]
-    parents: [{qui: [smolski-wincenty-1821, matuzanis-elzbieta-1829], source: [smalstys-mariages, smalstys-deces], score: A 4/5, pourquoi: "le décès de 1927 nomme le père ; la mère vient du mariage de 1876, rattaché par le père, l'âge, le bourg et le veuvage"}]
+    parents: [{qui: [smolski-wincenty-1821, matuzanis-elzbieta-1829], source: [smolski-gryzas-1878, smalstys-mariages, smalstys-deces], score: A 4/5, pourquoi: "baptême de 1849, mariage de 1876 et décès de 1927 concordent ; le mariage de 1878 nomme d'autres parents, sans doute par erreur"}]
     faits:
-      - {type: naissance, date: vers 1848, source: [smalstys-deces, smalstys-mariages], score: A 3/5}
+      - {type: naissance, date: 1849-01-14, lieu: Kamajai, source: smolski-gryzas-1878, score: A 4/5, pourquoi: "acte direct ; que ce soit le père de Jurgis vaut 4/5"}
+      - {type: bapteme, date: 1849-01-18, lieu: Kamajai, source: smolski-gryzas-1878, score: A 4/5}
       - {type: metier, lieu: Kamajai, valeur: agriculteur, source: smalstys-deces, score: A 5/5}
       - {type: deces, date: 1927-03-07, lieu: Kamajai, source: smalstys-deces, score: A 5/5}
   - id: gryzaite-karolina-1855
@@ -958,13 +965,16 @@ personnes:
     prenom: Karolina
     sexe: F
     autres_noms: [Gryżas Karolina, Smalstienė Karolina]
-    parents: [{qui: [gryzas-dominykas], source: smalstys-deces, score: A 4/5, pourquoi: "un seul acte, de seconde main ; la mère est inconnue"}]
+    parents: [{qui: [gryzas-dominykas, parszonis-julianna], source: [smolski-gryzas-1878, smalstys-deces], score: A 5/5, pourquoi: "baptême et mariage nomment les deux parents, le décès nomme le père"}]
     faits:
-      - {type: naissance, date: vers 1855, source: smalstys-deces, score: A 3/5}
+      - {type: naissance, date: 1855-04-03, lieu: Malaišiai, source: smolski-gryzas-1878, score: A 5/5}
+      - {type: bapteme, date: 1855-04-04, lieu: Svėdasai, source: smolski-gryzas-1878, score: A 5/5}
       - {type: deces, date: 1925-10-30, lieu: Kamajai, source: smalstys-deces, score: A 5/5}
     notes:
       - {texte: "Aniela Gryż, marraine de Jurgis en 1881, est sans doute sa sœur.", source: jurgis-bapteme-1881, score: A 3/5}
-  - {id: gryzas-dominykas, nom: Gryžas, prenom: Dominykas, sexe: M}
+  - {id: gryzas-dominykas, nom: Gryžas, prenom: Dominykas (Dominik), sexe: M}
+  - {id: parszonis-julianna, nom: Parszonis, prenom: Julianna, sexe: F}
+  - {id: gryzas-anna-1857, nom: Gryžaitė, prenom: Anna, sexe: F, parents: [{qui: [gryzas-dominykas, parszonis-julianna], source: smolski-gryzas-1878, score: A 5/5}], faits: [{type: naissance, date: 1857-08-07, lieu: Malaišiai, source: smolski-gryzas-1878, score: A 5/5}]}
   - {id: matiukas-salomea-1858, nom: Matiukas, prenom: Salomea, sexe: F, parents: [{qui: [matiukas-dominik, matiukas-urszula], source: smalstys-mariages, score: A 5/5}], faits: [{type: naissance, date: vers 1858, source: smalstys-mariages, score: A 3/5, pourquoi: "18 ans à son mariage en 1876, mais 22 ans à son décès en 1877"}, {type: deces, date: 1877-10-30, lieu: Kamajai, source: smalstys-mariages, score: A 5/5}]}
   - {id: matiukas-dominik, nom: Matiukas, prenom: Dominik, sexe: M}
   - {id: matiukas-urszula, nom: "?", prenom: Urszula, sexe: F}
@@ -973,19 +983,31 @@ personnes:
     nom: Smolski
     prenom: Wincenty (Vincentas)
     sexe: M
-    parents: [{qui: [smolski-justyn, girun-elzbieta], source: smalstys-mariages, score: A 4/5, pourquoi: "un seul acte ; il ne dit pas si les parents sont présents"}]
-    faits: [{type: naissance, date: vers 1821, source: smalstys-mariages, score: A 3/5, pourquoi: "27 ans à son mariage"}]
+    parents: [{qui: [smolski-justyn, girun-elzbieta], source: smalstys-mariages, score: A 5/5, pourquoi: "ses deux mariages, 1848 et 1858, nomment le même couple"}]
+    faits: [{type: naissance, date: vers 1821, source: smalstys-mariages, score: A 3/5, pourquoi: "27 ans en 1848, 35 ans en 1858"}]
   - id: matuzanis-elzbieta-1829
     nom: Matuzanis
     prenom: Elżbieta
     sexe: F
     parents: [{qui: [matuzanis-wincenty, kozlowska-anna], source: smalstys-mariages, score: A 4/5, pourquoi: "un seul acte ; il ne dit pas si les parents sont présents"}]
-    faits: [{type: naissance, date: vers 1829, source: smalstys-mariages, score: A 3/5, pourquoi: "19 ans à son mariage"}]
+    faits: [{type: naissance, date: vers 1829, source: smalstys-mariages, score: A 3/5, pourquoi: "19 ans à son mariage"}, {type: deces, date: entre 1849-01-14 et 1858-01-31, source: smalstys-mariages, score: A 5/5, pourquoi: "son mari se remarie veuf"}]
+  - {id: dyczgalwis-urszula-1836, nom: Dyczgalwis, prenom: Urszula, sexe: F, faits: [{type: naissance, date: vers 1836, source: smalstys-mariages, score: A 3/5, pourquoi: "22 ans à son mariage"}]}
   - {id: smolski-justyn, nom: Smolski, prenom: Justyn, sexe: M}
   - {id: girun-elzbieta, nom: Girun, prenom: Elżbieta, sexe: F}
   - {id: matuzanis-wincenty, nom: Matuzanis, prenom: Wincenty, sexe: M}
   - {id: kozlowska-anna, nom: Kozłowska, prenom: Anna, sexe: F}
-  - {id: smalstys-napoleonas-1880, nom: Smalstys, prenom: Napoleonas, sexe: M, parents: [{qui: [smalstys-juozapas-1848, gryzaite-karolina-1855], source: smalstys-fratrie, score: A 5/5}], faits: [{type: naissance, date: 1880-02-27, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}, {type: deces, date: après 1927-03-07, source: smalstys-deces, score: A 3/5, pourquoi: "les actes de 1925 et 1927 nomment un Napoleonas plus jeune de cinq à sept ans"}]}
+  - {id: smalstys-napoleon-1880, nom: Smalstys, prenom: Napoleon, sexe: M, parents: [{qui: [smalstys-juozapas-1848, gryzaite-karolina-1855], source: smalstys-fratrie, score: A 5/5}], faits: [{type: naissance, date: 1880-02-27, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}, {type: deces, date: 1880-03-19, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}]}
+  - id: smalstys-napoleonas-1884
+    nom: Smalstys
+    prenom: Napoleonas
+    sexe: M
+    parents: [{qui: [smalstys-juozapas-1848, gryzaite-karolina-1855], source: smalstys-fratrie, score: A 5/5}]
+    faits:
+      - {type: naissance, date: 1884-05-06, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}
+      - {type: bapteme, date: 1884-05-08, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}
+      - {type: metier, lieu: Kaunas, valeur: "chef d'imprimerie", source: smalstys-fratrie, score: A 5/5}
+      - {type: metier, date: 1924, lieu: Kaunas, valeur: "conseiller municipal", source: smalstys-fratrie, score: B 4/5}
+  - {id: aksomaityte-agota, nom: Aksomaitytė, prenom: Agota, sexe: F}
   - {id: smalstys-balys-1882, nom: Smalstys, prenom: Balys (Bolesław), sexe: M, parents: [{qui: [smalstys-juozapas-1848, gryzaite-karolina-1855], source: smalstys-fratrie, score: A 5/5}], faits: [{type: naissance, date: 1882-11-07, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}, {type: deces, date: après 1905-12, source: wiki-jurgis, score: D 3/5}]}
   - {id: smalstys-emilia-1885, nom: Smalstys, prenom: Emilia, sexe: F, parents: [{qui: [smalstys-juozapas-1848, gryzaite-karolina-1855], source: smalstys-fratrie, score: A 5/5}], faits: [{type: naissance, date: 1885-12-13, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}]}
   - {id: smalstys-jozef-1886, nom: Smalstys, prenom: Józef, sexe: M, parents: [{qui: [smalstys-juozapas-1848, gryzaite-karolina-1855], source: smalstys-fratrie, score: A 5/5}], faits: [{type: naissance, date: 1886-12-18, lieu: Kamajai, source: smalstys-fratrie, score: A 5/5}]}
@@ -1552,8 +1574,11 @@ unions:
   - {id: u-weisz-beck-leni, epoux: [weisz-bela-1864, beck-leni-1861], faits: [{type: mariage, date: 1889-11-19, lieu: Komárom, source: beck-komarom, score: A 5/5}]}
   - {id: u-weisz-beck-rosi, epoux: [weisz-bela-1864, beck-rosi-1857], faits: [{type: mariage, date: entre 1899-02 et 1917-01-20, source: beck-komarom, score: B 4/5, pourquoi: "deux tombes « Weisz Béláné » ; acte non trouvé"}]}
   - {id: u-dukesz-beck, epoux: [dukesz-alois-1851, beck-rosi-1857], faits: [{type: mariage, date: 1875-08-18, lieu: Komárom, source: beck-komarom, score: A 5/5}]}
-  - {id: u-smalstys-geelens, epoux: [smalstys-jurgis-1881, geelens-germaine-1888], source: jurgita-naissance-1920, score: A 4/5, pourquoi: "veuve de Jurgis selon l'acte de naissance de leur fille ; l'acte de mariage n'est pas trouvé"}
-  - {id: u-smalstys-gryzaite, epoux: [smalstys-juozapas-1848, gryzaite-karolina-1855], faits: [{type: mariage, date: entre 1877-10-30 et 1880-02-27, source: [smalstys-mariages, jurgis-bapteme-1881], score: A 4/5, pourquoi: "époux légitimes en 1881 ; l'acte n'est pas à Kamajai"}]}
+  - {id: u-smalstys-geelens, epoux: [smalstys-jurgis-1881, geelens-germaine-1888], source: jurgita-naissance-1920, score: A 4/5, pourquoi: "veuve de Jurgis selon l'acte de naissance de leur fille ; l'acte de mariage n'est pas trouvé, des récits le placent en 1916 dans une prison de Moscou"}
+  - {id: u-smalstys-gryzaite, epoux: [smalstys-juozapas-1848, gryzaite-karolina-1855], faits: [{type: mariage, date: 1878-02-10, lieu: Svėdasai, source: smolski-gryzas-1878, score: A 5/5}]}
+  - {id: u-gryzas-parszonis, epoux: [gryzas-dominykas, parszonis-julianna], source: smolski-gryzas-1878, score: A 5/5, pourquoi: "époux légitimes en 1855 ; l'acte de mariage n'est pas trouvé"}
+  - {id: u-smolski-dyczgalwis, epoux: [smolski-wincenty-1821, dyczgalwis-urszula-1836], faits: [{type: mariage, date: 1858-01-31, lieu: Kamajai, source: smalstys-mariages, score: A 5/5}]}
+  - {id: u-smalstys-aksomaityte, epoux: [smalstys-napoleonas-1884, aksomaityte-agota], faits: [{type: mariage, date: 1928-05-27, lieu: Kaunas, source: smalstys-fratrie, score: A 5/5}]}
   - {id: u-smalstys-matiukas, epoux: [smalstys-juozapas-1848, matiukas-salomea-1858], faits: [{type: mariage, date: 1876-02-06, lieu: Kamajai, source: smalstys-mariages, score: A 4/5, pourquoi: "acte direct ; que l'époux soit le père de Jurgis vaut 4/5"}]}
   - {id: u-smolski-matuzanis, epoux: [smolski-wincenty-1821, matuzanis-elzbieta-1829], faits: [{type: mariage, date: 1848-02-27, lieu: Kamajai, source: smalstys-mariages, score: A 5/5}]}
   - {id: u-smalstys-jakutyte, epoux: [smalstys-antanas-1892, jakutyte-domicele], faits: [{type: mariage, date: 1928-02-13, lieu: Svėdasai, source: smalstys-fratrie, score: A 5/5}]}
@@ -1733,13 +1758,18 @@ contradictions:
   # --- Smalstys ---
   - sujet: "Jour de la mort de Jurgis"
     personnes: [smalstys-jurgis-1881]
-    versions: ["6.7.1919 : Wikipédia et les autres récits", "5.7.1919 : acte de naissance de sa fille, sept mois après"]
-    retenu: "Le 6, à 3/5."
-    source: [wiki-jurgis, jurgita-naissance-1920]
-  - sujet: "Napoleonas Smalstys et le rang de Jurgis"
-    personnes: [smalstys-napoleonas-1880, smalstys-jurgis-1881]
-    versions: ["Napoleonas né en 1880 : baptême", "né entre 1885 et 1887 : âges de 1925 et de 1927", "Jurgis, aîné des survivants de 13 enfants : Wikipédia ; 12 baptêmes trouvés"]
-    retenu: "Les baptêmes. Napoleonas est donc l'aîné."
+    versions: ["nuit du 5 au 6.7.1919 : rapport de sa veuve, été 1919", "6.7.1919, le matin : Wikipédia et les autres récits", "5.7.1919 : acte de naissance de sa fille, sept mois après"]
+    retenu: "Le 6, à 4/5 : la nuit du 5 au 6 explique les deux dates."
+    source: [jurgis-epoque, wiki-jurgis, jurgita-naissance-1920]
+  - sujet: "Les parents de Juozapas Smalstys"
+    personnes: [smalstys-juozapas-1848]
+    versions: ["Wincenty et Elżbieta Matuzanis : baptême de 1849, mariage de 1876 ; le décès de 1927 nomme aussi Vincentas", "Piotr et Grasylda Czerska : mariage de 1878, à Svėdasai, où l'époux a « 40 ans »"]
+    retenu: "Wincenty et Elżbieta, à 4/5. L'acte de 1927 nomme ensemble Vincentas et Karolina."
+    source: [smolski-gryzas-1878, smalstys-mariages, smalstys-deces]
+  - sujet: "Les deux Napoleon Smalstys"
+    personnes: [smalstys-napoleon-1880, smalstys-napoleonas-1884]
+    versions: ["né en 1880, mort à trois semaines : baptême et décès", "né en 1884, vivant en 1927 : baptême, carte de passeport"]
+    retenu: "Deux frères. Jurgis est donc l'aîné des survivants, comme le dit Wikipédia."
     source: [smalstys-fratrie, smalstys-deces, wiki-jurgis]
   - sujet: "Naissance de Marytė Smalstytė"
     personnes: [smalstyte-marijona-1888]
