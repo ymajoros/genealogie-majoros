@@ -5,7 +5,7 @@
 | Champ | Lecture sur l'image |
 |---|---|
 | Acte | Baja, décès 1912, n° **158**, inscrit le 11 avril 1912 |
-| Mort | **9 avril 1912**, midi |
+| Mort | **9 avril 1912**, « *d. u. 12 óra* » : sans doute **minuit** [◐], voir plus bas |
 | Défunt | **Hajduska Fülöp**, *gabonakereskedő* (**marchand de grains**), israélite, **77 ans** (né vers 1835) |
 | Domicile | Baja, I. Kölcsey Ferenc u. 13 |
 | Conjoint | feue **Weinberger Leonóra** |
@@ -17,7 +17,7 @@ FamilySearch : index [`1:1:6JYP-2778`](https://www.familysearch.org/ark:/61903/1
 
 ![Acte 158](../../Hajduska_Fulop_deces_1912-04-09_Baja_acte158.jpg)
 
-*Capture d'écran agrandie, à remplacer par le fichier complet de FamilySearch.*
+*Page complète, p. 235 ; c'est le 2ᵉ acte.* **Exemplaire recopié** : les signatures portent *s. k.*, et le formulaire a pour fond les armes de la République populaire (étoile, marteau et épi), adoptées en 1949.
 
 ## Pourquoi c'est le père de Zsófia
 
@@ -27,7 +27,9 @@ FamilySearch : index [`1:1:6JYP-2778`](https://www.familysearch.org/ark:/61903/1
 2. **Le faire-part d'Arthur** (*Pesti Hírlap*, 6 octobre 1917) cite parmi ses sœurs « Montag Józsefné » née Hajduska Zsófia, et Berta.
 3. **L'acte de décès de Berta** (Budapest XIV., 26 juillet 1949, n° 684, 90 ans, [image](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94V-QZXG)) la dit fille de feu Hajduska Fülöp et de feue **Beer Jozefa**.
 
-Le faire-part donne 75 ans révolus et le 10 avril à 1 heure du matin ; l'acte, 77 ans et le 9 avril à midi. On garde ici la date de l'acte.
+**Le 9 ou le 10 avril ?** Le faire-part dit le 10 à 1 heure du matin. L'acte dit le 9, « *d. u.* (*délután*, après midi) *12 óra* ». Cette fiche lisait « midi » ; **minuit** est plus probable **[◐ A · 3/5]**. Sur la même page, l'employé écrit *d. u.* pour 7 et 8 heures du soir, et *d. e.* (*délelőtt*) pour 4 heures du matin : chaque abréviation couvre douze heures. L'écart avec le faire-part tombe alors à une heure. On garde la date de l'acte.
+
+**L'âge** : 77 ans dans l'acte, 75 ans révolus dans le faire-part.
 
 ![Acte 684](../../Hajduska_Berta_deces_1949-07-26_Budapest_XIV_acte684.jpg)
 
@@ -47,7 +49,7 @@ Le faire-part donne 75 ans révolus et le 10 avril à 1 heure du matin ; l'acte,
 
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
-| Fülöp Hajduska meurt à Baja le 9.4.1912 | état civil, Baja, n° 158, lu sur l'image | A | **4/5** | acte direct, mais le faire-part dit le 10 à 1 heure du matin |
+| Fülöp Hajduska meurt à Baja le 9.4.1912 | état civil, Baja, n° 158, lu sur l'image | A | **4/5** | acte direct ; le faire-part dit le 10 à 1 heure du matin, soit une heure d'écart si l'acte parle de minuit |
 | Il est né entre 1834 et 1837 | le même acte (77 ans) ; faire-part (75 ans révolus) | A | **4/5** | âges déclarés, proches mais différents |
 | Il est le père d'Arthur et de Berta | actes de décès de 1917 et de 1949, lus sur l'image ; faire-part de 1912 | A | **5/5** | les deux actes le nomment, et Arthur déclare sa mort |
 | Il est le père de Zsófia | faire-part de 1912, lu sur l'image ; faire-part d'Arthur, 1917 (extrait) | B | **5/5** | la famille la nomme parmi ses enfants, avec son mari József Montag |
