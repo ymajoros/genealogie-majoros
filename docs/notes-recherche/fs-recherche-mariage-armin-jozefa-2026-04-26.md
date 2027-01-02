@@ -1,5 +1,7 @@
 # Recherche FS : mariage Ármin × Brunn Jozefa + parents d'Ármin (26.4.2026 soir)
 
+> **2 janvier 2027** : les registres de mariages de Nyitra se lisent en ligne ([inventaire](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md)). Le mariage d'Ármin et de Jozefa n'est pas à celui de la ville, lu de 1859 à février 1866.
+
 ## Méthode
 
 FS Records search via UI (formulaire panneau droit, pas URL bricolée — feedback Yannick 26.4.2026 : « Something Went Wrong » = symptôme d'URL construite à la main).

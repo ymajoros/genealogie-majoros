@@ -1,5 +1,9 @@
 # Mariage Lichtblau Ferenc × Müller Szeréna — 25 novembre 1928 Budapest
 
+> ✅ **2 janvier 2027 : affaire classée, aucun lien avec notre famille.** L'acte de décès de Lichtblau Jakabné Krammer Róza nomme ses parents : **feu Krammer Farkas** et **feue Berger Cecília**. Elle n'est donc ni sœur d'Ármin, ni sœur de Jozefa.
+>
+> **[✓ source primaire image]** Budapest **VI.**, décès 1925, n° **1655**, enregistré le 24 novembre : morte le **22 novembre 1925** à 5 heures du matin, Szabolcs u. 33, d'emphysème (*tüdőtágulás*) ; israélite, 57 ans ; domicile VI. Felsőerdősor 39 ; mari : Lichtblau Jakab. FamilySearch [`3:1:S3HY-D1SS-VS6`](https://www.familysearch.org/ark:/61903/3:1:S3HY-D1SS-VS6), film 004429983, image 380.
+
 ## Pourquoi ce dossier
 
 > ⚠ **2 janvier 2027 : l'indice de départ ne vaut rien.** À Kozma, la rangée 40/66 s'est remplie dans l'ordre des décès de l'automne 1925 ([relevé](../../../../docs/notes-recherche/cimetiere_kozma_famille_kramer_2026-04-25.md)). Le voisinage des deux tombes ne suggère donc aucune parenté.
@@ -47,7 +51,7 @@ Une date de décès fixée par jugement au 15 août 1944, pour un homme juif de 
 
 - L'acte ne donne pas les **grands-parents** de Lichtblau Ferenc — donc pas les parents de Krámer Rozália. Le lien Lichtblau Jakabné = sœur d'Ármin reste **non démontré directement**.
 - Pour identifier les parents de Krámer Rozália, il faudrait :
-  1. Son acte de **décès civil** 22.11.1925 Budapest (à chercher BFL — folder 004403xxx série 1925)
+  1. ~~Son acte de **décès civil** 22.11.1925 Budapest~~ : trouvé, voir en tête
   2. Son acte de **naissance** ~1868 (probablement Nyitra ou Pest, à chercher index FS Hungary Jewish VR)
   3. Son acte de **mariage** avec Lichtblau Jakab (~1890-1898, lieu inconnu)
   4. L'acte de **naissance de Lichtblau Ferenc, 7.10.1898, à Nagyvárad** (et non à Pest) — donnerait âges et lieux de naissance des parents

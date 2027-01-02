@@ -34,12 +34,13 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 | Enfant | Naissance | Décès | Conjoint | ARK FS de l'acte |
 |---|---|---|---|---|
-| **Kramer Sámuel** | **13.2.1869, Nyitraújlak** | ? | 1) inconnue, divorcé ; 2) Göttler Fanni (5 oct 1924, Budapest, n° 1365, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md)) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
+| **Kramer Netti** | **7.5.1865, Ujlak** | **[◐]** 27 févr. 1924, Budapest | **Altmann Hermann (Ármin)** (17 déc. 1891, Ujlak, n° 36, [acte lu](../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md)) | [6XXD-3F1Y](https://www.familysearch.org/ark:/61903/1:1:6XXD-3F1Y) (naissance) |
+| **Kramer Sámuel** | **13.2.1869, Nyitraújlak** | ? | 1) **Braun Gizella** (6 mai 1894, Nyitra, n° 14, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md)), 6 enfants connus, divorcés ; 2) Göttler Fanni (5 oct 1924, Budapest, n° 1365, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md)) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
 | **Kramer Rozália / Róza** (= **Sali**) | **15.7.1873, Ujlak** | 20 déc 1933 Budapest, n° 2349 ([acte lu](../actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md)) | 1) **Lermer Salamon** (5 janv 1898, Budapest VII., n° 10, [acte lu](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)), 9 enfants ; 2) veuve, Perlhäfter Fábián (3 nov 1920, Budapest, n° 1674, [acte lu](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md)) | [6CTK-GDR4](https://www.familysearch.org/ark:/61903/1:1:6CTK-GDR4) (mariage), [6ZZM-DPNL](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL) (décès) |
 | **Kramer Júlia** | 1.1.1877, Ujlak | 21 oct 1962 Budapest, n° 1211 ([acte lu](../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md)) | Frank Mór (Budapest, 1900) | [6V1G-7KX8](https://www.familysearch.org/ark:/61903/1:1:6V1G-7KX8) |
 | **Kramer Zsigmond** (notre lignée) | 24.12.1871 | 16 mai 1928 Budapest, entry 785 | Beck Sarolta (29 mars 1898, Budapest VI., n° 259, [acte lu](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)) | [6TFN-D6MW](https://www.familysearch.org/ark:/61903/1:1:6TFN-D6MW) |
 
-→ **4 enfants identifiés** du couple Kramer Ármin × Brunn Jozefa. D'autres frères/sœurs peuvent exister (recherche élargie à faire).
+→ **5 enfants identifiés à l'âge adulte** (Netti ajoutée le 2 janvier 2027) du couple Kramer Ármin × Brunn Jozefa. D'autres frères/sœurs peuvent exister (recherche élargie à faire).
 
 ## Implications pour l'interprétation Beck Nina (faire-part 1901 Stern Józsefné Beck Gizella)
 

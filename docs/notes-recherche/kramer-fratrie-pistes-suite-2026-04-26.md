@@ -79,7 +79,7 @@ Recherches parallèles sur :
 - Cousine germaine
 - Regi reste possible (Róza, à qui on l'identifiait, est en fait Sali)
 
-**À vérifier** : acte décès civil 11/1925 Bp.
+**Vérifié le 2 janvier 2027** : l'acte de décès nomme Krammer Farkas et Berger Cecília. Aucun lien.
 
 ## Découverte industrielle ⭐⭐ — FERRENIT Asbestpalagyár à Nyitra
 
@@ -118,7 +118,7 @@ Source : **Dunainé Bognár Júlia – Kanyó Ferenc, „A második világhábor
 | Personne | Naissance | Décès | Sépulture | Lien |
 |---|---|---|---|---|
 | Krámer Ármin (= Adolf 1881 ?) | 1881 | 17.8.1927 | parc.40 sor.29 sir.23 | enfant probable d'Ármin × Jozefa |
-| Lichtblau Jakabné Krámer Róza | 1868 | 22.11.1925 | parc.40 sor.66 sir.34 | sœur/belle-sœur Jozefa |
+| Lichtblau Jakabné Krámer Róza | 1868 | 22.11.1925 | parc.40 sor.66 sir.34 | ~~sœur/belle-sœur Jozefa~~ aucun lien : fille de [Krammer Farkas × Berger Cecília](../../actes/archives-web/familysearch/lichtblau-kramer/README.md) |
 | Krámer Zsigmond ✓ | 1871 | 16.5.1928 | parc.15 sor.31 sir.20 | notre ancêtre direct |
 | Krámer Zsigmondné Beck Sarolta ✓ | 1873 | 3.7.1937 | parc.15 sor.31 sir.20 | notre ancêtre direct |
 | Brunn Jozefa ✓ | 1840 | 10.11.1925 | parc.40 sor.66 sir.20 | matriarche |
@@ -127,14 +127,14 @@ Source : **Dunainé Bognár Júlia – Kanyó Ferenc, „A második világhábor
 | Krämer Izsák (= Isák 1878 ?) | 1878 | 15.5.1957 | parc.30/B sor.27 sir.22 | enfant probable |
 | Fülöp Sándorné Krammer Rózsa | 1896 | 5.4.1962 | parc.40 sor.66 sir.62 | nièce/petite-cousine ? (parc/sor signature) |
 | Krámer Albert | 1891 | 2.5.1927 | parc.40 sor.52 sir.50 | parc.40 — autre branche ? |
-| Altmann Árminné Krámer Anna | 1867 | 27.2.1924 | parc.41 sor.33 sir.37 | parc.41 ≠ 40 — branche distincte |
+| Altmann Árminné Krámer Anna | 1867 | 27.2.1924 | parc.41 sor.33 sir.37 | ~~branche distincte~~ **très probablement notre Netti**, ⚭ Altmann Hermann/Ármin en [1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) |
 | Blumenfeld Árminné Krámer Janka | 1866 | 20.3.1934 | parc.38 sor.6 sir.26 | « Dr. » — possible Netti 1865 ? Faible |
 
 ## Tableau récapitulatif des 7 enfants
 
 | # | Enfant | Né | Devenir | Source |
 |---|---|---|---|---|
-| 1 | **Netti** | 7.5.1865 | **inconnu** (hypothèse faible Blumenfeld Árminné Krámer Janka 1866) | — |
+| 1 | **Netti** | 7.5.1865 | ⚭ **Altmann Hermann (Ármin)**, Ujlak, 17.12.1891 | [acte de 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) ✓ |
 | 2 | **Regi** | 5.3.1867 | **inconnu** | — |
 | 3 | **Sigmund** ⭐ | 24.12.1871 | = Zsigmond †16.5.1928 (Kozma 15 31 20) | acte 1928 ✓ |
 | 4 | **Sali** | 15.7.1873 | = Perlhefter Fábiánné Krámer Róza †20.12.1933 (Kozma 38/B 59 7) | acte de mariage 1920 ✓ |

@@ -56,7 +56,9 @@ Krämer Izsák du couple × Hoffmann Mindel est **probablement un autre couple**
 
 → **Le devenir d'Isák 1878 Ujlak reste inconnu**. À chercher dans les mêmes voies qu'Adolf.
 
-## C. Lichtblau Jakabné Krámer Róza = sœur d'Ármin/Jozefa — INDÉTERMINÉ
+## C. Lichtblau Jakabné Krámer Róza = sœur d'Ármin/Jozefa — ❌ RÉFUTÉ
+
+> **2 janvier 2027** : son [acte de décès](../../actes/archives-web/familysearch/lichtblau-kramer/README.md) nomme ses parents, **Krammer Farkas** et **Berger Cecília**. Aucun lien avec nous. Ce qui suit est l'état d'avant.
 
 ### Évidences
 
@@ -75,7 +77,7 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 
 | # | Enfant | Né | Devenir | Statut |
 |---|---|---|---|---|
-| 1 | **Netti** | 7.5.1865 | inconnu | — |
+| 1 | **Netti** | 7.5.1865 | ⚭ **Altmann Hermann (Ármin)**, Ujlak, 17.12.1891 ; très probablement « Altmann Árminné Kramer Anna » †27.2.1924 (Kozma 41/33/37) | ✅ [mariage](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) ; ◐ décès |
 | 2 | **Regi** | 5.3.1867 | inconnu (NON = Krámer Róza, qui est Sali) | ❌ hypothèse réfutée le 1.1.2027 |
 | 3 | **Sigmund/Zsigmond** ⭐ | 24.12.1871 | = notre Zsigmond †16.5.1928 (Kozma 15/31/20) | ✅ acte civil 1928 |
 | 4 | **Sali** | 15.7.1873 | = Perlhäfter Fábiánné Kramer Róza / Rozália †20.12.1933 (Kozma 38/B/59/7) | ✅ [premier mariage, 1898](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md) ; [acte de mariage 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |
@@ -83,7 +85,7 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 | 6 | **Isák** | 11.12.1878 | inconnu (NON = Krämer Izsák Hoffmann †1957) ; **presque certainement Krammer Izsák de Szeged**, déporté en 1944 | ◐ [presque certain](isak-kramer-szeged-piste-2027-01-02.md) |
 | 7 | **Adolf** | 12.8.1881 | inconnu (NON = Krámer Ármin Deutsch †1927) | ❌ hypothèse réfutée par acte civil |
 
-→ **État au 1er janvier 2027 : 4 enfants sur 8 identifiés à l'âge adulte** : Sámuel (né en 1869, absent de ce tableau), Zsigmond, Róza/Sali, Júlia. Netti, Regi, Isák et Adolf restent inconnus.
+→ **État au 2 janvier 2027 : 5 enfants sur 8 identifiés à l'âge adulte** : Netti, Sámuel (né en 1869, absent de ce tableau), Zsigmond, Róza/Sali, Júlia. Isák l'est presque certainement. Regi et Adolf restent inconnus.
 
 ## Bonus — confirmation indépendante
 
@@ -113,4 +115,4 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 ### Pour Krámer Rozália Lichtblau
 
 - Acte de naissance Krámer Rozália ~1868 Ujlak (registre Slovaquie)
-- Acte civil de décès 22.11.1925 Bp si trouvable
+- ~~Acte civil de décès 22.11.1925 Bp~~ : trouvé, autre famille
