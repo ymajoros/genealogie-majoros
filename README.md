@@ -11,6 +11,8 @@
 > - **[✗]** — Hypothèse écartée, document à l'appui.
 >
 > **Notes ajoutées depuis le 2 janvier 2027**, par exemple **[◐ A · 3/5]** : la lettre note la **qualité de la source** (A, acte d'époque lu sur l'image, à E, souvenir ou arbre sans source) ; le chiffre note la **certitude de la conclusion** (5, prouvé, à 0, écarté). Barème et règles : [docs/SOURCES-ET-CERTITUDE.md](docs/SOURCES-ET-CERTITUDE.md).
+>
+> **Vue d'ensemble** : un score pour chaque filiation, et les maillons à renforcer, dans [docs/ASCENDANCE-CERTITUDE.md](docs/ASCENDANCE-CERTITUDE.md).
 
 ## 1. Vue d'ensemble
 
@@ -588,6 +590,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 8. **Conversion du 25 novembre 1938** — registres de la paroisse luthérienne de la place Deák (certificats n° 1543-1544/1938) : parrains, lieu de naissance, et sort de Ferenc.
 9. **Service d'Ödön pendant la Première Guerre** — 62e régiment d'infanterie, puis auditeur militaire en avril 1916 [◐] ; restent les dates et le lieu du front. Certificat n° 3328/1936, Hadtörténelmi Levéltár (Budapest).
 10. **Commerce de Zsigmond** — re-télécharger *Központi Értesítő* 1897 (`pg=338`) et Tolnay 1898 (p. 383) ; chercher au registre des sociétés (BFL) si le négociant en alcools est bien le nôtre.
+11. ⭐ **Acte de naissance de Ferenc**, Budapest, **8 septembre 1923** : aucun acte du dépôt ne nomme ses parents [◐ B · 4/5]. Pas trouvé en ligne (les films relevés, du Ve au VIIIe, s'arrêtent entre 1910 et 1920), mais ouvert depuis 2013 par la règle des 90 ans. À demander à Budapest ; l'arrondissement n'est pas connu.
 
 ### 9.2. Branches à poursuivre
 
