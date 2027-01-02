@@ -24,7 +24,7 @@ Limites et détails utiles :
 - **Adresse** : Állambiztonsági Szolgálatok Történeti Levéltára, 1410 Budapest, Pf. 119 ; info@abtl.hu ; +36 1 478 6025 ([page du service](https://www.abtl.hu/ugyfelszolgalat)). **Fermé jusqu'au 4 janvier 2027.**
 - **Depuis la Belgique** : lettre **signée à la main**, par la poste. Un courriel seul ne suffit pas, d'après la [FAQ](https://www.abtl.hu/gyakran-ismetelt-kerdesek).
 - **Formulaires** : ceux du [site](https://www.abtl.hu/dokumentumok) (procuration, recherche, copies) suivent encore la loi de 2003. Une demande rédigée librement est acceptée d'après la FAQ.
-- **Catalogue** : [LIR](https://lir.abtl.hu/ords/r/abtl/liron/home), recherche simple, par structure et par personne d'après sa page d'accueil ; contenu complet réservé aux chercheurs inscrits. Il demande d'accepter ses cookies. Non consulté.
+- **Catalogue** : [LIR](https://lir.abtl.hu/ords/r/abtl/liron/home), recherche simple, par structure et par personne d'après sa page d'accueil ; contenu complet réservé aux chercheurs inscrits. Consulté le 2 janvier 2027 : la série 3.2.5 y est, mais pas la liste de ses dossiers ([détails](ferenc-majoros-defection-suite-2027-01-02.md)). L'inventaire joint à la série, `3_2_5.pdf`, reste à lire **avant l'envoi** : il peut donner les volumes exacts.
 - **Portail** : <https://lar.abtl.hu/ords/abtl/r/sb/home>. Il demande d'accepter ses cookies puis, pour une demande entièrement en ligne, une *Ügyfélkapu* hongroise. Non exploré.
 - **Pièces** : actes prouvant la filiation (naissance de Yannick, naissance de Michel, naissance de Ferenc si possible), décès de Ferenc (Cologne, 2008), copie d'une pièce d'identité.
 - **À demander au service** : faut-il une traduction des actes belges et allemands, et l'accord d'un enfant vivant de Ferenc ? La loi ne fixe aucun ordre entre les proches, mais le site n'explique pas encore la nouvelle procédure. Ses tarifs et formulaires citent toujours la loi de 2003.
@@ -61,7 +61,7 @@ Limites et détails utiles :
 > **Kérem különösen az alábbi iratok megismerését:**
 > 1. a „Medúza" fedőnevű objektum-dosszié (ÁBTL 3.2.5. O-8-016/3/2, OD-2810/51) 1963. december 10-i londoni jelentése (35–57. o.), amelyet Pál István idéz (Szakmai Szemle, 2024/3–4. szám, 11. o., 20. jegyzet), valamint a dosszié minden további, nagyapámra vonatkozó része;
 > 2. a nevére 1963 után nyitott bármely dosszié, nyilvántartó karton vagy vizsgálati irat, ideértve a külföldön maradásával (disszidálásával) kapcsolatos iratokat;
-> 3. a londoni hírszerző rezidentúra O-8-41/65 jelzetű dossziéjának (I–II. kötet) nagyapámra vonatkozó részei, különösen az 1963. június 1. és 1964. május 31. közötti munkáról szóló beszámoló (236. o.), amelyet Ungváry Krisztián idéz (Századok, 2013/6. szám, 1551. o., 171. jegyzet), valamint a BM III/I. Csoportfőnökség 1963. évi munkájáról szóló jelentés (ÁBTL 1.11.4. 67-2840/1963), ha nagyapámat említi;
+> 3. a londoni hírszerző rezidentúra O-8-41/65 jelzetű (a LIR szerint feltehetően 3.2.5. állag) dossziéjának (I–II. kötet) nagyapámra vonatkozó részei, különösen az 1963. június 1. és 1964. május 31. közötti munkáról szóló beszámoló (236. o.), amelyet Ungváry Krisztián idéz (Századok, 2013/6. szám, 1551. o., 171. jegyzet), valamint a BM III/I. Csoportfőnökség 1963. évi munkájáról szóló jelentés (ÁBTL 1.11.4. 67-2840/1963), ha nagyapámat említi;
 > 4. az 1948–1951 közötti külügyi szolgálatára, illetve varsói tartózkodására vonatkozó iratok;
 > 5. a törvény 9. § (2) bekezdése alapján a róla jelentő vagy vele foglalkozó, állambiztonsággal együttműködő személyek és hivatásos alkalmazottak azonosító adatai.
 >
@@ -111,5 +111,5 @@ Limites et détails utiles :
 
 1. ~~La cote complète `O-8-016/3/2` et `OD-2810/51`.~~ ✓ Confirmée par un autre article de Pál (*Betekintő* 2016/1, note 52).
 2. La phrase « je ne connais aucune interdiction écrite » n'engage que le signataire : la garder seulement si elle est vraie pour lui.
-3. La cote `O-8-41/65`, reprise telle quelle d'Ungváry, qui ne précise pas le fonds.
+3. La cote `O-8-41/65`, reprise d'Ungváry. Il ne précise pas le fonds ; le catalogue range les dossiers « O-8 » en 3.2.5.
 4. Le hongrois, par un lecteur natif si possible.
