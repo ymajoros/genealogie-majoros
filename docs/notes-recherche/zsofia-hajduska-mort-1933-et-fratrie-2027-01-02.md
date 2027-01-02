@@ -29,16 +29,16 @@ Zsófia Hajduska était bien **sa femme**, et elle lui a survécu vingt ans. L'a
 
 | Enfant | Naissance | Décès | Mère nommée par l'acte |
 |---|---|---|---|
-| **Berta**, ép. Schattelesz Fülöp | vers 1856-1859 | Budapest, 26.7.1949, n° 684 ([`1:1:6V9P-FYV8`](https://www.familysearch.org/ark:/61903/1:1:6V9P-FYV8)) | **Beer Jozefa** |
+| **Berta**, ép. Schattelesz Fülöp | vers 1859 | Budapest, 26.7.1949, n° 684 ([`1:1:6V9P-FYV8`](https://www.familysearch.org/ark:/61903/1:1:6V9P-FYV8)) | **Beer Jozefa** |
 | **Zsófia**, ép. Montag József | vers 1860 | Budapest, 3.2.1933 | acte non trouvé |
 | **Arthur**, ép. Pollatschek Irma | vers 1873-1875 | Budapest, 4.10.1917 | **Weinberger Nóra** |
 | **Béla**, **Cilli** | ? | ? | d'après l'arbre FamilySearch seulement |
 | **René** [?] | ? | après 1917 | extrait de 1917 seulement ; lecture incertaine |
 | une sœur, ép. Lefkovits [?] | ? | ? | peut-être Cilli |
 
-## Son père : Hajduska Fülöp, de Baja [◐, très probable]
+## Son père : Hajduska Fülöp, marchand de grains à Baja [✓]
 
-Les actes de Berta et d'Arthur nomment tous deux **Hajduska Fülöp**. Son propre acte de décès est retrouvé dans l'index :
+Les actes de Berta et d'Arthur nomment tous deux **Hajduska Fülöp**. Son propre acte de décès est retrouvé et **lu sur l'image** ([fiche](../../actes/archives-web/familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md)). **Arthur lui-même l'a déclaré** : le Fülöp de Baja est donc bien leur père.
 
 | | Hajduska Fülöp | Weinberger Leonóra (Nóra), sa seconde femme |
 |---|---|---|
@@ -46,13 +46,13 @@ Les actes de Berta et d'Arthur nomment tous deux **Hajduska Fülöp**. Son propr
 | Né(e) vers | **1835** | 1832 |
 | Parents | **Hajduska Benő** et **Scheffer Sári** | non nommés par l'index |
 | Index | [`1:1:6JYP-2778`](https://www.familysearch.org/ark:/61903/1:1:6JYP-2778) | [`1:1:6JSZ-7YT6`](https://www.familysearch.org/ark:/61903/1:1:6JSZ-7YT6) |
-| Image, non lue | [`3:1:33S7-9P6C-987C`](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6C-987C) | [`3:1:33SQ-GPDB-9BC9`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPDB-9BC9) |
+| Image | [`3:1:33S7-9P6C-987C`](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6C-987C) | [`3:1:33SQ-GPDB-9BC9`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPDB-9BC9) |
 
 - Le *Bajai Független Ujság* du 12 avril 1912 annonce la mort de ce **citoyen de Baja**. Le même journal, le 29 juillet 1910, rapporte que sa femme s'est jetée dans la Sugovica, un bras du Danube.
 - L'**arbre FamilySearch**, construit par un tiers en mars 2025, donne à Fülöp ([`P9DY-R2Z`](https://www.familysearch.org/tree/person/details/P9DY-R2Z)) cinq enfants : Artur, **Berta**, Béla, Cilli et **Zsófia** ([`P9DY-1X2`](https://www.familysearch.org/tree/person/details/P9DY-1X2)). Ni date, ni mari, ni source pour Zsófia : l'auteur ne savait pas qu'elle avait épousé József Montag. Il situe l'enterrement de Fülöp à Baja, le 11 avril 1912.
 - Cet arbre est indépendant de nos recherches et donne la même fratrie. Il manque un acte qui nomme les parents de Zsófia elle-même.
 
-**Sa mère : Beer Jozefa [◐].** L'arbre attribue les cinq enfants à Leonóra Weinberger. Mais l'acte de Berta, née vers 1856-1859, nomme **Beer Jozefa**, et seul celui d'Arthur, né vers 1873-1875, nomme Weinberger Nóra. Zsófia, née vers 1860, est donc probablement du premier lit.
+**Sa mère : Beer Jozefa [◐].** L'arbre attribue les cinq enfants à Leonóra Weinberger. Mais l'acte de Berta, 90 ans en juillet 1949, donc née vers 1859, nomme **Beer Jozefa**. Seul celui d'Arthur, né vers 1875, nomme Weinberger Nóra. Zsófia, née vers 1860, est donc probablement du premier lit.
 
 **Avant Baja : Kula, puis Újvidék ? [?]** Un Hajduska Fülöp est marchand à Kula en mai 1870 (*Budapesti Közlöny*, 18.6.1870). Un autre article dit « d'Újvidék » un Hajduska Fülöp de passage à Baja en novembre 1901. Schattelesz Fülöp, le gendre, vendait de la farine à Újvidék (registre du commerce, 1902), et plusieurs Schattelesz sont nés à Kula. Rien ne prouve encore que ce soit le même Fülöp.
 
@@ -71,10 +71,10 @@ C'est donc très probablement **elle, et non Zsófia, la gagnante du gros lot de
 
 ## Suite
 
-1. **Registres israélites de Baja, 1853-1895, filmés par FamilySearch** ([catalogue 243455](https://www.familysearch.org/search/catalog/243455)). C'est la piste la plus accessible : aucune demande à écrire.
-   - Film **007951738** : **mariages 1853-1895**. Y chercher **Montag József × Hajduska Zsófia, vers 1883** : l'acte nommerait les quatre parents.
-   - Film **004432574** : **naissances 1853-1885**. Y chercher Zsófia (vers 1860) et Berta (vers 1856-1859).
-   - La famille n'était peut-être pas encore à Baja à ces dates.
-2. **Sinon, Archives de Voïvodine, Novi Sad, F.402** : Kula, Újvidék et Zenta, dans une seule demande, avec la naissance d'Ödön (3 avril 1884).
+1. **Registres israélites de Baja, 1853-1895, filmés par FamilySearch** ([catalogue 243455](https://www.familysearch.org/search/catalog/243455)), lus en partie le 2 janvier 2027 :
+   - **Mariages 1882 et 1883, lus en entier : Montag × Hajduska n'y est pas** (film 007951738, images 290 à 298 ; 17 et 22 mariages). Rien non plus dans les nos 11 à 22 de 1881 (images 287 à 289), ni 1 à 10 de 1884 (images 299 et 300).
+   - **Naissances 1859, nos 7 à 67 : Zsófia n'y est pas** (film 004432574, images 234 à 243).
+   - Le 18 juin 1859 (n° 34, image 238), la mère d'un enfant est **Katharina née Hajduska**, femme d'Ignatz Joseph Deutsch : une parente possible, déjà à Baja.
+   - Restent : mariages 1881 nos 1 à 10 (images 285 et 286) ; naissances 1858 (221 à 232), 1859 nos 1 à 6 (233) et 1860 (244 et suivantes).
+2. **Archives de Voïvodine, Novi Sad, F.402**, piste désormais la plus probable : Kula, Újvidék et Zenta, dans une seule demande, avec la naissance d'Ödön (3 avril 1884).
 3. **Faire-part entier de 1917** : l'extrait est haché. La page complète (*Pesti Hírlap*, 6 octobre 1917, abonnement Arcanum) donnerait toute la famille.
-4. **Images à lire** : décès de Fülöp (1912), de Leonóra (1910), de Berta ([`3:1:3QS7-L94V-QZXG`](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94V-QZXG)) et d'Arthur ([`3:1:S3HY-6P4W-X58`](https://www.familysearch.org/ark:/61903/3:1:S3HY-6P4W-X58)).

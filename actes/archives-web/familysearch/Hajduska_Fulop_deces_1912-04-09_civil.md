@@ -1,0 +1,34 @@
+# Décès de Hajduska Fülöp, Baja, 9 avril 1912
+
+**Statut : [✓] c'est le père d'Arthur, de Berta et de Zsófia Hajduska**, donc le grand-père maternel d'Ödön Majoros.
+
+| Champ | Lecture sur l'image |
+|---|---|
+| Acte | Baja, décès 1912, n° **158**, inscrit le 11 avril 1912 |
+| Mort | **9 avril 1912**, midi |
+| Défunt | **Hajduska Fülöp**, *gabonakereskedő* (**marchand de grains**), israélite, **77 ans** (né vers 1835) |
+| Domicile | Baja, I. Kölcsey Ferenc u. 13 |
+| Conjoint | feue **Weinberger Leonóra** |
+| Parents | feu **Hajduska Benő**, feue **Scheffer Sári** |
+| Cause | *agyvérzés* (hémorragie cérébrale) |
+| Déclarant | **Hajduska Arthur**, Budapest, József körút 59 |
+
+FamilySearch : index [`1:1:6JYP-2778`](https://www.familysearch.org/ark:/61903/1:1:6JYP-2778), image [`3:1:33S7-9P6C-987C`](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6C-987C) (film 004836758, image 133 sur 916).
+
+![Acte 158](../../Hajduska_Fulop_deces_1912-04-09_Baja_acte158.jpg)
+
+*Capture d'écran agrandie, à remplacer par le fichier complet de FamilySearch.*
+
+## Pourquoi c'est le père de Zsófia
+
+1. **Le déclarant est son fils Arthur, de Budapest.** L'acte de décès d'Arthur (Budapest II., 4 octobre 1917, n° 1580 [lecture incertaine], [image](https://www.familysearch.org/ark:/61903/3:1:S3HY-6P4W-X58)) le dit fils de feu Hajduska Fülöp et de feue Weinberger Nóra. Les deux parents sont bien morts avant lui, en 1912 et en 1910.
+2. **Le faire-part d'Arthur** (*Pesti Hírlap*, 6 octobre 1917) cite parmi ses sœurs « Montag Józsefné » née Hajduska Zsófia, et Berta.
+3. **L'acte de décès de Berta** (Budapest XIV., 26 juillet 1949, n° 684, 90 ans, [image](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94V-QZXG)) la dit fille de feu Hajduska Fülöp et de feue **Beer Jozefa**.
+
+Zsófia porte le même nom de naissance que ces deux enfants de Fülöp. Aucun acte ne nomme encore ses parents directement.
+
+![Acte 684](../../Hajduska_Berta_deces_1949-07-26_Budapest_XIV_acte684.jpg)
+
+## Et sa mère ?
+
+**Beer Jozefa [◐].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa.
