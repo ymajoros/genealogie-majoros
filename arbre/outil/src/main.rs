@@ -4,7 +4,7 @@
 //!     cargo run --manifest-path arbre/outil/Cargo.toml -- --controle    vérifie seulement, et dit s'ils sont à jour
 //!     cargo run --manifest-path arbre/outil/Cargo.toml -- --fusion <plan.yaml> <page.html>    voir fusion.rs
 
-use arbre::{controle, date, dessins::Dessins, fusion, gedcom, modele::Arbre, page};
+use arbre::{controle, date, dessins::Dessins, fusion, gedcom, modele::Arbre, page, releve::{self, Greffe}};
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
@@ -37,21 +37,31 @@ fn texte(chemin: &Path) -> Result<String, String> {
     std::fs::read_to_string(chemin).map_err(|e| format!("{} : {e}", chemin.display()))
 }
 
-fn lire(dossier: &Path, lieux: Option<&Path>) -> Result<Arbre, String> {
-    let erreurs = match Arbre::lire(&texte(&dossier.join("arbre.yaml"))?, dossier.parent().unwrap_or(dossier)) {
-        Ok(mut a) => match controle::controler(&a, date::aujourdhui()) {
-            e if e.is_empty() => {
-                if let Some(l) = lieux {
-                    a.situer(&texte(l)?)?;
-                }
-                return Ok(a);
-            }
-            e => e,
-        },
-        Err(e) => e,
+/// Lit un arbre et le contrôle, y greffe ses relevés et ceux du plan, puis contrôle le tout.
+fn lire(dossier: &Path, lieux: Option<&Path>, greffes: &[Greffe]) -> Result<Arbre, String> {
+    let refuser = |erreurs: Vec<String>| {
+        let liste: String = erreurs.iter().map(|e| format!("ERREUR {e}\n")).collect();
+        if erreurs.is_empty() { Ok(()) } else { Err(format!("{liste}{} erreur(s) : rien n\x27est écrit.", erreurs.len())) }
     };
-    let liste: String = erreurs.iter().map(|e| format!("ERREUR {e}\n")).collect();
-    Err(format!("{liste}{} erreur(s) : rien n'est écrit.", erreurs.len()))
+    let aujourdhui = date::aujourdhui();
+    let mut a = Arbre::lire(&texte(&dossier.join("arbre.yaml"))?, dossier.parent().unwrap_or(dossier)).or_else(|e| refuser(e).map(|()| unreachable!()))?;
+    refuser(controle::controler(&a, aujourdhui))?;
+    if let Some(l) = lieux {
+        a.situer(&texte(l)?)?;
+    }
+    let mut places = releve::Places::default();
+    for g in a.releves.clone().iter().chain(greffes) {
+        let bilan = releve::greffer(&mut a, g, &mut places)?;
+        println!("Relevé {} : {} personnes ajoutées.", g.fichier.file_name().unwrap_or_default().display(), bilan.ajoutees);
+        bilan.remarques.iter().for_each(|r| println!("  {r}"));
+    }
+    let ecartes = releve::ecarter(&mut a, aujourdhui);
+    if !ecartes.is_empty() {
+        println!("Dates impossibles des relevés, changées en notes : {}.", ecartes.len());
+        ecartes.iter().for_each(|r| println!("  {r}"));
+    }
+    refuser(controle::controler(&a, aujourdhui))?;
+    Ok(a)
 }
 
 fn bilan(a: &Arbre, dessins: &Dessins) {
@@ -74,7 +84,7 @@ fn bilan(a: &Arbre, dessins: &Dessins) {
 
 fn construire(controle_seul: bool) -> Result<(), String> {
     let dossier = dossier()?;
-    let a = lire(&dossier, None)?;
+    let a = lire(&dossier, None, &[])?;
     let dessins = Dessins::lire(&texte(&dossier.join("dessins.yaml"))?)?;
     let sorties = [
         ("arbre.ged", gedcom::gedcom(&a)),
@@ -100,8 +110,8 @@ fn construire(controle_seul: bool) -> Result<(), String> {
 fn fusionner(plan: &Path, sortie: &Path) -> Result<(), String> {
     let dossier = dossier()?;
     let dessins = Dessins::lire(&texte(&dossier.join("dessins.yaml"))?)?;
-    let donnees = fusion::fusionner(plan, &dessins, |d, lieux| {
-        let a = lire(d, lieux)?;
+    let donnees = fusion::fusionner(plan, &dessins, |d, lieux, greffes| {
+        let a = lire(d, lieux, greffes)?;
         println!("— {}", a.meta.titre);
         bilan(&a, &dessins);
         Ok(a)

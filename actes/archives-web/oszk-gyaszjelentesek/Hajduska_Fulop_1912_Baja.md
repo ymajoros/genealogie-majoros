@@ -28,7 +28,7 @@ Suivent de nombreux petits-enfants et arrière-petits-enfants, sans leurs noms.
 
 L'adresse est celle de l'[acte de décès](../familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md) n° 158 de Baja. Le déclarant de l'acte, Arthur, figure ici parmi les enfants.
 
-**Deux écarts avec l'acte.** L'acte date la mort du 9 avril à midi et donne 77 ans ; le faire-part, le 10 avril à 1 heure, et 75 ans révolus. Fülöp est donc né entre 1834 et 1837.
+**Deux écarts avec l'acte.** L'acte date la mort du 9 avril, « *d. u. 12 óra* », sans doute minuit [◐], et donne 77 ans ; le faire-part, le 10 avril à 1 heure, et 75 ans révolus. Fülöp est donc né entre 1834 et 1837.
 
 ## Ce que cela apporte
 

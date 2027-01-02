@@ -6,7 +6,8 @@
 //! titre: Arbre des familles A et B
 //! arbres:
 //!   - {nom: A, dossier: chemin/vers/a/arbre}
-//!   - {nom: B, dossier: chemin/vers/b/arbre, lieux: positions-de-b.yaml}   # lieux : positions à ajouter
+//!   - {nom: B, dossier: chemin/vers/b/arbre, lieux: positions-de-b.yaml,   # lieux : positions à ajouter
+//!      releves: [{fichier: b.tsv, lieux: lieux-b.yaml, tete: une-personne, source: une-source}]}   # voir releve.rs
 //! vivants:                       # le nom seul, dit par la famille : ni date, ni lieu, ni note
 //!   - {id: "2:vivant-1", prenom: Anne, nom: B}      # déjà dans un arbre : reçoit son nom
 //!   - {id: paul, prenom: Paul, nom: A}              # absent des deux arbres : ajouté
@@ -18,12 +19,13 @@
 use crate::dessins::Dessins;
 use crate::modele::Arbre;
 use crate::page::{Decalage, donnees};
+use crate::releve::Greffe;
 use crate::yaml::Noeud;
 use serde_json::{Map, Value, json};
 use std::path::Path;
 
-/// `lire` : lit et contrôle l'arbre d'un dossier, avec des lieux en plus.
-pub fn fusionner(plan: &Path, dessins: &Dessins, lire: impl Fn(&Path, Option<&Path>) -> Result<Arbre, String>) -> Result<Map<String, Value>, String> {
+/// `lire` : lit et contrôle l'arbre d'un dossier, avec des lieux et des relevés en plus.
+pub fn fusionner(plan: &Path, dessins: &Dessins, lire: impl Fn(&Path, Option<&Path>, &[Greffe]) -> Result<Arbre, String>) -> Result<Map<String, Value>, String> {
     let ici = plan.parent().unwrap_or(Path::new("."));
     let n = Noeud::lire(&std::fs::read_to_string(plan).map_err(|e| format!("{} : {e}", plan.display()))?)?;
     let mut tout: Map<String, Value> = Map::new();
@@ -31,7 +33,8 @@ pub fn fusionner(plan: &Path, dessins: &Dessins, lire: impl Fn(&Path, Option<&Pa
     let mut x = Decalage::default();
     for (k, a) in n.liste("arbres").iter().enumerate() {
         let dossier = ici.join(a.mot("dossier").ok_or("plan : un arbre sans dossier")?);
-        let arbre = lire(&dossier, a.mot("lieux").map(|l| ici.join(l)).as_deref())?;
+        let greffes = a.liste("releves").iter().map(|g| Greffe::lire(g, ici)).collect::<Result<Vec<_>, _>>()?;
+        let arbre = lire(&dossier, a.mot("lieux").map(|l| ici.join(l)).as_deref(), &greffes)?;
         if k > 0 {
             x.prefixe = format!("{}:", k + 1);
         }

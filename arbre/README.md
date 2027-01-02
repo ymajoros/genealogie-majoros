@@ -59,11 +59,12 @@ Une personne s'écrit ainsi :
 - **Personnes vivantes.** Le dépôt est public. Une personne vivante porte `vivant: oui`, et son nom si le dépôt le publie déjà. Jamais de date, de lieu ni de note. L'outil refuse aussi toute personne sans décès connu qui pourrait être en vie (moins de 110 ans).
 - **Scores.** Chaque fait, chaque union et chaque filiation porte une source et un score, selon [le barème](../docs/SOURCES-ET-CERTITUDE.md). Quand la fiche ne donnait pas de score, il a été attribué ici selon ce barème.
 - **Hypothèses.** Un lien à 1/5 ou 2/5 n'est pas une branche : c'est une note, avec `voir` pour pointer vers la personne supposée. Une piste écartée (0/5) n'entre pas.
+- **Arbres de famille en ligne.** C'est la seule exception : recopiés dans [releves/](releves/README.md), ils prolongent l'arbre au-delà des actes. La page nomme leur source, sans score.
 - **Contradictions.** Deux fiches en désaccord : ajouter une entrée dans `contradictions`, avec les versions et ce qui est retenu.
 
-## Deux branches à relier
+## Un acte à trouver
 
-Les familles **François** et **Delacharlerie** sont documentées, mais à part. Seul l'arbre de famille dit que Janine François (1925-2006) est la fille de Gaston François et de Suzanne Delacharlerie [? E · 2/5]. Un acte de naissance ou un livret de famille suffirait : il faudrait alors remplacer la note par une ligne `parents` dans sa fiche.
+Les familles **François** et **Delacharlerie** tiennent à l'arbre par un seul lien, que dit l'arbre de famille : Janine François (1925-2006) est la fille de Gaston François et de Suzanne Delacharlerie [? E · 2/5]. Un acte de naissance ou un livret de famille suffirait : il faudrait alors écrire une ligne `parents` dans sa fiche.
 
 ## Pour modifier l'outil ou la page
 
