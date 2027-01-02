@@ -23,6 +23,8 @@ Un second index FS pointe vers la même naissance Regi 1867 mais avec une image 
 - Action : ouvrir et capturer image ARK + télécharger PDF si différent du `9TS7-CK`
 
 ### B. Acte de **mariage Krámer Ármin × Brunn Jozefa** (~1862-1864) ⭐
+✅ **Trouvé le 2 janvier 2027** : [23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
+
 Le couple a sa première fille Netti en mai 1865 → mariage probable 1862-1864, avant.
 - Collection : 1554443 Slovakia Church and Synagogue Books
 - Source probable : *Nitra. Religious Marriage Records 1850-1895* — même Item 6 que les naissances (Folder 004542024)
@@ -30,6 +32,8 @@ Le couple a sa première fille Netti en mai 1865 → mariage probable 1862-1864,
 - État : non démarrée
 
 ### C. Acte de **naissance d'Ármin** (~1830-1845, lieu à confirmer)
+**2 janvier 2027** : né vers 1837, il venait de **Sopornya** (communauté de Szered), et non d'Ujlak.
+
 Pour remonter d'une génération.
 - Si Ármin né à Ujlak/Nyitra : registre 1820-1850 du même fonds (Folder antérieur dans la collection Nitra)
 - Si Ármin né ailleurs (Komárom ? Pozsony ?) : recherche élargie
@@ -39,7 +43,8 @@ Pour remonter d'une génération.
 - ✓ **Zsigmond** : † 16 mai 1928 Budapest (acte civil OSZK + Kozma DB)
 - ✓ **Júlia** (Frank Mórné) : † 21 octobre 1962 Budapest (Kozma)
 - ✓ **Sali** (= Róza) : † 20 décembre 1933 Budapest (Kozma)
-- ❓ **Netti, Regi, Isák, Adolf** : décès inconnus
+- ✓ **Netti** († 27 février 1924, Budapest, [acte](../../actes/archives-web/familysearch/Kramer_Netti_Anna_deces_1924-02-27_civil.md))
+- ❓ **Regi, Isák, Adolf** : décès inconnus
   - Recherche prioritaire : index FS Hungary Jewish VR pour décès Krámer ~1865-1945
   - Si décès à Budapest après 1895 : Kozma utca DB
 

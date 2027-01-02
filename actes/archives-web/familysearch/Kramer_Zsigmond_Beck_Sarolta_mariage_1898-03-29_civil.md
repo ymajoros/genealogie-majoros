@@ -34,7 +34,7 @@ Trouvé et lu sur l'image le 2 janvier 2027. L'acte n'est pas indexé sur Family
 - **[✓] La date et le lieu du mariage.** On savait seulement « avant décembre 1898 ». Mária naît le 14 décembre 1898, huit mois et demi plus tard.
 - **[✓] L'identité de Zsigmond.** La date et le lieu de naissance sont ceux du registre juif de Nyitra (n° 89), et les parents ceux de son acte de décès. Trois actes indépendants concordent.
 - **[✓] Ármin Kramer et Jozefa Braun vivaient encore le 29 mars 1898** : l'acte ne dit *néhai* (« feu ») que pour les parents de Sarolta. Ármin est donc mort entre cette date et le 3 novembre 1920, jour où le mariage de sa fille Rozália le dit défunt.
-- **[✓] Lipót Beck et Mária Rausnitz étaient morts avant le 29 mars 1898.** Leur décès est à chercher plus tôt, sans doute à Komárom. Le nom s'écrit ici *Rausnitz*, et *Rauschnitz* en 1937.
+- **[✓] Lipót Beck et Mária Rausnitz étaient morts avant le 29 mars 1898.** Trouvé : Mari le 7 août 1882, Lipót le 10 juillet 1894, à Komárom ([les Beck](Beck_Rausnitz_de_Komarom_1854-1894.md)). Le nom s'écrit ici *Rausnitz*, et *Rauschnitz* en 1937.
 - **[◐] Zsigmond est très probablement le cabaretier de la Százház utca.** L'annuaire de 1898 donne « Zsigmond, korcsmáros, VII, százház-u. 24 » (lu sur l'[image](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_10_1898/?pg=962&layout=s)) et l'annuaire Tolnay un marchand de liqueurs au n° 23. L'acte place notre Zsigmond dans la même rue la même année, au n° 39. Sa sœur Róza habitait au n° 21 en janvier ([acte](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Le numéro et le métier diffèrent, d'où la réserve. Voir [les annuaires](../../../docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md).
 - **Sarolta vivait déjà à Budapest**, dans un autre arrondissement que son fiancé. Ses frères Békesi József et Beck Ignác y sont morts ; rien ne dit chez qui elle logeait.
 
@@ -42,7 +42,7 @@ Trouvé et lu sur l'image le 2 janvier 2027. L'acte n'est pas indexé sur Family
 
 - **Forster Jenő** et **Schwarz Ármin** : parents, amis ou simples témoins ? Aucun n'est connu dans nos sources.
 - **Kmetty u. 24** : chercher les Beck et Békési à cette adresse dans les annuaires de 1897 à 1899.
-- **Mariage religieux** : registre de la communauté israélite de Pest, printemps 1898. Il donnerait peut-être la date de naissance exacte de Sarolta.
+- **Mariage religieux** : registre de la communauté israélite de Pest, printemps 1898. Il donnerait peut-être la date de naissance exacte de Sarolta. Au registre de Komárom, la seule fille possible est **Sali, née le 13 août 1868** : six ans de plus que dans cet acte.
 
 ## Registres lus pour le trouver
 

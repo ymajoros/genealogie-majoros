@@ -28,7 +28,8 @@
 ## Ce que l'acte établit
 
 - **Date du décès : 3 juillet 1937.** Accord avec la base du cimetière de Kozma utca, l'arbre FamilySearch et le faire-part, paru le lendemain (*Pesti Napló*, 4 juillet).
-- **Filiation prouvée par un acte** : Lipót Beck × Mária Rauschnitz. Elle ne reposait jusqu'ici que sur un arbre en ligne.
+- **Filiation prouvée par un acte** : Lipót Beck × Mária Rauschnitz. Elle ne reposait jusqu'ici que sur un arbre en ligne. Le registre de Komárom donne leurs décès et leurs [six enfants](Beck_Rausnitz_de_Komarom_1854-1894.md).
+- **[◐] L'âge est sans doute faux** : si Sarolta est la Sali née à Komárom le 13 août 1868, elle avait 68 ans.
 - Ces Beck (Komárom) ne sont **pas** ceux du faire-part Stern Józsefné Beck Gizella de 1901 (Beck János × Stein Rozália, Pécs). La transcription de 2026 renvoyait par erreur à ce faire-part.
 - **Domicile** V. Pozsonyi út 3, chez sa fille et son gendre : l'adresse reste celle des Majoros en 1948 et en 1966.
 

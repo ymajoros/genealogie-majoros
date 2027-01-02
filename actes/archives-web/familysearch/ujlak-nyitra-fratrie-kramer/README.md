@@ -40,7 +40,7 @@ Les sept entrées ont été lues **sur l'image**. Parents à chaque fois : **Her
 
 - **Sali est une fille** : colonne *weiblich* cochée, nomination et non circoncision. L'hypothèse « Sali = Salamon » tombe, et donc « Sali = Sámuel ».
 - **Sali est devenue Róza / Rozália** : l'[acte de mariage de Kramer Rozália en 1920](../Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) donne les mêmes parents et la même date de naissance, 15 juillet 1873.
-- **Un huitième enfant, Sámuel**, né à Nyitraújlak le 13 février 1869 d'après son [acte de mariage de 1924](../Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md). Son entrée n'a pas encore été retrouvée : elle devrait être dans le Folder 004542024 (naissances 1850-1869), entre Regi et Sigmund.
+- **Un huitième enfant, Sámuel**, né à Nyitraújlak le 13 février 1869 d'après son [acte de mariage de 1924](../Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md). Son entrée n'est pas au registre : les pages de la lettre K ont été lues, et elle n'y figure pas (2 janvier 2027).
 - **Netti** se marie à Ujlak le 17 décembre 1891 avec Altmann Hermann ([acte](../Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md)).
 - **Le « Temes » de l'index** (Regi, Adolf) est une erreur d'indexation : les deux actes sont dans le registre de Nyitra, à Ujlak comme les autres.
 - **Métier du père** : *Oeconom* (cultivateur, régisseur) en 1865-1867, boulanger à partir de 1871, *Handelsmann* (marchand) en 1878.

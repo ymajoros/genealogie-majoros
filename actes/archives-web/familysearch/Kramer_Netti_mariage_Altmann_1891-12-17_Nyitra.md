@@ -36,14 +36,13 @@
 
 Les deux actes ont été lus sur l'image. D'autres enfants sont possibles : l'index ne montre que ces deux-là, et les naissances d'avant octobre 1895 sont dans les registres juifs d'Óbuda ou de Pest. Les deux sœurs n'ont pas de mention marginale ; leur suite est inconnue.
 
-## Netti est très probablement « Altmann Árminné Kramer Anna », morte le 27 février 1924 [◐]
+## Netti est « Altmann Árminné Kramer Anna », morte le 27 février 1924 [✓]
 
-La base du cimetière de **Kozma utca** donne **Altmann Árminné Kramer Anna**, 1867 – **27 février 1924**, 57 ans, parcelle 41, rang 33, tombe 37 (fiche 95773).
+Son [acte de décès](Kramer_Netti_Anna_deces_1924-02-27_civil.md) (Budapest IX., n° 1009) la dit veuve d'Altmann Ármin, fille de feu Krammer Ármin et de Braun Jozefin, et rattachée à la commune de Nyitraújlak. Elle repose à **Kozma utca**, parcelle 41, rang 33, tombe 37 (fiche 95773).
 
-- **Ármin = Herman, prouvé chez les Altmann** : dans l'acte de naissance de Róza, le père s'appelle « Altmann Herman » dans le texte et signe « **Altmann Ármin** ». C'est le même couple de prénoms que chez son beau-père, Hermann ou Ármin Kramer.
+- **Ármin = Herman, chez les Altmann aussi** : dans l'acte de naissance de Róza, le père s'appelle « Altmann Herman » dans le texte et signe « **Altmann Ármin** ». C'est le même couple de prénoms que chez son beau-père.
 - **Anna** est une forme hongroise courante de Netti.
-- L'âge s'écarte d'un ou deux ans (1866-1867 au lieu de 1865), ce qui est banal.
 
-L'acte de décès, qui nommerait ses parents, trancherait. En avril 2026, nous avions classé cette tombe comme « branche distincte », à cause de sa parcelle : à tort, les tombes suivent l'ordre des décès.
+En avril 2026, nous avions classé cette tombe comme « branche distincte », à cause de sa parcelle : à tort, les tombes suivent l'ordre des décès.
 
-**[?]** Un **Altmann Hermann**, 1852 – 11 novembre 1918, 66 ans, repose aussi à Kozma (43/51/9). L'âge convient à peu près au mari. Rien d'autre ne le relie à Netti.
+**[?]** Un **Altmann Hermann**, 1852 – 11 novembre 1918, 66 ans, repose aussi à Kozma (43/51/9). L'âge convient à peu près au mari, et celui-ci était bien mort avant février 1924.

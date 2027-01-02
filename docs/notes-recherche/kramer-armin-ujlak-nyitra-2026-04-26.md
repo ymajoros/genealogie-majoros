@@ -2,6 +2,8 @@
 
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Les sept actes ont été lus sur image. **Regi et Adolf sont bien nés à Ujlak, registre de Nyitra** : le « Temes » est une erreur d'index. **Sali est une fille.** Le père est *Oeconom* (1865-1867), boulanger (dès 1871), *Handelsmann* (1878). L'autre Netti (23.5.1867) est la fille d'un **Herman Kramer, marchand de fer à Pár n° 8**, et de la née Weinberger : couple distinct, les hypothèses 2 et 3 plus bas sont closes. « Regi = Róza » est réfuté : **Róza est Sali** ([mariage de 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md)). Détail des sept entrées : [README du dossier](../../actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md).
 
+> ✅ **2 janvier 2027** : Ármin n'était pas natif d'Ujlak. Son mariage ([23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)) le dit de **Sopornya**. Sa mère probable, [Gizella Weiss](../../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md), meurt à Ujlak en 1882.
+
 ## Découverte majeure
 
 L'index FS « Hungary, Jewish Vital Records Index, 1800-1945 » (collection **1857881**) contient une entrée :

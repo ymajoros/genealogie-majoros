@@ -46,8 +46,18 @@ Notices : [V](https://www.familysearch.org/fr/search/catalog/koha:826277), [VI](
 
 ## Ce que le relevé permet de conclure
 
-- ❌ **Mariage Frank × Kramer, 1900 : introuvable dans les registres accessibles.** Lus page à page, toute l'année 1900, sans cet acte : le **V** (4430654, actes 1 à 468), le **VI** (4429775 puis 4429886, jusqu'au 31 décembre), le **VII** (4430091 ; janvier est indexé) et le **IX** (4430546, actes 1 à 1109, toute l'année). Les registres de 1900 du **II**, du **III** et du **VIII** sont indexés, sans résultat. Hors de portée : le **X** (mariages en ligne depuis 1907 seulement) et l'ancien **IV. Belváros**, introuvable sur FamilySearch.
-  - L'année 1900 vient de l'acte de décès de Júlia, rédigé 62 ans plus tard : elle peut être fausse. Films non indexés à lire pour 1899 et 1901 : VI (4429775, 4429886), V et VII de 1901 (4430654, 4430091), IX (4431654, 4430546, 4431655).
+- ❌ **Mariage Frank × Kramer : introuvable dans les registres accessibles de 1899, 1900 et 1901.** Lus page à page, toute l'année 1900, sans cet acte : le **V** (4430654, actes 1 à 468), le **VI** (4429775 puis 4429886, jusqu'au 31 décembre), le **VII** (4430091 ; janvier est indexé) et le **IX** (4430546, actes 1 à 1109, toute l'année). Les registres de 1900 du **II**, du **III** et du **VIII** sont indexés, sans résultat. Hors de portée : le **X** (mariages en ligne depuis 1907 seulement) et l'ancien **IV. Belváros**, introuvable sur FamilySearch.
+  - L'année 1900 vient de l'acte de décès de Júlia, rédigé 62 ans plus tard : elle peut être fausse. **Les registres non indexés de 1899 et de 1901 ont donc été lus à leur tour, acte par acte**, sans résultat (2 janvier 2027) :
+
+    | Arr. | 1899 | 1901 |
+    |---|---|---|
+    | **V** | indexé, aucune réponse | actes 1 à 445, toute l'année (4430654) |
+    | **VI** | actes 1 à 1233, toute l'année (4429775) | actes 1 à 1218, toute l'année (4429886) ; 559 à 561 non filmés |
+    | **VII** | indexé, aucune réponse | actes 1 à 1242, jusqu'au 2 novembre (4430091) ; la suite est indexée |
+    | **IX** | actes 1 à 1414, toute l'année (4431654, 4430546) ; 390 et 952 à 954 absents du film | actes 1 à 1065, toute l'année (4431655) |
+
+    Les homonymes rencontrés ne sont pas des nôtres : Kramer Zsófia (née à Nagymegyer en 1873, fille de Kramer Sámuel × Deutsch Háni, ⚭ Valentin György le 3 septembre 1899, IX n° 978), Kramer Rezső Frigyes et Kramer Artúr, luthériens de Vienne.
+  - Il reste trois explications : un mariage dans l'ancien **IV** ou le **X**, hors de portée ; un mariage célébré **hors de Budapest**, par exemple à Ujlak, chez les parents de la mariée ; une année encore différente.
   - Seule homonyme du IX : Kramer Mária Magdolna, catholique, 10 novembre 1900, n° 951. Le registre du IX est une copie faite dans les années 1950 : une faute de nom y est possible.
 - ✅ **Décès de Jozefa, 10 novembre 1925 : trouvé dans le IX (4429751), image 500**, acte n° 3651 ([transcription](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)). Lus avant lui, sans résultat : le **VI** (4429983, images 364 à 375, actes 1565 à 1630) et le **VII** (4429924, images 169 à 179, actes 1423 à 1488). L'index ne trouvait pas l'acte : pour un décès dont on connaît le jour, chercher par la date dans chaque arrondissement.
 - ✅ **Naissance de Kramer Zoltán, 7 décembre 1910 : trouvée dans le II (7251810), image 208**, acte n° 2482 ([transcription](../../actes/archives-web/familysearch/Kramer_Zoltan_naissance_1910-12-07_civil.md)). Le II tenait aussi le registre du I. Lus avant lui, sans résultat : le **VII** (4429921, actes 3006 à 3113), le **VI** (7251779, images 124 à 148) et le **IX** (4429743, actes 1729 à 1794).

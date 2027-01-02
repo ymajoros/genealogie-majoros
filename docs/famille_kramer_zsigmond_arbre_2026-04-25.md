@@ -15,11 +15,11 @@ Les sources primaires sont copiées localement (cf. `actes/archives-web/`).
 
 ```
 Kramer Ármin (= Hermán)  ⚭  Brunn / Braun Jozefa            Beck Lipót  ⚭  Rauschnitz Mária
-cultivateur puis boulanger    ~1840 – 10.11.1925 Budapest    († avant 1937)   († avant 1937)
-à Ujlak (Nyitra)                                                    │
+cultivateur puis boulanger    ~1840 – 10.11.1925 Budapest    (v. 1819-1894)   (v. 1830-1882)
+à Ujlak (Nyitra)              (⚭ 23.11.1863, Sempte)                 │
         │                                          ┌────────────────┼────────────────┐
         │                                   József Békési      Ignác Beck       Sarolta Beck
-        │                                    1854-1918         1864-1934        Komárom ~1873 –
+        │                                    1854-1918         1864-1934        Komárom 1868 [◐] –
         │                                                                       Budapest 3.7.1937
         ├── Netti 1865, Regi 1867, Sámuel 1869, Sali (Róza) 1873,                     │
         │   Julie 1877, Isák 1878, Adolf 1881                                         │
@@ -57,6 +57,12 @@ Le registre de naissance de Nyitra (24.12.1871) l'appelle **Hermán Kramer**, bo
 
 **[✓ source primaire image]** **Braun Sámuel et Porész Juliánna**, nommés par l'[acte de décès de Jozefa](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) (Budapest IX., 10 novembre 1925, n° 3651), tous deux morts avant elle. Beck János × Stein Rozália (Pécs), retenus en avril 2026, n'ont aucun lien établi avec nous.
 
+**[◐]** Dans les registres de Szered, le couple s'appelle **Salamon et Julie Braun**, de Sempte, morts en 1861 et 1873 ([les Braun de Sempte](../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md)).
+
+### 2.4. Grand-mère paternelle
+
+**[◐]** **Gizella Weiss**, veuve Kramer, née vers 1795 à Pereszlény, domiciliée à Sopornya, morte à Ujlak le 18 décembre 1882 ([acte](../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md)). Ármin est dit de Sopornya à son [mariage](../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
+
 ## 3. Famille Beck (côté Sarolta — épouse de Zsigmond Kramer)
 
 L'arbre FamilySearch [`G5QQ-JFY`](https://www.familysearch.org/tree/person/details/G5QQ-JFY) donne pour **Sarolta Beck (1873 – 3 juillet 1937, Budapest, inhumée Kozma Street Jewish Cemetery)** :
@@ -69,7 +75,7 @@ L'arbre FamilySearch [`G5QQ-JFY`](https://www.familysearch.org/tree/person/detai
 
 ### 3.1. Filiation confirmée par les actes de mariage et de décès de Sarolta
 
-**[✓ source primaire]** L'[acte de mariage](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) du 29 mars 1898 (Budapest VI., n° 259) la dit née à Komárom en 1874, fille de « néhai Beck Lipót » et « néhai Rausnitz Mária ». **Ses deux parents étaient donc morts avant cette date.**
+**[✓ source primaire]** L'[acte de mariage](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) du 29 mars 1898 (Budapest VI., n° 259) la dit née à Komárom en 1874, fille de « néhai Beck Lipót » et « néhai Rausnitz Mária ». **Ses deux parents étaient donc morts avant cette date** : sa mère le 7 août 1882, son père le 10 juillet 1894, à Komárom ([les Beck de Komárom](../actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md)).
 
 **[✓ source primaire]** L'acte n° 226 de juillet 1937 nomme « néhai Beck Lipót » et « néhai Rauschnitz Mária ». Le prénom « Jozefa » de l'index de 1928 est celui de la mère de Zsigmond.
 
@@ -99,7 +105,7 @@ Sources convergentes (Pesti Hírlap 17.5.1928, Pesti Napló 4.7.1937, acte déc�
 
 1. ~~Image originale de l'acte 785~~ : lue, mère = Brunn Jozefa.
 2. ~~Acte de naissance de Kramer Zsigmond~~ : trouvé, Nyitra n° 89, 24.12.1871.
-3. **Décès de Kramer Ármin**, entre le 29 mars 1898 ([mariage de Zsigmond](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)) et le 3 novembre 1920 (mariage de Rozália), à Ujlak, Nyitra ou Budapest.
+3. **Décès de Kramer Ármin**, entre le 29 mars 1898 ([mariage de Zsigmond](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)) et le 3 novembre 1920 (mariage de Rozália), à Ujlak, Nyitra ou Budapest. Il n'est pas aux décès juifs de Nyitra, lus de 1886 à juin 1903.
 4. ~~Faire-part de Beck Nina~~ : sans objet.
 7. **Tombeau de Kramer Zsigmond** — cimetière Kozma utca, Budapest (base MACSE).
 
@@ -111,16 +117,19 @@ L'examen des sources FS attachées aux personae **Lipót Beck (G5Q3-BJX)**, **M�
 
 | Enfant | Naissance | Décès | Conjoint | Notes |
 |---|---|---|---|---|
-| **Békesi József** (= József Beck) | 1854 | 3 nov 1918 Budapest, entry 4138 | **Ehrenfeld Mária** | Magyarisation du patronyme Beck → Békesi (FS [`CJVQ-HYN2`](https://www.familysearch.org/ark:/61903/1:1:CJVQ-HYN2)) |
-| **Ignac Beck** | 1864 | 18 juillet 1934 Budapest | non précisé | 4 sources FS dont 1901 (mariage probable), 1905, 1934 (décès), 1937 |
-| **Sarolta Beck** (notre lignée) | 1873 | 3 juillet 1937 Budapest | Kramer Zsigmond (1872-1928) | Inhumée Kozma utca |
+| **Békesi József** (= József Beck) | 21 août 1854 | 3 nov 1918 Budapest, entry 4138 | **Ehrenfeld Mária** | Magyarisation du patronyme Beck → Békesi (FS [`CJVQ-HYN2`](https://www.familysearch.org/ark:/61903/1:1:CJVQ-HYN2)) |
+| **Rosi Beck** | 9 janv. 1857 | ? | **Alois Dukesz**, d'Érsekújvár (Komárom, 18 août 1875) | registre de Komárom |
+| **Béla Beck** | 14 mai 1859 | ? | ? | registre de Komárom |
+| **Leni Beck** | sept. 1861 | ? | ? | registre de Komárom |
+| **Ignac Beck** | 5 juin 1864 | 18 juillet 1934 Budapest | non précisé | 4 sources FS dont 1901 (mariage probable), 1905, 1934 (décès), 1937 |
+| **Sarolta Beck** (notre lignée) | **[◐]** 13 août 1868, sous le nom de **Sali** ; 1873 ou 1874 selon ses actes | 3 juillet 1937 Budapest | Kramer Zsigmond (1872-1928) | Inhumée Kozma utca |
 
 ### Ascendance maternelle de Sarolta
 
 - **Père : Lipót Beck** (G5Q3-BJX, 3 sources FS : 1918 Békesi József †, 1934 Ignác †, 1937 Sarolta †)
 - **Mère : Mária Rauschnitz** (G5Q3-B9S, 3 sources idem)
 
-Ni Lipót ni Mária Rauschnitz n'ont leur propre acte de décès indexé sur FS — ils ne sont mentionnés que dans les actes de leurs enfants.
+Leurs décès ne sont pas dans l'index, mais le registre juif de Komárom, lu page à page le 2 janvier 2027, les donne : Mari le 7 août 1882, née à Dunaszerdahely ; Lipót, voiturier, le 10 juillet 1894, né en Russie. Images et détail : [les Beck de Komárom](../actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md).
 
 ### Tension résolue avec l'index FS de l'acte 1928 de Zsigmond
 
