@@ -167,7 +167,7 @@ Jozsef KRAMER × ?              Joseph MONTAG × Zsofia HEIDUSKA
                                                       │ ⚭ (1) 1948 Verviers
                                                       Yurgita SMOLSKI (1920-2012)
                                                       │
-                                                      └── Michel MAJOROS (1950)
+                                                      └── Michel MAJOROS
                                                                   │
                                                                   Yannick MAJOROS
 ```
@@ -185,12 +185,6 @@ L'arbre fgssoc indique **« Jozsef KRAMER »** comme père de Zsigmond Kramer. M
 > Ferenç MAJOROS marié 1948 Verviers à Yurgita SMOLSKI — **Divorce en 1951**.
 
 ✓ Confirme la date de divorce 1951 (cohérent avec mémoire `project_ferenc_divorce_gabor.md`).
-
-### Mariage Françoise × Michel
-
-> Married May 26, 1976 (Wednesday), Uccle.
-
-Françoise Gueur née 1952, mariée 26.5.1976 Uccle à **Michel Majoros** (1950), divorcés. Trois fils : Yannick, Nathanaël et Karim Majoros. C'est Françoise qui maintient l'arbre fgssoc.
 
 ## Liste des branches fgssoc
 
