@@ -50,16 +50,20 @@ lieux:
   Nemeskürt: Nemeskürt (Zemianske Sady), Slovaquie
   Nyitra: Nyitra (Nitra), Slovaquie
   Nyitraújlak: Nyitraújlak (Veľké Zálužie), Slovaquie
+  Paczolaj: Paczolaj (Obsolovce), Slovaquie
   Pereszlény: Pereszlény (Preseľany), Slovaquie
   Podolínec: Podolínec, Slovaquie
   Poprad: Poprad, Slovaquie
+  Rippény: Rippény (Ripňany), Slovaquie
   Sempte: Sempte (Schintau, Šintava), Slovaquie
   Sopornya: Sopornya (Šoporňa), Slovaquie
   Szered: Szered (Sereď), Slovaquie
   Szklabinya: Szklabinya (comitat de Turóc), Slovaquie
   Szölgyén: Szölgyén (Svodín), Slovaquie
+  Ujfalu: Ujfalu (comitat de Nyitra), Slovaquie
   Vágszerdahely: Vágszerdahely, Slovaquie
   Vágvecse: Vágvecse, Slovaquie
+  Vicsáp: Vicsáp (comitat de Nyitra), Slovaquie
   # --- Autres pays de l'Est ---
   Szabadka: Szabadka (Subotica), Serbie
   Topolya: Topolya (Bačka Topola), Serbie
@@ -130,6 +134,7 @@ lieux:
   Gastu: Gastu (Constantine), Algérie
   # --- Ailleurs ---
   Vienne: Vienne, Autriche
+  Weppersdorf: Weppersdorf (Burgenland), Autriche
   Cologne: Cologne, Allemagne
   Düren: Düren, Allemagne
   New York: New York, États-Unis
@@ -190,6 +195,9 @@ sources:
   kantor-dee-1947: {titre: "Fiche d'étranger de Ladislas Kantor, São Paulo, 2.4.1947", fiche: actes/archives-web/Kantor_Ladislas_DEE_1947.md}
   kantor-dosp: {titre: "Ladislas Kantor au Diário Oficial de São Paulo, 1947-1967 (extraits)", fiche: docs/notes-recherche/kantor-sao-paulo-journaux-officiels-2027-01-02.md}
   braun-sempte: {titre: "Les Braun de Sempte, registres juifs de Szered et de Vágsellye", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-1T"}
+  recens-1869-ujlak: {titre: "Recensement de 1869 : Ármin et Jozefa Kramer, Nyitraújlak, maison 54", fiche: actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99V-VFS1"}
+  recens-1869-sopornya: {titre: "Recensement de 1869 : Anna et Móricz Kramer, Sopornya, maison 358", fiche: actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3QS7-899K-37BN"}
+  recens-1869-sempte: {titre: "Recensement de 1869 : Samú et Julie Braun, Sempte, maison 4", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3QS7-899K-Z5VS"}
   recens-1828-kramer: {titre: "Recensement de 1828 : Kramer, Weisz et Braun", fiche: docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md}
   # --- Beck ---
   beck-komarom: {titre: "Les Beck de Komárom, registre juif, 1854-1894", fiche: actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md, lien: "https://www.familysearch.org/ark:/61903/3:1:33S7-L11G-94NW"}
@@ -493,46 +501,63 @@ personnes:
     prenom: Ármin (Hermán)
     sexe: M
     parents:
-      - {qui: [weiss-gizella-1795], source: [gizella-weiss-1882, kramer-braun-1863], score: A 3/5, pourquoi: "mêmes villages, Sopornya et Ujlak ; aucun acte ne le dit. Le père est inconnu"}
+      - {qui: [kramer-israel], source: [recens-1828-kramer, recens-1869-sopornya], score: A 3/5, pourquoi: "seul Kramer juif de Paczolaj en 1828, et Móricz y naît vers 1839 ; aucun acte ne le nomme"}
+      - {qui: [weiss-gizella-1795], source: [recens-1869-ujlak, recens-1869-sopornya, gizella-weiss-1882, kramer-braun-1863], score: A 4/5, pourquoi: "villages, dates et frère concordent, sans autre candidate ; aucun acte ne le dit"}
     faits:
-      - {type: naissance, date: vers 1837, source: kramer-braun-1863, score: A 3/5, pourquoi: "26 ans à son mariage"}
+      - {type: naissance, date: entre 1833 et 1837, lieu: Rippény, source: [recens-1869-ujlak, kramer-braun-1863], score: A 4/5, pourquoi: "né en 1833 d'après le recensement de 1869, 26 ans à son mariage en 1863 ; le village n'est donné qu'une fois"}
       - {type: domicile, date: 1863, lieu: Sopornya, source: kramer-braun-1863, score: A 4/5}
       - {type: metier, date: entre 1865 et 1867, lieu: Nyitraújlak, valeur: cultivateur, source: ujlak, score: A 5/5}
+      - {type: metier, date: 1869-12-31, lieu: Nyitraújlak, precision: maison 54, valeur: maître boulanger, source: recens-1869-ujlak, score: A 5/5}
       - {type: metier, date: entre 1871 et 1881, lieu: Nyitraújlak, valeur: boulanger, source: ujlak, score: A 5/5}
       - {type: deces, date: entre 1898-03-29 et 1920-11-03, source: [zsigmond-beck-1898, perlhafter-kramer-1920], score: A 4/5, pourquoi: "vivant au mariage de Zsigmond, dit « feu » à celui de Róza ; acte non trouvé"}
     notes:
-      - {texte: "Le recensement de 1828 donne trois Kramer juifs dans le comitat, Philipp, Israel et Joachim : l'un d'eux pourrait être son père.", source: recens-1828-kramer, score: A 1/5}
+      - {texte: "Son village est plutôt Nagy-Rippény (Veľké Ripňany) que Kis-Rippény (Malé Ripňany), d'après l'initiale.", source: recens-1869-ujlak, score: A 3/5}
   - id: braun-jozefa-1840
     nom: Braun
     prenom: Jozefa (Pepi)
     sexe: F
     autres_noms: [Brunn Jozefa, Braun Josefine, Kramer Árminné]
     parents:
-      - {qui: [braun-salamon-1798, braun-julie-1803], source: [jozefa-deces-1925, braun-sempte], score: A 3/5, pourquoi: "« un Braun et une Juliánna » vaut 4/5 ; que ce soit le couple de Sempte, 3/5 : l'acte de 1925 dit Sámuel, les registres Salamon"}
+      - {qui: [braun-salamon-1798, braun-julie-1803], source: [jozefa-deces-1925, braun-sempte, recens-1869-ujlak], score: A 4/5, pourquoi: "village, âge et prénom de la mère concordent, et le recensement explique Salamon et Sámuel ; aucun acte ne relie Jozefa à ce couple"}
     faits:
       - {type: naissance, date: vers 1840, source: [kramer-braun-1863, jozefa-deces-1925], score: A 4/5, pourquoi: "deux âges indépendants concordent"}
       - {type: domicile, date: 1863, lieu: Sempte, source: kramer-braun-1863, score: A 4/5}
+      - {type: domicile, date: 1869-12-31, lieu: Nyitraújlak, precision: maison 54, source: recens-1869-ujlak, score: A 5/5}
       - {type: deces, date: 1925-11-10, lieu: Budapest, precision: "IX., Földváry u. 3", source: jozefa-deces-1925, score: A 5/5}
       - {type: inhumation, lieu: Budapest, precision: "cimetière de Kozma utca, 40/66/20", source: kozma, score: B 4/5}
+    notes:
+      - {texte: "Le recensement de 1869 la dit née à « Sénteny », sans doute Sempte.", source: recens-1869-ujlak, score: A 3/5, pourquoi: "elle vient de Sempte à son mariage ; l'écriture ne correspond pas bien"}
+  - id: kramer-israel
+    nom: Kramer
+    prenom: Israel
+    sexe: M
+    faits:
+      - {type: domicile, date: 1828, lieu: Paczolaj, precision: foyer n° 7, valeur: chef de foyer, source: recens-1828-kramer, score: A 5/5}
+      - {type: deces, date: avant 1869-12-31, source: recens-1869-sopornya, score: A 3/5, pourquoi: "Gizella est veuve au recensement de 1869 ; qu'il soit son mari vaut 3/5"}
   - id: weiss-gizella-1795
     nom: Weiss
-    prenom: Gizella
+    prenom: Gizella (Anna)
     sexe: F
-    autres_noms: [veuve Kramer]
+    autres_noms: [veuve Kramer, Krammer Anna]
     faits:
-      - {type: naissance, date: vers 1795, lieu: Pereszlény, source: gizella-weiss-1882, score: A 3/5}
+      - {type: naissance, date: entre 1790 et 1800, lieu: Pereszlény, source: [gizella-weiss-1882, recens-1869-sopornya], score: A 3/5, pourquoi: "le village vaut 5/5 ; l'année varie : 1790 en 1869, vers 1795 en 1882, plutôt plus tard vu l'âge de ses fils"}
+      - {type: domicile, date: 1869-12-31, lieu: Sopornya, precision: maison 358, valeur: "veuve, chez son fils Móricz", source: recens-1869-sopornya, score: A 4/5, pourquoi: "inscrite sous le prénom d'Anna"}
       - {type: domicile, lieu: Sopornya, source: gizella-weiss-1882, score: A 5/5}
       - {type: deces, date: 1882-12-18, lieu: Nyitraújlak, source: gizella-weiss-1882, score: A 4/5, pourquoi: "la date vaut 5/5 ; l'acte écrit « Ujlak » sans préciser"}
   - id: kramer-moritz-1838
     nom: Kramer
-    prenom: Moritz
+    prenom: Moritz (Móricz)
     sexe: M
-    liens: [{a: kramer-armin-1837, lien: frère, source: gizella-weiss-1882, score: A 3/5, pourquoi: "même village, même génération ; ses parents ne sont pas nommés"}]
+    parents:
+      - {qui: [kramer-israel], source: [recens-1828-kramer, recens-1869-sopornya], score: A 3/5, pourquoi: "seul Kramer juif de Paczolaj en 1828, où Móricz naît onze ans plus tard ; aucun acte ne le nomme"}
+      - {qui: [weiss-gizella-1795], source: [recens-1869-sopornya, gizella-weiss-1882], score: A 4/5, pourquoi: "« fia », son fils, est écrit ; que cette Anna soit Gizella vaut 4/5"}
     faits:
-      - {type: naissance, date: vers 1838, source: gizella-weiss-1882, score: A 3/5}
-      - {type: metier, lieu: Sopornya, valeur: marchand, source: gizella-weiss-1882, score: A 5/5}
+      - {type: naissance, date: vers 1839, lieu: Paczolaj, source: [recens-1869-sopornya, gizella-weiss-1882], score: A 4/5, pourquoi: "1839 au recensement, 43 ans à son décès"}
+      - {type: metier, date: 1869-12-31, lieu: Sopornya, precision: maison 358, valeur: aubergiste, source: recens-1869-sopornya, score: A 5/5}
+      - {type: metier, date: 1882, lieu: Sopornya, valeur: marchand, source: gizella-weiss-1882, score: A 5/5}
       - {type: deces, date: 1882-03-27, lieu: Sopornya, source: gizella-weiss-1882, score: A 5/5}
-  - {id: gerstl-amalie, nom: Gerstl, prenom: Amalie, sexe: F}
+  - {id: gerstl-amalie, nom: Gerstl, prenom: Amalie (Amalia), sexe: F, faits: [{type: naissance, date: vers 1850, lieu: Weppersdorf, source: recens-1869-sopornya, score: A 4/5, pourquoi: "déclaré par le foyer ; une seule source"}]}
+  - {id: spielman-markus, nom: Spielman, prenom: Markus, sexe: M}
   - {id: kramer-pepi-1870, nom: Kramer, prenom: Pepi, sexe: F, parents: [{qui: [kramer-moritz-1838, gerstl-amalie], source: gizella-weiss-1882, score: C 3/5, pourquoi: index seul}], faits: [{type: naissance, date: 1870-12-20, source: gizella-weiss-1882, score: C 3/5}]}
   - {id: kramer-katharina-1874, nom: Kramer, prenom: Katharina, sexe: F, parents: [{qui: [kramer-moritz-1838, gerstl-amalie], source: gizella-weiss-1882, score: C 3/5, pourquoi: index seul}], faits: [{type: deces, date: 1874-02, source: gizella-weiss-1882, score: C 3/5}]}
   - {id: kramer-babett-1873, nom: Kramer, prenom: Babett, sexe: F, parents: [{qui: [kramer-moritz-1838, gerstl-amalie], source: gizella-weiss-1882, score: A 4/5, pourquoi: "l'acte de décès nomme le père"}], faits: [{type: naissance, date: vers 1873, source: gizella-weiss-1882, score: A 3/5}, {type: deces, date: 1877-10-16, lieu: Sopornya, source: gizella-weiss-1882, score: A 5/5}]}
@@ -569,14 +594,16 @@ personnes:
     parents: [{qui: [kramer-armin-1837, braun-jozefa-1840], source: ujlak, score: A 5/5}]
     faits: [{type: naissance, date: 1867-03-05, lieu: Nyitraújlak, source: ujlak, score: A 5/5}]
     notes:
-      - {texte: "Son destin est inconnu. Une seule candidate reste : Regina Kramer, mère de Margit Lévai, de Zenta.", source: regi-note, score: C 1/5}
+      - {texte: "Elle n'est pas dans le foyer de ses parents le 31 décembre 1869 : elle est peut-être morte enfant.", source: recens-1869-ujlak, score: A 3/5, pourquoi: "les absents devaient être inscrits ; mais aucun acte de décès n'est trouvé"}
+      - {texte: "Si elle a vécu, une seule candidate reste : Regina Kramer, mère de Margit Lévai, de Zenta.", source: regi-note, score: C 1/5}
   - id: kramer-samuel-1869
     nom: Kramer
     prenom: Sámuel
     sexe: M
+    autres_noms: [Kramer Salamon (recensement de 1869)]
     parents: [{qui: [kramer-armin-1837, braun-jozefa-1840], source: [samuel-mariage-1894, samuel-mariage-1924], score: A 5/5, pourquoi: "deux actes de mariage nomment ses parents ; sa naissance manque au registre"}]
     faits:
-      - {type: naissance, date: 1869-02-13, lieu: Nyitraújlak, source: samuel-mariage-1924, score: A 4/5, pourquoi: "déclarée par lui ; l'entrée du registre n'est pas trouvée"}
+      - {type: naissance, date: 1869-02-13, lieu: Nyitraújlak, source: [samuel-mariage-1924, recens-1869-ujlak], score: A 4/5, pourquoi: "jour déclaré par lui ; le recensement confirme l'année et le village ; l'entrée du registre n'est pas trouvée"}
       - {type: metier, date: 1905, lieu: Kaposvár, valeur: chef de salle, source: samuel-mariage-1894, score: A 5/5}
       - {type: metier, date: 1924, lieu: Budapest, valeur: vendeur occasionnel, source: samuel-mariage-1924, score: A 5/5}
       - {type: deces, date: après 1938-02, source: samuel-mariage-1894, score: A 4/5, pourquoi: "l'acte de décès de son fils Gyula ne le dit pas mort"}
@@ -808,15 +835,34 @@ personnes:
     sexe: F
     autres_noms: [Braun Julie]
     faits:
-      - {type: naissance, date: vers 1803, source: braun-sempte, score: A 3/5, pourquoi: "70 ans à son décès"}
-      - {type: deces, date: 1873-12-18, lieu: Sempte, source: braun-sempte, score: A 4/5, pourquoi: "acte direct ; il ne nomme pas son mari"}
+      - {type: naissance, date: entre 1803 et 1806, lieu: Ujfalu, source: [recens-1869-sempte, braun-sempte], score: A 4/5, pourquoi: "née en 1806 d'après le recensement, 70 ans à son décès ; le village n'est donné qu'une fois, sous une rature"}
+      - {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, valeur: "veuve, chez son fils Samú", source: recens-1869-sempte, score: A 5/5}
+      - {type: deces, date: 1873-12-18, lieu: Sempte, source: braun-sempte, score: A 5/5}
     notes:
       - {texte: "Le nom Porész ne vient que de l'acte de décès de Jozefa, en 1925.", source: jozefa-deces-1925, score: A 3/5}
-      - {texte: "Elle est peut-être une Porjes de Bösing (Pezinok).", source: braun-sempte, score: A 1/5}
+      - {texte: "Son village serait Tőkés-Ujfalu (Klátova Nová Ves), où vivent des Poresz en 1828.", source: [recens-1869-sempte, recens-1828-kramer], score: A 2/5, pourquoi: "trois autres villages du comitat portent ce nom"}
+      - {texte: "Une parenté lointaine avec les Porjes de Bösing (Pezinok) reste possible, mais elle n'est pas née chez eux.", source: braun-sempte, score: A 1/5}
   - {id: braun-mary-1825, nom: Braun, prenom: Mary, sexe: F, parents: [{qui: [braun-salamon-1798, braun-julie-1803], source: braun-sempte, score: A 5/5}], faits: [{type: naissance, date: 1825, lieu: Sempte, source: braun-sempte, score: A 5/5}, {type: deces, date: après 1884-07-03, source: braun-sempte, score: A 4/5}]}
   - {id: daniberg-josef-1828, nom: Daniberg, prenom: Josef, sexe: M, autres_noms: [Damberger Josef, Damberg Josef], faits: [{type: naissance, date: vers 1828, lieu: Vágszerdahely, source: braun-sempte, score: A 3/5}, {type: metier, valeur: fermier, source: braun-sempte, score: A 5/5}, {type: deces, date: 1884-07-03, lieu: Szered, source: braun-sempte, score: A 5/5}]}
   - {id: daniberg-bernhard-1858, nom: Daniberg, prenom: Bernhard, sexe: M, parents: [{qui: [daniberg-josef-1828, braun-mary-1825], source: braun-sempte, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1858, lieu: Mocsonok, source: braun-sempte, score: A 5/5}]}
-  - {id: braun-samu-1828, nom: Braun, prenom: Samú, sexe: M, parents: [{qui: [braun-salamon-1798, braun-julie-1803], source: braun-sempte, score: A 5/5}], faits: [{type: naissance, date: vers 1828, source: braun-sempte, score: A 3/5}, {type: metier, date: 1893, lieu: Sempte, valeur: fermier, source: braun-sempte, score: A 5/5}]}
+  - id: braun-samu-1828
+    nom: Braun
+    prenom: Samú
+    sexe: M
+    parents: [{qui: [braun-salamon-1798, braun-julie-1803], source: [braun-sempte, recens-1869-sempte], score: A 5/5}]
+    faits:
+      - {type: naissance, date: vers 1828, lieu: Sempte, source: [recens-1869-sempte, braun-sempte], score: A 4/5, pourquoi: "1828 au recensement, 65 ans en 1893"}
+      - {type: metier, date: 1869-12-31, lieu: Sempte, precision: maison 4, valeur: fermier et aubergiste, source: recens-1869-sempte, score: A 5/5}
+      - {type: metier, date: 1893, lieu: Sempte, valeur: fermier, source: braun-sempte, score: A 5/5}
+  - {id: braun-maria-1838, nom: "?", prenom: Maria, sexe: F, autres_noms: [Braun Maria], faits: [{type: naissance, date: vers 1838, lieu: Sempte, source: recens-1869-sempte, score: A 4/5}]}
+  - {id: braun-terez-1853, nom: Braun, prenom: Terez, sexe: F, parents: [{qui: [braun-samu-1828], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1853, lieu: Vicsáp, source: recens-1869-sempte, score: A 4/5}], notes: [{texte: "Sa mère n'est peut-être pas Maria, qui n'aurait eu que 15 ans.", source: recens-1869-sempte, score: A 3/5}, {texte: "Sans doute la Regina Braun, de Sempte, qui épouse Adolf Prezelmayer le 26 novembre 1873.", source: braun-sempte, score: A 3/5, pourquoi: "âges voisins, même village, Samuel Braun témoin ; mais Regina n'est pas Terez"}]}
+  - {id: braun-mor-1855, nom: Braun, prenom: Mór, sexe: M, parents: [{qui: [braun-samu-1828], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}, {qui: [braun-maria-1838], source: recens-1869-sempte, score: A 3/5, pourquoi: "elle n'aurait eu que 17 ans"}], faits: [{type: naissance, date: vers 1855, lieu: Vicsáp, source: recens-1869-sempte, score: A 4/5}]}
+  - {id: braun-katalin-1857, nom: Braun, prenom: Katalin, sexe: F, parents: [{qui: [braun-samu-1828, braun-maria-1838], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1857, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}], notes: [{texte: "Sans doute la Katharina Braun qui se marie le 2 novembre 1877, à 23 ans.", source: braun-sempte, score: A 3/5}]}
+  - {id: braun-roza-1859, nom: Braun, prenom: Róza, sexe: F, parents: [{qui: [braun-samu-1828, braun-maria-1838], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1859, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
+  - {id: braun-sali-1860, nom: Braun, prenom: Sáli, sexe: F, parents: [{qui: [braun-samu-1828, braun-maria-1838], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1860, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
+  - {id: braun-jozsef-1861, nom: Braun, prenom: József, sexe: M, parents: [{qui: [braun-samu-1828, braun-maria-1838], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1861, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
+  - {id: braun-sandor-1863, nom: Braun, prenom: Sándor, sexe: M, parents: [{qui: [braun-samu-1828, braun-maria-1838], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1863, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
+  - {id: braun-gyula-1866, nom: Braun, prenom: Gyula, sexe: M, parents: [{qui: [braun-samu-1828, braun-maria-1838], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1866, lieu: Sempte, source: recens-1869-sempte, score: A 4/5}]}
   - {id: gross-rozi, nom: Gross, prenom: Rózi, sexe: F, autres_noms: [veuve Goldberger]}
   - {id: braun-antonie-1831, nom: Braun, prenom: Antonie, sexe: F, parents: [{qui: [braun-salamon-1798, braun-julie-1803], source: braun-sempte, score: A 5/5}], faits: [{type: naissance, date: vers 1831, source: braun-sempte, score: A 3/5, pourquoi: "43 ans à son décès en 1877 donneraient 1834"}, {type: deces, date: 1877-08-20, lieu: Sempte, source: braun-sempte, score: A 5/5}]}
   - {id: diamant-moritz, nom: Diamant, prenom: Moritz, sexe: M, faits: [{type: metier, date: 1855, valeur: marchand de fruits, source: braun-sempte, score: A 5/5}, {type: deces, date: avant 1877-08-20, source: braun-sempte, score: A 4/5}]}
@@ -1477,7 +1523,9 @@ unions:
   - {id: u-bokor-schmidl, epoux: [bokor-erno, schmidl-katalin], source: [laszlo-bokor-1933, schmidl-deces-1931], score: A 5/5}
   - {id: u-schmidl-abraham, epoux: [schmidl-pal-1856, abraham-maria], source: schmidl-deces-1931, score: A 5/5}
   - {id: u-kramer-braun, epoux: [kramer-armin-1837, braun-jozefa-1840], faits: [{type: mariage, date: 1863-11-23, lieu: Sempte, source: kramer-braun-1863, score: A 4/5, pourquoi: "acte direct ; que ce couple soit Ármin et Jozefa vaut 4/5, car il ne nomme pas les parents"}]}
-  - {id: u-kramer-gerstl, epoux: [kramer-moritz-1838, gerstl-amalie], source: gizella-weiss-1882, score: A 5/5}
+  - {id: u-kramer-weiss, epoux: [kramer-israel, weiss-gizella-1795], source: [recens-1828-kramer, recens-1869-sopornya], score: A 3/5, pourquoi: "aucun acte ne nomme le mari de Gizella"}
+  - {id: u-kramer-gerstl, epoux: [kramer-moritz-1838, gerstl-amalie], source: [gizella-weiss-1882, recens-1869-sopornya], score: A 5/5}
+  - {id: u-spielman-gerstl, epoux: [spielman-markus, gerstl-amalie], faits: [{type: mariage, date: 1883-10-29, source: gizella-weiss-1882, score: A 4/5, pourquoi: registre de Nyitra n° 38 de 1883}]}
   - {id: u-altmann-kramer, epoux: [altmann-armin-1852, kramer-netti-1865], faits: [{type: mariage, date: 1891-12-17, lieu: Nyitraújlak, source: netti-mariage-1891, score: A 5/5}]}
   - {id: u-kramer-braun-gizella, epoux: [kramer-samuel-1869, braun-gizella-1874], faits: [{type: mariage, date: 1894-05-06, lieu: Nyitra, source: samuel-mariage-1894, score: A 5/5}, {type: divorce, date: avant 1924-10-05, source: samuel-mariage-1924, score: A 5/5}]}
   - {id: u-kramer-gottler, epoux: [kramer-samuel-1869, gottler-fanni-1871], faits: [{type: mariage, date: 1924-10-05, lieu: Budapest, precision: "VI.", source: samuel-mariage-1924, score: A 5/5}]}
@@ -1494,6 +1542,7 @@ unions:
   - {id: u-kramer-elefant, epoux: [kramer-adolf-1881, elefant-johanna-1890], faits: [{type: mariage, date: 1908-07-12, source: recens-1930, score: A 5/5, pourquoi: "date portée sur la feuille de 1930 ; l'index disait septembre ; acte de mariage non trouvé"}]}
   - {id: u-braun-julie, epoux: [braun-salamon-1798, braun-julie-1803], source: braun-sempte, score: A 5/5}
   - {id: u-daniberg-braun, epoux: [daniberg-josef-1828, braun-mary-1825], source: braun-sempte, score: A 4/5}
+  - {id: u-braun-maria, epoux: [braun-samu-1828, braun-maria-1838], faits: [{type: mariage, date: avant 1869-12-31, source: recens-1869-sempte, score: A 5/5, pourquoi: "mariés au recensement ; la date et le lieu ne sont pas connus"}]}
   - {id: u-braun-gross, epoux: [braun-samu-1828, gross-rozi], faits: [{type: mariage, date: 1893-10-11, lieu: Szered, source: braun-sempte, score: A 5/5}]}
   - {id: u-diamant-braun, epoux: [diamant-moritz, braun-antonie-1831], faits: [{type: mariage, date: 1855-10-24, lieu: Sempte, source: braun-sempte, score: A 5/5}]}
   - {id: u-braun-stern, epoux: [braun-adolf-1842, stern-july], faits: [{type: mariage, date: 1866-04-29, lieu: Nagymácséd, source: braun-sempte, score: A 5/5}]}
@@ -1623,9 +1672,14 @@ contradictions:
   # --- Kramer, Braun ---
   - sujet: "Prénom du père de Jozefa Braun"
     personnes: [braun-jozefa-1840, braun-salamon-1798]
-    versions: ["Sámuel : son acte de décès, 1925", "Salamon : registres juifs de Szered"]
-    retenu: "Salamon, à 3/5. Le nom de 1925 est gardé comme autre nom."
-    source: [jozefa-deces-1925, braun-sempte]
+    versions: ["Sámuel : l'acte de décès de Jozefa, 1925", "Salamon : registres juifs de Szered"]
+    retenu: "Salamon, à 4/5. La famille confond les deux prénoms : en 1869, Sámuel, fils de Jozefa, est inscrit « Salamon ». Sámuel est gardé comme autre nom."
+    source: [jozefa-deces-1925, braun-sempte, recens-1869-ujlak]
+  - sujet: "Prénom de la mère d'Ármin Kramer"
+    personnes: [weiss-gizella-1795]
+    versions: ["Gizella : son acte de décès, 1882", "Anna : recensement de 1869"]
+    retenu: "La même femme, à 4/5 : nom, veuvage, domicile, village de naissance et âge concordent."
+    source: [gizella-weiss-1882, recens-1869-sopornya]
   - sujet: "Filiation de Sámuel Kramer (1869)"
     personnes: [kramer-samuel-1869]
     versions: ["4/5 : fiche des naissances d'Ujlak", "5/5 : fiche de son mariage de 1924"]
@@ -1662,10 +1716,10 @@ contradictions:
     retenu: "Leur fille, à 3/5. La phrase du README est restée à côté de la correction."
     source: [readme, netti-mariage-1891, jewishgen-1930]
   - sujet: "Âges qui ne tombent pas juste chez les Kramer et les Braun"
-    personnes: [kramer-netti-1865, kramer-roza-1873, altmann-armin-1852, kramer-moritz-1838, braun-antonie-1831]
-    versions: ["Netti : 57 ans à son décès, au lieu de 58", "Róza : 62 ans, au lieu de 60", "Ármin Altmann : né vers 1852 ou 1853", "Moritz Kramer : 43 ou 45 ans", "Antonie Braun : née vers 1831 ou 1834"]
-    retenu: "L'acte de naissance quand il existe, sinon « vers »."
-    source: [netti-deces-1924, roza-deces-1933, altmann-deces-1918, gizella-weiss-1882, braun-sempte]
+    personnes: [kramer-armin-1837, braun-jozefa-1840, weiss-gizella-1795, kramer-netti-1865, kramer-roza-1873, altmann-armin-1852, kramer-moritz-1838, braun-julie-1803, braun-katalin-1857, braun-antonie-1831]
+    versions: ["Ármin Kramer : né en 1833 d'après le recensement de 1869, vers 1837 d'après son mariage", "Jozefa Braun : 1842 au recensement, vers 1840 dans ses actes", "Gizella Weiss : 1790 au recensement, vers 1795 à son décès", "Julie Braun : 1806 au recensement, vers 1803 à son décès", "Katalin Braun : 1857 au recensement, vers 1854 au mariage de 1877, si c'est bien elle", "Netti : 1863 au recensement, 1865 à sa naissance", "Netti : 57 ans à son décès, au lieu de 58", "Róza : 62 ans, au lieu de 60", "Ármin Altmann : né vers 1852 ou 1853", "Moritz Kramer : 43 ou 45 ans", "Antonie Braun : née vers 1831 ou 1834"]
+    retenu: "L'acte de naissance quand il existe, sinon « vers » ou « entre »."
+    source: [recens-1869-ujlak, recens-1869-sopornya, recens-1869-sempte, kramer-braun-1863, netti-deces-1924, roza-deces-1933, altmann-deces-1918, gizella-weiss-1882, braun-sempte]
   - sujet: "Jour de naissance de Leni Beck"
     personnes: [beck-leni-1861]
     versions: ["née le 28 septembre 1861", "nommée le 27 septembre 1861, la veille"]
