@@ -1,6 +1,6 @@
 # Décès de Hajduska Fülöp, Baja, 9 avril 1912
 
-**Statut : [✓] c'est le père d'Arthur, de Berta et de Zsófia Hajduska**, donc le grand-père maternel d'Ödön Majoros.
+**Statut : [✓ A · 5/5] c'est le père d'Arthur, de Berta et de Zsófia Hajduska**, donc le grand-père maternel d'Ödön Majoros.
 
 | Champ | Lecture sur l'image |
 |---|---|
@@ -33,10 +33,24 @@ Le faire-part donne 75 ans révolus et le 10 avril à 1 heure du matin ; l'acte,
 
 ## Ses parents
 
-**Benő, son père [✓ A · 5/5].** L'[acte de son frère Mór](Hajduska_Mor_deces_1910-03-26_civil.md), mort en 1910 à la même adresse, nomme aussi Hajduska Benő. Ce Benő est probablement le **Benjamin Hajduska** recensé à Topolya en 1828 **[◐ A · 3/5]** ([note](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
+**Benő, son père [◐ A · 4/5].** Seul l'acte de Fülöp le dit directement. L'[acte de Mór](Hajduska_Mor_deces_1910-03-26_civil.md), son frère presque certain, mort en 1910 à la même adresse, nomme aussi Hajduska Benő. Ce Benő est probablement le **Benjamin Hajduska** recensé à Topolya en 1828 **[◐ A · 3/5]** ([note](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
 
 **Sári Scheffer, sa mère [◐ A · 3/5].** L'acte de Mór nomme une autre femme, Katalin Fischer. Ce serait la première épouse de Benő.
 
 ## Et la mère de Zsófia ?
 
-**Beer Jozefa [◐].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa. Le faire-part ne nomme pas les mères.
+**Beer Jozefa [◐ A · 3/5].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa. Le faire-part ne nomme pas les mères.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Fülöp Hajduska meurt à Baja le 9.4.1912 | état civil, Baja, n° 158, lu sur l'image | A | **4/5** | acte direct, mais le faire-part dit le 10 à 1 heure du matin |
+| Il est né entre 1834 et 1837 | le même acte (77 ans) ; faire-part (75 ans révolus) | A | **4/5** | âges déclarés, proches mais différents |
+| Il est le père d'Arthur et de Berta | actes de décès de 1917 et de 1949, lus sur l'image ; faire-part de 1912 | A | **5/5** | les deux actes le nomment, et Arthur déclare sa mort |
+| Il est le père de Zsófia | faire-part de 1912, lu sur l'image ; faire-part d'Arthur, 1917 (extrait) | B | **5/5** | la famille la nomme parmi ses enfants, avec son mari József Montag |
+| Benő Hajduska est son père | le même acte ; acte de Mór, 1910 | A | **4/5** | un seul acte le dit, de seconde main ; celui de Mór va dans le même sens |
+| Sári Scheffer est sa mère | le même acte | A | **3/5** | un seul acte, de seconde main ; celui de Mór nomme une autre femme |
+| Jozefa Beer est la mère de Zsófia | acte de décès de Berta, 1949 | A | **3/5** | vrai pour Berta ; déduit pour Zsófia, d'âge voisin |
