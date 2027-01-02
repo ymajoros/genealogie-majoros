@@ -4,7 +4,7 @@
 >
 > **Mariages de Nyitra, film 4542027** : images 400-423 (1882-1885) et 563-633 (1886-1904), lues en entier. Trouvés : [Netti en 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) et [Sámuel en 1894](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Aucun mariage de Regi, de Zsigmond, de Sali, de Júlia, d'Isák ou d'Adolf.
 >
-> **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320. Les décès de 1886 à juin 1903 sont lus en entier : Ármin n'y est pas, ni les parents de Jozefa.
+> **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320. Les décès de 1886 à juin 1903 sont lus en entier : Ármin n'y est pas, ni les parents de Jozefa. Le second volume va en fait au-delà de 1875, jusqu'en 1883 au moins. Ses décès de **1856 à 1882** (images 322-507) ont été parcourus page à page, pour les noms, les dates et les lieux de naissance : **aucun homme adulte Kramer**, aucun Porges, aucun Kramer né à Sopornya ou à Ujlak. L'année 1866 manque ; 1883-1885 n'est pas lu. Kramer relevées, sans lien connu avec nous : Johana, 28 ans, †28.11.1874 (`3:1:9398-9TRZ-P`) ; Róza, 52 ans, femme d'un marchand, †14.9.1880 (`3:1:9398-9TRZ-5`) ; Sidonia, enfant née à Nyitra, †8.1.1881 (`3:1:9398-9T5D-5`) ; Fanni, épouse Ehrnfeld, 33 ans, †29.1.1883 (`3:1:9398-9T5W-3`).
 >
 > **Le mariage d'Ármin et de Jozefa n'était pas à Nyitra** : [23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
 >
