@@ -4,7 +4,7 @@
 
 - **Registre** : Budapest, Vᵉ arrondissement, décès de 1918, acte n° **672**
 - **FamilySearch** : image [`3:1:S3HY-6MZS-TGB`](https://www.familysearch.org/ark:/61903/3:1:S3HY-6MZS-TGB), film 004429774, image 554 (114 sur 147 du volume).
-- Lu sur l'image le 2 janvier 2027. L'image ci-dessus est une capture recadrée, à remplacer par la page complète.
+- Lu sur l'image le 2 janvier 2027. C'est le dernier acte de la page.
 
 ## Transcription
 

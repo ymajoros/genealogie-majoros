@@ -4,7 +4,7 @@
 
 - **Registre** : Budapest, IXᵉ arrondissement, duplicata, décès de mars 1924, acte n° **1009**
 - **FamilySearch** : image [`3:1:S3HY-6FF4-9R`](https://www.familysearch.org/ark:/61903/3:1:S3HY-6FF4-9R), film 004430557, image 16 sur 218 du volume « Deaths 1924 (márc) ». L'acte n'est pas indexé.
-- Lu sur l'image le 2 janvier 2027. L'image ci-dessus réunit deux captures, à remplacer par la page complète.
+- Lu sur l'image le 2 janvier 2027. C'est le 1ᵉʳ acte de la page.
 
 ## Transcription
 

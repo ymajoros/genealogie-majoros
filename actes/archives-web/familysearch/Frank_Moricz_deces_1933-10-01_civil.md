@@ -1,6 +1,6 @@
 # Acte de décès civil — Frank Móricz, 1er octobre 1933, Pestszenterzsébet
 
-- **Image** : [`actes/Deces_Frank_Moricz_1933-10-01_Pestszenterzsebet_acte387.jpg`](../../Deces_Frank_Moricz_1933-10-01_Pestszenterzsebet_acte387.jpg), 2e acte du cadrage. C'est une **capture d'écran** du lecteur FamilySearch, pas l'image d'origine : à remplacer par le fichier complet.
+- **Image** : [`actes/Deces_Frank_Moricz_1933-10-01_Pestszenterzsebet_acte387.jpg`](../../Deces_Frank_Moricz_1933-10-01_Pestszenterzsebet_acte387.jpg). Page complète ; c'est le 3ᵉ acte.
 - **FamilySearch** : image [`3:1:33S7-9PBZ-NX5`](https://www.familysearch.org/ark:/61903/3:1:33S7-9PBZ-NX5), groupe d'images 004855625, image 263 sur 284 ; index [`1:1:6V12-BHQW`](https://www.familysearch.org/ark:/61903/1:1:6V12-BHQW) (lui) et [`1:1:6V12-BHQC`](https://www.familysearch.org/ark:/61903/1:1:6V12-BHQC) (son épouse)
 - **Registre** : décès de Pestszenterzsébet, aujourd'hui Budapest XX. ; page 65, acte n° **387**
 - Lu sur l'image le 2 janvier 2027.

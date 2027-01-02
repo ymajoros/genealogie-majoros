@@ -1,6 +1,6 @@
 # Acte de naissance civil — Kramer László (futur Ladislas Kantor), 20 avril 1903, Budapest VII.
 
-- **Image** : [`actes/Naissance_Kramer_Laszlo_1903-04-20_Budapest_acte1237.jpg`](../../Naissance_Kramer_Laszlo_1903-04-20_Budapest_acte1237.jpg). C'est un **montage de trois captures d'écran** du lecteur FamilySearch (l'acte entier, puis deux agrandissements), pas l'image d'origine : à remplacer par le fichier complet.
+- **Image** : [`actes/Naissance_Kramer_Laszlo_1903-04-20_Budapest_acte1237.jpg`](../../Naissance_Kramer_Laszlo_1903-04-20_Budapest_acte1237.jpg). Page complète ; c'est le 1ᵉʳ acte.
 - **FamilySearch** : image [`3:1:S3HY-DB19-4LB`](https://www.familysearch.org/ark:/61903/3:1:S3HY-DB19-4LB), groupe d'images 004429782 (naissances, Budapest VII., août 1902 - sept. 1903), **image 558 sur 862**, 1er acte de la page. Ce film n'a pas d'index : il faut le feuilleter.
 - **Registre** : duplicata (*születési anyakönyvi másodpéldány*), page 207, acte n° **1237**. La copie porte « 1137 » (*sic*) ; la page précédente finit à 1236 et la suivante reprend à 1243.
 - Trouvé et lu sur l'image le 2 janvier 2027.

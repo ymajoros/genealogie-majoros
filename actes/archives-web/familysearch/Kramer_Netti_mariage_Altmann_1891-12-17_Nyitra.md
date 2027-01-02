@@ -4,7 +4,7 @@
 
 - **Registre** : communauté israélite de Nyitra, mariages (*Esketési anyakönyv*), page 23a, acte n° **36** de 1891
 - **FamilySearch** : image [`3:1:9398-959M-VF`](https://www.familysearch.org/ark:/61903/3:1:9398-959M-VF), film 004542027, image 585 sur 756. Aucun index ne donne cet acte : il a été trouvé en lisant le registre page à page.
-- Lu sur l'image le 2 janvier 2027. L'image ci-dessus réunit deux captures (page de gauche, page de droite) ; à remplacer par la page complète.
+- Lu sur l'image le 2 janvier 2027. C'est le 3ᵉ acte de la page.
 
 ## Transcription
 

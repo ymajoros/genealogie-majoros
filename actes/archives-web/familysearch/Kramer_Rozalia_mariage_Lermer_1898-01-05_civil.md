@@ -8,7 +8,7 @@ Premier mariage de Róza, sœur de Zsigmond. Trouvé et lu sur l'image le 2 janv
 
 - **Acte n° 10/VII**, Budapest VII. arrondissement
 - **ARK image** : [`3:1:S3HY-DT97-3VB`](https://www.familysearch.org/ark:/61903/3:1:S3HY-DT97-3VB) (film 4429921 ; image 4 sur 220 du volume « 1898 (jan) »)
-- Second exemplaire recopié vers 1950, signatures copiées (*s. k.*). Image locale : captures recadrées, à remplacer par l'image complète.
+- Second exemplaire recopié vers 1950, signatures copiées (*s. k.*). Image locale : page complète ; c'est le 2ᵉ acte.
 
 | | Époux | Épouse |
 |---|---|---|
