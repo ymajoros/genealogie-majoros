@@ -45,3 +45,17 @@ Le couple avait donc quitté la Szabolcs utca pour Rákospalota. Sámuel ne semb
 - **Acte de naissance**, Ujlak, février 1869 : registre juif de Nyitra, naissances 1850-1869, Folder 004542024. L'index par parents ne l'avait pas renvoyé en avril 2026 : feuilleter la page de février 1869.
 - **Décès de Sámuel** : non trouvé à Kozma utca. Chercher **après février 1938** : à cette date, l'acte de décès de son fils Gyula ne le dit pas mort.
 - Un « Krámer Sámuel, V. Wekerle Sándor u. 18 » figure dans un annuaire de 1929, puis comme commerçant dans deux [actes notariés](../../../docs/notes-recherche/actes-notaries-famille-2027-01-02.md) de 1930 et 1933. Notre Sámuel vivait à Rákospalota en avril 1929 : **probablement un homonyme**.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Kramer Sámuel, divorcé, épouse Göttler Fanni le 5 octobre 1924 | acte civil n° 1365, image `3:1:S3HY-6SP7-4LV` lue | A | 5/5 | acte direct, lu sur l'image |
+| Il est né à Nyitraújlak le 13 février 1869, fils d'Ármin et de Braun Jozefa | le même acte, déclaré par lui | A | 5/5 | de première main ; le jour est un peu empâté mais lisible |
+| C'est donc un huitième enfant du couple, distinct d'Isák | la date de naissance, comparée au [registre d'Ujlak](ujlak-nyitra-fratrie-kramer/README.md) | A | 5/5 | février 1869 ne peut être ni Regi (1867) ni Zsigmond (1871) ni Isák (1878) |
+| Ármin était mort, Jozefa vivante en octobre 1924 | le même acte : *néhai* pour les trois autres parents, pas pour elle | A | 4/5 | de seconde main, mais conforme à la mort de Jozefa le 10 novembre 1925 |
+| Le témoin Frank Mór est le mari de sa sœur Júlia | le même acte, et le [décès de Júlia en 1962](Kramer_Julia_deces_1962-10-21_civil.md) | A | 3/5 | même nom, même ville, rôle de beau-frère vraisemblable ; aucun acte ne dit le lien |
+| Göttler Fanni meurt le 12 avril 1929 à Rákospalota | index FamilySearch `1:1:6V9P-Z8JD`, image vue en vue d'ensemble seulement | C | 3/5 | index seul : plafonné à 3/5 tant que l'image n'est pas lue |
+| Le « Krámer Sámuel » des annuaires de 1929-1933 est le nôtre | annuaire et actes notariés | B | 1/5 | adresse incompatible avec Rákospalota : probablement un homonyme |

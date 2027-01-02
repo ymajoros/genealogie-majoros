@@ -78,3 +78,17 @@ La page de titre et le colophon de cet exemplaire donneraient l'éditeur, l'ann�
 ## L'épouse
 
 « dr. Kramer Lászlóné » (faire-part de 1937) est **Bokor Janka Anna, dite Panni**, née à Budapest le **8 juin 1912**, fille de Bokor Ernő et de Schmidl Katalin, épousée le **14 décembre 1933** ([acte n° 927](familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Baptisée avec lui le 23 novembre 1940 ; sort ensuite inconnu. Voir [README §3.5](../../README.md).
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ladislas Kantor est enregistré à São Paulo le 2 avril 1947 | fiche DEE n° 4.803, images recto-verso lues | A | 5/5 | document officiel d'époque, lu sur l'image (scans de famille) |
+| C'est László Kramer, né à Budapest le 20 avril 1903 | la fiche (date de naissance, « Sigismond Kramere » et « Charlotte Beck ») et la mention de changement de nom sur son [acte de naissance](familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md) | A | 5/5 | deux documents indépendants, dont un acte d'état civil |
+| Il débarque à Rio le 10 janvier 1947, après un passeport du 8 août 1946 et un visa obtenu à Paris | verso de la fiche | A | 5/5 | annotations officielles datées |
+| Il est chimiste, employé chez « Ind. Bras. de Peles Ltda » | recto de la fiche | A | 4/5 | dactylographie ambiguë entre *Peles* et *Peixes* ; *Peles* est retenu par le sens |
+| Ses adresses de 1947 à 1951 | verso de la fiche | A | 5/5 | six annotations datées, lues sur l'image |
+| Il était veuf ou divorcé en 1947 | champ « estado civil » vide | A | 0/5 | un champ vide ne dit rien |
+| Son séjour en France a duré neuf à dix mois | estimation de 2026 | E | 0/5 | la fiche borne le séjour à cinq mois au plus |

@@ -50,3 +50,15 @@ La lecture de l'image de l'acte (ARK [`S3HT-D553-567`](https://www.familysearch.
 La « Beck Nina, férj. Kramer Árminné » du faire-part Stern Józsefné (Pécs, 1901) n'est donc pas la mère de Zsigmond ; elle était très probablement mariée à un homonyme.
 
 L'image donne aussi la profession, *magántisztviselő* (employé privé), et le domicile, V. Lipót-körút 11. Zsigmond est né à Nyitraújlak le **24 décembre 1871** : il avait 56 ans, et l'année 1872 de l'index n'est qu'un calcul.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Kramer Zsigmond meurt le 16 mai 1928 à Budapest | acte civil n° 785, Budapest VII., image ARK `S3HT-D553-567` lue | A | 5/5 | acte direct, lu sur l'image ; la base du cimetière de Kozma et le faire-part du *Pesti Hírlap* (17.5.1928) concordent |
+| Ses parents sont Kramer Ármin et Brunn (Braun) Jozefa | le même acte, et son [acte de mariage de 1898](Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md), où il les déclare lui-même | A | 5/5 | deux actes indépendants ; en 1898 l'information est de première main |
+| Il est le Sigmund né à Ujlak le 24 décembre 1871 | [registre juif de Nyitra](ujlak-nyitra-fratrie-kramer/README.md), et l'acte de 1898 qui donne cette date et ce lieu | A | 5/5 | date, lieu et parents concordent d'un acte à l'autre |
+| Il était *magántisztviselő*, V. Lipót körút 11 | le même acte, lu sur l'image | A | 5/5 | état au jour du décès, déclaré par un proche |
+| L'année 1872 et le prénom « Jozefa » détaché de « Braun » | index FamilySearch `1:1:6TFN-D6MW` | C | 0/5 | erreurs de l'index, corrigées par l'image |

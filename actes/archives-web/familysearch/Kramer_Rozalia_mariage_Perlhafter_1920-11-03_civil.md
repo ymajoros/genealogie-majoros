@@ -36,3 +36,15 @@ La date de naissance de Rozália est nette. Le nom de la mère de Fábián est i
 
 - ✅ **Premier mari de Róza : Lermer Salamon**, épousé le 5 janvier 1898 à Budapest VII. ([acte](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Neuf enfants, dont trois connus à l'âge adulte : Imre, Mária et Anna. Les autres maris envisagés plus tôt (Keller, Krausz, Árvai, Fülöp, Reichmann, Schlésinger) sont écartés.
 - ~~Acte de décès de Róza~~ : [lu](Kramer_Roza_deces_1933-12-20_civil.md), il ne nomme ni premier mari ni enfant.
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Perlhäfter Fábián épouse Kramer Rozália le 3 novembre 1920 | acte n° 1674, image `3:1:S3HT-DT73-GZB` lue | A | 5/5 | acte direct, lu sur l'image |
+| Róza est née le 15 juillet 1873 | le même acte, en sa présence, et le [registre d'Ujlak](ujlak-nyitra-fratrie-kramer/README.md) qui inscrit Sali ce jour-là | A | 5/5 | deux sources indépendantes, au jour près |
+| « Regi = Róza » est donc faux | la même date : Regi est née le 5 mars 1867 | A | 0/5 | deux naissances distinctes au même registre |
+| Ármin était mort, Jozefa vivante en novembre 1920 | le même acte : *néhai* pour trois parents sur quatre | A | 4/5 | de seconde main, mais conforme aux actes de 1924 et de 1925 |
+| Róza était veuve de Lermer Salamon | le même acte (*özv.*) et son [premier mariage](Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md) | A | 5/5 | l'état civil est déclaré devant l'officier, le premier mariage est prouvé |

@@ -58,3 +58,16 @@ Or la femme de László, **Bokor Janka Anna**, portait **Anna** comme second pr�
 2. ⭐ **JUCESP**, société **n° 173.991** : le contrat social nomme les associés avec état civil, nationalité et filiation. C'est la pièce la plus susceptible de nommer Bokor Janka Anna.
 3. Le **décret de naturalisation** au *Diário Oficial da União*, 1953-1960, et le dossier au Arquivo Nacional.
 4. Les *cartórios* de São Paulo (décès après 1967), via [registrocivil.org.br](https://registrocivil.org.br/).
+
+## Sources et certitude
+
+Barème : [docs/SOURCES-ET-CERTITUDE.md](../SOURCES-ET-CERTITUDE.md).
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Le *Diário Oficial do Estado de São Paulo* cite Ladislas / Ladislau Kantor de 1947 à 1967 | extraits du DOSP repris par Jusbrasil | C | 4/5 | journal officiel d'époque, mais lu dans les extraits d'un site tiers, pas sur l'image officielle |
+| Un dossier de naturalisation est en cours en décembre 1952 | extrait du DOSP du 18 décembre 1952 | C | 3/5 | un dossier n'est pas un octroi ; l'image officielle n'a pas pu être ouverte |
+| La société « Dr. L. Kantor e Cia Ltda » associe Ladislas Kantor et Anna Kantor, acte du 12 novembre 1954 | extrait du DOSP du 9 janvier 1955, p. 18 (JUCESP n° 173.991) | C | 3/5 | texte clair, mais obtenu d'une page payante dont le contenu était caché dans le code : à confirmer sur l'image officielle |
+| Cette Anna Kantor est Bokor Janka Anna, donc vivante au Brésil fin 1954 | le prénom seul, rapproché de son [acte de mariage](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) | C | 3/5 | *Anna* est son second prénom et elle était mariée en 1940 ; mais l'annonce ne donne ni filiation ni date, et une seconde épouse homonyme reste possible |
+| Sa dernière trace est du 5 décembre 1967 | le même relevé | C | 3/5 | rien après cette date dans les extraits dépouillés ; la recherche n'est pas exhaustive |
+| Sa mort et sa tombe | aucune source trouvée | — | — | Hevra Kadisha, Find a Grave et la presse numérisée ne donnent rien |
