@@ -35,4 +35,6 @@ La date de naissance de Rozália est nette. Le nom de la mère de Fábián est i
 ## Pistes
 
 - **Premier mari de Róza**, mort avant 1920 : inconnu. C'est de ce mariage que viendraient d'éventuels enfants, cousins germains de Mária (Róza avait 47 ans en 1920, Fábián 69).
+  - **Éliminé** : Keller Vilmos († 14.1.1915), époux d'une Kramer Róza. Ils s'étaient mariés à Újpest le 4.10.1881 ; notre Róza avait 8 ans.
+  - **Aucun lien trouvé** dans l'index FamilySearch pour les autres maris d'une Kramer Róza : Krausz József († 1912, Pécs), Árvai Benő († 1963), Fülöp Sándor († 1961), Reichmann Gyula († 1941). Schlésinger Dávid († 19.2.1919, 61 ans) n'a pas été vérifié sur l'acte.
 - ~~Acte de décès de Róza~~ : [lu](Kramer_Roza_deces_1933-12-20_civil.md), il ne nomme ni premier mari ni enfant. Chercher un **mariage de Kramer Róza, Rozália ou Sali** entre 1891 et 1919.

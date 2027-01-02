@@ -29,6 +29,10 @@
 
 **Correction** : la note [cousinage-kramer-nyitra](cousinage-kramer-nyitra-2026-04-26.md) écartait l'homme de Szeged parce que « notre Isák » aurait été l'époux de Hoffmann. Or cette identification a été [réfutée](CORRECTION-devenir-enfants-kramer-2026-05-02.md) depuis. L'objection tombe.
 
+## Autres Izsák Kramer à Budapest
+
+Les [annuaires](zsigmond-kramer-annuaires-1896-1928.md) en citent deux : un marchand d'œufs (VII. Dob u. 28, 1908 à 1914) et un commis à Buda (1910 à 1916). Le second est un candidat de plus : s'il est notre Isák, la piste de Szeged tombe. Rien ne permet encore de choisir.
+
 ## Ce qui trancherait
 
 1. L'**acte de mariage Kramer Izsák × Lőwinger Zsófia**, vers 1900-1910, à Budapest ou à Nyitraújlak : lieu de naissance et parents des deux époux. Rien dans l'index FamilySearch.

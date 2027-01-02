@@ -30,7 +30,7 @@ Tout a été fait. Les détails ci-dessous.
 - **Né à Nyitra** (branche slovaque), marié à **Sarolta Beck**, père de **Mária** (épouse Majoros Ödön) et **László** (étudiant à Budapest 1922).
 - **Enregistrement commercial 12 mars 1897** (*Központi Értesítő* n°7938) : propriétaire d'un dépôt industriel de liqueurs, rhum, cognac et spiritueux à Budapest ; associé à **Pánisz Sándor**, marchand de bois de Szentendre.
 - **Siège commercial 1898** : VII. Százház u. 23 (Tolnay Budapest évkönyve).
-- **Siège commercial 1928** : VIII. Tisza Kálmán tér 28 (Czim- és lakásjegyzék).
+- ~~**Siège commercial 1928** : VIII. Tisza Kálmán tér 28~~ : c'est un **boulanger homonyme** ([annuaires](zsigmond-kramer-annuaires-1896-1928.md), 2 janvier 2027).
 - **Domicile 1920** : V. Lipót-körút 11 (cohabitation avec Dr Majoros Ödön, gendre).
 - **Décédé 16 mai 1928** à Budapest.
 

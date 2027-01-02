@@ -115,6 +115,8 @@ Ferenc et Ödön ont chacun leur ligne, à la même adresse et avec le **même n
 ## D. Un Kramer Zsigmond négociant en alcools : le nôtre ? — sources Hungaricana
 
 > ⚠ **Attribution ramenée à [?] le 1er janvier 2027.** Les deux fac-similés archivés (D.1 et D.2) ne sont **pas les bonnes pages** : aucun Kramer Zsigmond n'y figure. Les extraits ci-dessous ne reposent donc que sur des lectures en ligne et de l'OCR d'avril 2026. Par ailleurs, les actes d'état civil donnent au nôtre d'autres métiers et d'autres adresses : **épicier** (*fűszerkereskedő*) à VI. Fóthi út 29 en 1898, **employé privé** (*magántisztviselő*) à V. Lipót körút 11 en 1928. Le nom n'était pas unique à Budapest (voir §F). L'identité reste plausible, non prouvée.
+>
+> **Mise à jour du 2 janvier 2027 : [◐] probable.** Le cabaretier de la Százház utca (1898) disparaît des annuaires quand l'épicier de la Fóthi út y apparaît (1899). Détail : [annuaires 1896-1928](zsigmond-kramer-annuaires-1896-1928.md).
 
 **[?]** Un **Kramer Zsigmond, négociant en alcools à Budapest** — liqueurs, rhum, cognac et divers (*likőr, rum, cognac és különféle*) — apparaît dans trois publications (consultation Hungaricana du 19 avril 2026) :
 
@@ -160,7 +162,7 @@ Lecture en ligne de l'inscription : n° **7938/1**, 12 mars 1897, *« Kramer Zsi
 
 **[?]** **Fővárosi Közlöny, 22 février 1918**, mentionne « *Kramer Zsigmond és neje VII Czobor u…* » — Kramer Zsigmond et son épouse à VII. Czobor utca. Identité non établie.
 
-**[?]** **Budapesti Czim- és Lakásjegyzék, 1928** (section *F) Gyárosok, iparosok és kereskedők czímjegyzéke*, p. 1846) : « *Kramer Zsigmond VIII Tisza Kálmán tér 28* » (aujourd'hui II. János Pál pápa tér). L'acte de décès de mai 1928 dit notre Zsigmond employé privé, et non commerçant : homonymie possible.
+**[?]** **Budapesti Czim- és Lakásjegyzék, 1928** (section *F) Gyárosok, iparosok és kereskedők czímjegyzéke*, p. 1846) : « *Kramer Zsigmond VIII Tisza Kálmán tér 28* » (aujourd'hui II. János Pál pápa tér). **Homonyme, confirmé le 2 janvier 2027** : cette page est la liste des **boulangers** (*pékek*), et l'acte de décès de mai 1928 dit notre Zsigmond employé privé.
 
 ## F. Homonymes Kramer Zsigmond à écarter
 
@@ -171,6 +173,6 @@ La recherche Hungaricana retourne plusieurs *Kramer Zsigmond* distincts qu'il ne
 
 - **Kramer Zsigmond × Berger Rozália**, à Budapest : noces d'argent le 20 mars 1923, *művezető* (chef d'atelier) de la visserie Kaszab (*Egyenlőség*, 1923). Ce n'est donc pas lui non plus le négociant en alcools, mais il montre que le nom n'était pas unique à Budapest.
 
-Notre Kramer Zsigmond est celui de **VI. Fóthi út 29 (1898), puis V. Lipót-körút 11 (1918-1928)**, né à Nyitraújlak le 24 décembre 1871, marié à Beck Sarolta, beau-père de Dr. Majoros Ödön, décédé le 16 mai 1928. Son identité avec le négociant de VII. Százház u. 23 et VIII. Tisza Kálmán tér 28 reste à démontrer.
+Notre Kramer Zsigmond est celui de **VI. Fóthi út 29 (1898), puis V. Lipót-körút 11 (1918-1928)**, né à Nyitraújlak le 24 décembre 1871, marié à Beck Sarolta, beau-père de Dr. Majoros Ödön, décédé le 16 mai 1928. Entre les deux : VII. Aréna út (1903), puis probablement VI. Szondy u. 96/a (1906-1914). Son identité avec le négociant et cabaretier de VII. Százház u. 23 est probable, non démontrée. Celui de VIII. Tisza Kálmán tér 28 est un boulanger, un autre homme. Tous les homonymes : [annuaires 1896-1928](zsigmond-kramer-annuaires-1896-1928.md).
 
 Analyse complète de la confusion avec les *szinóbányai Kramer* (homonymes anoblis) : voir [pistes-fermees/famille_szinobanyai_kramer_homonyme.md](../pistes-fermees/famille_szinobanyai_kramer_homonyme.md) et [pistes-fermees/analyse_lien_zsigmond_szinobanyai.md](../pistes-fermees/analyse_lien_zsigmond_szinobanyai.md).
