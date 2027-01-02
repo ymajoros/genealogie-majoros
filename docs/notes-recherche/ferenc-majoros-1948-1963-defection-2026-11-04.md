@@ -17,7 +17,7 @@ Source : décisions du Conseil des ministres, MNL OL XIX-A-83-b (Archives nation
 
 ## 2. Défection à l'automne 1963 (Londres)
 
-**[◐ D · 4/5]** Pál István, « A magyar titkosrendőrség (ÁVH) 1979-ben. A magyar állambiztonság tevékenységének brit percepciója Richard Parsons nagykövet jelentése alapján », *Szakmai Szemle* (KNBSZ) 2024/3-4, p. 7-27, ici p. 11 :
+**[◐ D · 3/5]** Pál István, « A magyar titkosrendőrség (ÁVH) 1979-ben. A magyar állambiztonság tevékenységének brit percepciója Richard Parsons nagykövet jelentése alapján », *Szakmai Szemle* (KNBSZ) 2024/3-4, p. 7-27, ici p. 11 :
 
 > « Ez történt pl. Majoros Ferenc, a Közlekedési- és Postaügyi Minisztérium (KPM) Légügyi Főigazgatóság volt jogtanácsosa esetében, aki 1963 őszén nem tért haza Londonból. »
 
@@ -72,7 +72,7 @@ Ajouté le 2 janvier 2027, selon le [barème du dépôt](../SOURCES-ET-CERTITUDE
 |---|---|---|---|---|
 | Nommé aux Affaires étrangères le 6.8.1948 | inventaire publié de Vass, p. 226, lu sur l'image | C | 4/5 | relevé des archives nationales, procès-verbal non vu ; son poste à Varsovie concorde |
 | Désigné pour Tokyo le 8.8.1963 | décision 3304/1963, lue sur l'image | A | 5/5 | acte direct |
-| Ne rentre pas de Londres à l'automne 1963 | Pál 2024, p. 11 | D | 4/5 | nom et fonction exacts ; le rapport de 1963 n'est pas vu |
+| Ne rentre pas de Londres à l'automne 1963 | Pál 2024, p. 11 | D | 3/5 | nom et fonction exacts ; source D unique, le rapport de 1963 n'est pas vu |
 | Le « Majoros Ferenc » de Pál est le nôtre | décision 3304/1963 et Pál | A | 4/5 | même nom, même poste, même année ; aucun document ne donne sa naissance |
 | Recruté par le MI6 | sécurité d'État hongroise, rapportée par Pál | D | 1/5 | accusation d'un service adverse, sans preuve |
 | Aucun membre identifié de la famille parmi les informateurs | nyitottaktak.hu, recherche par nom et par mère | C | 3/5 | base incomplète : ne pas trouver ne prouve rien |
