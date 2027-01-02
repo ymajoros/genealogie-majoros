@@ -25,7 +25,7 @@ La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncé
 
 ```
 Nyitra (SK)  ──  Komárom (SK/HU)        Zenta (Bácska, SRB)                Kamajai (LT)             Verviers (BE)
-Kramer Ármin × Brunn Jozefa         Montag József † ≤1918  ⚭  Heiduska Zsófia    Juozapas Smalstys  ⚭  Karolyna Grižaitė
+Kramer Ármin × Brunn Jozefa         Montag József † ≤1912  ⚭  Heiduska Zsófia    Juozapas Smalstys  ⚭  Karolyna Grižaitė
         │                                  │                                           │
 Kramer Zsigmond  ⚭  Beck Sarolta            │                                           │
          │                                  │                                           │
@@ -66,6 +66,10 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 *Portrait de Jozsef Montag (studio Rosner József, Zenta)*
 
 **[✓]** Studio « Rosner József » (Zenta) sur la carte de cabinet ; légende manuscrite par Michel : « arrière-grand-père déjà décédé en 1918 ».
+
+**[✓ source primaire]** **Testament de József, Zenta, 15 mai 1900** : **propriétaire terrien**, il laisse sa maison de la Damjanich utca à sa femme « née Hajduska Zsófia » et sa terre à « mon fils Montág Ödön », seul enfant nommé. Le testament est publié au tribunal le **22 octobre 1912** : József est donc mort avant cette date. Voir la [fiche](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md).
+
+**[◐]** **Ses parents seraient Mór Montag, propriétaire terrien mort avant 1880, et Netti Pollák** : un József mineur est sous la tutelle de celle-ci en 1880 et 1882. Probable, non prouvé.
 
 **[✓]** Patronyme **Montag** confirmé par lecture directe de l'acte de décès d'Ödön (1966) : « Montag József » écrit par le clerc — « Majoros » est une **magyarisation** adoptée par la génération d'Ödön (l'index FS « Majoros József » est secondaire). Image haute résolution : `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg`. Référence FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3).
 
@@ -506,9 +510,9 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 ### 9.1. À vérifier sur pièce
 
 1. **Acte de mariage Kramer × Beck** (Komárom ou Budapest, avant décembre 1898). L'acte de naissance de Zsigmond est trouvé : Nyitra, n° 89, 24.12.1871 (§3.1).
-2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884 (Arhiv Vojvodine / archives de Senta). La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
+2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884. Écrire d'abord aux **Archives de Voïvodine, Novi Sad, fonds F.402** (copies israélites du Bács-Bodrog, 1844-1895) ; FamilySearch n'a que les registres catholiques. Détail : [fiche du testament de József](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md). La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
 3. **Décret de magyarisation Montag → Majoros = 26 août 1905** ✓ identifié dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság*) ; texte source à retrouver dans *Belügyi/Budapesti Közlöny 1905-08* (avec parents indiqués). Cf. §2.2.
-4. **Heiduska Zsófia** — lieu de naissance, relation au clan Heiduska de Zenta (Pejin 2003 + Arhiv Vojvodine).
+4. **Heiduska (Hajduska) Zsófia** — vivante en mai 1900 ; lieu de naissance, date de décès, relation au clan Heiduska de Zenta (Pejin 2003 + Arhiv Vojvodine).
 5. **Décès Maria Kramer ~1983** (Kormányhivatal BFKH + Chevra Kadisha Síp utca 12).
 6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md).
 7. **Acte de mariage Geelens × Parisis** (~1885 Verviers) pour confirmer Mathias Geelens × Marie Nokin comme parents.

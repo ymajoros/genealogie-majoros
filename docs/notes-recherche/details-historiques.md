@@ -40,7 +40,7 @@ L'index nominatif (p. 339-343) liste les Montag :
 Montag        Henrik                            1882               Zenta (J)                          1944         Auschwitz
 ```
 
-**[?]** Né deux ans avant Ödön (3 avril 1884), dans la même ville, **Montag Henrik peut être un frère, un cousin ou un simple porteur du même nom**. Aucun document consulté n'établit le lien ; les registres juifs de Zenta (années 1882 et 1884) le trancheraient en donnant les parents.
+**[?]** Né deux ans avant Ödön (3 avril 1884), dans la même ville, **Montag Henrik peut être un frère, un cousin ou un simple porteur du même nom**. **Mise à jour du 2 janvier 2027** : le [testament de József](../../actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md) (1900) ne nomme qu'Ödön comme enfant ; Henrik n'est donc probablement pas son frère. Aucun document consulté n'établit le lien ; les registres juifs de Zenta (années 1882 et 1884) le trancheraient en donnant les parents.
 
 ## B. Le clan Heiduska à Zenta
 
