@@ -125,6 +125,33 @@ hongrois de quelque taille ; c'est aussi de ce coin (Kemecse, Nyírtass) que vie
 Elefant de sa génération relevés dans ce recensement. Cela ne prouve pas son nom de jeune fille,
 que la feuille ne donne pas.
 
+## 5. Le mariage du 12 juillet 1908 : cherché, pas trouvé
+
+La date étant désormais connue au jour près, l'acte a été cherché le 2 janvier 2027 dans
+l'**index FamilySearch de l'état civil hongrois** (collection 1452460, qui couvre 1895-1980 et
+donc aussi le comitat de Szepes, hongrois en 1908) :
+
+- *Kramer Adolf*, époux, mariage en 1908, né en 1880-1882 : **aucun**. Sur les cent premiers
+  résultats d'une recherche exacte, pas un seul marié de 1908 ;
+- *Kramer* × *Elefant*, mariages 1900-1915 : rien ;
+- *Elefant*, mariages de 1908, et *Elefant* née entre 1889 et 1891 : rien qui corresponde.
+
+**Ne pas trouver ne prouve rien** : l'index de l'état civil hongrois est partiel, et le mariage a
+pu être enregistré dans une commune dont le registre n'est pas indexé.
+
+Deux familles relevées en chemin, à Nyírkarász même, le village d'où vient très probablement
+Johanna :
+
+| Famille | Ce qui l'atteste |
+|---|---|
+| **Elefánt Izsák × Lichtman Lina**, de Nyírkarász | leur fille **Máli, née en 1888**, s'y marie le **11 août 1910** avec Gottlieb Móricz ([`1:1:6NK9-9ZTJ`](https://www.familysearch.org/ark:/61903/1:1:6NK9-9ZTJ)) |
+| **Krámer Simon × Reimovics Záli**, de Nyírkarász | leur fils **Móricz, né le 22 avril 1898** ([`1:1:KZQR-S4W`](https://www.familysearch.org/ark:/61903/1:1:KZQR-S4W)) |
+
+**[? C · 2/5]** Johanna, née à Karász le 14 avril 1890, serait une sœur cadette de Máli, donc fille
+d'**Elefánt Izsák et de Lichtman Lina**. Deux ans d'écart, même village, même milieu juif — mais
+rien ne l'établit, et le nom *Elefant* lui-même ne vient que des fiches de ses fils. Le registre
+des mariages de **Nyírkarász pour 1908** (état civil, film FamilySearch) est la pièce à lire.
+
 ## Sources et certitude
 
 Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
@@ -137,5 +164,6 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
 | Son nom de jeune fille est **Elefant** | [fiches Yad Vashem de ses trois fils](../../../docs/notes-recherche/adolf-kramer-levoca-2027-01-02.md) | D | 3/5 | trois témoignages d'après-guerre concordants ; **le recensement ne donne pas ce nom**, la colonne restant vide pour elle |
 | Olga, Ladislav, Alžbeta, Štefan et Imrich sont leurs cinq enfants | feuilles 0073 et 0074 | **A** | **5/5** | déclarés fils et filles, même logement, même domovská príslušnosť, et la mère déclare exactement cinq enfants vivants |
 | Alžbeta (5 juillet 1913) a existé | feuille 0074 | **A** | **5/5** | lue sur l'image ; son sort après 1930 est inconnu |
-| Johanna est née à **Nyírkarász** (Szabolcs) | rapprochement de lieux | C | 2/5 | « Karász, Hongrie » est écrit ; le village précis est déduit, non lu |
+| Johanna est née à **Nyírkarász** (Szabolcs) | rapprochement de lieux ; familles Elefánt et Krámer attestées dans ce village | C | 2/5 | « Karász, Hongrie » est écrit sur la feuille ; le village précis est déduit, non lu |
+| Ses parents sont Elefánt Izsák et Lichtman Lina | voisinage d'âge et de lieu avec leur fille Máli (1888) | C | 1/5 | simple rapprochement, aucun acte ; son nom de jeune fille n'est lui-même pas prouvé |
 | Adolf est mort déporté de Spišská Nová Ves vers Izbica le 29 mai 1942 | [Yad Vashem 5354404](https://collections.yadvashem.org/en/names/5354404) | D | 4/5 | fiche de déportation nominative, 1881, Nyitraújlak ; rien ne la relie par écrit à la feuille de 1930, mais aucun autre candidat n'existe |
