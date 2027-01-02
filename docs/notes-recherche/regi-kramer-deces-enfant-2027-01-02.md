@@ -94,14 +94,21 @@ nouveau-né de Jakob Stern » (16 mars 1867), « l'enfant nouveau-né d'Emanuel 
 1867), ceux de Wilhelm Dessauer, de Michael Wees et de Wolf Ungar en 1868 : c'est ainsi qu'aurait
 été inscrit un tout petit enfant. **Aucun n'est un Kramer.**
 
-#### Mais ce registre est celui de la ville, et Regi vivait au village
+#### Le volume couvre Ujlak, mais ses pages ne portent que la ville
 
-C'est la limite du résultat. La colonne du lieu du décès ne donne, sur les 266 entrées, que des
-adresses de **Nyitra même** : *Párutca*, *Stadt*, *Kapitel-Gasse*, *Cap. Gasse*, l'hôpital du
-comitat. Les lieux de **naissance**, eux, viennent de partout — Gr. Rippény, Rippény, Sáskfalu,
-Érsekújvár, Kremsier, Vágújhely, Bojná, Jelenec — mais ce sont des gens venus mourir en ville.
-**Aucun décès survenu dans un village du district n'est porté au registre**, sauf sur des feuillets
-séparés comme celui de l'image 352, qui ne donne que deux morts pour toute l'année 1868.
+Le volume dépouillé est l'**inventaire 2119** (film 4542028, images 320 à 650 environ, décès
+1856-1895, 1866 manquant). Son étiquette d'archive nomme **« Nitra et villages, dont Veľké
+Zálužie (Ujlak) »** : voir la table des volumes dans
+[fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md). **Regi aurait donc dû y
+être**, et son absence pèse plus lourd que si le registre n'avait couvert que la ville.
+
+Mais les pages de 1867 à 1869 racontent autre chose. La colonne du lieu du décès ne donne, sur les
+266 entrées, que des adresses de **Nyitra même** : *Párutca*, *Stadt*, *Kapitel-Gasse*, *Cap.
+Gasse*, l'hôpital du comitat. Les lieux de **naissance**, eux, viennent de partout — Gr. Rippény,
+Rippény, Sáskfalu, Érsekújvár, Kremsier, Vágújhely, Bojná, Jelenec — mais ce sont des gens venus
+mourir en ville. **Pas un seul décès survenu dans un village du district n'apparaît dans le corps
+du registre** pour ces trois années. Les villages passaient par des **feuillets séparés**, comme
+celui de l'image 352 : deux morts pour toute l'année 1868.
 
 Les naissances, elles, remontaient bien des villages au rabbinat : les sept enfants d'Ármin et de
 Jozefa sont nés à **Ujlak** et sont tous inscrits au registre de Nyitra. Les décès suivaient un
@@ -111,15 +118,27 @@ Vérification complémentaire : dans l'index des registres juifs, **aucun décè
 Nyitraújlak**. Cent décès de Braun entre 1860 et 1900 ont été passés en revue : tous sont
 enregistrés à Nitra, aucun à Ujlak.
 
-**Donc : Regi n'est pas morte dans la ville de Nyitra entre 1867 et 1869.** Si elle est morte à
-Ujlak même, ce qui est de loin le plus probable pour une enfant de deux ans, son décès n'a pas été
-porté sur ce registre, et il n'existe pas de registre de décès d'Ujlak conservé ni indexé. **Ce
-résultat négatif ne l'infirme donc pas : il ferme une piste.**
+#### Ce que cela laisse
+
+Les deux documents ne disent pas tout à fait la même chose, et il faut le dire franchement.
+
+- Le **recensement de 1869** la donne absente d'un foyer qui déclare zéro absent.
+- Le **registre des décès**, censé couvrir son village, ne la porte pas.
+
+De deux choses l'une. Ou bien, ce qui est de loin le plus probable au vu des 266 adresses toutes
+urbaines, **les décès d'Ujlak ne remontaient pas au registre de Nyitra dans ces années-là**, quoi
+qu'en dise l'étiquette du volume : Regi est morte au village et son acte n'a jamais été écrit, ou
+l'a été sur un feuillet qui ne nous est pas parvenu. Ou bien **elle n'est pas morte**, et son
+absence du recensement a une autre cause que nous ne voyons pas.
+
+La première explication est la bonne, selon toute vraisemblance — mais tant que l'acte manque,
+**3/5** reste le bon score, et le résultat négatif ferme une piste sans en ouvrir d'autre.
 
 ### Ce qu'il reste à tenter
 
 1. **Les registres de la chevra kadisha et le cimetière juif de Veľké Zálužie (Ujlak).** C'est au
    village que l'enterrement a eu lieu. Un relevé du cimetière, s'il existe, dirait tout.
+   C'est la piste la plus prometteuse.
 2. **Le Štátny archív v Nitre**, pour les registres propres à Nyitraújlak avant 1895.
 3. **Le recensement de 1857 ou de 1880** : à défaut d'acte, un foyer sans Regi en 1880 confirmerait
    ce que dit déjà celui de 1869.
@@ -140,4 +159,5 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../SOURCES-ET-CERTITUDE.md).
 | **Elle est morte entre mars 1867 et décembre 1869** | la même absence, dans une feuille qui déclare zéro absent | A | **3/5** | une absence n'est pas une preuve, et la colonne des remarques de son acte de naissance ne signale pas de décès : l'acte reste à trouver |
 | Elle n'a pas d'acte de décès indexé | collection FamilySearch 1787825 | C | — | les décès de Nyitra ne sont indexés qu'à partir de 1871 : l'absence d'index ne dit rien |
 | **Elle n'est pas au registre des décès de Nyitra, 1867-1869** | film 004542028, images 340 à 357, lues une par une | A | **5/5** | les 266 entrées des trois années ont été lues ; aucun Kramer |
-| Ce registre ne couvre pas les villages du district | les 266 lieux de décès, tous urbains, et le feuillet séparé de l'image 352 | A | 4/5 | constat de lecture, sans mention explicite dans le registre |
+| Le volume 2119 est censé couvrir Ujlak | étiquette d'archive, relevée dans [la table des volumes](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md) | B | 4/5 | description d'archive, pas le registre lui-même |
+| En pratique, aucun décès de village n'y figure pour 1867-1869 | les 266 lieux de décès, tous urbains, et le feuillet séparé de l'image 352 | A | 4/5 | constat de lecture, sans mention explicite dans le registre |
