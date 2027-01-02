@@ -602,7 +602,7 @@ personnes:
     parents: [{qui: [kramer-armin-1837, braun-jozefa-1840], source: ujlak, score: A 5/5}]
     faits: [{type: naissance, date: 1867-03-05, lieu: Nyitraújlak, source: ujlak, score: A 5/5}]
     notes:
-      - {texte: "Elle n'est pas dans le foyer de ses parents le 31 décembre 1869 : elle est peut-être morte enfant.", source: [recens-1869-ujlak, regi-deces], score: A 3/5, pourquoi: "la feuille ne compte aucun absent ; le registre des décès de Nyitra, 1867-1869, ne la nomme pas, mais il ne couvre que la ville"}
+      - {texte: "Elle n'est pas dans le foyer de ses parents le 31 décembre 1869 : elle est peut-être morte enfant.", source: [recens-1869-ujlak, regi-deces], score: A 3/5, pourquoi: "la feuille ne compte aucun absent ; le registre des décès de Nyitra, 1867-1869, ne la nomme pas, mais ses 266 adresses sont toutes en ville"}
       - {texte: "Si elle a vécu, une seule candidate reste : Regina Kramer, mère de Margit Lévai, de Zenta.", source: regi-note, score: C 1/5}
   - id: kramer-samuel-1869
     nom: Kramer
