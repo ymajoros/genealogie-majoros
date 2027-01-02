@@ -477,6 +477,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 *Ferenc Majoros (novembre 2026)* :
 - [ferenc-majoros-1948-1963-defection-2026-11-04.md](docs/notes-recherche/ferenc-majoros-1948-1963-defection-2026-11-04.md) — nyitottaktak.hu (ÁBTL), carrière aviation civile 1959-1963, défection Londres 1963
+- [abtl-demandes-ferenc-brouillons-2027-01-02.md](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md) — nouvelle loi hongroise sur les archives de la Sûreté de l'État, et brouillons des deux demandes
 
 *Côté Geelens-Smolskis* :
 - [geneanet_fgssoc_2026-04-25.md](docs/notes-recherche/geneanet_fgssoc_2026-04-25.md) — Geelens-Parisis-Stembert
@@ -506,7 +507,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 3. **Décret de magyarisation Montag → Majoros = 26 août 1905** ✓ identifié dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság*) ; texte source à retrouver dans *Belügyi/Budapesti Közlöny 1905-08* (avec parents indiqués). Cf. §2.2.
 4. **Heiduska Zsófia** — lieu de naissance, relation au clan Heiduska de Zenta (Pejin 2003 + Arhiv Vojvodine).
 5. **Décès Maria Kramer ~1983** (Kormányhivatal BFKH + Chevra Kadisha Síp utca 12).
-6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : demande de consultation à déposer (§5).
+6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md).
 7. **Acte de mariage Geelens × Parisis** (~1885 Verviers) pour confirmer Mathias Geelens × Marie Nokin comme parents.
 8. **Conversion du 25 novembre 1938** — registres de la paroisse luthérienne de la place Deák (certificats n° 1543-1544/1938) : parrains, lieu de naissance, et sort de Ferenc.
 9. **Service d'Ödön pendant la Première Guerre** — certificat n° 3328/1936, Hadtörténelmi Levéltár (Budapest).
