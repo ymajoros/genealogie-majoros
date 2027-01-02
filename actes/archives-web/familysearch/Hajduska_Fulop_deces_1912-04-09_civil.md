@@ -33,7 +33,7 @@ Le faire-part donne 75 ans révolus et le 10 avril à 1 heure du matin ; l'acte,
 
 ## Ses parents
 
-**Benő, son père [◐ A · 4/5].** Seul l'acte de Fülöp le dit directement. L'[acte de Mór](Hajduska_Mor_deces_1910-03-26_civil.md), son frère presque certain, mort en 1910 à la même adresse, nomme aussi Hajduska Benő. Ce Benő est probablement le **Benjamin Hajduska** recensé à Topolya en 1828 **[◐ A · 3/5]** ([note](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
+**Benő, son père [◐ A · 4/5].** Seul l'acte de Fülöp le dit directement. L'[acte de Mór](Hajduska_Mor_deces_1910-03-26_civil.md), son frère presque certain, mort en 1910 à la même adresse, nomme aussi Hajduska Benő. Ce Benő est presque sûrement le **Benjamin Hajduska** recensé à Topolya en 1828 **[◐ A · 4/5]** ([note](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)) : Cilli, fille de Fülöp, est [née à Topolya](Baron_Armin_naissance_1891-03-28_Szabadka.md).
 
 **Sári Scheffer, sa mère [◐ A · 3/5].** L'acte de Mór nomme une autre femme, Katalin Fischer. Ce serait la première épouse de Benő.
 

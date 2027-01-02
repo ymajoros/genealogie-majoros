@@ -39,13 +39,13 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 >
 > **2. Венчање – период од 1880. до 1884. године**
 > Montag József и Hajduska (Heiduska, Hajduschka) Zsófia
-> Могућа места: Сента, Кула, Бачка Топола, Нови Сад, Суботица
+> Могућа места: Бачка Топола, Сента, Кула, Нови Сад, Суботица
 > Венчање није уписано у јеврејским матичним књигама у Баји од 1881. до почетка 1884. године.
 >
 > **3. Рођење – Hajduska Zsófia, период од 1857. до 1862. године**
 > Отац: Hajduska Fülöp (Philipp), трговац; мајка: вероватно Beer Jozefa
-> Могућа места: Кула, Бачка Топола, Нови Сад, Сента
-> Молим Вас да у истим књигама проверите и рођење њених сестара: Berta и Cilli (Cäcilia).
+> Могућа места: пре свега Бачка Топола, затим Кула, Нови Сад, Сента
+> Њена сестра Cilli (Cäcilia) рођена је у Бачкој Тополи, вероватно између 1850. и 1858. године. Молим Вас да у истим књигама проверите и њено рођење, као и рођење сестре Berta.
 >
 > **4. Рођење – Montag József, период од 1859. до 1863. године**
 > Отац: вероватно Montag Lajos (Ludwig); мајка: вероватно Klein Róza
@@ -87,13 +87,13 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 >
 > **2. Mariage – de 1880 à 1884**
 > Montag József et Hajduska (Heiduska, Hajduschka) Zsófia
-> Lieux possibles : Senta, Kula, Bačka Topola, Novi Sad, Subotica
+> Lieux possibles : Bačka Topola, Senta, Kula, Novi Sad, Subotica
 > Le mariage n'est pas inscrit dans les registres israélites de Baja de 1881 au début de 1884.
 >
 > **3. Naissance – Hajduska Zsófia, de 1857 à 1862**
 > Père : Hajduska Fülöp (Philipp), marchand ; mère : probablement Beer Jozefa
-> Lieux possibles : Kula, Bačka Topola, Novi Sad, Senta
-> Merci de vérifier aussi, dans les mêmes livres, la naissance de ses sœurs Berta et Cilli (Cäcilia).
+> Lieux possibles : d'abord Bačka Topola, puis Kula, Novi Sad, Senta
+> Sa sœur Cilli (Cäcilia) est née à Bačka Topola, sans doute entre 1850 et 1858. Merci de vérifier aussi, dans les mêmes livres, sa naissance et celle de leur sœur Berta.
 >
 > **4. Naissance – Montag József, de 1859 à 1863**
 > Père : probablement Montag Lajos (Ludwig) ; mère : probablement Klein Róza
@@ -116,7 +116,24 @@ Ils devraient être dans le **fonds F.402**, *Збирка матичних књ
 
 ## À adapter avant l'envoi
 
-- **Pourquoi Topolya** (Bačka Topola) : un Benjamin Hajduska, probablement le grand-père de Zsófia, y vit en 1828 ([note](recensement-1828-montag-hajduska-2027-01-02.md)).
+- **Pourquoi Topolya en tête** (Bačka Topola) : Cilli, sœur de Zsófia, y est née, d'après l'[acte de naissance de son fils](../../actes/archives-web/familysearch/Baron_Armin_naissance_1891-03-28_Szabadka.md) en 1891. Et un Benjamin Hajduska, presque sûrement le grand-père de Zsófia, y vit en 1828 ([note](recensement-1828-montag-hajduska-2027-01-02.md)).
+- **Subotica (Szabadka) est en partie en ligne** : ses registres juifs de 1851 à 1895, avec des trous, sont [sur FamilySearch](https://www.familysearch.org/en/search/catalog/olib:2831617). L'index de JewishGen n'y montre pas le mariage Montag × Hajduska.
+- **Autre porte pour Topolya** : les Archives historiques de Subotica gardent des fonds scolaires de Bačka Topola (F.386 et F.427). On peut leur demander si elles ont aussi les registres juifs du bourg.
 - **Lien de parenté** : Ödön est l'**arrière-grand-père** de Yannick et le **grand-père** de Michel. La lettre est écrite pour Yannick (*прадеда*) ; pour Michel, mettre *деда*.
 - **Preuves de parenté** : ne les joindre que si les Archives les demandent.
 - **Zenta d'abord** : les Archives de Zenta (Istorijski arhiv Senta) gardent le testament de 1900. L'inventaire de 2012 n'y signale pas les registres israélites de la ville, mais une question courte peut partir en même temps.
+
+## Sources et certitude
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ödön est né à Zenta en avril 1884 | mariage de 1918 et décès de 1966, lus sur l'image ; annuaire du lycée (extrait) | A | **5/5** | trois documents concordent |
+| … le 3 avril | les deux mêmes actes | A | **4/5** | l'extrait de l'annuaire donne le 8 ; la lettre signale les deux dates |
+| Ses parents sont József Montag et Zsófia Hajduska | testament de 1900, mariage de 1918 et décès de 1966, lus sur l'image | A | **5/5** | trois documents indépendants |
+| Zsófia est née à Topolya | [acte de 1891](../../actes/archives-web/familysearch/Baron_Armin_naissance_1891-03-28_Szabadka.md) : sa sœur Cilli y est née | A | **3/5** | déduit de sa sœur ; aucun acte ne le dit |
+| Sa mère est Jozefa Beer | décès de Berta, 1949, lu sur l'image | A | **3/5** | vrai pour Berta ; déduit pour Zsófia |
+| József Montag est le fils de Lajos Montag et de Róza Klein | décès de 1912, lu sur l'image | A | **3/5** | l'acte intervertit sans doute l'épouse et la mère |
+| József Montag est né à Zenta | testament de 1900, lu sur l'image | A | **2/5** | il y vivait en 1900 ; rien ne dit où il est né |
+| Le fonds F.402 est numérisé, se consulte sur place, et il y manque des registres | article de Petrović et Alimpić Vujičić | D | **3/5** | écrit par les archivistes du fonds ; état actuel non vérifié |
