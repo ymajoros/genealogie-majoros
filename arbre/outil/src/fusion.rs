@@ -7,8 +7,12 @@
 //! arbres:
 //!   - {nom: A, dossier: chemin/vers/a/arbre}
 //!   - {nom: B, dossier: chemin/vers/b/arbre, lieux: positions-de-b.yaml}   # lieux : positions à ajouter
-//! unions:
-//!   - [vivant-1, "2:vivant-1"]   # les personnes du 2e arbre portent le préfixe « 2: »
+//! vivants:                       # le nom seul, dit par la famille : ni date, ni lieu, ni note
+//!   - {id: "2:vivant-1", prenom: Anne, nom: B}      # déjà dans un arbre : reçoit son nom
+//!   - {id: paul, prenom: Paul, nom: A}              # absent des deux arbres : ajouté
+//! unions:                        # les personnes du 2e arbre portent le préfixe « 2: »
+//!   - {epoux: [vivant-1, "2:vivant-1"], enfants: [paul]}
+//! depart: {nom: Les deux familles, personne: paul}  # où la page s'ouvre
 //! ```
 
 use crate::dessins::Dessins;
@@ -44,20 +48,64 @@ pub fn fusionner(plan: &Path, dessins: &Dessins, lire: impl Fn(&Path, Option<&Pa
             }
         }
     }
+    vivants(&n, &mut tout)?;
     for u in n.liste("unions") {
-        let Noeud::Liste(l) = u else { return Err("plan : une union s'écrit [personne, personne]".into()) };
-        let epoux: Vec<&str> = l.iter().filter_map(Noeud::texte).collect();
-        let rang = tout["unions"].as_array().map_or(0, Vec::len);
-        for e in &epoux {
-            if tout["personnes"].get(e).is_none() {
-                return Err(format!("plan : personne inconnue « {e} »"));
-            }
-            let siennes = tout["ordre"].as_object_mut().expect("table").entry(*e).or_insert(json!([]));
-            siennes.as_array_mut().expect("liste").push(rang.into());
-        }
-        tout["unions"].as_array_mut().expect("liste").push(json!({"e": epoux, "c": []}));
+        unir(u, &mut tout)?;
+    }
+    if let Some(d) = n.get("depart") {
+        let qui = d.mot("personne").unwrap_or_default();
+        connue(&tout, &qui)?;
+        tout.insert("commun".into(), json!({"nom": d.mot("nom").ok_or("plan : un départ sans nom")?, "depart": qui}));
+        tout.insert("depart".into(), qui.into());
     }
     tout.insert("titre".into(), n.mot("titre").ok_or("plan : pas de titre")?.into());
     tout.insert("familles".into(), familles.into());
     Ok(tout)
+}
+
+fn connue(tout: &Map<String, Value>, i: &str) -> Result<(), String> {
+    tout["personnes"].get(i).map(|_| ()).ok_or(format!("plan : personne inconnue « {i} »"))
+}
+
+/// Nomme les vivants que dit le plan, et ajoute ceux qui manquent. Rien d'autre que le nom n'est accepté.
+fn vivants(n: &Noeud, tout: &mut Map<String, Value>) -> Result<(), String> {
+    for v in n.liste("vivants") {
+        let mot = |cle: &str| v.mot(cle).ok_or(format!("plan : une personne vivante sans {cle}"));
+        let (i, prenom, nom) = (mot("id")?, mot("prenom")?, mot("nom")?);
+        if let Some((cle, _)) = v.entrees().iter().find(|(cle, _)| !["id", "prenom", "nom"].contains(&cle.as_str())) {
+            return Err(format!("plan : « {cle} » ne se dit pas d'une personne vivante ({i})"));
+        }
+        let p = tout["personnes"].as_object_mut().expect("table").entry(i.as_str()).or_insert(json!({"s": "", "vivant": 1}));
+        if p.get("vivant").is_none() {
+            return Err(format!("plan : « {i} » n'est pas une personne vivante"));
+        }
+        p["p"] = prenom.into();
+        p["n"] = nom.into();
+    }
+    Ok(())
+}
+
+fn unir(u: &Noeud, tout: &mut Map<String, Value>) -> Result<(), String> {
+    let (epoux, enfants) = (u.mots("epoux"), u.mots("enfants"));
+    if epoux.len() != 2 {
+        return Err("plan : une union s'écrit {epoux: [personne, personne], enfants: [...]}".into());
+    }
+    let rang = tout["unions"].as_array().map_or(0, Vec::len);
+    for i in epoux.iter().chain(&enfants) {
+        connue(tout, i)?;
+    }
+    for e in &epoux {
+        let siennes = tout["ordre"].as_object_mut().expect("table").entry(e.as_str()).or_insert(json!([]));
+        siennes.as_array_mut().expect("liste").push(rang.into());
+    }
+    for e in &enfants {
+        let p = &mut tout["personnes"][e.as_str()];
+        if p.get("par").is_some() {
+            return Err(format!("plan : « {e} » a déjà des parents"));
+        }
+        p["par"] = json!([{"q": epoux}]);
+        p["via"] = epoux[0].as_str().into();
+    }
+    tout["unions"].as_array_mut().expect("liste").push(json!({"e": epoux, "c": enfants}));
+    Ok(())
 }

@@ -159,6 +159,11 @@ impl Date {
         mot.to_string() + &self.debut.ged()
     }
 
+    /// La première et la dernière année que dit la date ; rien si elle est ouverte (« avant », « après »).
+    pub fn annees(&self) -> Option<(i64, i64)> {
+        (!matches!(self.sens, Sens::Avant | Sens::Apres)).then(|| (self.debut.an, self.fin.unwrap_or(self.debut).an))
+    }
+
     /// Forme courte pour les cases : 1871, v. 1837, av. 1898, ap. 1936.
     pub fn annee(&self) -> String {
         let mot = match (self.sens, self.fin) {

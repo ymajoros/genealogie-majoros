@@ -28,6 +28,8 @@ function s(tag, attrs, ...enfants) {
 }
 const cert = score => +score[2];
 const sansAccents = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[łŁ]/g, "l").replace(/[øØ]/g, "o").toLowerCase();
+/** Un texte pour les grands écrans, un plus court pour le téléphone. */
+const selon = (long, court) => [h("span", { class: "large" }, long), h("span", { class: "etroit" }, court)];
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 function nom(i) {
   const p = P[i];
@@ -53,8 +55,8 @@ $("dessins").innerHTML = Object.entries({ ...D.dessins, pousse: { d: '<path d="M
   .map(([cle, x]) => `<symbol id="d-${cle}" viewBox="0 0 48 48">${x.d}</symbol>`).join("");
 const dessin = cle => s("svg", { class: "d", viewBox: "0 0 48 48", "aria-hidden": "true" }, s("use", { href: `#d-${cle}` }));
 const estMetier = f => f.k === "metier" || f.k === "diplome" && f.m?.[0] !== "diplome";
-/** Les dessins des métiers d'une personne, sans répétition. */
-const metiers = i => [...new Set((P[i].f || []).filter(estMetier).flatMap(f => f.m || []))];
+/** Les dessins des métiers d'une personne, sans répétition, les plus sûrs d'abord. */
+const metiers = i => [...new Set((P[i].f || []).filter(estMetier).sort((a, b) => (cert(b.s) > 3) - (cert(a.s) > 3)).flatMap(f => f.m || []))];
 /** Le rond d'une personne : son métier, sinon ses initiales ; une pousse pour un vivant sans nom. */
 function medaillon(i) {
   const p = P[i], m = metiers(i)[0], lettres = [p.p, p.n].filter(x => x && x !== "?").map(x => x.replace(/^\(/, "")[0]).join("");
@@ -77,6 +79,7 @@ function noter(adresse) {
 /** Montre l'arbre ou la carte de la famille. Chacun garde sa place et son zoom. */
 function ecran(nom) {
   etat.ecran = nom;
+  if (nom === "arbre") pause();
   toile.hidden = nom !== "arbre"; $("carte").hidden = nom !== "carte";
   for (const x of ["arbre", "carte"]) $(`e-${x}`).setAttribute("aria-pressed", x === nom);
 }
@@ -288,31 +291,44 @@ toile.addEventListener("focusin", e => { if (e.target.matches(".carte:focus-visi
 toile.addEventListener("scroll", () => { toile.scrollLeft = toile.scrollTop = 0; });
 
 // ---------- panneau
-let bouton = null;
+let bouton = null, origine = null;
+const etroit = matchMedia("(max-width: 760px)");
 function ouvrir(titre, contenu, { b = null, image = null } = {}) {
-  const avant = panneau.hidden;
+  const avant = panneau.hidden, ici = document.activeElement, clavier = ici?.matches(":focus-visible") && ici !== champ;
+  if (clavier && !panneau.contains(ici)) origine = ici;
+  const tete = h("h2", { tabindex: -1 }, titre);
   panneau.replaceChildren(h("div", { class: "entete" },
-    h("button", { type: "button", class: "poignee", "aria-label": "Agrandir ou réduire le volet", onclick: () => panneau.classList.toggle("haut") }),
-    image, h("h2", {}, titre), h("button", { type: "button", class: "fermer", "aria-label": "Fermer", onclick: fermer }, "×")), ...contenu.flat(9).filter(Boolean));
+    h("button", { type: "button", class: "poignee", "aria-label": "Agrandir ou réduire le volet", onclick: () => { if (!tiree) panneau.classList.toggle("haut"); tiree = false; } }),
+    image, tete, h("button", { type: "button", class: "fermer", "aria-label": "Fermer", onclick: fermer }, "×")), ...contenu.flat(9).filter(Boolean));
   panneau.hidden = false; panneau.scrollTop = 0;
   if (avant) panneau.classList.remove("haut");
-  document.body.classList.add("volet");
+  document.body.classList.add("volet"); document.body.classList.remove("menu");
   bouton?.setAttribute("aria-expanded", false); bouton = b; b?.setAttribute("aria-expanded", true);
+  if (clavier) tete.focus({ preventScroll: true });
 }
-// Sur téléphone, le volet se tire : vers le haut il s'agrandit, vers le bas il se réduit puis se ferme.
-let tire = null;
-panneau.addEventListener("pointerdown", e => { tire = e.target.closest(".entete") && !e.target.closest(".fermer") ? e.clientY : null; });
+/** Au clavier, fermer le volet ramène là d'où il s'est ouvert, même si la case ou le point a été redessiné. */
+function revenir() {
+  if (!panneau.contains(document.activeElement)) return;
+  const o = origine, meme = o && (o.isConnected ? o : o.dataset.i ? plan.querySelector(`.carte[data-i="${CSS.escape(o.dataset.i)}"]`) : o.dataset.cles && carte.pilote?.groupeDe(o.dataset.cles));
+  (meme || (etat.ecran === "carte" ? monde : toile)).focus({ preventScroll: true });
+}
+// Sur téléphone, le volet se tire : vers le haut il s'agrandit, vers le bas il se réduit puis se ferme. Lire plus bas l'agrandit aussi.
+let tire = null, tiree = false;
+panneau.addEventListener("pointerdown", e => { tiree = false; tire = e.isPrimary && e.target.closest(".entete") && !e.target.closest(".fermer") ? e.clientY : null; });
+addEventListener("pointercancel", () => { tire = null; });
 addEventListener("pointerup", e => {
-  const d = tire == null || innerWidth > 760 ? 0 : e.clientY - tire;
-  tire = null;
+  const d = tire == null || !etroit.matches ? 0 : e.clientY - tire;
+  tire = null; tiree = Math.abs(d) > 30;
   if (d < -30) panneau.classList.add("haut");
   else if (d > 30) { if (panneau.classList.contains("haut")) panneau.classList.remove("haut"); else fermer(); }
 });
+panneau.addEventListener("scroll", () => { if (etroit.matches && panneau.scrollTop > 60) panneau.classList.add("haut"); });
 function choisir(i) {
   etat.choix = i;
   for (const c of plan.querySelectorAll(".carte")) c.classList.toggle("choisie", c.dataset.i === i);
 }
 function fermer() {
+  revenir(); origine = null;
   panneau.hidden = true; panneau.classList.remove("haut"); document.body.classList.remove("volet");
   bouton?.setAttribute("aria-expanded", false); bouton = null; choisir(null); carte.pilote?.marquer([]);
 }

@@ -23,7 +23,8 @@
       role="combobox" aria-expanded="false" aria-controls="resultats" aria-label="Chercher une personne">
     <ul id="resultats" class="resultats" role="listbox" aria-label="Personnes trouvées" hidden></ul>
   </div>
-  <nav aria-label="Panneaux">
+  <button id="b-plus" type="button" aria-expanded="false" aria-controls="menu">Plus</button>
+  <nav id="menu" aria-label="Panneaux">
     <button id="b-metiers" type="button" aria-expanded="false">Métiers</button>
     <button id="b-contradictions" type="button" aria-expanded="false">Contradictions <b></b></button>
     <button id="b-isoles" type="button" aria-expanded="false">À relier <b></b></button>
@@ -34,9 +35,9 @@
 <main id="toile" tabindex="0" aria-label="Arbre : glisser pour se déplacer, flèches au clavier, + et − pour le zoom">
   <div class="outils haut">
     <button id="b-retour" type="button" class="pilule" hidden>← Retour à la carte</button>
-    <div class="bloc" role="group" aria-label="Sens de l'arbre">
-      <button id="v-asc" type="button">Ascendance</button>
-      <button id="v-desc" type="button">Descendance</button>
+    <div class="bloc" role="group" aria-label="Montrer les ancêtres ou les descendants">
+      <button id="v-asc" type="button">Ancêtres</button>
+      <button id="v-desc" type="button">Descendants</button>
     </div>
     <div class="bloc">
       <select id="generations" aria-label="Nombre de générations affichées">
@@ -64,6 +65,7 @@
       <button id="c-fleches" type="button" class="pilule" aria-pressed="false" title="Du lieu de chaque parent à celui de son enfant">Flèches<span class="large"> parents → enfants</span></button>
     </div>
     <p id="epoque" aria-hidden="true"></p>
+    <p id="astuce">Le chiffre dit combien de personnes : touchez un rond pour voir qui. En bas, ▶ fait défiler les années.</p>
     <div class="outils bas">
       <div class="bloc" role="group" aria-label="Zoom de la carte">
         <button id="c-moins" type="button" aria-label="Réduire la carte">−</button>

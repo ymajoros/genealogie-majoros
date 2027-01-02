@@ -1,6 +1,6 @@
 # Arbre de la famille Majoros : le seul fichier à modifier.
 #
-# Le script construire.py vérifie ce fichier, puis en tire arbre.ged, arbre.html et CONTRADICTIONS.md.
+# L'outil (dossier outil/) vérifie ce fichier, puis en tire arbre.ged, arbre.html et CONTRADICTIONS.md.
 # Mode d'emploi : README.md, dans ce dossier. Barème des scores : ../docs/SOURCES-ET-CERTITUDE.md.
 #
 # Règles :
@@ -65,6 +65,7 @@ lieux:
   Szklabinya: {nom: "Szklabinya (comitat de Turóc), Slovaquie", position: [49.0448, 19.0028]}
   Szölgyén: {nom: "Szölgyén (Svodín), Slovaquie", position: [47.9105, 18.4997]}
   Ujfalu: Ujfalu (comitat de Nyitra), Slovaquie
+  Kürtvélyes: Kürtvélyes (près de Galánta), Slovaquie
   Vágszerdahely: {nom: "Vágszerdahely, Slovaquie", position_probable: [48.2691, 17.7499]}  # Dolná Streda
   Vágvecse: {nom: "Vágvecse, Slovaquie", position: [48.1678, 17.8977]}
   Vicsáp: {nom: "Nyitra-Vicsáp (Výčapy-Opatovce), Slovaquie", position: [48.4115, 18.0822]}
@@ -204,8 +205,11 @@ sources:
   recens-1869-ujlak: {titre: "Recensement de 1869 : Ármin et Jozefa Kramer, Nyitraújlak, maison 54", fiche: actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99V-VFS1"}
   recens-1869-sopornya: {titre: "Recensement de 1869 : Anna et Móricz Kramer, Sopornya, maison 358", fiche: actes/archives-web/familysearch/Recensement_1869_Kramer_Ujlak_Sopornya.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3QS7-899K-37BN"}
   samu-vicsap: {titre: "Samú Braun au registre juif de Vicsáp et Apáti : naissances de 1851 et 1853, décès n° 1 et mariage n° 6 de 1854", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:9398-9T9V-FT"}
-  samu-mariage-1893: {titre: "Mariage de Samú Braun et de Rózi Gross, Szered, 11.10.1893, n° 7", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-QG"}
+  samu-mariage-1893: {titre: "Mariage de Samú Braun et de Kati Gross, Szered, 11.10.1893, n° 7", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-QG"}
   recens-1869-sempte: {titre: "Recensement de 1869 : Samú et Julie Braun, Sempte, maison 4", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:3QS7-899K-Z5VS"}
+  samu-enfants: {titre: "Naissances des six enfants de Samú Braun et de Maria Gross, Mocsonok, 1855-1864", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-1MW5-K"}
+  katti-guittner: {titre: "Katti Braun et Moses Guittner : mariage de 1877, enfants de 1881 et 1888", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-3M"}
+  daniberg-1824: {titre: "Josef Daniberg au registre de Vágsellye : naissance de 1824, enfants de 1852 à 1860", fiche: actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939F-1MWB-F"}
   recens-1828-kramer: {titre: "Recensement de 1828 : Kramer, Weisz et Braun", fiche: docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md}
   # --- Beck ---
   beck-komarom: {titre: "Les Beck de Komárom, registre juif, 1854-1894", fiche: actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md, lien: "https://www.familysearch.org/ark:/61903/3:1:33S7-L11G-94NW"}
@@ -840,6 +844,7 @@ personnes:
       - {type: inhumation, date: 1861-06-28, lieu: Nemeskürt, source: braun-sempte, score: A 5/5}
     notes:
       - {texte: "Isac Braun, fermier juif à Sempte en 1828, est peut-être un proche.", source: recens-1828-kramer, score: A 2/5}
+      - {texte: "Une Sali Braun, mariée, morte à Mocsonok en février 1868 à 35 ans, serait une fille de plus ; sans doute la femme de Lazar Ivanovsky.", source: braun-sempte, score: A 2/5, pourquoi: "âge et village conviennent ; aucun parent nommé"}
   - id: braun-julie-1803
     nom: "Porész (?)"
     prenom: Julie (Juliánna)
@@ -854,8 +859,15 @@ personnes:
       - {texte: "Son village serait Tőkés-Ujfalu (Klátova Nová Ves), où vivent des Poresz en 1828.", source: [recens-1869-sempte, recens-1828-kramer], score: A 2/5, pourquoi: "trois autres villages du comitat portent ce nom"}
       - {texte: "Une parenté lointaine avec les Porjes de Bösing (Pezinok) reste possible, mais elle n'est pas née chez eux.", source: braun-sempte, score: A 1/5}
   - {id: braun-mary-1825, nom: Braun, prenom: Mary, sexe: F, parents: [{qui: [braun-salamon-1798, braun-julie-1803], source: braun-sempte, score: A 5/5}], faits: [{type: naissance, date: 1825, lieu: Sempte, source: braun-sempte, score: A 5/5}, {type: deces, date: après 1884-07-03, source: braun-sempte, score: A 4/5}]}
-  - {id: daniberg-josef-1828, nom: Daniberg, prenom: Josef, sexe: M, autres_noms: [Damberger Josef, Damberg Josef], faits: [{type: naissance, date: vers 1828, lieu: Vágszerdahely, source: braun-sempte, score: A 3/5}, {type: metier, valeur: fermier, source: braun-sempte, score: A 5/5}, {type: deces, date: 1884-07-03, lieu: Szered, source: braun-sempte, score: A 5/5}]}
-  - {id: daniberg-bernhard-1858, nom: Daniberg, prenom: Bernhard, sexe: M, parents: [{qui: [daniberg-josef-1828, braun-mary-1825], source: braun-sempte, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1858, lieu: Mocsonok, source: braun-sempte, score: A 5/5}]}
+  - {id: daniberg-josef-1824, nom: Daniberg, prenom: Josef, sexe: M, autres_noms: [Damberger Josef, Damberg Josef], parents: [{qui: [daniberg-philipp, fischer-lotti], source: daniberg-1824, score: A 4/5, pourquoi: "même nom et même village de naissance ; son âge au décès donnerait 1828"}], faits: [{type: naissance, date: 1824-01-24, lieu: Vágszerdahely, source: daniberg-1824, score: A 4/5, pourquoi: "56 ans à son décès en 1884 donneraient 1828"}, {type: metier, valeur: fermier, source: braun-sempte, score: A 5/5}, {type: deces, date: 1884-07-03, lieu: Szered, source: braun-sempte, score: A 5/5}]}
+  - {id: daniberg-philipp, nom: Daniberg, prenom: Philipp, sexe: M}
+  - {id: fischer-lotti, nom: Fischer, prenom: Lotti, sexe: F}
+  - {id: daniberg-pepi-1852, nom: Daniberg, prenom: Pepi, sexe: F, parents: [{qui: [daniberg-josef-1824, braun-mary-1825], source: daniberg-1824, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1852, lieu: Mocsonok, source: daniberg-1824, score: A 5/5}]}
+  - {id: daniberg-fany-1854, nom: Daniberg, prenom: Fany, sexe: F, parents: [{qui: [daniberg-josef-1824, braun-mary-1825], source: daniberg-1824, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1854, lieu: Mocsonok, source: daniberg-1824, score: A 5/5}]}
+  - {id: daniberg-ferdinand-1855, nom: Daniberg, prenom: Ferdinand, sexe: M, parents: [{qui: [daniberg-josef-1824, braun-mary-1825], source: daniberg-1824, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1855, lieu: Mocsonok, source: daniberg-1824, score: A 5/5}]}
+  - {id: daniberg-sali-1857, nom: Daniberg, prenom: Sali, sexe: F, parents: [{qui: [daniberg-josef-1824, braun-mary-1825], source: daniberg-1824, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1857, lieu: Mocsonok, source: daniberg-1824, score: A 5/5}]}
+  - {id: daniberg-bernhard-1858, nom: Daniberg, prenom: Bernhard, sexe: M, parents: [{qui: [daniberg-josef-1824, braun-mary-1825], source: daniberg-1824, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1858, lieu: Mocsonok, source: daniberg-1824, score: A 5/5}]}
+  - {id: daniberg-regina-1860, nom: Daniberg, prenom: Regina, sexe: F, parents: [{qui: [daniberg-josef-1824, braun-mary-1825], source: daniberg-1824, score: A 4/5, pourquoi: "que la mère soit la Mary de 1825 vaut 4/5"}], faits: [{type: naissance, date: 1860, lieu: Mocsonok, source: daniberg-1824, score: A 5/5}]}
   - id: braun-samu-1828
     nom: Braun
     prenom: Samú (Samuel)
@@ -864,6 +876,7 @@ personnes:
     faits:
       - {type: naissance, date: vers 1828, lieu: Sempte, source: [recens-1869-sempte, samu-mariage-1893, samu-vicsap], score: A 4/5, pourquoi: "1828 au recensement, 65 ans en 1893 ; mais 32 ans en 1854, soit vers 1822"}
       - {type: metier, date: entre 1851-11-13 et 1854-12-05, lieu: Vicsáp, precision: maison 10, valeur: fermier, source: samu-vicsap, score: A 5/5}
+      - {type: domicile, date: entre 1855-09-03 et 1864-01-26, lieu: Mocsonok, source: samu-enfants, score: A 4/5, pourquoi: "ses six enfants y naissent ; aucun acte ne dit qu'il y habite"}
       - {type: metier, date: 1869-12-31, lieu: Sempte, precision: maison 4, valeur: fermier et aubergiste, source: recens-1869-sempte, score: A 5/5}
       - {type: metier, date: 1893, lieu: Sempte, valeur: fermier, source: samu-mariage-1893, score: A 5/5}
   - {id: braun-rosalia-1831, nom: "?", prenom: Rosalia, sexe: F, autres_noms: [Braun Rosalia, Braun Regy], faits: [{type: naissance, date: vers 1831, lieu: Lakáts, source: samu-vicsap, score: A 4/5, pourquoi: "23 ans à son décès"}, {type: deces, date: 1854-05-05, lieu: Vicsáp, precision: maison 10, source: samu-vicsap, score: A 4/5, pourquoi: "l'acte dit « Regy » et ne nomme pas son mari ; mais c'est la maison de Samú, veuf sept mois plus tard"}]}
@@ -878,7 +891,7 @@ personnes:
       - {type: domicile, date: 1854-12-05, lieu: Nyitra-Apáti, source: samu-vicsap, score: A 5/5}
       - {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, source: recens-1869-sempte, score: A 4/5, pourquoi: "que la Maria de 1869 soit Maria Gross vaut 4/5"}
       - {type: deces, date: avant 1893-10-11, source: samu-mariage-1893, score: A 3/5, pourquoi: "son mari épouse alors sa sœur ; aucun acte ne le dit"}
-  - {id: gross-david, nom: Gross, prenom: David, sexe: M, notes: [{texte: "Un David Gros circoncit Moritz Braun, à Vicsáp, le 24 janvier 1853 : c'est sans doute lui.", source: samu-vicsap, score: A 3/5, pourquoi: "même nom et même communauté, sans plus"}]}
+  - {id: gross-david, nom: Gross, prenom: David, sexe: M, notes: [{texte: "Un David Gros circoncit les fils de Samú : Moritz en 1853, Josef en 1860 et Isidor en 1864. C'est très probablement lui.", source: [samu-vicsap, samu-enfants], score: A 4/5, pourquoi: "même nom, et il suit la famille de Vicsáp à Mocsonok ; aucun acte ne le dit grand-père"}]}
   - {id: gross-pepi, nom: "?", prenom: Pepi, sexe: F, autres_noms: [Gross Pepi]}
   - id: braun-resy-1851
     nom: Braun
@@ -898,15 +911,20 @@ personnes:
       - {type: naissance, date: 1853-01-16, lieu: Vicsáp, source: samu-vicsap, score: A 5/5}
       - {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, source: recens-1869-sempte, score: A 4/5, pourquoi: "inscrit « Mór », né en 1855 ; même prénom, même village de naissance"}
   - {id: prezelmayer-adolf, nom: Prezelmayer, prenom: Adolf, sexe: M}
-  - {id: braun-katalin-1857, nom: Braun, prenom: Katalin, sexe: F, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1857, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}], notes: [{texte: "Sans doute la Katharina Braun qui se marie le 2 novembre 1877, à 23 ans.", source: braun-sempte, score: A 3/5}]}
-  - {id: braun-roza-1859, nom: Braun, prenom: Róza, sexe: F, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1859, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
-  - {id: braun-sali-1860, nom: Braun, prenom: Sáli, sexe: F, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1860, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
-  - {id: braun-jozsef-1861, nom: Braun, prenom: József, sexe: M, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1861, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
-  - {id: braun-sandor-1863, nom: Braun, prenom: Sándor, sexe: M, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1863, lieu: Mocsonok, source: recens-1869-sempte, score: A 4/5}]}
+  - {id: guittner-moses, nom: Guittner, prenom: Moses (Mór), sexe: M, faits: [{type: metier, date: 1888, lieu: Sempte, valeur: cabaretier, source: katti-guittner, score: A 5/5}], notes: [{texte: "L'acte de mariage le dit de « Gorompa », c'est-à-dire Alsó-Korompa.", source: katti-guittner, score: A 4/5}]}
+  - {id: guittner-etel-1881, nom: Guittner, prenom: Etel, sexe: F, parents: [{qui: [guittner-moses, braun-katti-1855], source: katti-guittner, score: A 4/5, pourquoi: "les deux parents sont nommés ; les villages changent, mais restent voisins"}], faits: [{type: naissance, date: 1881-08-15, lieu: Kürtvélyes, source: katti-guittner, score: A 5/5}]}
+  - {id: guittner-geza-1882, nom: Guittner, prenom: Géza Jakob, sexe: M, parents: [{qui: [guittner-moses, braun-katti-1855], source: katti-guittner, score: A 4/5, pourquoi: "les deux parents sont nommés ; les villages changent, mais restent voisins"}], faits: [{type: naissance, date: vers 1882, source: katti-guittner, score: A 3/5, pourquoi: "6 ans à son décès"}, {type: deces, date: 1888-06-16, lieu: Szered, source: katti-guittner, score: A 5/5}]}
+  - {id: guittner-hedvig-1888, nom: Guittner, prenom: Hedvig, sexe: F, parents: [{qui: [guittner-moses, braun-katti-1855], source: katti-guittner, score: A 4/5, pourquoi: "les deux parents sont nommés ; les villages changent, mais restent voisins"}], faits: [{type: naissance, date: 1888-03-05, lieu: Sempte, source: katti-guittner, score: A 5/5}]}
+  - {id: braun-katti-1855, nom: Braun, prenom: Katti (Katalin), sexe: F, autres_noms: [Braun Katharina], parents: [{qui: [braun-samu-1828, gross-maria-1834], source: samu-enfants, score: A 5/5, pourquoi: "l'acte de naissance nomme les deux parents"}], faits: [{type: naissance, date: 1855-09-03, lieu: Mocsonok, source: samu-enfants, score: A 5/5}, {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, source: recens-1869-sempte, score: A 5/5, pourquoi: "inscrite « Katalin », chez Samú, née à Mocsonok"}]}
+  - {id: braun-rosi-1857, nom: Braun, prenom: Rosi (Róza), sexe: F, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: samu-enfants, score: A 5/5, pourquoi: "l'acte de naissance nomme les deux parents"}], faits: [{type: naissance, date: 1857-06-02, lieu: Mocsonok, source: samu-enfants, score: A 5/5}, {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, source: recens-1869-sempte, score: A 5/5, pourquoi: "inscrite « Róza », chez Samú, née à Mocsonok"}]}
+  - {id: braun-saly-1858, nom: Braun, prenom: Saly (Sáli), sexe: F, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: samu-enfants, score: A 5/5, pourquoi: "l'acte de naissance nomme les deux parents"}], faits: [{type: naissance, date: 1858-12-12, lieu: Mocsonok, source: samu-enfants, score: A 5/5}, {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, source: recens-1869-sempte, score: A 5/5, pourquoi: "inscrite « Sáli », chez Samú, née à Mocsonok"}]}
+  - {id: braun-josef-1860, nom: Braun, prenom: Josef (József), sexe: M, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: samu-enfants, score: A 5/5, pourquoi: "l'acte de naissance nomme les deux parents"}], faits: [{type: naissance, date: 1860-09-16, lieu: Mocsonok, source: samu-enfants, score: A 5/5}, {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, source: recens-1869-sempte, score: A 5/5, pourquoi: "inscrit « József », chez Samú, né à Mocsonok"}]}
+  - {id: braun-sani-1862, nom: Braun, prenom: Sáni, sexe: F, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: samu-enfants, score: A 5/5, pourquoi: "l'acte de naissance nomme les deux parents"}], faits: [{type: naissance, date: 1862-07-07, lieu: Mocsonok, source: samu-enfants, score: A 5/5}], notes: [{texte: "Absente du recensement de 1869.", source: recens-1869-sempte, score: A 5/5}]}
+  - {id: braun-isidor-1864, nom: Braun, prenom: Isidor, sexe: M, autres_noms: [Braun Sándor], parents: [{qui: [braun-samu-1828, gross-maria-1834], source: samu-enfants, score: A 5/5, pourquoi: "l'acte de naissance nomme les deux parents"}], faits: [{type: naissance, date: 1864-01-26, lieu: Mocsonok, source: samu-enfants, score: A 5/5}, {type: domicile, date: 1869-12-31, lieu: Sempte, precision: maison 4, source: recens-1869-sempte, score: A 3/5, pourquoi: "inscrit « Sándor » ; seul fils né vers 1863-1864, mais le prénom change"}]}
   - {id: braun-gyula-1866, nom: Braun, prenom: Gyula, sexe: M, parents: [{qui: [braun-samu-1828, gross-maria-1834], source: recens-1869-sempte, score: A 4/5, pourquoi: "même foyer, mais la feuille n'écrit pas « fils » ou « fille »"}], faits: [{type: naissance, date: vers 1866, lieu: Sempte, source: recens-1869-sempte, score: A 4/5}]}
-  - id: gross-rozi
+  - id: gross-kati
     nom: Gross
-    prenom: Rózi
+    prenom: Kati
     sexe: F
     autres_noms: [veuve Goldberger]
     parents: [{qui: [gross-david, gross-pepi], source: samu-mariage-1893, score: A 5/5}]
@@ -1609,12 +1627,14 @@ unions:
   - {id: u-kramer-lowinger, epoux: [kramer-isak-1878, lowinger-paula-1886], source: [zoltan-naissance-1910, isak-note], score: A 4/5, pourquoi: "sûr pour Izsák de Szeged ; que ce soit notre Isák vaut 4/5"}
   - {id: u-kramer-elefant, epoux: [kramer-adolf-1881, elefant-johanna-1890], faits: [{type: mariage, date: 1908-07-12, source: recens-1930, score: A 5/5, pourquoi: "date portée sur la feuille de 1930 ; l'index disait septembre ; acte de mariage non trouvé"}]}
   - {id: u-braun-julie, epoux: [braun-salamon-1798, braun-julie-1803], source: braun-sempte, score: A 5/5}
-  - {id: u-daniberg-braun, epoux: [daniberg-josef-1828, braun-mary-1825], source: braun-sempte, score: A 4/5}
+  - {id: u-daniberg-braun, epoux: [daniberg-josef-1824, braun-mary-1825], source: braun-sempte, score: A 4/5}
+  - {id: u-daniberg-fischer, epoux: [daniberg-philipp, fischer-lotti], source: daniberg-1824, score: A 4/5}
   - {id: u-braun-rosalia, epoux: [braun-samu-1828, braun-rosalia-1831], faits: [{type: mariage, date: avant 1851-11-13, source: samu-vicsap, score: A 5/5, pourquoi: "parents de Resy, leur premier enfant ; l'acte de mariage n'est pas trouvé"}]}
   - {id: u-braun-gross-maria, epoux: [braun-samu-1828, gross-maria-1834], faits: [{type: mariage, date: 1854-12-05, lieu: Nyitra-Apáti, source: samu-vicsap, score: A 5/5}]}
-  - {id: u-braun-gross, epoux: [braun-samu-1828, gross-rozi], faits: [{type: mariage, date: 1893-10-11, lieu: Szered, source: samu-mariage-1893, score: A 5/5}]}
+  - {id: u-braun-gross, epoux: [braun-samu-1828, gross-kati], faits: [{type: mariage, date: 1893-10-11, lieu: Szered, source: samu-mariage-1893, score: A 5/5}]}
   - {id: u-gross-pepi, epoux: [gross-david, gross-pepi], source: [samu-vicsap, samu-mariage-1893], score: A 5/5}
   - {id: u-prezelmayer-braun, epoux: [prezelmayer-adolf, braun-resy-1851], faits: [{type: mariage, date: 1873-11-26, source: braun-sempte, score: A 4/5, pourquoi: "l'acte dit « Regina Braun », de Sempte, 21 ans ; un an d'écart sur l'âge, et Samuel Braun est témoin"}]}
+  - {id: u-guittner-braun, epoux: [guittner-moses, braun-katti-1855], faits: [{type: mariage, date: 1877-11-02, source: katti-guittner, score: A 4/5, pourquoi: "l'acte ne nomme pas ses parents ; mais la femme de Guittner est née à Mocsonok, même prénom, un an d'écart, et le couple vit à Sempte"}]}
   - {id: u-diamant-braun, epoux: [diamant-moritz, braun-antonie-1831], faits: [{type: mariage, date: 1855-10-24, lieu: Sempte, source: braun-sempte, score: A 5/5}]}
   - {id: u-braun-stern, epoux: [braun-adolf-1842, stern-july], faits: [{type: mariage, date: 1866-04-29, lieu: Nagymácséd, source: braun-sempte, score: A 5/5}]}
   - {id: u-beck-rausnitz, epoux: [beck-lipot-1819, rausnitz-maria-1830], source: beck-komarom, score: A 5/5}
@@ -1759,6 +1779,16 @@ contradictions:
     versions: ["Maria : mariage de Samú, 1854", "July, Julie ou Julia : naissance de 1825, mariages de 1855 et de 1893, recensement de 1869"]
     retenu: "Julie, à 4/5. Le greffier de 1854 s'est sans doute trompé : la mariée s'appelait Maria."
     source: [samu-vicsap, braun-sempte, recens-1869-sempte, samu-mariage-1893]
+  - sujet: "Isidor ou Sándor Braun ?"
+    personnes: [braun-isidor-1864]
+    versions: ["Isidor, né le 26 janvier 1864 : acte de naissance", "Sándor, né vers 1863 : recensement de 1869"]
+    retenu: "Un seul fils, à 3/5 : c'est le seul né à ce moment-là, mais le prénom change."
+    source: [samu-enfants, recens-1869-sempte]
+  - sujet: "Année de naissance de Josef Daniberg"
+    personnes: [daniberg-josef-1824]
+    versions: ["24 janvier 1824 : naissance n° 83", "vers 1828 : 56 ans à son décès, en 1884"]
+    retenu: "L'acte de naissance, à 4/5."
+    source: [daniberg-1824, braun-sempte]
   - sujet: "Lieu de naissance de Maria Gross"
     personnes: [gross-maria-1834]
     versions: ["Nyitra-Apáti : elle en vient à son mariage, en 1854, et sa sœur y est née", "Sempte : recensement de 1869"]
@@ -1800,10 +1830,10 @@ contradictions:
     retenu: "Leur fille, à 3/5. La phrase du README est restée à côté de la correction."
     source: [readme, netti-mariage-1891, jewishgen-1930]
   - sujet: "Âges qui ne tombent pas juste chez les Kramer et les Braun"
-    personnes: [kramer-armin-1837, braun-jozefa-1840, weiss-gizella-1795, kramer-netti-1865, kramer-roza-1873, altmann-armin-1852, kramer-moritz-1838, braun-julie-1803, braun-samu-1828, gross-maria-1834, braun-resy-1851, braun-moritz-1853, braun-katalin-1857, braun-antonie-1831]
-    versions: ["Ármin Kramer : né en 1833 d'après le recensement de 1869, vers 1837 d'après son mariage", "Jozefa Braun : 1842 au recensement, vers 1840 dans ses actes", "Gizella Weiss : 1790 au recensement, vers 1795 à son décès", "Julie Braun : 1806 au recensement, vers 1803 à son décès", "Samú Braun : vers 1822 à son mariage de 1854, 1828 au recensement et en 1893", "Maria Gross : vers 1834 à son mariage, 1838 au recensement", "Resy Braun : 1853 au recensement, 1851 à sa naissance", "Moritz Braun : 1855 au recensement, 1853 à sa naissance", "Katalin Braun : 1857 au recensement, vers 1854 au mariage de 1877, si c'est bien elle", "Netti : 1863 au recensement, 1865 à sa naissance", "Netti : 57 ans à son décès, au lieu de 58", "Róza : 62 ans, au lieu de 60", "Ármin Altmann : né vers 1852 ou 1853", "Moritz Kramer : 43 ou 45 ans", "Antonie Braun : née vers 1831 ou 1834"]
+    personnes: [kramer-armin-1837, braun-jozefa-1840, weiss-gizella-1795, kramer-netti-1865, kramer-roza-1873, altmann-armin-1852, kramer-moritz-1838, braun-julie-1803, braun-samu-1828, gross-maria-1834, braun-resy-1851, braun-moritz-1853, braun-katti-1855, braun-rosi-1857, braun-saly-1858, braun-josef-1860, braun-antonie-1831]
+    versions: ["Ármin Kramer : né en 1833 d'après le recensement de 1869, vers 1837 d'après son mariage", "Jozefa Braun : 1842 au recensement, vers 1840 dans ses actes", "Gizella Weiss : 1790 au recensement, vers 1795 à son décès", "Julie Braun : 1806 au recensement, vers 1803 à son décès", "Samú Braun : vers 1822 à son mariage de 1854, 1828 au recensement et en 1893", "Maria Gross : vers 1834 à son mariage, 1838 au recensement", "Resy Braun : 1853 au recensement, 1851 à sa naissance", "Moritz Braun : 1855 au recensement, 1853 à sa naissance", "Katti Braun : 1857 au recensement, 1855 à sa naissance, vers 1854 au mariage de 1877, si c'est bien elle", "Rosi, Saly et Josef Braun : 1859, 1860 et 1861 au recensement, 1857, 1858 et 1860 à leur naissance", "Netti : 1863 au recensement, 1865 à sa naissance", "Netti : 57 ans à son décès, au lieu de 58", "Róza : 62 ans, au lieu de 60", "Ármin Altmann : né vers 1852 ou 1853", "Moritz Kramer : 43 ou 45 ans", "Antonie Braun : née vers 1831 ou 1834"]
     retenu: "L'acte de naissance quand il existe, sinon « vers » ou « entre »."
-    source: [recens-1869-ujlak, recens-1869-sopornya, recens-1869-sempte, samu-vicsap, samu-mariage-1893, kramer-braun-1863, netti-deces-1924, roza-deces-1933, altmann-deces-1918, gizella-weiss-1882, braun-sempte]
+    source: [recens-1869-ujlak, recens-1869-sopornya, recens-1869-sempte, samu-vicsap, samu-enfants, samu-mariage-1893, kramer-braun-1863, netti-deces-1924, roza-deces-1933, altmann-deces-1918, gizella-weiss-1882, braun-sempte]
   - sujet: "Jour de naissance de Leni Beck"
     personnes: [beck-leni-1861]
     versions: ["née le 28 septembre 1861", "nommée le 27 septembre 1861, la veille"]

@@ -1,11 +1,13 @@
 /* La fiche d'une personne, les panneaux, la recherche, et le départ de la page. */
-const geo = { mode: null, gen: 2 };
-const choixGenerations = suite => h("select", { "aria-label": "Générations sur la carte", onchange: e => { geo.gen = +e.target.value; suite(); } },
-  [[1, "1 génération"], [2, "2 générations"], [3, "3 générations"], [5, "5 générations"], [99, "Toutes"]].map(([v, x]) => h("option", { value: v, selected: v === geo.gen }, x)));
+const geo = { mode: null, gen: null };
+/** Le nombre de générations choisi ; sinon, le plus petit qui montre au moins trois parents. */
+const generations = i => geo.gen ?? [2, 3, 5].find(n => { const { asc, desc } = carteGenerations(i, n).compte; return asc + desc > 2; }) ?? 5;
+const choixGenerations = (i, suite) => h("select", { "aria-label": "Générations sur la carte", onchange: e => { geo.gen = +e.target.value; suite(); } },
+  [[1, "1 génération"], [2, "2 générations"], [3, "3 générations"], [5, "5 générations"], [99, "Toutes"]].map(([v, x]) => h("option", { value: v, selected: v === generations(i) }, x)));
 
 /** La carte dans une fiche : les lieux d'une vie, ou ceux des générations. */
 function blocCarte(i) {
-  const vie = carteVie(i), gens = carteGenerations(i, geo.gen), p = P[i];
+  const vie = carteVie(i), gens = carteGenerations(i, generations(i)), p = P[i];
   const aGens = gens.points.some(x => x.gens.some(y => y.g));
   if (!vie.points.length && !aGens && !carteGenerations(i, 99).points.length) return null;
   const mode = !vie.points.length ? "gens" : geo.mode || (vie.points.length > 1 || !aGens ? "vie" : "gens"), sujet = mode === "vie" ? vie : gens;
@@ -44,7 +46,7 @@ function blocCarte(i) {
     " Tirets : 3/5 ou moins. Frontières d'aujourd'hui. Fond : Natural Earth ; villes : ", h("a", { href: "https://www.geonames.org/", target: "_blank", rel: "noopener" }, "GeoNames"), "."));
   const bloc = h("section", { class: "geobloc", "aria-label": "Carte" }, h("div", { class: "geotete" },
     h("div", { class: "bloc", role: "group", "aria-label": "Sujet de la carte" }, onglet("vie", "Sa vie", vie.points.length), onglet("gens", "Générations", true)),
-    mode === "gens" && h("div", { class: "bloc" }, choixGenerations(() => changer({})))), boite, suite);
+    mode === "gens" && h("div", { class: "bloc" }, choixGenerations(i, () => changer({})))), boite, suite);
   if (sujet.points.length) {
     pilote = cartographier(boite, { ...sujet, ombres: ombres() }, { choisir });
     const grand = mode === "vie" ? recit([i]) : null;
@@ -76,17 +78,19 @@ function parente(i) {
   if (D.isoles.some(g => g.includes(i))) return "Pas encore relié au départ : aucun lien ne dépasse 2/5.";
   return "Relié par une union ou par un lien de parenté non précisé, pas par le sang établi.";
 }
-/** Les métiers en grand : un dessin et les mots de la source ; les mêmes dessins ne se répètent pas. */
+/** Les métiers en grand : un dessin et les mots de la source ; les mêmes dessins ne se répètent pas. L'incertain est dit. */
 function bandeMetiers(i) {
   const par = new Map();
   for (const f of (P[i].f || []).filter(f => estMetier(f) && f.v)) {
     const cle = (f.m || []).join();
     if (!par.has(cle)) par.set(cle, { m: f.m || [], mots: new Map() });
-    const mots = par.get(cle).mots; mots.set(f.v, [...(mots.get(f.v) || []), f.a].filter(Boolean));
+    const mots = par.get(cle).mots, x = mots.get(f.v) || { ans: new Set(), sur: 0 };
+    if (f.d) x.ans.add(f.a || f.d);
+    x.sur = Math.max(x.sur, cert(f.s)); mots.set(f.v, x);
   }
+  const dire = ([v, { ans, sur }]) => h("span", {}, h("b", {}, v), ans.size > 0 && h("span", { class: "sous" }, [...ans].join(", ")), sur <= 3 && h("span", { class: "aconfirmer" }, `À confirmer (${sur}/5)`));
   return par.size ? h("ul", { class: "metiers", style: couleur(i), "aria-label": "Métiers" }, [...par.values()].map(({ m, mots }) => h("li", {},
-    m.length && h("span", { class: "images" }, m.map(x => h("span", { class: "rond" }, dessin(x)))),
-    h("span", {}, [...mots].map(([v, ans]) => h("span", {}, h("b", {}, v), ans.length ? h("span", { class: "sous" }, [...new Set(ans)].join(", ")) : null)))))) : null;
+    m.length > 0 && h("span", { class: "images" }, m.map(x => h("span", { class: "rond" }, dessin(x)))), h("span", { class: "dires" }, [...mots].map(dire))))) : null;
 }
 function fiche(i) {
   const p = P[i];
@@ -96,12 +100,11 @@ function fiche(i) {
   c.push(h("p", { class: "sous" }, p.b != null && [h("span", { class: "marque", style: couleur(i) }), D.branches[p.b], ". "], parente(i)));
   if (p.vivant) c.push(h("p", {}, "Cette personne est en vie : ni date ni lieu ici."));
   if (p.an) c.push(h("p", {}, h("span", { class: "sous" }, "Aussi écrit : "), p.an.join(", ")));
-  c.push(bandeMetiers(i));
   const trajets = lignees(i).length + ((x => x && recit(x).etapes.length > 1)(chemin(i)) ? 1 : 0);
-  c.push(h("div", { class: "actions" }, h("button", { type: "button", onclick: () => aller(i, "asc") }, "Ses ancêtres"),
-    h("button", { type: "button", onclick: () => aller(i, "desc") }, "Ses descendants"),
-    trajets > 0 && h("button", { type: "button", class: "pilule forte", onclick: () => panneauLignees(i) }, "Suivre sa lignée")));
-  c.push(blocCarte(i));
+  c.push(h("div", { class: "actions" }, h("button", { type: "button", onclick: () => aller(i, "asc") }, selon("Ses ancêtres", "Ancêtres")),
+    h("button", { type: "button", onclick: () => aller(i, "desc") }, selon("Ses descendants", "Descendants")),
+    trajets > 0 && h("button", { type: "button", class: "pilule forte", onclick: () => panneauLignees(i) }, selon("Suivre sa lignée", "Sa lignée"))));
+  c.push(bandeMetiers(i), blocCarte(i));
   if (p.f) c.push(h("h3", {}, "Vie"), h("ul", {}, p.f.map(fait)));
 
   const ps = parents(i), us = unionsDe(i);
@@ -162,7 +165,7 @@ basculer("b-metiers", () => {
   const gens = new Map();
   for (const i in P) for (const m of metiers(i)) gens.set(m, [...(gens.get(m) || []), i]);
   const sans = Object.values(P).filter(p => !p.vivant).length - Object.keys(P).filter(i => metiers(i).length).length;
-  const dits = i => [...new Set(P[i].f.filter(f => estMetier(f) && f.v).map(f => f.v))].join(" ; ");
+  const dits = i => [...new Set(P[i].f.filter(f => estMetier(f) && f.v).map(f => f.v + (cert(f.s) <= 3 ? ` (? ${cert(f.s)}/5)` : "")))].join(" ; ");
   const tuiles = h("div", { class: "tuiles" });
   tuiles.append(...[...gens].sort((a, b) => b[1].length - a[1].length || D.dessins[a[0]].r - D.dessins[b[0]].r).map(([m, qui]) => {
     const b = h("button", { type: "button", "aria-expanded": "false", onclick: () => {
@@ -243,6 +246,9 @@ sortie.addEventListener("pointerdown", e => e.preventDefault());
 sortie.addEventListener("click", e => { const o = e.target.closest("[role=option]"); if (o) prendre(o.dataset.i); });
 
 // ---------- boutons et départ
+// Au téléphone, les panneaux sont sous « Plus » ; toucher ailleurs le referme.
+$("b-plus").addEventListener("click", () => $("b-plus").setAttribute("aria-expanded", document.body.classList.toggle("menu")));
+addEventListener("pointerdown", e => { if (!e.target.closest("nav, #b-plus")) document.body.classList.remove("menu"); $("b-plus").setAttribute("aria-expanded", document.body.classList.contains("menu")); });
 $("titre").textContent = D.titre;
 $("b-contradictions").querySelector("b").textContent = D.contradictions.length;
 $("b-isoles").querySelector("b").textContent = D.isoles.length;
@@ -257,7 +263,7 @@ $("z-tout").addEventListener("click", () => cadrer(true));
 addEventListener("keydown", e => { if (e.key === "Escape" && !panneau.hidden && document.activeElement !== champ) fermer(); });
 addEventListener("popstate", ouvrirAdresse);
 addEventListener("resize", () => etat.choix ? montrer(etat.choix) : cadrer());
-$("departs").append(...(D.familles || [{ nom: "Départ", depart: D.depart }]).map(f => h("button", { type: "button", title: `Revenir à ${nom(f.depart)}`, onclick: () => { fermer(); aller(f.depart, "asc", false); } }, D.familles ? f.nom : "Départ")));
+$("departs").append(...(D.familles ? [D.commun, ...D.familles].filter(Boolean) : [{ depart: D.depart }]).map(f => h("button", { type: "button", title: `Revenir à ${nom(f.depart)}`, onclick: () => { fermer(); aller(f.depart, "asc", false); } }, D.familles ? f.nom : selon("Revenir au départ", "Départ"))));
 function ouvrirAdresse() {
   lireAdresse(); etat.plis.clear();
   if (etat.ecran === "carte") return fermer(), versCarte();

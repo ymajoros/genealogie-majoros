@@ -6,7 +6,7 @@
 //! Ce qui manque dans le dossier est téléchargé avec curl.
 //!
 //! Coordonnées : x = longitude, y = latitude de Mercator en degrés, au millième. Chaque tracé est une suite d'écarts
-//! écrite en caractères, comme les « encoded polylines » de Google ; modele.html la relit.
+//! écrite en caractères, comme les « encoded polylines » de Google ; page/geo.js la relit.
 
 use arbre::{page::projeter, yaml::Noeud};
 use serde_json::{Value, json};

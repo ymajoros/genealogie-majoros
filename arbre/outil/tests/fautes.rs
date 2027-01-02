@@ -144,6 +144,26 @@ fn deux_arbres_dans_une_page_ne_se_melangent_pas() {
     assert!(d["lieux"].get(pere["f"][0]["c"].as_str().expect("lieu")).is_some());
 }
 
+#[test]
+fn le_plan_nomme_les_vivants_et_rien_d_autre() {
+    let fusion = |nom: &str, vivants: &str| {
+        let plan = std::env::temp_dir().join(format!("arbre-{}-{nom}.yaml", std::process::id()));
+        let debut = "titre: Deux\narbres: [{nom: A, dossier: a}, {nom: B, dossier: b}]\n";
+        let fin = "unions: [{epoux: [vivant-1, \"2:vivant-1\"], enfants: [zoe]}]\ndepart: {nom: Les deux, personne: zoe}\n";
+        std::fs::write(&plan, format!("{debut}vivants: [{vivants}]\n{fin}")).expect("plan écrit");
+        arbre::fusion::fusionner(&plan, &dessins(), |_, _| Ok(arbre()))
+    };
+    let zoe = "{id: zoe, prenom: Zoé, nom: Durand}";
+    let d = fusion("juste", zoe).expect("plan juste");
+    assert_eq!(d["personnes"]["zoe"], serde_json::json!({"s": "", "vivant": 1, "p": "Zoé", "n": "Durand", "par": [{"q": ["vivant-1", "2:vivant-1"]}], "via": "vivant-1"}));
+    assert_eq!(d["depart"], "zoe");
+    let rang = d["ordre"]["2:vivant-1"][0].as_u64().expect("rang") as usize;
+    assert_eq!(d["unions"][rang]["c"][0], "zoe");
+    assert!(fusion("date", "{id: zoe, prenom: Zoé, nom: Durand, naissance: 2020}").is_err());
+    assert!(fusion("mort", &format!("{zoe}, {{id: pere, prenom: Jean, nom: Durand}}")).is_err());
+    assert!(fusion("inconnue", "").is_err());
+}
+
 fn dessins() -> Dessins {
     let fichier = Path::new(env!("CARGO_MANIFEST_DIR")).join("../dessins.yaml");
     Dessins::lire(&std::fs::read_to_string(fichier).expect("dessins.yaml")).expect("dessins justes")

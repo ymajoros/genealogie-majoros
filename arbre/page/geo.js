@@ -41,7 +41,8 @@ function ancre(i) {
   }
   return ancres.get(i);
 }
-const annee = f => f.j == null ? null : Math.floor(1970 + f.j / 365.2425);
+/** La première et la dernière année que dit un fait ; null sans date, ou avec une date ouverte (« avant », « après »). `j` ne sert qu'à trier. */
+const annees = f => f.y == null ? null : Array.isArray(f.y) ? f.y : [f.y, f.y];
 const estNaissance = f => f.k === "naissance" || f.k === "bapteme";
 
 /** Distance à vol d'oiseau, en kilomètres, et direction entre deux points de la carte. */
@@ -287,8 +288,13 @@ function cartographier(boite, sujet, options) {
       pris.push([r[0] - 8, r[1] - 4, r[2] + 8, r[3] + 4]); reste--;
       decor.push(s("circle", { class: "ville", cx: a, cy: b, r: 2 }), texteSvg({ x: a + 5, y: b + 4 }, nomVille));
     }
+    const foyer = dessus.contains(document.activeElement) && document.activeElement.dataset.cles;
     dessus.replaceChildren(voile, ...decor, ...[...liens.values()].sort((a, b) => !!b.pale - !!a.pale || a.n - b.n).map(f => arc(f.a, f.z, f)).filter(Boolean), ...noms, ...[...groupes].reverse().map(bouton));
+    // Redessiner ne fait pas perdre le foyer du clavier, même si le point a rejoint un autre groupe.
+    if (foyer) (groupeDe(foyer) || boite).focus({ preventScroll: true });
   }
+  /** Le rond où se trouve maintenant le premier lieu d'un ancien rond. */
+  const groupeDe = cles => [...dessus.querySelectorAll("[data-cles]")].find(b => b.dataset.cles.split(" ").includes(cles.split(" ")[0]));
   function bouton(g) {
     const un = (f, x) => g.points.some(p => p[f]) && x, tous = (f, x) => g.points.every(p => p[f]) && x, famille = g.points[0].famille;
     const classe = ["point", famille && "famille", g.pale && "pale", fraiche && un("neuf", "neuf"), un("soi", "soi"), un("ici", "ici"), tous("creux", "creux"), un("probable", "probable"), g.points.some(p => choisis.has(p.cle)) && "choisi"];
@@ -300,7 +306,7 @@ function cartographier(boite, sujet, options) {
       s("rect", { class: "autour", x: g.x - g.l - 4, y: g.y - g.r - 4, width: 2 * g.l + 8, height: 2 * g.r + 8, rx: g.r + 4 }),
       ...(g.texte ? [texteSvg({ x: g.x, y: g.y + 4 }, g.texte)] : []));
     b.addEventListener("click", () => bouge || options.choisir(g.points));
-    b.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); options.choisir(g.points); svg.querySelector(`[data-cles="${cles}"]`)?.focus(); } });
+    b.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); options.choisir(g.points); } });
     return b;
   }
 
@@ -347,7 +353,7 @@ function cartographier(boite, sujet, options) {
     if (touchee) dessiner(); else cadrer(but?.ps, but?.serre);
   }).observe(boite);
   return {
-    zoomer, deplacer, cadrer, voler, marquer: cles => { choisis = new Set(cles); bientot(); },
+    groupeDe, zoomer, deplacer, cadrer, voler, marquer: cles => { choisis = new Set(cles); bientot(); },
     /** Change ce que la carte montre, sans bouger la vue. */
     poser: nouveau => { ({ points, fleches, ombres = [] } = nouveau); if (l && !envol) { fraiche = true; dessiner(); fraiche = false; } },
   };

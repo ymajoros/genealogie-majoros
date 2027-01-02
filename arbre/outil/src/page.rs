@@ -53,6 +53,7 @@ fn fait(a: &Arbre, f: &Fait, dessins: &Dessins, x: &Decalage) -> Value {
     preuve(&mut d, Some(&f.preuve), x);
     si(&mut d, "d", f.date.as_ref().map(|d| d.fr()));
     si(&mut d, "j", f.date.as_ref().map(|d| d.milieu()));
+    si(&mut d, "y", f.date.as_ref().and_then(|d| d.annees()).map(|(a, b)| if a == b { a.into() } else { Value::from(vec![a, b]) }));
     if let Some(l) = &f.lieu {
         mettre(&mut d, "l", a.lieux[l].nom.as_str());
         mettre(&mut d, "c", x.id(l));
