@@ -118,8 +118,10 @@ D'après l'index de JewishGen seul, sauf les trois foyers ci-dessus. Aucun lien 
 | Nagytapolcsány, 12 | Simon (1803), Rebeka (1814), Joachim (1853) |
 | Csermend, 34/1 | Victor (1833), Rosalia, Moritz, Samuel, Maria, Jakob |
 | Vicsáp, 15 | Rosalia (1805), avec Bernát Weisz |
-| Nyitra-Párutca, 8 | Herman (1822) et Rosi Haimberg |
+| Nyitra-Párutca, 8 | Herman (1822) et Rosi Haimberg : voir ci-dessous |
 | Érsekújvár | Joachim (1838), Ignácz (1826), Jakab (1823) |
+
+**Les Kramer de la ville de Nyitra sont une autre famille [◐ A · 4/5].** Leur fille **Fani**, 20 ans, de Párutca, épouse Gottlieb Ehrenfeld le 8 septembre 1870 ; l'acte nomme ses parents, Herman et Rosi (n° 537, film 004542027, image 325, [`9398-95TY-V`](https://www.familysearch.org/ark:/61903/3:1:9398-95TY-V)). C'est elle, « Fanni, épouse Ehrnfeld », qui meurt à Nyitra le 29 janvier 1883, à 33 ans. Cet Herman, né en 1822 et déjà père en 1850, n'est pas Ármin.
 
 À **Ujlak**, maison 195, vit aussi **Dávid Braun**, marchand, né en 1826 **à Ujlak**, avec sa femme Regi et leurs enfants (film 005509921, image 361, [`3:1:3QS7-899V-VNTF`](https://www.familysearch.org/ark:/61903/3:1:3QS7-899V-VNTF)). Il n'est pas né à Sempte : rien ne le relie à Jozefa. Sa femme, née en 1814, est sans doute la **sage-femme Regine Braun** qui met au monde [Julie et Adolf](ujlak-nyitra-fratrie-kramer/README.md), en 1877 et 1881 **[◐ A · 3/5]**.
 
@@ -130,12 +132,18 @@ D'après l'index de JewishGen seul, sauf les trois foyers ci-dessus. Aucun lien 
 - **Mariages du Burgenland** : aucun Kramer × Gerstl. Quatre mariages Kramer et 155 mariages Gerstl vérifiés. Celui de Móricz et d'Amalia, née à Weppersdorf, n'y est donc pas.
 - **Kramer en 1869** : 430 fiches, dont les 350 premières lues.
 
+## Recherches sans résultat (registres juifs, 2 janvier 2027)
+
+- **Le mariage de Móricz et d'Amalia n'est pas à Nyitra.** Mariages lus sur l'image, un par un, de 1856 à 1873 (film 004542027, images 303 à 348). 1866 manque au registre.
+- **Il n'est pas non plus dans les villages voisins** : Vicsáp et Apáti (1852-1873), Üzbég et environs (1853-1878), Horné Obdokovce et environs, Assakürt et environs (1863-1885). Ces registres couvrent le pays de **Paczolaj** et de **Nemeskürt** : aucun Israel Kramer n'y meurt. Le détail est dans la [note sur les registres de Nyitra](../../../docs/notes-recherche/fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md).
+- **L'index de FamilySearch** ne connaît le couple Kramer × Gerstl que par la naissance de Pepi (1870) et le décès de Móricz (1882).
+
 ## Pistes
 
 - **Le décès de Regi**, entre mars 1867 et décembre 1869, au registre juif de Nyitra.
 - **Le décès du père**, avant 1869. Il n'est ni à Szered (années conservées), ni à Nyitra depuis 1856. Restent les communautés de la région de Topoľčany.
 - **Les naissances juives de Rippény et de Paczolaj**, de 1833 à 1839, si un registre a survécu.
-- **Le mariage de Móricz et d'Amalia Gerstl**, vers 1868-1869.
+- **Le mariage de Móricz et d'Amalia Gerstl**, vers 1868-1870, sans doute dans la communauté où vivait la famille de la mariée. Il n'est ni à Szered, ni à Nyitra, ni dans l'index du Burgenland.
 
 ## Sources et certitude
 
@@ -158,5 +166,6 @@ D'après l'index de JewishGen seul, sauf les trois foyers ci-dessus. Aucun lien 
 | Paczolaj est Obsolovce | inventaire d'archives ; liste des villages de FamilySearch | D | **4/5** | deux listes le disent ; la position, entre Rippény et Pereszlény, convient |
 | **Le père est Israel Kramer, de Paczolaj** | recensements de 1828 et de 1869 | A | **3/5** | seul Kramer juif du village en 1828, et Móricz y naît ; aucun acte ne le nomme |
 | Izrael Kramer, de Sárfő, est ce père | recensement de 1869, Sárfő, maison 62 | A | **0/5** | né en 1812 à Sárfő, encore marié à Rosalia en 1869, alors qu'Anna est veuve |
+| Les Kramer de la ville de Nyitra (Herman, né en 1822, et Rosi) sont une autre famille | recensement de 1869 (index) ; mariage n° 537 de 1870 ; décès de 1883 | A et C | **4/5** | Herman a dix ans de plus qu'Ármin et une fille née en 1850 ; une parenté plus lointaine reste possible |
 | Dávid Braun, d'Ujlak, est un parent de Jozefa | recensement de 1869, Ujlak, maison 195 | A | **1/5** | même nom seulement ; il est né à Ujlak |
 | La sage-femme Regine Braun est la femme de Dávid Braun, d'Ujlak | recensement de 1869, maison 195 ; naissances de 1877 et 1881 | A | **3/5** | même nom, même village ; son métier n'est pas dit en 1869 |

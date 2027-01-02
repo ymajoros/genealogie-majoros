@@ -35,18 +35,59 @@ Le recensement du 31 décembre 1869 la montre à **Sempte, maison n° 4**, chez 
 - **Elle est née à Ujfalu, dans le comitat de Nyitra [◐ A · 4/5]**, et non à Bösing. Quatre villages du comitat portent ce nom : Tőkés-Ujfalu, Divék-Ujfalu, Szeptencz-Ujfalu et Vámos-Ujfalu. Le recensement ne précise pas.
 - **Sa ligne est barrée** : elle est notée absente pour un temps, et le total de la maison ne la compte pas. Elle ne sait ni lire ni écrire.
 - **L'année est raturée.** L'index de JewishGen lit 1846, ce qui est impossible pour la mère d'un homme né en 1828.
-- **Terez et Katalin** sont sans doute la **Regina** mariée en 1873 (21 ans) et la **Katharina** mariée en 1877 (23 ans) citées plus bas : filles de Samú, et non ses sœurs **[◐ A · 3/5]**.
-- **Maria n'est peut-être pas la mère des aînés** : née en 1838, elle aurait eu quinze ans à la naissance de Terez.
+- **Terez et Katalin** sont sans doute la **Regina** mariée en 1873 (21 ans) **[◐ A · 4/5]** et la **Katharina** mariée en 1877 (23 ans) **[◐ A · 3/5]** citées plus bas : filles de Samú, et non ses sœurs.
+- **Maria n'est pas la mère des deux aînés [◐ A · 4/5].** Terez et Mór sont nés d'une première femme, Rosalia, morte en 1854 : voir les [trois mariages de Samú](#les-trois-mariages-de-samú).
 
 ## Les enfants
 
 | Enfant | Naissance | Ce que disent les actes | Lien |
 |---|---|---|---|
 | **Mary** | 1825 | Registre de Vágsellye, n° 65 : fille de Salomon Braun et de July, « Sinta » ([`939F-1MW2-T`](https://www.familysearch.org/ark:/61903/3:1:939F-1MW2-T)). ⚭ **Josef Daniberg** (Damberger). Ils vivent à **Mocsonok** en 1858, à la naissance de leur fils Bernhard ([`939F-1M47-Q`](https://www.familysearch.org/ark:/61903/3:1:939F-1M47-Q)) ; un « Samu. Braun » est témoin. Josef Damberg, né à Vágszerdahely, fermier, meurt à Szered le **3 juillet 1884**, à 56 ans, « marié avec Mári née Braun » ([`939F-YXSN-ZK`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSN-ZK)) : elle vit encore | [✓] |
-| **Samú** | vers 1828 | Fermier (*földbérlő*) à Sempte, fils de **Braun Salamon et Julia**. Il épouse à Szered, le 11 octobre 1893, à 65 ans, Rózi Gross, veuve Goldberger ([`939F-YXSD-QG`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-QG)) | [✓] |
+| **Samú** | vers 1828 | Fermier (*földbérlő*) à Sempte, fils de **Braun Salamon et Julia**. Marié **trois fois** : Rosalia, **Maria Gross** en 1854, puis sa sœur **Rózi Gross**, veuve Goldberger, à Szered le 11 octobre 1893, à 65 ans. Voir [plus bas](#les-trois-mariages-de-samú) | [✓] |
 | **Antonie** | vers 1831 | De Schintau, fille de **Salamon et Julie Braun**. Elle épouse à Schintau, le 24 octobre 1855, Moritz Diamant, marchand de fruits ([`939F-YXSD-J3`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-J3)). « Antonia Braun, veuve Diamant », meurt à Schintau le **20 août 1877**, à 43 ans, d'une pneumonie (n° 37, [`939F-YXSJ-CP`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-CP)) | [✓] |
 | **Pepi = Jozefa** | vers 1840 | De Schintau. ⚭ 23 novembre 1863 **Herman Kramer**. L'acte ne nomme pas ses parents | [◐] |
 | **Adolf** | vers 1842 | Aubergiste (*Gastwirth*), de « Sintau ». Il épouse à **Mácséd**, le 29 avril 1866, July Stern. Témoins : **S. L. Braun** et **Josef Daniberg**, le mari de Mary ([`939F-YXSD-DT`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-DT)). L'acte ne nomme pas ses parents | [◐] |
+
+## Les trois mariages de Samú
+
+Le registre juif de **Nyitra-Vicsáp et Nyitra-Apáti** (aujourd'hui Výčapy-Opatovce) montre Samú jeune fermier, avant Mocsonok et Sempte. Inv. 2094, 25 images ; film 004542025, images 675 à 699. Lu en entier sur l'image le 2 janvier 2027.
+
+![Naissances de 1851 et 1853, décès de 1854, Vicsáp](../../Braun_Rosalia_enfants_1851-1853_et_deces_1854_Vicsap.jpg)
+
+*De haut en bas : naissance de Resy, naissance de Moritz, décès de Regy (les deux pages l'une sous l'autre).*
+
+**1. Rosalia**, née à **Lakáts** (Lukáčovce) vers 1831.
+
+| Date | Acte | Ce qu'il dit |
+|---|---|---|
+| **13 novembre 1851** | naissance n° 1 ([`9398-9T9V-5Q`](https://www.familysearch.org/ark:/61903/3:1:9398-9T9V-5Q)) | **Resy** Braun, « *Erstling* » (premier enfant), de Samuel et Rosalia Braun, *oeconom* (fermier) à Vicsáp |
+| **16 janvier 1853** | naissance n° 16 ([`9398-9T9V-YR`](https://www.familysearch.org/ark:/61903/3:1:9398-9T9V-YR)) | **Moritz** Braun, de Samuel et Rosalia. Circoncis le 24 par **David Gros** ; parrain : Joseph Neiman |
+| **5 mai 1854** | décès n° 1 ([`9398-9T9V-JF`](https://www.familysearch.org/ark:/61903/3:1:9398-9T9V-JF)) | « **Regy** Braun », née à Lakáts, **mariée, 23 ans**, d'une ferme, à Vicsáp **n° 10**. Cause peu lisible (« …brand ») |
+
+« Regy » est Rosalia **[◐ A · 4/5]** : même nom, même métier, et le n° 10 est la maison de Samú sept mois plus tard, quand il se remarie veuf.
+
+![Mariage de Samuel Braun et de Maria Gross, n° 6 de 1854](../../Mariage_Braun_Samuel_Gross_Maria_1854-12-05_Vicsap_acte6.jpg)
+
+**2. Maria Gross**, épousée à **Nyitra-Apáti** le **5 décembre 1854** (n° 6, [`9398-9T9V-FT`](https://www.familysearch.org/ark:/61903/3:1:9398-9T9V-FT)).
+
+| | Lui | Elle |
+|---|---|---|
+| Nom | **Samuel Braun**, *Landwirth* (fermier), 32 ans, veuf | **Maria Gross**, 20 ans |
+| Origine | **« geboren in Sintau »** | Nyitra-Apáti |
+| Parents | **« Salamon, Maria Braun, *Schankwirth in Sintau* »** | **David et Pepi Gross** |
+| Domicile | Vicsáp, maison 10 | Nyitra-Apáti |
+
+Elle est la Maria du recensement de 1869, et la mère des enfants nés à partir de 1857.
+
+![Mariage de Samú Braun et de Rózi Gross, n° 7 de 1893](../../Mariage_Braun_Samu_Gross_Rozi_1893-10-11_Szered_acte7.jpg)
+
+**3. Rózi Gross**, veuve Goldberger, 37 ans, née à Nyitra-Apáti, épousée à Szered le **11 octobre 1893** (n° 7, [`939F-YXSD-QG`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-QG)). Ses parents sont **David et Pepi Gross** : elle est donc la **sœur de Maria [✓ A · 5/5]**. Ce détail prouve aussi que le Samuel de 1854 et le Samú de 1893 sont le même homme.
+
+### Ce que ces actes ajoutent
+
+- **Salamon tient une auberge** à Schintau en 1854 (*Schankwirth*). On ne connaissait pas son métier. Son fils Adolf sera aubergiste aussi.
+- **La mère y est nommée « Maria », et non Julie.** Quatre autres actes disent July, Julie ou Julia : la naissance de Mary (1825), le mariage d'Antonie (1855), le recensement de 1869 et l'acte de 1893. Le plus probable est une erreur du greffier, dont la mariée s'appelait Maria. Un second prénom reste possible.
+- **L'âge de Samú varie** : né vers 1822 selon cet acte, vers 1828 selon le recensement et l'acte de 1893.
 
 ## Pourquoi c'est presque certainement la famille de Jozefa [◐ A · 4/5]
 
@@ -64,7 +105,7 @@ Le recensement du 31 décembre 1869 la montre à **Sempte, maison n° 4**, chez 
 Julia est née à **Ujfalu, dans le comitat de Nyitra**. Ce que l'on sait du nom dans ce comitat :
 
 - **Tőkés-Ujfalu** (Klátova Nová Ves) est le seul village du comitat où la recherche du [recensement de 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md) trouve des **Poresz**, écrits exactement ainsi : Andreas (n° 39) et Josephus (n° 42). Ce sont des chrétiens. Mais le village avait aussi **huit foyers juifs** (n° 64 à 71), et en comptait déjà en 1771. Aucun ne s'appelle Poresz en 1828.
-- **Un Porges juif**, József, né en 1835, vit en 1869 à **Nyitrazsámbokrét** (Žabokreky nad Nitrou), à 7 km de là (index JewishGen, maison 64/2).
+- **Un Porges juif**, József, vit en 1869 à **Nyitrazsámbokrét** (Žabokreky nad Nitrou), à 7 km de là. Mais la feuille, lue sur l'image, ferme cette piste : c'est un **médecin célibataire**, né en 1835 à « Bellán », hors du voisinage (maison 64/2, film 005509880, image 508, [`3QSQ-G99K-3S5X`](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99K-3S5X)).
 - **Deux foyers juifs « Pariz »** vivent à Felső-Elefánt en 1828, dans la même vallée.
 
 **[? A · 2/5] Julia viendrait donc de Tőkés-Ujfalu**, où le nom est attesté. Un Juif a pu y prendre, ou y recevoir, le nom d'une famille du village : c'est une hypothèse, rien de plus.
@@ -116,11 +157,12 @@ Ce couple a encore un enfant en 1876 : il est trop jeune pour être celui des pa
 
 ## Pistes
 
+- **Les enfants de Samú et de Maria nés à Mocsonok**, de 1857 à 1863, au registre juif de Vágsellye.
 - **Le mariage de Salamon et Julie**, avant 1825, donnerait le nom de la mère. Il précède les registres conservés de Szered.
 - **Isac Braun**, juif, fermier à Sempte en 1828 : peut-être un proche, voire le père, de Salamon [?]. C'est le seul Braun repéré au village dans le [recensement de 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md).
 - **La tombe de Salamon**, à Nemeskürt, donnerait sans doute le prénom de son père. Le cimetière existe encore, mais il est envahi par la végétation, et la plus ancienne des 8 à 10 pierres relevées date de 1865.
 - **József Braun**, mort à Szered le 19 mars 1880 à 83 ans, **né à Nemeskürt**, le village où Salamon est enterré : peut-être son frère, à deux ans près du même âge. L'acte (n° 12 de 1880, [`939F-YJSY-R9`](https://www.familysearch.org/ark:/61903/3:1:939F-YJSY-R9)), lu sur l'image, ne nomme pas ses parents.
-- **Regina Braun**, de Schintau, 21 ans, épouse Adolf Prezelmayer le 26 novembre 1873 ; témoin : Samuel Braun ([`939F-YXSD-Q5`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-Q5)). Elle est sans doute la fille de Samú, comme **Katharina Braun**, 23 ans, mariée le 2 novembre 1877 ([`939F-YXSD-3M`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-3M)) : voir le recensement de 1869, plus haut.
+- **Regina Braun**, de Schintau, 21 ans, épouse Adolf Prezelmayer le 26 novembre 1873 ; témoin : Samuel Braun ([`939F-YXSD-Q5`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-Q5)). Elle est sans doute la fille de Samú, la **Resy** née à Vicsáp le 13 novembre 1851, comme **Katharina Braun**, 23 ans, mariée le 2 novembre 1877 ([`939F-YXSD-3M`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-3M)) : voir le recensement de 1869, plus haut.
 
 ## Sources et certitude
 
@@ -130,12 +172,22 @@ Ce couple a encore un enfant en 1876 : il est trop jeune pour être celui des pa
 |---|---|---|---|---|
 | Salamon Braun meurt à Schintau le 27.6.1861, à 63 ans | registre juif de Szered, n° 4 de 1861 | A | **5/5** | acte direct, lu sur l'image |
 | Julie Braun meurt à Schintau le 18.12.1873, à 70 ans | même registre, n° 32 de 1873, deux copies | A | **5/5** | acte direct, lu sur les deux copies |
-| Mary, Samú et Antonie sont enfants de Salamon et Julie | naissance de 1825, mariages de 1855 et 1893 | A | **5/5** | chaque acte nomme les deux parents |
+| Mary, Samú et Antonie sont enfants de Salamon et Julie | naissance de 1825, mariages de 1855 et 1893 | A | **5/5** | chaque acte nomme les deux parents ; pour Samú, l'acte de 1854 dit « Maria », les deux autres Julia |
 | Julia, mère de Samu, vit à Sempte, veuve, fin 1869 | recensement de 1869, maison 4 | A | **5/5** | « mère » est écrit en toutes lettres |
 | La Julie morte en 1873 est la femme de Salamon | même acte de décès ; recensement de 1869 | A | **5/5** | même village, même âge à trois ans près ; elle est veuve et mère de Samú, dont l'acte de 1893 nomme les deux parents |
 | Julia est née à Ujfalu, comitat de Nyitra | recensement de 1869, maison 4 | A | **4/5** | déclaré par le foyer de son fils ; une seule source, lecture sous une rature |
 | Cet Ujfalu est Tőkés-Ujfalu | recensements de 1828 et de 1869 | A | **2/5** | seul endroit du comitat où le nom Poresz est trouvé ; trois autres villages portent ce nom |
-| Terez et Katalin sont les mariées de 1873 et 1877 | recensement de 1869 ; mariages | A | **3/5** | âges voisins, même village, Samuel Braun témoin ; *Regina* n'est pas *Terez* |
+| Samuel Braun, de Vicsáp, est Samú, de Sempte | mariages de 1854 et de 1893 ; recensement de 1869 | A | **5/5** | né à Schintau, fils de Salamon ; ses deux épouses Gross ont les mêmes parents ; les aînés sont nés à Vicsáp |
+| La « Regy » morte à Vicsáp le 5.5.1854 est Rosalia, sa première femme | décès n° 1 et mariage n° 6 de 1854 ; naissances de 1851 et 1853 | A | **4/5** | même maison n° 10, même métier, et il est veuf en décembre ; l'acte ne nomme pas son mari |
+| Resy (1851) et Moritz (1853) sont enfants de Samú et de Rosalia | naissances nos 1 et 16, Vicsáp | A | **5/5** | les deux parents sont nommés |
+| Maria Gross, épousée le 5.12.1854, est la Maria de 1869 | mariage n° 6 ; recensement | A | **4/5** | prénom et dates conviennent ; quatre ans d'écart sur l'âge |
+| Maria et Rózi Gross sont sœurs | mariages de 1854 et de 1893 | A | **5/5** | mêmes parents et même village dans les deux actes |
+| Salamon Braun est aubergiste à Schintau en 1854 | mariage n° 6 | A | **4/5** | écrit dans l'acte ; une seule source |
+| La « Maria » de 1854, mère de Samú, est Julie | le même acte, contre quatre autres | A | **4/5** | même mari, même village ; contradiction expliquée par une erreur, non prouvée |
+| David Gros, qui circoncit Moritz en 1853, est le père de Maria | naissance n° 16 ; mariage n° 6 | A | **3/5** | même nom et même communauté, sans plus |
+| Terez est la Resy de 1851 | naissance n° 1 ; recensement de 1869 | A | **4/5** | seule fille de Samú née à Vicsáp ; *Resi* est une forme de *Theresia* ; deux ans d'écart |
+| Elle est la Regina mariée en 1873 | les mêmes ; mariage de 1873 | A | **4/5** | même village, un an d'écart sur l'âge, Samuel Braun témoin ; sa mère est elle aussi nommée tantôt Rosalia, tantôt *Regy* |
+| Katalin est la Katharina mariée en 1877 | recensement de 1869 ; mariage | A | **3/5** | âge et village voisins ; aucun parent nommé |
 | La Mary de 1825 est la femme de Josef Daniberg | actes de 1858, 1866 et 1884 | A | **4/5** | témoins et prénoms concordent ; aucun acte ne le dit |
 | **Jozefa est leur fille** | acte de 1863 (Schintau), acte de 1925 (fille d'un Braun et d'une Juliánna), recensement de 1869 | A | **4/5** | lieu, âge et prénom de la mère concordent ; le recensement explique *Salamon* et *Sámuel* ; aucun autre couple ne convient, mais aucun acte ne le dit |
 | Adolf est leur fils | mariage de 1866 | A | **3/5** | village et témoins conviennent ; parents non nommés |
@@ -151,4 +203,4 @@ Ce couple a encore un enfant en 1876 : il est trop jeune pour être celui des pa
 
 **Ce que cela vaut pour nous.** La lignée de Jozefa vers Salamon et Julie vaut 4/5. Tout ce qui serait au-dessus ne peut pas valoir plus.
 
-**Recherches sans résultat.** Sur JewishGen, le 2 janvier 2027 : « Poresz » et ses variantes dans les recensements de 1828, 1848 et 1869 (3, 37 et 33 fiches) : aucun à Ujfalu ni à Sempte. Sempte n'est pas dans le recensement des Juifs de 1848. « Paris » et « Poris », comme nom de la mère d'un enfant Braun né entre 1820 et 1850 : rien dans l'index slovaque de FamilySearch (premiers résultats seulement ; les noms de mère y manquent souvent). « Porész », « Pores » et « Porges » : rien dans l'index des films de Szered, ni à Galánta (registres lus page à page), ni aux décès juifs de Nyitra de 1856 à 1882 (lus, sauf 1866). Décès juifs de Bösing (Inv. 1739) : lus sur l'image de janvier 1852 à décembre 1871 (images 3 à 28 sur 44). Après Isak (1860), le registre ne nomme plus que deux enfants Porjes, Sali (5 ans, † 7 novembre 1860) et Rosina « Poris » (10 mois, † 26 avril 1864), et un enfant Braun venu de Vienne, Moritz, fils de Markus (9 mois, † juillet 1870 à Czajla). **Aucun adulte ne relie les Porjes à Sempte.** De 1872 à 1885, seules quelques pages ont été vues.
+**Recherches sans résultat.** Au registre de Vicsáp et Apáti (naissances de 1851 à 1873, mariages de 1852 à 1873, décès de 1854 à 1873, lus en entier) : aucun Porges, et aucun autre Braun de cette famille. Sur JewishGen, le 2 janvier 2027 : « Poresz » et ses variantes dans les recensements de 1828, 1848 et 1869 (3, 37 et 33 fiches) : aucun à Ujfalu ni à Sempte. Tőkés-Ujfalu en 1869 : 75 Juifs, dont les 50 premiers lus, aucun Poresz. Sempte n'est pas dans le recensement des Juifs de 1848. « Paris » et « Poris », comme nom de la mère d'un enfant Braun né entre 1820 et 1850 : rien dans l'index slovaque de FamilySearch (premiers résultats seulement ; les noms de mère y manquent souvent). « Porész », « Pores » et « Porges » : rien dans l'index des films de Szered, ni à Galánta (registres lus page à page), ni aux décès juifs de Nyitra de 1856 à 1882 (lus, sauf 1866). Décès juifs de Bösing (Inv. 1739) : lus sur l'image de janvier 1852 à décembre 1871 (images 3 à 28 sur 44). Après Isak (1860), le registre ne nomme plus que deux enfants Porjes, Sali (5 ans, † 7 novembre 1860) et Rosina « Poris » (10 mois, † 26 avril 1864), et un enfant Braun venu de Vienne, Moritz, fils de Markus (9 mois, † juillet 1870 à Czajla). **Aucun adulte ne relie les Porjes à Sempte.** De 1872 à 1885, seules quelques pages ont été vues.
