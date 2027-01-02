@@ -1,6 +1,6 @@
 # Testament de József Montág, Zenta, 15 mai 1900
 
-**[✓ source primaire, image lue en ligne le 2 janvier 2027]** C'est le père d'Ödön : l'acte nomme **sa femme, née Hajduska Zsófia, et son fils Montág Ödön**.
+**[✓ A · 5/5] Image lue en ligne le 2 janvier 2027.** C'est le père d'Ödön : l'acte nomme **sa femme, née Hajduska Zsófia, et son fils Montág Ödön**.
 
 | | |
 |---|---|
@@ -37,13 +37,13 @@
 2. **[✓]** **József est mort avant le 22 octobre 1912.** On savait seulement : avant décembre 1918. Son [acte de décès](../familysearch/Montag_Jozsef_deces_1912-08-03_civil.md) date du **3 août 1912, à Budapest**.
 3. **[✓]** **Métier** : propriétaire terrien. Il était inconnu.
 4. **[✓]** **Zsófia vivait en mai 1900.** Son nom s'écrit ici **Hajduska**. C'est sous cette graphie qu'il faut la chercher.
-5. **[◐]** **Ödön était sans doute enfant unique**, ou le seul enfant vivant : aucun autre n'est nommé, même pour être écarté. **Montag Henrik** (Zenta 1882 – Auschwitz 1944) n'était donc probablement pas son frère.
+5. **[◐ A · 3/5]** **Ödön était sans doute enfant unique**, ou le seul enfant vivant : aucun autre n'est nommé, même pour être écarté. **Montag Henrik** (Zenta 1882 – Auschwitz 1944) n'était donc probablement pas son frère.
 
 ## Une génération plus haut : deux hypothèses
 
-**[◐] Lajos Montag et Róza Klein** : d'après l'[acte de décès de 1912](../familysearch/Montag_Jozsef_deces_1912-08-03_civil.md), si l'hôpital a bien interverti l'épouse et la mère. C'est la piste à suivre d'abord.
+**[◐ A · 3/5] Lajos Montag et Róza Klein** : d'après l'[acte de décès de 1912](../familysearch/Montag_Jozsef_deces_1912-08-03_civil.md), si l'hôpital a bien interverti l'épouse et la mère. C'est la piste à suivre d'abord.
 
-**[?] Mór Montag et Netti Pollák** : piste ouverte avant la découverte de cet acte, **désormais affaiblie**, car les noms ne concordent pas. Il y avait **au moins deux József Montag à Zenta**. Les fiches du notaire Zsarkó (F.340) citent un autre fils de propriétaire, de même nom et du bon âge :
+**[? A · 1/5] Mór Montag et Netti Pollák** : piste ouverte avant la découverte de cet acte, **désormais affaiblie**, car les noms ne concordent pas. Il y avait **au moins deux József Montag à Zenta**. Les fiches du notaire Zsarkó (F.340) citent un autre fils de propriétaire, de même nom et du bon âge :
 
 | Acte | Ce que dit la fiche |
 |---|---|
@@ -51,7 +51,7 @@
 | [1882, n° 615](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/961782/) | bail ; même tutelle, avec Krausz Salamon, marchand (la fiche écrit « Eszter ») |
 | 1882, n° 915 | vente ; « Montag **Mórné**, veuve, née Pollák Netti », Montag Sámuel, Montag Herman |
 
-L'acte de 1880 est **lu sur l'image** : Pollák Netti (elle signe « Netti Pollak ») y est tutrice « naturelle et légale », donc mère, de Herman et de József. **Ce József est donc fils de Mór**, alors que l'acte de 1912 donne pour père **Lajos** : c'est très probablement un autre homme **[◐]**.
+L'acte de 1880 est **lu sur l'image** : Pollák Netti (elle signe « Netti Pollak ») y est tutrice « naturelle et légale », donc mère, de Herman et de József. **Ce József est donc fils de Mór**, alors que l'acte de 1912 donne pour père **Lajos** : c'est probablement un autre homme **[◐ A · 3/5]**.
 
 Deux autres József de Zenta ne sont pas le nôtre : l'un devient **Mérő** en 1906 (*Zentai Közlöny*, 2.9.1906), l'autre, employé de scierie, se fiance en 1908 (*Zentai Közlöny*, 13.9.1908). L'un des deux est peut-être le fils de Mór [?].
 
@@ -68,3 +68,17 @@ Mór Montag était donc mort avant 1880, et sa veuve s'était remariée. Pejin (
 - **Archives de Voïvodine, Novi Sad, fonds F.402** : copies des registres du comitat de Bács-Bodrog, culte israélite, **1844-1895, 19 localités**. **C'est la première adresse à interroger.** L'inventaire ne nomme pas les localités. Le fonds est numérisé, mais consultable seulement sur place : [demande prête à envoyer](../../../docs/notes-recherche/archives-voivodine-demande-brouillon-2027-01-02.md).
 - **Le mariage de József et Zsófia** (vers 1883) a pu se faire chez l'épouse : il n'est **pas à Baja** de 1881 à début 1884 (registres lus), donc demander aussi **Kula** et **Újvidék** ([note](../../../docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)).
 - Le même article dit qu'un chercheur étranger peut écrire en hongrois ou en anglais. L'autorisation demande environ trente jours (état de 2012).
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ödön Montág est le fils de József Montág et de Zsófia Hajduska | testament, Zenta, 15.5.1900, n° 84, lu sur l'image ; mariage d'Ödön, 1918 | A | **5/5** | le père nomme lui-même sa femme et son fils ; l'acte de 1918 concorde |
+| Le testateur est mort à Budapest le 3.8.1912 | ordonnance du tribunal du Ve arrondissement, page 3, lue sur l'image ; acte de décès n° 2144 | A | **5/5** | deux documents officiels concordent |
+| Il était propriétaire terrien à Zenta | même testament | A | **5/5** | dit par l'acte, qui lègue la terre |
+| Ödön était son seul enfant vivant en 1900 | même testament | A | **3/5** | aucun autre enfant n'y figure, mais l'acte ne dit pas qu'il est le seul |
+| Ses parents sont Lajos Montag et Róza Klein | acte de décès de 1912 | A | **3/5** | l'acte semble intervertir l'épouse et la mère |
+| Ses parents sont Mór Montag et Netti Pollák | acte de tutelle de 1880, lu sur l'image | A | **1/5** | même nom et même ville, mais l'acte de 1912 donne un autre père |
+| Le József de 1880, fils de Mór, est un autre homme | actes de 1880 et de 1912 | A | **3/5** | les pères diffèrent ; aucun acte ne distingue les deux József |

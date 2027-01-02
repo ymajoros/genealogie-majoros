@@ -27,14 +27,17 @@ FamilySearch : index [`1:1:6JSZ-WK9N`](https://www.familysearch.org/ark:/61903/1
 
 ## Ce que cela apporte
 
-- **Un second acte nomme Benő**, avec un autre déclarant.
+- **Un second acte nomme un Hajduska Benő**, avec un autre déclarant.
 - **Benő était déjà père vers 1824.** En 1828, il pouvait tenir son foyer. C'est un des indices qui le rapprochent du **Benjamin Hajduska** de Topolya ([recensement de 1828](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
 
-## Certitude
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
 
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
-| Mór meurt à Baja le 26 mars 1910 | acte n° 143, image lue | A | 5/5 | acte direct |
-| Mór est le frère de Fülöp | les deux actes et le faire-part | A, B | 4/5 | père, adresse et belle-sœur concordent ; aucun acte ne dit « frère » |
-| Benő est le père de Fülöp | actes de 1910 et de 1912 | A | 5/5 | deux actes, deux déclarants |
-| Sári Scheffer est la mère de Fülöp | acte de 1912 | A | 3/5 | un seul acte, de seconde main ; celui de Mór nomme une autre femme |
+| Mór Hajduska meurt à Baja le 26.3.1910 | état civil, Baja, n° 143, lu sur l'image | A | **5/5** | acte direct |
+| Il est né vers 1824 | le même acte (86 ans) | A | **3/5** | âge déclaré au décès, aucun autre document |
+| Il est le frère de Fülöp | les deux actes de décès ; faire-part de 1912 | A, B | **4/5** | père, adresse et belle-sœur concordent ; aucun acte ne dit « frère » |
+| Ils n'ont pas la même mère | les deux actes de décès | A | **3/5** | chaque acte nomme une autre femme ; une erreur de déclarant reste possible |
+| Benő Hajduska est le père de Fülöp | acte de Fülöp, 1912 ; celui de Mór | A | **4/5** | un seul acte le dit, de seconde main ; celui de Mór va dans le même sens |
