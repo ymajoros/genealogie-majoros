@@ -48,7 +48,7 @@ Les autres Montag trouvés dans le royaume (Torontál, Pest, Baranya, Krassó, Z
 **Pour**
 
 1. **Le prénom.** Benő est une forme hongroise de Benjamin. Parmi les dix foyers Hajduska du tableau, un seul chef porte ce prénom.
-2. **L'âge.** Benő était déjà père vers 1824 : c'est l'année de naissance de son fils **Mór**, d'après l'[acte de décès de 1910](../../actes/archives-web/familysearch/Hajduska_Mor_deces_1910-03-26_civil.md). Il pouvait donc tenir un foyer de deux adultes en 1828.
+2. **L'âge.** Benő était déjà père vers 1824 : c'est l'année de naissance de son fils **Mór**, d'après l'âge donné par son [acte de décès de 1910](../../actes/archives-web/familysearch/Hajduska_Mor_deces_1910-03-26_civil.md). Il pouvait donc tenir un foyer de deux adultes en 1828.
 3. **La région.** Topolya est proche de Kula, où un Hajduska Fülöp est marchand en 1870.
 
 **Contre**
@@ -68,11 +68,17 @@ Des Hajduska vivent encore à Topolya plus tard : l'index de FamilySearch y plac
 
 Les registres juifs de **Topolya**, s'ils existent, aux Archives de Voïvodine (fonds F.402) : naissances de Mór (vers 1824) et de Fülöp (vers 1835), premier mariage de Fülöp, naissance de Zsófia (vers 1860). Topolya est ajoutée au [brouillon de demande](archives-voivodine-demande-brouillon-2027-01-02.md), toujours non envoyé.
 
-## Certitude
+## Sources et certitude
+
+[Barème](../SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
 
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
-| Deux foyers Montag juifs à Zenta en 1828 | recensement, nos 795 et 1006, image lue | A | 5/5 | noms et mention « Jud. » lisibles |
-| L'un des deux est le père de Lajos Montag | les mêmes lignes | A | 2/5 | même nom, même ville ; aucun acte |
-| Un Benjamin Hajduska, juif, à Topolya en 1828 | recensement, n° 685, image lue | A | 5/5 | « Benj: Hajduska Jud: » |
-| Ce Benjamin est Benő, père de Fülöp | la même ligne et l'acte de Mór | A | 3/5 | prénom, âge et région concordent ; aucun acte ne le dit |
+| Deux foyers Montag juifs à Zenta en 1828 | recensement, nos 795 et 1006, lu sur l'image | A | **5/5** | noms et mention « Jud. » lisibles |
+| L'un des deux chefs est le père de Lajos Montag | les mêmes lignes | A | **2/5** | même nom, même ville ; aucun acte, et Lajos n'est lui-même qu'à 3/5 |
+| … et c'est Josephus | les mêmes lignes | A | **1/5** | seule la coutume des prénoms le suggère |
+| Un Benjamin Hajduska, juif, vit à Topolya en 1828 | recensement, n° 685, lu sur l'image | A | **5/5** | « Benj: Hajduska Jud: » |
+| Ce Benjamin est Benő, père de Fülöp | la même ligne ; acte de Mór, 1910 | A | **3/5** | prénom, âge et région concordent ; aucun acte ne le dit |
+| Des Hajduska vivent à Topolya en 1858 et en 1861 | index FamilySearch des naissances | C | **3/5** | index seul, images non lues |
+| Aucun Hajduska à Zenta ni à Kula en 1828 | pages des foyers juifs, noms lus par la machine | C | **3/5** | un nom mal lu ou non marqué « Jud. » a pu échapper |
+| Aucun Hajduska à Baja en 1828 | recherche par nom seulement | C | **2/5** | pages non parcourues |

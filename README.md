@@ -32,7 +32,7 @@ La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncé
 Nyitra (SK)  ──  Komárom (SK/HU)        Zenta (Bácska, SRB)                Kamajai (LT)             Verviers (BE)
 Braun Sámuel × Porész Juliánna          Hajduska Fülöp (Baja) † 1912 ⚭ Beer Jozefa [◐]
                    │                                               │
-Kramer Ármin × Braun Jozefa         Montag József † 1912 ⚭ Hajduska Zsófia †1933 Juozapas Smalstys  ⚭  Karolyna Grižaitė
+Kramer Ármin × Braun Jozefa         Montag József † 1912 ⚭ Hajduska Zsófia †1933 Juozapas Smalstys  ⚭  Karolina Gryžaitė
         │                                  │                                           │
 Kramer Zsigmond  ⚭  Beck Sarolta            │                                           │
          │                                  │                                           │
@@ -53,7 +53,7 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
                                                 ⚭ Budapest 26.7.1948                          │
                                                                        ┌──────────────────────┘
                                                                        │
-                                             Jurgita / Georgette Smolski (Verviers 1920 – Namur 2012)
+                                             Jurgita / Georgette Smolski (Verviers 1920 – Bruxelles 2012)
                                              historienne, journaliste *Drapeau Rouge*,
                                              résistante PCB (« Carine »), professeure Decroly
                                                      │
@@ -72,21 +72,21 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 ![Portrait Jozsef Montag](docs/Jozsef%20Montag%20de%20Zenta,%20arri%C3%A8re%20grand%20p%C3%A8re%20d%C3%A9j%C3%A0%20d%C3%A9c%C3%A9d%C3%A9%20en%201918.JPG)
 *Portrait de Jozsef Montag (studio Rosner József, Zenta)*
 
-**[✓]** Studio « Rosner József » (Zenta) sur la carte de cabinet ; légende manuscrite par Michel : « arrière-grand-père déjà décédé en 1918 ».
+**[◐ B · 3/5]** Studio « Rosner József » (Zenta) sur la carte de cabinet ; légende manuscrite par Michel : « arrière-grand-père déjà décédé en 1918 ». L'identité ne repose que sur cette légende, mais le lieu et la mort en 1912 s'accordent avec elle.
 
-**[✓ source primaire]** **Testament de József, Zenta, 15 mai 1900** : **propriétaire terrien**, il laisse sa maison de la Damjanich utca à sa femme « née Hajduska Zsófia » et sa terre à « mon fils Montág Ödön », seul enfant nommé. Une ordonnance jointe, du tribunal du Ve arrondissement de Budapest (septembre 1912), dit le testateur « mort à Budapest le 3 août 1912 ». Voir la [fiche](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md).
+**[✓ A · 5/5]** **Testament de József, Zenta, 15 mai 1900** : **propriétaire terrien**, il laisse sa maison de la Damjanich utca à sa femme « née Hajduska Zsófia » et sa terre à « mon fils Montág Ödön », seul enfant nommé. Une ordonnance jointe, du tribunal du Ve arrondissement de Budapest (septembre 1912), dit le testateur « mort à Budapest le 3 août 1912 ». Voir la [fiche](actes/archives-web/zenta/Montag_Jozsef_testament_1900-05-15.md).
 
-**[✓ source primaire]** **Mort le 3 août 1912 à Budapest**, à 51 ans, d'une hémorragie cérébrale, domicilié V. Falk Miksa u. 19, comme Ödön (VIII., acte n° 2144) : voir la [fiche](actes/archives-web/familysearch/Montag_Jozsef_deces_1912-08-03_civil.md).
+**[✓ A · 5/5]** **Mort le 3 août 1912 à Budapest**, à 51 ans, d'une hémorragie cérébrale, domicilié V. Falk Miksa u. 19, comme Ödön (VIII., acte n° 2144) : voir la [fiche](actes/archives-web/familysearch/Montag_Jozsef_deces_1912-08-03_civil.md).
 
-**[◐]** **Ses parents seraient Lajos Montag et Róza Klein** : l'acte de décès semble intervertir son épouse et sa mère. À confirmer par son acte de mariage ou par son dossier de succession (Budapest, 1912). Il y avait au moins un autre József Montag à Zenta, fils de Mór et de Netti Pollák. **En 1828, deux foyers Montag juifs vivent déjà à Zenta**, ceux de **Josephus** et de **Franciscus** ; l'un est peut-être le père de Lajos [? A · 2/5] ([recensement](docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
+**[◐ A · 3/5]** **Ses parents seraient Lajos Montag et Róza Klein** : l'acte de décès semble intervertir son épouse et sa mère. À confirmer par son acte de mariage ou par son dossier de succession (Budapest, 1912). Il y avait au moins un autre József Montag à Zenta, fils de Mór et de Netti Pollák. **[✓ A · 5/5] En 1828, deux foyers Montag juifs vivent déjà à Zenta**, ceux de **Josephus** et de **Franciscus** ; l'un est peut-être le père de Lajos [? A · 2/5] ([recensement](docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
 
-**[✓]** **La famille avait quitté Zenta pour Budapest** : en 1911 et 1912, József et Ödön, avocat stagiaire, habitent tous deux IV. Károly körút 18 (annuaires), puis V. Falk Miksa u. 19. En 1914 et 1916, Zsófia, veuve, habite **V. Lipót körút 11** ; Ödön reste au V. Falk Miksa u. 19.
+**[✓ A · 5/5]** **La famille avait quitté Zenta pour Budapest** : en 1911 et 1912, József et Ödön, avocat stagiaire, habitent tous deux IV. Károly körút 18 (annuaires), puis V. Falk Miksa u. 19. En 1914 et 1916, Zsófia, veuve, habite **V. Lipót körút 11** ; Ödön reste au V. Falk Miksa u. 19.
 
-**[✓]** Patronyme **Montag** confirmé par lecture directe de l'acte de décès d'Ödön (1966) : « Montag József » écrit par le clerc — « Majoros » est une **magyarisation** adoptée par la génération d'Ödön (l'index FS « Majoros József » est secondaire). Image haute résolution : `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg`. Référence FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3).
+**[✓ A · 5/5]** Patronyme **Montag** confirmé par lecture directe de l'acte de décès d'Ödön (1966) : « Montag József » écrit par le clerc — « Majoros » est une **magyarisation** adoptée par la génération d'Ödön (l'index FS « Majoros József » est secondaire). Image haute résolution : `actes/ODon-Majoros-deces-1966-Budapest-XIV-cert978.jpg`. Référence FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3).
 
-**[✓]** **Heiduska Zsófia** mentionnée comme mère d'Ödön sur l'acte de 1966 — FS [`1:1:6V1G-YBGW`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGW). Le rattachement au clan Heiduska de Zenta (taverne, chapellerie, boucheries kasher attestés par Pejin 2003) n'est pas établi.
+**[✓ A · 5/5]** **Heiduska Zsófia** mentionnée comme mère d'Ödön sur l'acte de 1966 — FS [`1:1:6V1G-YBGW`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBGW). Le rattachement au clan Heiduska de Zenta (taverne, chapellerie, boucheries kasher attestés par Pejin 2003) n'est pas établi.
 
-**[✓]** **Zsófia meurt à Budapest le 3 février 1933, à 73 ans**, et repose au cimetière de Kozma utca (16/35/37), à côté de sa sœur **Berta** et de son beau-frère Schattelesz Fülöp. Son père est **[Hajduska Fülöp](actes/archives-web/familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md) [✓]** (vers 1835 – 9 avril 1912), marchand de grains à **Baja**, lui-même fils de **Hajduska Benő** [✓ A · 5/5] et de **Scheffer Sári** [◐ A · 3/5]. Benő est probablement le **Benjamin Hajduska** recensé à **Topolya** en 1828 [◐ A · 3/5] ([note](docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)) ; il eut un autre fils, [Mór](actes/archives-web/familysearch/Hajduska_Mor_deces_1910-03-26_civil.md), mort à Baja en 1910. Le [faire-part de Fülöp](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md) nomme ses cinq enfants, **Cilli, Berta, Zsófia, Béla et Artur**, et József Montag parmi ses gendres. La mère de Zsófia serait **Beer Jozefa [◐]**, nommée par l'acte de Berta. Voir la [note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md).
+**[◐ C · 4/5]** **Zsófia meurt à Budapest le 3 février 1933, à 73 ans** (base du cimetière et avis de presse concordants ; l'acte civil manque), et repose au cimetière de Kozma utca (16/35/37), à côté de sa sœur **Berta** et de son beau-frère Schattelesz Fülöp. Son père est **[Hajduska Fülöp](actes/archives-web/familysearch/Hajduska_Fulop_deces_1912-04-09_civil.md) [✓ B · 5/5]** (vers 1835 – 9 avril 1912), marchand de grains à **Baja**, lui-même fils de **Hajduska Benő** [◐ A · 4/5] et de **Scheffer Sári** [◐ A · 3/5]. Benő est probablement le **Benjamin Hajduska** recensé à **Topolya** en 1828 [◐ A · 3/5] ([note](docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)) ; il eut un autre fils, [Mór](actes/archives-web/familysearch/Hajduska_Mor_deces_1910-03-26_civil.md), mort à Baja en 1910. Le [faire-part de Fülöp](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md) nomme ses cinq enfants, **Cilli, Berta, Zsófia, Béla et Artur**, et József Montag parmi ses gendres. La mère de Zsófia serait **Beer Jozefa [◐ A · 3/5]**, nommée par l'acte de Berta. Voir la [note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md).
 
 → **Détails sur les clans Montag et Heiduska à Zenta** (extraits Pejin 2003, victimes de la Shoah 1944) : voir [docs/notes-recherche/details-historiques.md](docs/notes-recherche/details-historiques.md) §§A-B.
 
@@ -95,26 +95,26 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 ![Classe Zenta ~1902](docs/Classe%20de%20Elyas%20Montag-Od%C3%B6n%20Majoros%20%C3%A0%20Zenta%20vers%201902.JPG)
 *Classe de Zenta vers 1902 — légendée « Elyas Montag / Ödön Majoros » par Michel Majoros*
 
-**[✓ source primaire]** **Naissance : 3 avril 1884, Zenta** (Senta, Vojvodine). La date est portée par **deux actes indépendants** : l'acte de mariage de 1918 (« 1884. ápr. 3. ») et l'acte de décès de 1966 (né à Zenta le 3 avril 1884). Elle s'accorde avec le décret de 1905, où Ödön est encore mineur (21 ans, majorité à 24). Le « 3 novembre 1888 » de la tradition orale est écarté. L'acte de naissance lui-même reste à retrouver.
+**[✓ A · 5/5 pour Zenta et avril 1884 ; 4/5 pour le jour]** **Naissance : 3 avril 1884, Zenta** (Senta, Vojvodine). La date est portée par **deux actes indépendants** : l'acte de mariage de 1918 (« 1884. ápr. 3. ») et l'acte de décès de 1966 (né à Zenta le 3 avril 1884). Elle s'accorde avec le décret de 1905, où Ödön est encore mineur (21 ans, majorité à 24). Le « 3 novembre 1888 » de la tradition orale est écarté. L'annuaire du lycée, connu par un extrait, donne le 8, sans doute mal lu. L'acte de naissance lui-même reste à retrouver.
 
-**[✓ source primaire]** **Second prénom Eliás** : « dr. Majoros Ödön (Eliás) » sur l'acte de 1918. C'est bien lui, l'« Elyas Montag » de la photo de classe.
+**[✓ A · 5/5]** **Second prénom Eliás** : « dr. Majoros Ödön (Eliás) » sur l'acte de 1918. C'est bien lui, l'« Elyas Montag » de la photo de classe.
 
-**[✓]** **Décès** : 12 août 1966, Budapest XIV, **Amerikai út 53**, insuffisance cardiaque ; domicile XIII. Pozsonyi út 3. Acte n° 978, FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3). L'adresse est celle de l'hôpital de charité de la communauté juive, situé à Amerikai út 53-55 par une [photo Fortepan de 1960](https://gallery.hungaricana.hu/en/Fortepan/1131725).
+**[✓ A · 5/5]** **Décès** : 12 août 1966, Budapest XIV, **Amerikai út 53**, insuffisance cardiaque ; domicile XIII. Pozsonyi út 3. Acte n° 978, FS [`1:1:6V1G-YBG3`](https://www.familysearch.org/ark:/61903/1:1:6V1G-YBG3). L'adresse est celle de l'hôpital de charité de la communauté juive, situé à Amerikai út 53-55 par une [photo Fortepan de 1960](https://gallery.hungaricana.hu/en/Fortepan/1131725).
 
-**[✓ source primaire]** **Études de droit — Université Ferenc József de Kolozsvár** : diplôme **n° 913-1908/9 délivré le 23 décembre 1908** par la *Kolozsvári Magyar Királyi Ferencz József Tudományegyetem*. Source : aranyoklevél (golden diploma 50 ans) délivré par l'Université József Attila de Szeged le 16 septembre 1963 — voir [actes/archives-web/Majoros_Odon_Aranyoklevel_1963.md](actes/archives-web/Majoros_Odon_Aranyoklevel_1963.md). Image : `actes/Majoros_Odon_Aranyoklevel_1963-09-16_Szeged_diplome-1908-Kolozsvar.jpg`.
+**[✓ A · 5/5]** **Études de droit — Université Ferenc József de Kolozsvár** : diplôme **n° 913-1908/9 délivré le 23 décembre 1908** par la *Kolozsvári Magyar Királyi Ferencz József Tudományegyetem*. Source : aranyoklevél (golden diploma 50 ans) délivré par l'Université József Attila de Szeged le 16 septembre 1963 — voir [actes/archives-web/Majoros_Odon_Aranyoklevel_1963.md](actes/archives-web/Majoros_Odon_Aranyoklevel_1963.md). Image : `actes/Majoros_Odon_Aranyoklevel_1963-09-16_Szeged_diplome-1908-Kolozsvar.jpg`.
 
-**[◐]** **Entrée à Kolozsvár à l'automne 1906** : « Majoros Ödön » figure parmi les étudiants en droit de 1906-1907, inscrit au semestre d'hiver 1906 ([almanach 1907-1908, p. 80](actes/archives-web/kolozsvar/Almanach_Kolozsvar_1907-1908_I_p80_Majoros_Odon.jpg)). La page ne donne que le nom, mais il est rare et tout concorde avec le diplôme. L'année 1905-1906 reste à trouver. Détail : [études, carrière et guerre](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md).
+**[◐ B · 4/5]** **Entrée à Kolozsvár à l'automne 1906** : « Majoros Ödön » figure parmi les étudiants en droit de 1906-1907, inscrit au semestre d'hiver 1906 ([almanach 1907-1908, p. 80](actes/archives-web/kolozsvar/Almanach_Kolozsvar_1907-1908_I_p80_Majoros_Odon.jpg)). La page ne donne que le nom, mais il est rare et tout concorde avec le diplôme. L'année 1905-1906 reste à trouver. Détail : [études, carrière et guerre](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md).
 
-**[✓ source primaire]** **Études à Budapest de 1903 à début 1905** : *Almanach ELTE 1903-1904* p. 144 atteste « **Montág Ödön 903 i ii** » comme *joghallgató* (étudiant en droit) à l'Université Royale de Budapest pour les semestres 1+2 de 1903. L'almanach suivant (1904-1905, p. 152, extrait) ne lui compte que le premier semestre. Il avait passé son baccalauréat à **Zenta en 1902** (annuaire du lycée, p. 114, extrait).
+**[◐ C · 3/5]** **Études à Budapest de 1903 à début 1905** (almanachs et annuaire connus par extraits, pages non vues) : *Almanach ELTE 1903-1904* p. 144 atteste « **Montág Ödön 903 i ii** » comme *joghallgató* (étudiant en droit) à l'Université Royale de Budapest pour les semestres 1+2 de 1903. L'almanach suivant (1904-1905, p. 152, extrait) ne lui compte que le premier semestre. Il avait passé son baccalauréat à **Zenta en 1902** (annuaire du lycée, p. 114, extrait).
 
-**[✓ source primaire]** **Décret de magyarisation Montag → Majoros publié le 26 août 1905** dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság* du 1905-08-26) : *« kk. **Montag Ödön zentai illetőségű, ugyanottani lakos** családi nevének **Majorosra** kért átváltoztatása engedélyeztetett »*. **kk. = kiskorú** (mineur : moins de 24 ans) ; lieu **Zenta** (Senta, Vojvodine). Recoupements complets : [docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md).
+**[◐ C · 4/5]** **Décret de magyarisation Montag → Majoros publié le 26 août 1905** dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság* du 1905-08-26) : *« kk. **Montag Ödön zentai illetőségű, ugyanottani lakos** családi nevének **Majorosra** kért átváltoztatása engedélyeztetett »*. **kk. = kiskorú** (mineur : moins de 24 ans) ; lieu **Zenta** (Senta, Vojvodine). Recoupements complets : [docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md](docs/notes-recherche/recoupement-hungaricana-pieces-michel-2026-05-02.md).
 
 **Carrière à Budapest** :
-- **1908-1912** : avocat stagiaire (*ügyvédjelölt*), à **Ada**, près de Zenta, puis à Budapest dès décembre 1909 ; IV. Károly körút 18, puis V. Falk Miksa u. 19.
-- **Juin 1914** : greffier (*jegyző*) au tribunal de commerce de Budapest, puis au tribunal royal (annuaire de 1916).
-- **Avril 1916 [◐]** : caporal de réserve au **62e régiment d'infanterie**, nommé lieutenant auditeur de réserve, c'est-à-dire juge militaire (*Budapesti Közlöny*, 26.4.1916, extrait).
-- **1918** : toujours lieutenant de réserve impérial-royal et *hadbíró* (auditeur militaire) — *Az Est* 30.4.1918 (avis de fiançailles avec Krámer Mariska).
-- **1928-1942** : propriétaire, d'abord avec sa femme, d'un immeuble, **IX. Földváry utca 3** ; administrateur, en 1924 et 1928, d'une société de commerce qui siège à son domicile ([détail](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md)).
+- **1908-1912** : avocat stagiaire (*ügyvédjelölt*), à **Ada**, près de Zenta, puis à Budapest dès décembre 1909 ; IV. Károly körút 18, puis V. Falk Miksa u. 19. [◐ B · 4/5] pour Budapest, [◐ C · 3/5] pour Ada.
+- **Juin 1914** : greffier (*jegyző*) au tribunal de commerce de Budapest, puis au tribunal royal (annuaire de 1916). [✓ A · 5/5] pour la fonction, portée aussi par l'acte de mariage ; [◐ C · 3/5] pour la date.
+- **Avril 1916 [◐ C · 3/5]** : caporal de réserve au **62e régiment d'infanterie**, nommé lieutenant auditeur de réserve, c'est-à-dire juge militaire (*Budapesti Közlöny*, 26.4.1916, extrait).
+- **1918** : toujours lieutenant de réserve impérial-royal et *hadbíró* (auditeur militaire) — *Az Est* 30.4.1918 (avis de fiançailles avec Krámer Mariska) [◐ C · 4/5].
+- **1928-1942 [◐ B · 4/5]** : propriétaire, d'abord avec sa femme, d'un immeuble, **IX. Földváry utca 3** ; administrateur, en 1924 et 1928, d'une société de commerce qui siège à son domicile ([détail](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md)).
 - **10 décembre 1918** : **mariage** avec Kramer Mária à Budapest V. ; *törvényszéki jegyző* (greffier de tribunal), domicilié V. Lipót körút 11, comme elle. Acte civil n° **607** (p. 203). Témoins : Dr Bajor Dezső et Dr Fazekas Imre. Voir [actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md](actes/archives-web/Mariage_Majoros_Kramer_1918_civil.md).
 - **1920** : domicile **V. Lipót-körút 11** partagé avec son beau-père Zsigmond Kramer (*Annuaire téléphonique 1920*).
 - **1934** : avocat (acte notarié, [note](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
@@ -162,7 +162,7 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 **[◐ A · 4/5]** **Mariage d'Ármin et de Jozefa : 23 novembre 1863, à Sempte** (Schintau, aujourd'hui Šintava), registre juif de Szered, n° 16 ([acte](actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)). « Herrman Kramer », 26 ans, vient de **Sopornya** (Šoporňa) ; « Pepi Braun », 23 ans, vient de Sempte. Ármin est donc né vers 1837. L'acte ne nomme pas les parents.
 
 **[◐ A · 3/5]** **Une génération de plus, des deux côtés** :
-- **Jozefa** serait la fille de **Salamon Braun** (vers 1798 – 27 juin 1861) et de **Julie** (vers 1803 – 18 décembre 1873), de Sempte, parents d'au moins trois autres enfants, sans doute quatre ([les Braun de Sempte](actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md)). Le prénom du père, *Sámuel* en 1925, *Salamon* dans les registres, reste la difficulté. Un second Salamon Braun, mari de Resi Schlesinger, est trop jeune pour être ce père. En 1828, un **Isac Braun**, juif, est fermier à Sempte : peut-être un proche [? A · 2/5]. Et le nom *Porész* a une piste, les **Porjes de Bösing** (Pezinok), alliés en 1857 à des Braun de Nemeskürt, où Salamon est enterré [? A · 1/5].
+- **Jozefa** serait la fille de **Salamon Braun** (vers 1798 – 27 juin 1861) et de **Julie** (vers 1803 – 18 décembre 1873), de Sempte, parents d'au moins trois autres enfants, sans doute quatre ([les Braun de Sempte](actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md)). Le prénom du père, *Sámuel* en 1925, *Salamon* dans les registres, reste la difficulté. Un second Salamon Braun, mari de Resi Schlesinger, est trop jeune pour être ce père. En 1828, un **Isac Braun**, juif, est fermier à Sempte : peut-être un proche [? A · 2/5]. Et le nom *Porész* a une piste, les **Porjes de Bösing** (Pezinok), alliés en 1857 à des Braun de Nemeskürt, où Salamon est enterré [? A · 1/5]. Ils sont à Czajla dès 1828, écrits « Paris » ([recensement](docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md)).
 - **Ármin** serait le fils de **Gizella Weiss**, veuve Kramer, née vers 1795 à Pereszlény, domiciliée à Sopornya et morte à **Ujlak** le 18 décembre 1882 ([acte](actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md)). Son mari n'est pas nommé. Aucun Kramer ne vit encore à Sopornya au [recensement de 1828](docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md).
 
 **Devenir des enfants d'Ármin × Jozefa** :
@@ -204,7 +204,10 @@ Qualité de la source (A à E) et certitude de la conclusion (0 à 5) : [docs/SO
 **[✓ source primaire image]** Le registre juif de **Komárom**, lu page à page, complète la famille ([les Beck de Komárom](actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md)) :
 - **Lipót Beck**, voiturier, né vers 1819 en **Russie**, meurt à Komárom le **10 juillet 1894** ; **Mari Rausnitz**, née vers 1830 à **Dunaszerdahely**, y meurt le **7 août 1882**.
 - **Six enfants** : József (1854, nommé Békesi en 1881), **Rosi** (1857, ⚭ Alois Dukesz, d'Érsekújvár, en 1875), **Béla** (1859), **Leni** (1861), Ignác (1864) et **Sali** (13 août 1868).
-- **[◐]** **Sali est très probablement Sarolta** : aucune autre fille possible au registre. Elle se serait rajeunie de cinq ou six ans, puisque ses actes la disent née en 1873 ou 1874.
+- **[◐ A · 3/5]** **Sali est très probablement Sarolta** : aucune autre fille possible au registre. Elle se serait rajeunie de cinq ou six ans, puisque ses actes la disent née en 1873 ou 1874. Quatre autres Sarolta ou Sára Beck nées vers 1868 ne conviennent pas : deux sont écartées sur l'image, deux d'après l'index seulement.
+- **[? A · 2/5]** **Rosi était peut-être morte, ou séparée, avant mi-1883** : un Alajos Dukes d'Érsekújvár, son mari ou un homonyme, a un fils avec Hani Wiener en mars 1884.
+- **[✗ A · 0/5]** **« Steiner Zsigmondné Beck Juli »** n'est pas de la famille : elle est fille de Károly Beck et d'Antónia Wellisch.
+- **Origine de Lipót et parents de Mari** : toujours inconnus. Leur mariage n'est dans aucun registre lu ; les deux exemplaires de Dunaszerdahely n'ont rien de janvier 1854 à novembre 1856.
 
 Décès Sarolta † 1937 : Find a Grave [`Q2WB-XD57`](https://www.familysearch.org/ark:/61903/1:1:Q2WB-XD57) « Sarolta Beck Kramer, Burial 1937 Budapest ».
 
@@ -212,7 +215,9 @@ Décès Sarolta † 1937 : Find a Grave [`Q2WB-XD57`](https://www.familysearch.o
 
 **[✓ source primaire]** **Épicier** (*fűszerkereskedő*), VI. Fóthi út 29, en décembre 1898 ; **magasinier** (*raktárnok*), VII. Aréna út 70, en avril 1903 ([naissance de László](actes/archives-web/familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md)) ; **employé privé** (*magántisztviselő*), V. Lipót körút 11, à son décès en 1928. Les [annuaires de Budapest](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) confirment les deux premières adresses, de 1899 à 1904.
 
-**[◐]** **VI. Szondy u. 96/a, magasinier, de 1906 environ à 1914 au moins** : neuf éditions de l'annuaire. C'est là que Mária et László auraient grandi. Fin 1915, un acte notarié le dit encore magasinier, sans doute de la **maison de gros Baruch Jeremiás**, V. Nagykorona u. 19 ([actes notariés](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)).
+**[◐ A · 4/5]** **VI. Szondy u. 96/a, magasinier, de 1906 environ à octobre 1915 au moins** : neuf éditions de l'annuaire, puis un [acte notarié du 25 octobre 1915](actes/archives-web/hungaricana/Kramer_Zsigmond_vente_foin_1915-10-25_notaire.md). C'est là que Mária et László auraient grandi. Ce jour-là, Zsigmond vend aux enchères un wagon de foin livré à l'armée, pour un marchand lié à la **maison de gros Baruch Jeremiás**. L'acte porte sa seule signature connue.
+
+**[✓ A · 5/5]** **Sa succession** occupe deux dossiers de 1928 aux archives de Budapest, dont un inventaire ([cotes](docs/notes-recherche/actes-notaries-famille-2027-01-02.md)). Ils devraient nommer tous ses enfants. Ils ne sont pas en ligne.
 
 **[◐]** **Négociant en alcools, puis cabaretier, avant l'épicerie : très probable.** Un Kramer Zsigmond tient un dépôt de liqueurs et spiritueux le 12 mars 1897 (registre du commerce, n° 7938/1), puis un cabaret au VII. Százház u. 23 ou 24 en 1898. L'[acte de mariage](actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md) du 29 mars 1898 place notre Zsigmond **dans la même rue, au n° 39**, déjà épicier. Il s'installe ensuite VI. Fóthi út 29, et le cabaretier disparaît de l'annuaire. Seuls le numéro et le métier diffèrent. ⚠ Le Kramer Zsigmond du **VIII. Tisza Kálmán tér 28 (1928) est un boulanger, donc un homonyme**. ⚠ Les deux fac-similés archivés (registre de 1897, Tolnay 1898) montrent les pages voisines, sans son nom : à re-télécharger. L'« association avec Pánisz Sándor » est très probablement une lecture à cheval sur deux lignes du tableau.
 
@@ -323,19 +328,31 @@ Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pes
 
 ## 4. Smalstys / Geelens (Kamajai, Verviers)
 
-### 4.1. Juozapas Smalstys & Karolyna Grižaitė
+### 4.1. Juozapas Smalstys & Karolina Gryžaitė
 
-**[✓]** Couple de paysans lituaniens de **Kamajai**, parents de 13 enfants dont 5 survivants ([Wikipedia EN](https://en.wikipedia.org/wiki/Jurgis_Smolskis)).
+Paysans du bourg de **Kamajai**. Leurs [registres paroissiaux](actes/archives-web/kamajai/README.md) sont en ligne. Le nom s'y écrit **Smolski** (polonais) ou **Smalstis** (lituanien) selon les années, pour les mêmes personnes **[✓ A · 5/5]**.
 
-**[✓]** Dates approximatives (arbre Geneanet `michelmajoros`) : Juozapas ~1850 – ~1924 ; Karolyna ~1855 – ~1925.
+**[✓ A · 5/5]** **Juozapas** meurt à Kamajai le **7 mars 1927**, à 79 ans, et **Karolina** le **30 octobre 1925**, à 70 ans ([deux actes](actes/archives-web/kamajai/Smalstys_Juozapas_et_Karolina_deces_1925-1927.md)). Leur mariage, vers 1878-1879, n'est pas trouvé : il n'a pas eu lieu à Kamajai.
 
-**[✓]** **Sœur de Jurgis identifiée** : **Maryté SMOLSKI** (Smalstys → Smalstyté à partir de 1920) née 1890 Kamajai – † 1975 Kaunas (arbre Geneanet `michelmajoros`). Branche cousine lituanienne ayant vécu sous régime soviétique.
+**[◐ A · 4/5]** **Premier mariage de Juozapas** le 6 février 1876 avec Salomea Matiukas, morte en couches en octobre 1877 ([actes](actes/archives-web/kamajai/Smalstys_mariages_1848-1876.md)).
+
+**Générations précédentes**, d'après les mêmes actes :
+
+- parents de Juozapas **[◐ A · 4/5]** : **Wincenty Smolski** (né vers 1821) × **Elżbieta Matuzanis** (née vers 1829), mariés à Kamajai le 27 février 1848 ;
+- grands-parents de Juozapas **[◐ A · 4/5]** : **Justyn Smolski × Elżbieta Girun**, et **Wincenty Matuzanis × Anna Kozłowska** ;
+- père de Karolina **[◐ A · 4/5]** : **Dominykas Gryžas**.
+
+**[✓ A · 5/5]** **Onze enfants** baptisés de 1880 à 1898 ([tableau](actes/archives-web/kamajai/Smalstys_fratrie_1880-1898.md)) ; Wikipédia en compte treize, dont cinq survivants **[◐ D · 3/5]**. Trois vivent encore en 1927 : **Napoleonas**, **Antanas** et **Marijona**.
+
+**Marytė (Marijona) Smalstytė**, sœur de Jurgis : née le **3 décembre 1888** **[✓ A · 5/5]**, et non en 1890 ; morte à Kaunas en 1975 selon l'arbre Geneanet `michelmajoros` **[? E · 2/5]**.
 
 ### 4.2. Jurgis Smalstys = Jurgis Smolskis (1881 – 1919)
 
-**[✓]** Article [Wikipedia EN dédié](https://en.wikipedia.org/wiki/Jurgis_Smolskis). Né **3 mai 1881 Kamajai** ; exécuté par Petras Valasinavičius **6 juillet 1919** sur la route Pakriaunys → Obeliai.
+**[✓ A · 5/5]** Né à Kamajai le **3 mai 1881**, baptisé le 5 sous le nom de Georges Smolski, fils de Józef et de Karolina née Gryżas ([acte n° 74](actes/archives-web/kamajai/Smolski_Jurgis_bapteme_1881-05-05.md)).
 
-**Parcours** : Université Saint-Pétersbourg (1900-1905), Nouvelle Université de Bruxelles (1910-1913), membre LSDP, délégué au Grand Seimas de Vilnius, aide humanitaire aux réfugiés à Moscou (1917-1918). Mémorial 2009 à Pakriaunys.
+**[◐ D · 3/5]** Abattu par le soldat Petras Valasinavičius le **6 juillet 1919**, sur la route de Pakriaunys à Obeliai ([Wikipedia EN](https://en.wikipedia.org/wiki/Jurgis_Smolskis)). L'[acte de naissance de sa fille](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md) dit le 5.
+
+**[◐ D · 3/5]** **Parcours**, d'après la même notice : droit à l'Université de Saint-Pétersbourg (1900-1905), Nouvelle Université de Bruxelles (1910-1913), membre du LSDP, délégué au Grand Seimas de Vilnius, aide aux réfugiés à Moscou (1917-1918). Mémorial de 2009 à Pakriaunys.
 
 ### 4.3. Germaine « Maine » Geelens (1888 – 1960)
 
@@ -395,29 +412,31 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 **[✓ témoignage direct]** **Demi-frère Gabor**, né ~juin 1951, fils de Ferenc et d'une autre femme. Vraisemblablement hérité de l'appartement de Pozsonyi út 3. Existence et descendance à investiguer (registre foncier BFL ; actes de naissance hongrois protégés 90 ans → accessibles 2041).
 
-**[✓ source primaire]** **Conseiller juridique (*jogtanácsos*) de la KPM Légügyi Főigazgatóság** (aviation civile) : accord aérien Hongrie-Autriche 1959, conférence de Guadalajara 1961, délégué à la conférence OACI de Tokyo août 1963 (décision du Conseil des ministres 3304/1963, MNL OL XIX-A-83-b).
+**[✓ A · 5/5]** **Conseiller juridique (*jogtanácsos*) de la KPM Légügyi Főigazgatóság** (aviation civile) : accord aérien Hongrie-Autriche en mai 1959, conférence de Guadalajara en 1961, enquête sur l'accident de la Malév à Roissy en novembre 1962, **accord aérien avec la Grèce signé de sa main à Athènes le 27 avril 1963**, **conférence OACI de Tokyo en août-septembre 1963**. Il y parle encore pour la Hongrie le **3 septembre 1963** (acte final et procès-verbaux de l'OACI ; recueil des traités de l'ONU n° 7750 ; *Journal officiel* français 1965 ; décision du gouvernement 3304/1963, MNL OL XIX-A-83-b).
 
-**[◐]** **Défection à Londres, automne 1963** — Pál István, *Szakmai Szemle* (KNBSZ) 2024/3-4 p. 11, citant le dossier d'objet ÁBTL « Medúza » sur l'ambassade de Hongrie à Londres (3.2.5 O-8-016/3/2, liste des « agents ennemis et suspects » du 10.12.1963). Pál présente le cas comme un exemple de recrutement par le MI6 sur sol britannique ; c'est la lecture de la sécurité d'État hongroise, non prouvée. Ferenc y est une **cible**, pas un informateur. Aucun membre identifié de la famille parmi les informateurs publiés sur [nyitottaktak.hu](https://nyitottaktak.hu/) (4.11.2026). Détails : [docs/notes-recherche/ferenc-majoros-1948-1963-defection-2026-11-04.md](docs/notes-recherche/ferenc-majoros-1948-1963-defection-2026-11-04.md).
+**[◐ D · 3/5]** **Défection à Londres, automne 1963**, entre le 3 septembre et le 10 décembre — Pál István, *Szakmai Szemle* (KNBSZ) 2024/3-4 p. 11, citant le dossier d'objet ÁBTL « Medúza » sur l'ambassade de Hongrie à Londres (3.2.5 O-8-016/3/2, liste des « agents ennemis et suspects » du 10.12.1963). Pál présente le cas comme un exemple de recrutement par le MI6 sur sol britannique ; c'est la lecture de la sécurité d'État hongroise, non prouvée. Ferenc y est une **cible**, pas un informateur. Aucun membre identifié de la famille parmi les informateurs publiés sur [nyitottaktak.hu](https://nyitottaktak.hu/) (2.1.2027). Détails : [de Tokyo à Düren, 1963-1964](docs/notes-recherche/ferenc-majoros-defection-suite-2027-01-02.md) et [note de novembre 2026](docs/notes-recherche/ferenc-majoros-1948-1963-defection-2026-11-04.md).
 
-**[✓]** **Carrière universitaire en RFA (arrivée fin 1963 au plus tôt — le « ab 1962 » de Wikipédia DE est contredit par la mission de Tokyo 1963)** : Université de Cologne 1967-1988, habilitation Würzburg 1982, Privatdozent 1983, professeur associé 1987. Rédacteur en chef de *Die Friedens-Warte* dès 1985. Ouvrages : *Le droit international privé* (PUF, 1975), *Bayern und die Magyaren* (avec B. Rill, 1991), *Geschichte des Osmanenreichs 1300-1922* (1994), *Geschichte Ungarns* (réédition 2008).
+**[◐ B · 4/5]** **À Düren (Rhénanie) en 1964** : c'est le lieu que donne le *Jahrbuch für Ostrecht* pour l'auteur de « Fragen des Luftrechts in den sozialistischen Staaten », son premier article allemand connu (mai 1964). **[◐ B · 4/5]** **En janvier 1968, collaborateur scientifique à l'institut de droit international privé de l'université de Cologne** (*Osteuropa-Recht* 1968/1, p. 68).
 
-## 6. Jurgita / Georgette Smolski (Verviers 1920 – Namur 2012)
+**[◐ D · 3/5]** **Carrière universitaire en RFA** (d'après Wikipédia ; Cologne confirmé pour 1968 ; professeur à Würzburg confirmé par la [Bibliothèque nationale allemande](https://d-nb.info/gnd/107964651)). **Arrivée entre septembre 1963 et la fin de 1964 [◐ B · 4/5]** (le « ab 1962 » de Wikipédia DE est faux **[✗ A · 0/5]**) : Université de Cologne 1967-1988, habilitation Würzburg 1982, Privatdozent 1983, professeur associé 1987. Rédacteur en chef de *Die Friedens-Warte* dès 1985. Ouvrages : *Le droit international privé* (PUF, 1975), *Bayern und die Magyaren* (avec B. Rill, 1991), *Geschichte des Osmanenreichs 1300-1922* (1994), *Geschichte Ungarns* (réédition 2008).
 
-Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_smolski_jurgita.pdf)** (5 boîtes, déposées 2012-2013 par Michel Majoros) et **[Maitron — SMOLSKI Georgette dite Jurgita](https://maitron.fr/spip.php?article242204)**.
+## 6. Jurgita / Georgette Smolski (Verviers 1920 – Bruxelles 2012)
 
-**[✓ A · 5/5]** Née 8.2.1920 Verviers, après la mort de son père ([acte n° 82](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)), † 15.1.2012 **[◐ D · 3/5]** ([Maitron](actes/archives-web/maitron-Smolski-Georgette.md)). Père Jurgis Smalstys, mère Germaine Geelens. Son mariage lui avait fait perdre la nationalité belge : elle déclare la garder à Varsovie, le 20 novembre 1948, et la recouvre en 1961.
+Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_smolski_jurgita.pdf)** (5 boîtes, déposées 2012-2013 par Michel Majoros) et **[Maitron — SMOLSKI Georgette dite Jurgita](https://maitron.fr/spip.php?article242204)**. Les deux notices s'appuient sur ses propres papiers : elles comptent pour une seule source, notée D.
 
-**[✓]** **Études** : ULB dès 1937 (histoire), Étudiants socialistes unifiés ; aide à l'Espagne républicaine (CArCoB PP 23).
+**[✓ A · 5/5]** Née 8.2.1920 Verviers, après la mort de son père ([acte n° 82](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)), † **Bruxelles** 15.1.2012 **[◐ D · 3/5]** ([Maitron](actes/archives-web/maitron-Smolski-Georgette.md)). Père Jurgis Smalstys, mère Germaine Geelens. Son mariage lui avait fait perdre la nationalité belge : elle déclare la garder à Varsovie, le 20 novembre 1948, et la recouvre en 1961.
 
-**[✓]** **Résistance 1941-1944** : appareil clandestin PCB, courrière de Pierre Joye (*Drapeau Rouge*), pseudonyme « Carine ». Hébergea Joye chez sa mère. Adhésion PCB octobre 1941. Professeure Decroly dès 1942. Médaille Verhaegen ULB à la Libération.
+**[◐ D · 3/5]** **Études** : ULB dès 1937 (histoire), Étudiants socialistes unifiés ; aide à l'Espagne républicaine (CArCoB PP 23).
 
-**[✓]** **Carrière journalistique 1945-1956** : *Drapeau Rouge*, *Front*, *Parallèle 50* (pseudonymes Carine, Anne Vincent, Claire Vincent, Anne Roland).
+**[◐ D · 3/5]** **Résistance 1941-1944** : appareil clandestin PCB, courrière de Pierre Joye (*Drapeau Rouge*), pseudonyme « Carine ». Hébergea Joye chez sa mère. Adhésion PCB octobre 1941. Professeure Decroly dès 1942. Médaille Verhaegen ULB à la Libération.
 
-**[✓]** **Séjour hongrois 1948-1956** : mariage avec Ferenc Majoros à Budapest (26.7.1948), départ Hongrie, adhésion PCH juillet 1948, correspondance pour le *Drapeau Rouge* et Radio Budapest. Divorce 1951. Retour Belgique 1956.
+**[◐ D · 3/5]** **Carrière journalistique 1945-1956** : *Drapeau Rouge*, *Front*, *Parallèle 50* (pseudonymes Carine, Anne Vincent, Claire Vincent, Anne Roland).
 
-**[✓]** **Après 1956** : professeure d'histoire à Decroly, École normale Berkendael, École européenne. PCB jusqu'en 1991. Compagnon de fin de vie : Jean Evaldre. **Fondation Smolski-Geelens 1996** — bourses entre Université de Vilnius et ULB.
+**[◐ D · 3/5]** **Séjour hongrois 1948-1956** : mariage avec Ferenc Majoros à Budapest le 26.7.1948 **[✓ A · 5/5]**, départ en Hongrie (fin 1949 selon le Maitron, après Varsovie), adhésion PCH juillet 1948, correspondance pour le *Drapeau Rouge* et Radio Budapest. Divorce en 1951 (§ 5 ; le CArCoB dit 1956). Retour en Belgique en 1956.
 
-**[✓]** **Œuvre** : *Mano tėvas* (Vilnius, 1967, lituanien) ; « L'ULB devant la guerre d'Espagne » (*RBHC* 1987) ; *Vieno gyvenimo šviesa* (1998) ; *Jurgis Smalstys : un destin lituanien* (2001) ; *Maine, une Belge insolite* (s.d.) ; *Engagés volontaires : dix U.L.Bistes dans notre mémoire* (CArCoB, 2010).
+**[◐ D · 3/5]** **Après 1956** : professeure d'histoire à Decroly, École normale Berkendael, École européenne. PCB jusqu'en 1991 selon le CArCoB. Compagnon de fin de vie : Jean Evaldre. **Fondation Smolski-Geelens 1996** — bourses entre Université de Vilnius et ULB.
+
+**[◐ D · 4/5]** **Œuvre** (notices croisées avec les catalogues de bibliothèques) : *Mano tėvas* (Vilnius, 1967, lituanien) ; « L'ULB devant la guerre d'Espagne » (*RBHC* 1987) ; *Vieno gyvenimo šviesa* (1998) ; *Jurgis Smalstys : un destin lituanien* (2001) ; *Maine, une Belge insolite* (s.d.) ; *Engagés volontaires : dix U.L.Bistes dans notre mémoire* (CArCoB, 2010).
 
 Étude universitaire : Raimonda Valaimaitė, *Histoire, mémoire et imagination dans l'œuvre de Jurgita Smolski*, Université de Vilnius, 2004.
 
@@ -431,7 +450,7 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 
 **[✓]** Maintient l'arbre Geneanet [`michelmajoros`](https://gw.geneanet.org/michelmajoros) (31 individus).
 
-**Mariages** : Christine Degehet ; **Françoise Gueur** (divorcée) → **Yannick + Nathanaël + Karim Majoros** ; Valérie Vanderkelen ; Nora Claes.
+**Mariages** : Christine Degehet ; **Françoise Gueur** (divorcée) → **Yannick + Nathanaël + Karim Majoros** ; Nora Claes.
 
 ## 8. Sources et archives
 
@@ -509,6 +528,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 | [Geneanet `mdelbrouck`](https://gw.geneanet.org/mdelbrouck) | Geelens-Nokin | Joseph Geelens 1855 commissionnaire en draperie : **confirmé** par les actes (§4.3) ; qualité **E** | (consulté en ligne) |
 | [Médaillés de Sainte-Hélène, fiche 16938](https://www.geneanet.org/cercles/view/colgnecmstehelene/16938) ; [Degroide, *Mille Belges honorés de la Légion d'Honneur*, 2026, p. 190](https://les-soldats-belges-de-napoleon.fr/documents/LH-volume%204.pdf) | Jean Joseph Parisis | 8ᵉ voltigeurs de la Garde, Légion d'honneur 1813 ; qualité **D** | résumé dans la [fiche Parisis × Gustin](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
 | FamilySearch, état civil de Verviers, Aubel, Thimister et Liège | Geelens, Parisis, Nokin, Stembert | 37 actes lus sur l'image, 1815-1920 : 35 de qualité **A**, 2 extraits de qualité **B** | 13 fiches dans [`familysearch/`](actes/archives-web/familysearch/), liées au §4.3 |
+| [epaveldas.lt](https://www.epaveldas.lt/preview?id=1301%2F1%2F8) et [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Kamaj%C5%B3_parapija) | Smalstys | Registres catholiques de Kamajai, 1659-1940 | [`kamajai/`](actes/archives-web/kamajai/README.md) |
 | [Wikipedia EN — Jurgis Smolskis](https://en.wikipedia.org/wiki/Jurgis_Smolskis) | Jurgis | Biographie politique | [`wikipedia-en-Jurgis_Smolskis.md`](actes/archives-web/wikipedia-en-Jurgis_Smolskis.md) |
 | [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/wiki/Ferenc_Majoros) | Ferenc | Carrière universitaire | [`wikipedia-de-Ferenc_Majoros.md`](actes/archives-web/wikipedia-de-Ferenc_Majoros.md) |
 | [Maitron](https://maitron.fr/spip.php?article242204) | Jurgita | Notice biographique | [`maitron-Smolski-Georgette.md`](actes/archives-web/maitron-Smolski-Georgette.md) |
@@ -524,6 +544,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 **Pédigrees consolidés** :
 - [docs/famille_kramer_zsigmond_arbre_2026-04-25.md](docs/famille_kramer_zsigmond_arbre_2026-04-25.md) — pédigree Kramer-Beck consolidé
 - [docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md](docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md) — découverte Brunn Jozefa = mère biologique
+- [docs/famille_gueur.md](docs/famille_gueur.md) — branche maternelle : ascendance Gueur et François sur actes, comparée à l'arbre de Françoise Gueur
 
 **Pistes ouvertes** :
 - [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md) — visiteuse Bruxelles 1980, identification
@@ -547,7 +568,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 - [recensement-1828-montag-hajduska-2027-01-02.md](docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md) — recensement de 1828 : deux Montag à Zenta, les Hajduska à Topolya, dont un Benjamin
 - [odon-etudes-carriere-guerre-2027-01-02.md](docs/notes-recherche/odon-etudes-carriere-guerre-2027-01-02.md) — Ödön : lycée, Kolozsvár en 1906, greffier, 62e régiment, auditeur militaire, immeuble de la Földváry utca
 - [archives-voivodine-demande-brouillon-2027-01-02.md](docs/notes-recherche/archives-voivodine-demande-brouillon-2027-01-02.md) — demande en serbe et en français pour la naissance d'Ödön, **non envoyée**
-- [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915, Ödön et Mária en 1934, 1947 et 1951, divorce de Ferenc en 1951
+- [actes-notaries-famille-2027-01-02.md](docs/notes-recherche/actes-notaries-famille-2027-01-02.md) — testament de József Montág, Zsigmond en 1915 et sa succession de 1928, Ödön et Mária en 1934, 1947 et 1951, divorce de Ferenc en 1951
 - [zsigmond-kramer-annuaires-1896-1928.md](docs/notes-recherche/zsigmond-kramer-annuaires-1896-1928.md) — Zsigmond année par année dans les annuaires, et ses cinq homonymes
 - [isak-kramer-szeged-piste-2027-01-02.md](docs/notes-recherche/isak-kramer-szeged-piste-2027-01-02.md) — Isák = Krammer Izsák de Szeged : presque certain, sans acte qui nomme ses parents
 - [actes/archives-web/familysearch/Kramer_Regina_deces_1915-04-21_civil.md](actes/archives-web/familysearch/Kramer_Regina_deces_1915-04-21_civil.md) et [Levai_Margit_deces_1924-06-29_civil.md](actes/archives-web/familysearch/Levai_Margit_deces_1924-06-29_civil.md) — les deux dernières candidates au rôle de Regi, lues sur l'image : l'une écartée, l'autre renvoyée à Zenta
@@ -572,7 +593,8 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 - [arbre-bokor-elek-2026-05-02.md](docs/notes-recherche/arbre-bokor-elek-2026-05-02.md) — arbre Bokor/Elek (interprétation Bokor Panni invalidée)
 - [yad-vashem-pot-anna-bokor-2026-05-02.md](docs/notes-recherche/yad-vashem-pot-anna-bokor-2026-05-02.md) — pas de PoT pour Anna Bokor
 
-*Ferenc Majoros (novembre 2026)* :
+*Ferenc Majoros (novembre 2026, janvier 2027)* :
+- [ferenc-majoros-defection-suite-2027-01-02.md](docs/notes-recherche/ferenc-majoros-defection-suite-2027-01-02.md) — conférence de Tokyo, Düren en 1964, dossier « Medúza », liste de ce qui a été consulté
 - [ferenc-majoros-1948-1963-defection-2026-11-04.md](docs/notes-recherche/ferenc-majoros-1948-1963-defection-2026-11-04.md) — nyitottaktak.hu (ÁBTL), carrière aviation civile 1959-1963, défection Londres 1963
 - [abtl-demandes-ferenc-brouillons-2027-01-02.md](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md) — nouvelle loi hongroise sur les archives de la Sûreté de l'État, et brouillons des deux demandes
 
@@ -599,12 +621,12 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 
 ### 9.1. À vérifier sur pièce
 
-1. **Kramer × Beck** — ✓ mariage trouvé : Budapest VI., 29 mars 1898, n° 259 ([acte](actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)). Le registre de Komárom donne la mort de ses parents et, très probablement, sa naissance, le 13 août 1868 ([les Beck](actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md)). Restent le **mariage de Lipót et Mari** (vers 1850-1854 ; absent de Komárom, et de Dunaszerdahely jusqu'en janvier 1854) et le **décès d'Ármin Kramer** (entre mars 1898 et novembre 1920).
+1. **Kramer × Beck** — ✓ mariage trouvé : Budapest VI., 29 mars 1898, n° 259 ([acte](actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md)). Le registre de Komárom donne la mort de ses parents et, très probablement, sa naissance, le 13 août 1868 ([les Beck](actes/archives-web/familysearch/Beck_Rausnitz_de_Komarom_1854-1894.md)). Restent le **mariage de Lipót et Mari** (vers 1850-1854 ; absent de Komárom et des deux exemplaires de Dunaszerdahely, qui n'ont rien entre janvier 1854 et novembre 1856), le **mariage religieux de Sarolta** à Pest (printemps 1898, pas en ligne), seul espoir connu d'une date de naissance exacte, et le **décès d'Ármin Kramer** (entre mars 1898 et novembre 1920).
 2. **Acte de naissance d'Ödön** (« Eliás Montag »), Zenta, **3 avril 1884** : registre juif de Zenta, année 1884. Aucune copie en ligne. Écrire aux **Archives de Voïvodine, Novi Sad, fonds F.402** (doubles des registres, numérisés mais consultables sur place) : [demande prête en serbe et en français](docs/notes-recherche/archives-voivodine-demande-brouillon-2027-01-02.md), **non envoyée**. La date est établie ; l'acte donnerait l'âge, le métier et l'origine de ses parents.
 3. **Décret de magyarisation Montag → Majoros = 26 août 1905** ✓ identifié dans 5 journaux (*Független Magyarország, Magyarország, Pesti Napló, Pesti Hírlap, Az Ujság*) ; texte officiel **non trouvé** en ligne (*Belügyi Közlöny*, *Budapesti Közlöny*). À demander : le dossier de changement de nom de 1905 (MNL OL, ministère de l'Intérieur), qui peut contenir un extrait de naissance. Cf. §2.2.
-4. **Heiduska (Hajduska) Zsófia** — ✓ † 3.2.1933 ([note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Son père est prouvé par le [faire-part de 1912](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md). Restent : sa mère, son mariage vers 1883 et sa naissance vers 1860, absents des registres israélites de **Baja** (mariages 1881-1883, naissances 1858-1860, lus en entier), donc à chercher à Novi Sad (F.402 : Kula, Topolya, Újvidék, Zenta). Autre piste : le **dossier de succession de József**, Budapest Ve arrondissement, n° 1912. Pv. V. 569 (BFL).
+4. **Heiduska (Hajduska) Zsófia** — [◐ C · 4/5] † 3.2.1933 ([note](docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Son père est prouvé par le [faire-part de 1912](actes/archives-web/oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md) [✓ B · 5/5]. Restent : sa mère, son mariage vers 1883 et sa naissance vers 1860, absents des registres israélites de **Baja** (mariages 1881-1883, naissances 1858-1860, lus en entier), donc à chercher à Novi Sad (F.402 : Kula, Topolya, Újvidék, Zenta). Autre piste : le **dossier de succession de József**, Budapest Ve arrondissement, n° 1912. Pv. V. 569 (BFL).
 5. **Décès Maria Kramer ~1983** (Kormányhivatal BFKH + Chevra Kadisha Síp utca 12).
-6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza » O-8-016/3/2 et suivants) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md).
+6. **Ferenc Majoros, Varsovie 1948** — MNL OL fonds Külügyminisztérium ; nomination segédtitkár 6.8.1948 ✓ (§5) → dossier personnel Külügyminisztérium (MNL OL XIX-J-1). **Dossiers ÁBTL** (« Medúza », six volumes, surtout O-8-016/3, carton 26 ; légation de Tokyo O-8-167/1 ; émigration en Angleterre O-8-002/6 ; poste de Londres, série 3.2.6, O-8-41/II, carton 49) : deux demandes rédigées en hongrois, **non envoyées**, adaptées à la loi du 4 novembre 2026 : [brouillons](docs/notes-recherche/abtl-demandes-ferenc-brouillons-2027-01-02.md). **Arrivée en Allemagne** : fiche domiciliaire de 1963-1967 aux archives de la ville de Düren ([pistes](docs/notes-recherche/ferenc-majoros-defection-suite-2027-01-02.md)).
 7. **Branche belge** — **[✓ A · 5/5]** mariage Geelens × Parisis trouvé (Verviers, 24 août 1886) : Mathias Geelens et Marie Nokin sont bien les parents ([acte](actes/archives-web/familysearch/Geelens_Parisis_mariage_1886-08-24_Verviers.md)). Restent : les **décès de Mathieu Joseph Geelens et d'Eugénie Parisis** (vers 1933-1934) et de **Germaine** (1960), à demander à l'état civil ; le **mariage de Germaine et de Jurgis** (avant juillet 1919, lieu inconnu) ; le **dossier Léonore de Jean Joseph Parisis** (brevet n° 40367 ; base en panne le 2 janvier 2027).
 8. **Conversion du 25 novembre 1938** — registres de la paroisse luthérienne de la place Deák (certificats n° 1543-1544/1938) : parrains, lieu de naissance, et sort de Ferenc.
 9. **Service d'Ödön pendant la Première Guerre** — 62e régiment d'infanterie, puis auditeur militaire en avril 1916 [◐] ; restent les dates et le lieu du front. Certificat n° 3328/1936, Hadtörténelmi Levéltár (Budapest).
@@ -645,7 +667,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
        (Zenta, Bács-Bodrog) et les registres de Vienne.
 4. **Parents et fratrie de Kramer Ármin** (= Hermán) — Ujlak/Nyitraújlak/Veľké Zálužie. Le [mariage de 1863](actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md) le dit de **Sopornya**, et sa mère est très probablement [Gizella Weiss](actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md). Reste à trouver le nom de son père : il n'est ni aux décès juifs de Szered (années conservées), ni à ceux de Nyitra de 1856 à 1882. Le [recensement de 1828](docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md) donne trois candidats [? A · 1/5] : Philipp (Sárfő), Israel (Paczolaj) et Joachim Kramer (Vozokány). Cousinage avec les szinóbányai Kramer à écarter ou confirmer via les parents d'Ignácz Kramer 1789-1881. Autres Kramer de Nyitra, sans lien démontré : voir [docs/notes-recherche/cousinage-kramer-nyitra-2026-04-26.md](docs/notes-recherche/cousinage-kramer-nyitra-2026-04-26.md).
 5. **Demi-frère Gabor Majoros** — registre foncier Pozsonyi út 3, BFL, post-2041 (actes 90 ans).
-6. **Maryté Smolski (1890-1975 Kaunas)** — branche cousine lituanienne, descendance soviétique.
+6. **Marytė Smalstytė (1888 – Kaunas 1975 ?)** — son acte de naissance est trouvé (§ 4.1) ; restent son mariage et son décès. Et le **mariage de ses parents** (Smalstys × Gryžaitė, vers 1878-1879), dans une paroisse voisine de Kamajai.
 7. **Branche Komárom Kramer** — Lővinger Mórné née Kramer Júlia (1827-1909), faire-part OSZK [handle 154194](http://hdl.handle.net/20.500.12346/154194). Possible parente lointaine d'Ármin Kramer.
 8. **Marishka, visiteuse début années 1980 à Marbisous (Belgique)** — visite chez Michel Majoros avec Maria Kramer + Ferenc Majoros ; **2 photos archivées** (`docs/Maria Kramer Ferenc Marishka visite Michel vers 1980 jardin.jpg`, `docs/Maria Kramer avec petit-enfant vers 1980 interieur.jpg`). Photo intérieure datée **juin 1980** ; sur la photo de jardin, Yannick lui-même (3 ans, né 1977) à droite avec Ferenc. Marishka apparaît **âgée** (~75-85 ans). Identité **inconnue** — l'hypothèse antérieure « = Lea Kramer » est **invalidée** par la correction 25.4.2026 nuit (Lea n'est pas notre famille, cf. §3.6). **[?] Meilleure candidate : Mária Margit Lermer**, née à Budapest le 30 août 1907, fille de Róza et donc cousine germaine de Maria ; veuve en 1944, nommée Timár en 1953, elle aurait eu 72 ans en juin 1980 ([acte](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Restent possibles une fille de Júlia et de Frank Mór, ou du premier mariage de Sámuel. **À demander à Michel : « Timár » ou « Lermer » lui disent-ils quelque chose ?** Détails : [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md).
 9. **Inscription d'Ödön à Kolozsvár** (diplôme n° 913-1908/9) — entré à l'hiver **1906** [◐], § 2.2. Reste son dossier, qui donnerait sa naissance et l'état de son père :
