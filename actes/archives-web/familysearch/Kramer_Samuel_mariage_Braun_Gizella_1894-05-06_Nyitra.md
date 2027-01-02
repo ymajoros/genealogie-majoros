@@ -24,7 +24,7 @@
 1. **[✓] C'est la première femme de notre Sámuel**, né à Nyitraújlak le 13 février 1869, *divorcé* quand il épouse [Göttler Fanni en 1924](Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md).
 2. **[✓] Gizella est bien sa femme divorcée.** Son acte de décès (ci-dessous) la dit *elvált* (divorcée) de Krámer Sámuel, lui aussi *elvált*, et redonne ses parents.
 3. **[✓] Ármin vit encore en mai 1894** : il est témoin.
-4. **[?] Un mariage entre cousins ?** Gizella porte le nom de jeune fille de sa belle-mère. Ses deux parents s'appellent Braun, et l'autre témoin est un **Braun Vilmos**. Le même registre montre un Braun Vilmos, boutiquier de Nagymácséd, qui épouse à Ujlak une Braun d'Ujlak (Frida ?) le 13 juin 1888 (n° 25, image [`3:1:9398-9599-8X`](https://www.familysearch.org/ark:/61903/3:1:9398-9599-8X)). Il y avait donc des Braun à Ujlak et à **Nagymácséd** (Veľká Mača, près de Galánta), alliés entre eux. La famille de Jozefa vient peut-être de ce village. Aucun acte ne le dit encore.
+4. **[?] Un mariage entre cousins ?** Gizella porte le nom de jeune fille de sa belle-mère. Ses deux parents s'appellent Braun, et l'autre témoin est un **Braun Vilmos**. Le même registre montre un Braun Vilmos, boutiquier de Nagymácséd, qui épouse à Ujlak une Braun d'Ujlak (Frida ?) le 13 juin 1888 (n° 25, image [`3:1:9398-9599-8X`](https://www.familysearch.org/ark:/61903/3:1:9398-9599-8X)). Il y avait donc des Braun à Ujlak et à **Nagymácséd** (Veľká Mača, près de Galánta), alliés entre eux. La famille de Jozefa, elle, vient de **Sempte**, tout près ([les Braun de Sempte](Braun_de_Schintau_Sempte_1825-1893.md)) ; un Adolf Braun de Sempte, son frère probable, se marie à Mácséd en 1866. Un cousinage reste possible, mais aucun acte ne le dit.
 
 ## Gizella Braun, morte le 7 mai 1926
 
@@ -72,4 +72,4 @@ Le père, **Kramer Samu**, israélite, 36 ans, est ***főpincér*** (chef de sal
 - **Décès de Sámuel** : après février 1938. Il aurait eu 75 ans en 1944.
 - **Naissances de Vilma et de Gyula**, vers 1896 et 1899 : lieu inconnu. L'acte dirait où vivait la famille entre Budapest et Nyitra.
 - **Sort de László** après 1935 : inconnu. Il avait 34 ans en 1944.
-- **Registres juifs de Nagymácséd ou de Galánta** : ils diraient si Jozefa vient de là, et si Sámuel et Gizella étaient cousins.
+- **Parents de Jakab Braun**, de Nagymácséd : s'il était fils de Salamon Braun de Sempte, Sámuel et Gizella étaient cousins germains. Les registres de Galánta, lus le 2 janvier 2027, ne montrent pas cette famille ; ceux de Szered couvrent mieux Mácséd.

@@ -1,6 +1,8 @@
 # Recherche FS : mariage Ármin × Brunn Jozefa + parents d'Ármin (26.4.2026 soir)
 
 > **2 janvier 2027** : les registres de mariages de Nyitra se lisent en ligne ([inventaire](fs-catalogue-zidovske-zaznamy-nitra-2026-04-26.md)). Le mariage d'Ármin et de Jozefa n'est pas à celui de la ville, lu de 1859 à février 1866.
+>
+> ✅ **Trouvé le même jour** : [23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md). Il était dans l'index, mais sous « Herrman Kramer » et « **Pepi** Braun », et dans la collection 1554443, pas dans la 1857881. Chercher « Josefine » à Nyitra ne pouvait pas le donner.
 
 ## Méthode
 

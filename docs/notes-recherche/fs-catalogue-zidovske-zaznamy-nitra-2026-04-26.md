@@ -4,7 +4,13 @@
 >
 > **Mariages de Nyitra, film 4542027** : images 400-423 (1882-1885) et 563-633 (1886-1904), lues en entier. Trouvés : [Netti en 1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) et [Sámuel en 1894](../../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Aucun mariage de Regi, de Zsigmond, de Sali, de Júlia, d'Isák ou d'Adolf.
 >
-> **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320.
+> **Décès de Nyitra, film 4542028** : images 20-317 (1886-1903), puis un volume de 1856-1875 à partir de l'image 320. Les décès de 1886 à juin 1903 sont lus en entier : Ármin n'y est pas, ni les parents de Jozefa.
+>
+> **Le mariage d'Ármin et de Jozefa n'était pas à Nyitra** : [23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
+>
+> **La collection 1554443 est en partie indexée.** Ses registres de Szered, de Vágsellye et de Komárom se cherchent par nom, en filtrant par numéro de film. L'index reste très incomplet : les deux décès Beck de Komárom n'y sont pas.
+>
+> **Recensement des Juifs de 1848** : les comitats de Nyitra et de Pozsony manquent sur FamilySearch. Celui de Komárom y est (film 007953482), sans Lipót Beck.
 >
 > **Villages** : film 4542025, images 512-771 (naissances 1850-1871, mariages 1852-1871) ; film 4542026, images 4 et suivantes (Lefantovce, Chyndice, Klasov, Čeľadice…).
 

@@ -3,6 +3,8 @@
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). **László n'est pas un fils d'Ármin** mais son petit-fils (fils de Zsigmond). Fils attestés d'Ármin à Ujlak : Sigmund, Isák, Adolf. Les naissances d'avant 1850 ne sont pas numérisées sur FamilySearch ; les mariages 1851-1885 n'existent que sur film (DGS 4542027). Krammer Juliánna n'est probablement pas de la famille.
 
 > ✅ **2 janvier 2027.** Côté Jozefa, une génération de plus : ses parents sont **Braun Sámuel et Porész Juliánna** ([acte de décès de 1925](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)). Les parents d'Ármin restent inconnus.
+>
+> ✅ **Même jour, suite** : le mariage est trouvé ([23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)). Ármin, né vers 1837, venait de **Sopornya** ; sa mère est très probablement [Gizella Weiss](../../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md), née vers 1795 à Pereszlény. Les Kramer d'Ármin sont donc de la région de Szered, et rien ne les relie aux *szinóbányai Kramer* de Pest.
 
 **Question initiale** : peut-on remonter plus haut que **Krámer Ármin** (notre arrière-arrière-grand-père, ~1840-1900, mari de Brunn Jozefa) ? Existe-t-il un cousinage avéré avec les *szinóbányai Kramer* (anoblis 1906, blason armorié) ?
 

@@ -28,14 +28,15 @@
 1. **[✓] Les parents de Jozefa : Braun Sámuel et Porész Juliánna**, tous deux morts avant le 11 novembre 1925. C'est une génération de plus, et la première fois que nous remontons au-dessus du couple Ármin × Jozefa.
 2. **[✓] C'est bien notre Jozefa.** La déclarante signe « Perlhefterné » : c'est sa fille Róza (Sali), [remariée en 1920 à Perlhäfter Fábián](Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md). La date et l'âge sont ceux de la tombe de Kozma utca (40/66/20).
 3. **Braun, et non Brunn.** L'acte écrit Braun, comme les sept naissances d'Ujlak et les actes de mariage de ses enfants. « Brunn » ne vient que de notre lecture de l'[acte de décès de Zsigmond](Kramer_Zsigmond_dec_1928_civil.md).
-4. **Née vers 1840**, d'après l'âge déclaré. L'acte ne dit pas où.
+4. **Née vers 1840**, d'après l'âge déclaré. L'acte ne dit pas où ; son [mariage de 1863](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md) la dit de **Sempte** (Schintau).
 
 ## Ce qui reste incertain
 
-- **[?] Le nom « Porész ».** Il est lisible, mais rare. Ce peut être une déformation de *Porges* ou *Porgesz*, nom juif attesté dans les registres slovaques. Les recherches dans l'index avec ces deux formes n'ont donné aucune Juliánna mariée à un Braun Sámuel.
-- **[?] Les prénoms.** Sámuel (né en 1869) et Júlia (née en 1877) portent ceux de ces grands-parents. Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort : Braun Sámuel serait alors mort avant 1869 et Juliánna avant 1877. Simple indice.
+- **[?] Le nom « Porész ».** Il est lisible, mais rare. Ce peut être une déformation de *Porges* ou *Porgesz*, nom juif attesté dans les registres slovaques. Les recherches dans l'index avec ces deux formes n'ont donné aucune Juliánna mariée à un Braun Sámuel. Le nom ne se trouve pas non plus dans les registres de Galánta, lus page à page.
+- **[◐] « Sámuel » serait Salamon.** À Sempte, le couple s'appelle **Salamon et Julie Braun**. Voir [les Braun de Sempte](Braun_de_Schintau_Sempte_1825-1893.md).
+- **[?] Les prénoms.** Sámuel (né en 1869) et Júlia (née en 1877) portent ceux de ces grands-parents. Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort : Braun Sámuel serait alors mort avant 1869 et Juliánna avant 1877. Or Salamon Braun meurt en 1861 et Julie en décembre 1873.
 
 ## Piste
 
-- Le **mariage d'Ármin et de Jozefa**, avant mai 1865, dirait d'où elle vient. Il n'est pas au registre juif de la ville de Nyitra, lu de 1859 à février 1866. Il a sans doute été célébré dans la communauté de la mariée.
-- **[?] Nagymácséd** (Veľká Mača, près de Galánta) : son fils Sámuel y a pris femme, une [Braun Gizella](Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md), et d'autres Braun de ce village se marient à Ujlak en 1888 et 1893. La famille de Jozefa vient peut-être de là.
+- ✅ Le **mariage d'Ármin et de Jozefa** est trouvé : [23 novembre 1863, à Sempte](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
+- ~~Nagymácséd~~ : nous pensions que sa famille en venait, parce que son fils Sámuel y a pris femme, une [Braun Gizella](Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Elle vient de Sempte, à une dizaine de kilomètres.

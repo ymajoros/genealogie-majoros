@@ -1,6 +1,8 @@
 # Famille Kramer Ármin × Brunn (Braun) Jozefa — découverte 25 avril 2026 (nuit)
 
 > ✅ **2 janvier 2027 : les parents de Jozefa sont connus.** Son [acte de décès](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) (Budapest IX., 10 novembre 1925, n° 3651) nomme **Braun Sámuel** et **Porész Juliánna**, et la dit née Braun.
+>
+> ✅ **Même jour : leur mariage est trouvé** [◐ presque certain], le **23 novembre 1863 à Sempte** (Schintau), registre juif de Szered ([acte](../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)). Ármin venait de **Sopornya**, Jozefa de **Sempte**. Leurs parents probables : [Salamon et Julie Braun](../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) d'un côté, la veuve [Gizella Kramer, née Weiss](../actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md), de l'autre.
 
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](notes-recherche/relecture-sources-primaires-2027-01-01.md)). La filiation Ármin × Brunn Jozefa est confirmée par les sept actes de naissance d'Ujlak. En revanche, l'idée d'un **second mariage d'Ármin avec Beck Nina**, présentée plus bas comme « hypothèse retenue », est **peu probable** : elle supposait Jozefa morte avant 1901, or l'[acte de mariage de son fils Sámuel](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) ne la dit pas *néhai* en octobre 1924, et elle est morte le 10 novembre 1925 et fut inhumée comme « Kramer Árminné ». Beck Nina (Pécs, 1901) et Beck Nanetta (mère de Juliánna, 1896) sont plus vraisemblablement liées à un ou des homonymes.
 
@@ -34,7 +36,7 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 | Enfant | Naissance | Décès | Conjoint | ARK FS de l'acte |
 |---|---|---|---|---|
-| **Kramer Netti** | **7.5.1865, Ujlak** | **[◐]** 27 févr. 1924, Budapest | **Altmann Hermann (Ármin)** (17 déc. 1891, Ujlak, n° 36, [acte lu](../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md)) | [6XXD-3F1Y](https://www.familysearch.org/ark:/61903/1:1:6XXD-3F1Y) (naissance) |
+| **Kramer Netti** | **7.5.1865, Ujlak** | 27 févr. 1924, Budapest IX., n° 1009 ([acte lu](../actes/archives-web/familysearch/Kramer_Netti_Anna_deces_1924-02-27_civil.md)) | **Altmann Hermann (Ármin)** (17 déc. 1891, Ujlak, n° 36, [acte lu](../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md)) | [6XXD-3F1Y](https://www.familysearch.org/ark:/61903/1:1:6XXD-3F1Y) (naissance) |
 | **Kramer Sámuel** | **13.2.1869, Nyitraújlak** | ? | 1) **Braun Gizella** (6 mai 1894, Nyitra, n° 14, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md)), 6 enfants connus, divorcés ; 2) Göttler Fanni (5 oct 1924, Budapest, n° 1365, [acte lu](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md)) | [6YLX-X9RQ](https://www.familysearch.org/ark:/61903/1:1:6YLX-X9RQ) |
 | **Kramer Rozália / Róza** (= **Sali**) | **15.7.1873, Ujlak** | 20 déc 1933 Budapest, n° 2349 ([acte lu](../actes/archives-web/familysearch/Kramer_Roza_deces_1933-12-20_civil.md)) | 1) **Lermer Salamon** (5 janv 1898, Budapest VII., n° 10, [acte lu](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)), 9 enfants ; 2) veuve, Perlhäfter Fábián (3 nov 1920, Budapest, n° 1674, [acte lu](../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md)) | [6CTK-GDR4](https://www.familysearch.org/ark:/61903/1:1:6CTK-GDR4) (mariage), [6ZZM-DPNL](https://www.familysearch.org/ark:/61903/1:1:6ZZM-DPNL) (décès) |
 | **Kramer Júlia** | 1.1.1877, Ujlak | 21 oct 1962 Budapest, n° 1211 ([acte lu](../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md)) | Frank Mór (Budapest, 1900) | [6V1G-7KX8](https://www.familysearch.org/ark:/61903/1:1:6V1G-7KX8) |
@@ -58,12 +60,13 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 ## Conséquence sur la branche Beck
 
-La filiation maternelle de Zsigmond passe désormais par **Brunn Jozefa**, fille de **Braun Sámuel** et de **Porész Juliánna** ([acte de 1925](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)). Son lieu d'origine et sa fratrie restent inconnus.
+La filiation maternelle de Zsigmond passe désormais par **Brunn Jozefa**, fille de **Braun Sámuel** et de **Porész Juliánna** ([acte de 1925](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)). Elle venait de **Sempte**, et avait très probablement [quatre frères et sœurs](../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md).
 
 Recherches ouvertes :
 - ✅ Acte de décès de **Jozefa** : trouvé le 2 janvier 2027 (10 novembre 1925)
-- Acte de mariage **Kramer Ármin × Brunn Jozefa** (probablement 1860s-1870s, avant Zsigmond 1872)
-- Origines géographiques de la famille Brunn (Nyitra ? Komárom ? Budapest ?)
+- ✅ Acte de mariage **Kramer Ármin × Braun Jozefa** : [23 novembre 1863, Sempte](../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)
+- ✅ Origine des Braun : Sempte (Šintava), en face de Szered
+- Père d'Ármin : un Kramer de Sopornya, mort avant décembre 1882
 
 ## Recoupement avec souvenirs familiaux
 
