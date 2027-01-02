@@ -60,3 +60,13 @@ Une date de décès fixée par jugement au 15 août 1944, pour un homme juif de 
 
 - Index FS [`1:1:6Z9M-2633`](https://www.familysearch.org/ark:/61903/1:1:6Z9M-2633) (Hungary Civil Registration 1895-1980)
 - PDF archivé : `Lichtblau_Ferenc_Muller_Szerena_mariage_1928-11-25_Budapest.pdf`
+
+## Sources et certitude
+
+[Barème](../../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Noté le 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Krammer Róza, femme de Lichtblau Jakab, est une sœur d'Ármin | état civil, Budapest VI., décès 1925, n° 1655, lu sur l'image | A | **0/5** | l'acte nomme d'autres parents : Krammer Farkas et Berger Cecília |
+| Lichtblau Ferenc est le fils de Lichtblau Jakab et de Krámer Rozália | mariage de 1928, n° 1467, lu sur l'image | A | **5/5** | acte direct |
+| Lichtblau Ferenc est mort le 15.8.1944 | mention de 1953 en marge du même acte | A | **2/5** pour le jour, **4/5** pour l'année | date fixée par un jugement de déclaration de mort, pas par un témoin du décès |

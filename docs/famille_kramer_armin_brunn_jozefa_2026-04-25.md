@@ -145,3 +145,19 @@ Le manuscrit du registre Halottak 1928 (jan), entry 785, a sur la colonne « sz�
 5. Jozefa — given name mère
 
 Lecture cohérente : père **néhai Kramer Ármin**, mère **Brunn Jozefa**.
+
+## Sources et certitude
+
+Les sections plus haut gardent des hypothèses d'avril 2026. **Ce tableau fait foi.**
+
+[Barème](SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Noté le 2 janvier 2027.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ármin Kramer et Jozefa Braun sont les parents de Zsigmond | [naissance de 1871](../actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md), [mariage de 1898](../actes/archives-web/familysearch/Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md), décès de 1928 ; images lues | A | **5/5** | trois actes concordent |
+| Herman(n), à Ujlak, et Ármin sont le même homme | les mêmes actes : même épouse, mêmes enfants | A | **5/5** | Zsigmond a la même date et le même lieu de naissance sous les deux prénoms du père |
+| Netti, Sámuel, Róza (Sali) et Júlia sont leurs enfants | actes de mariage et de décès listés plus haut, lus sur l'image | A | **5/5** | chaque acte nomme les deux parents |
+| Ármin et Jozefa se marient le 23.11.1863 à Sempte | [registre de Szered, n° 16](../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md) | A | **4/5** | noms, âges et dates concordent ; l'acte ne nomme pas les parents |
+| Jozefa est la fille de Salamon (ou Sámuel) et de Julie Braun, de Sempte | [décès de 1925](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md), [les Braun de Sempte](../actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md) | A | **3/5** | les prénoms du père diffèrent ; aucun acte ne relie directement Jozefa au couple |
+| Beck Nina fut la seconde épouse de notre Ármin | [faire-part de Pécs, 1901](../actes/archives-web/oszk-gyaszjelentesek/Stern_Jozsefne_Beck_Gizella_1901.md) | B | **0/5** pour un remariage de veuf | Jozefa vivait encore en 1898 et en 1924, et meurt en 1925 sous le nom de « Kramer Árminné » |
+| Krammer Juliánna (1896) est une demi-sœur de Zsigmond | index FamilySearch `6JB3-SJ3R`, image non lue | C | **1/5** | seul le nom du père se ressemble ; un homonyme l'explique mieux |

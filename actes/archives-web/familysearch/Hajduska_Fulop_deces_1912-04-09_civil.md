@@ -31,6 +31,12 @@ Le faire-part donne 75 ans révolus et le 10 avril à 1 heure du matin ; l'acte,
 
 ![Acte 684](../../Hajduska_Berta_deces_1949-07-26_Budapest_XIV_acte684.jpg)
 
-## Et sa mère ?
+## Ses parents
+
+**Benő, son père [✓ A · 5/5].** L'[acte de son frère Mór](Hajduska_Mor_deces_1910-03-26_civil.md), mort en 1910 à la même adresse, nomme aussi Hajduska Benő. Ce Benő est probablement le **Benjamin Hajduska** recensé à Topolya en 1828 **[◐ A · 3/5]** ([note](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
+
+**Sári Scheffer, sa mère [◐ A · 3/5].** L'acte de Mór nomme une autre femme, Katalin Fischer. Ce serait la première épouse de Benő.
+
+## Et la mère de Zsófia ?
 
 **Beer Jozefa [◐].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa. Le faire-part ne nomme pas les mères.

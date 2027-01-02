@@ -21,6 +21,17 @@ Les grands-parents maternels de Germaine Geelens.
 
 ## Ce que l'acte établit
 
-1. **[✓] Les quatre parents des époux**, tous vivants et présents.
-2. **[✓] Jean Joseph Parisis était chevalier de la Légion d'honneur.** Son [histoire](Parisis_Gustin_Thimister_Verviers_1819-1862.md) a une fiche à part.
-3. **[✓] La date donnée par Geneanet est juste** : le 29 août, acte n° 161.
+1. **[✓ A · 5/5] Les quatre parents des époux**, tous vivants et présents.
+2. **[✓ A · 5/5] Jean Joseph Parisis était chevalier de la Légion d'honneur.** Son [histoire](Parisis_Gustin_Thimister_Verviers_1819-1862.md) a une fiche à part.
+3. **[✓ A · 5/5] La date donnée par Geneanet est juste** : le 29 août, acte n° 161.
+
+## Sources et certitude
+
+[Barème](../../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5. Les liens vers les images sont plus haut.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Donné Parisis épouse Marie Catherine Stembert le 29.8.1850 | mariage n° 161 de 1850 | A | **5/5** | acte direct, lu sur l'image |
+| Ses parents à lui sont Jean Joseph Parisis et Anne Barbe Gustin | le même acte ; sa naissance de 1821 | A | **5/5** | ils sont présents, et deux actes concordent |
+| Ses parents à elle sont Mathieu Joseph Stembert et Marie Jeanne Francotte | le même acte ; sa naissance de 1825 | A | **5/5** | ils sont présents, et deux actes concordent |
+| Jean Joseph Parisis est chevalier de la Légion d'honneur | le même acte ; décès de 1862 | A | **5/5** | l'acte le dit en sa présence, et un second le confirme |

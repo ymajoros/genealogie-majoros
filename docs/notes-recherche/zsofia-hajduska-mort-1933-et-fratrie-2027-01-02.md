@@ -41,7 +41,7 @@ Trois indices, trouvés avant lui, disent la même chose :
 
 **Cilli à Szabadka [◐]** : en septembre 1905, Baron Sárika, de Szabadka, se fiance à Keller Ferenc, commerçant de Budapest (*Bácskai Hírlap* et *Bácsmegyei Napló*, 19.9.1905, extraits).
 
-**La génération du père [✓]** : le même faire-part nomme la sœur aînée de Fülöp, **Katalin**, veuve Rosenberg, et sa belle-sœur **Pollatsek Jetti**, veuve de **Hajduska Mór**, très probablement leur frère **[◐]**.
+**La génération du père [✓]** : le même faire-part nomme la sœur aînée de Fülöp, **Katalin**, veuve Rosenberg, et sa belle-sœur **Pollatsek Jetti**, veuve de **Hajduska Mór**. **Mór est leur frère [◐ A · 4/5]** : son [acte de décès](../../actes/archives-web/familysearch/Hajduska_Mor_deces_1910-03-26_civil.md) (Baja, 26 mars 1910, 86 ans) donne le même père, Benő, et la même adresse. Sa mère est une autre femme, **Fischer Katalin** : Benő s'est sans doute marié deux fois.
 
 ## Son père : Hajduska Fülöp, marchand de grains à Baja [✓]
 
@@ -62,6 +62,8 @@ Les actes de Berta et d'Arthur nomment tous deux **Hajduska Fülöp**. Son propr
 **Sa mère : Beer Jozefa [◐].** L'arbre attribue les cinq enfants à Leonóra Weinberger. Mais l'acte de Berta, 90 ans en juillet 1949, donc née vers 1859, nomme **Beer Jozefa**. Seul celui d'Arthur, né vers 1875, nomme Weinberger Nóra. Zsófia, née vers 1860, est donc probablement du premier lit. Le faire-part de 1912 ne nomme pas les mères.
 
 **Avant Baja : Kula, puis Újvidék ? [?]** Un Hajduska Fülöp est marchand à Kula en mai 1870 (*Budapesti Közlöny*, 18.6.1870). Un autre article dit « d'Újvidék » un Hajduska Fülöp de passage à Baja en novembre 1901. Schattelesz Fülöp, le gendre, vendait de la farine à Újvidék (registre du commerce, 1902), et plusieurs Schattelesz sont nés à Kula. Rien ne prouve encore que ce soit le même Fülöp.
+
+**Plus tôt encore : Topolya ? [◐ A · 3/5]** Au recensement de 1828, un **Benjamin Hajduska**, le seul de ce prénom que nous ayons repéré, tient un foyer juif à Topolya, au nord de Kula. C'est probablement Benő, le père de Fülöp ([note](recensement-1828-montag-hajduska-2027-01-02.md)).
 
 **À ne pas confondre** avec Hajduska Fülöp de **Péterréve** (Petrovoselo), près de Zenta : il est marié à Jusztic Regina au moins de 1876 à 1897 (actes des notaires de Zenta), et c'est sans doute lui qui meurt à Zombor en juillet 1914, à 93 ans (*Egyenlőség*, 26.7.1914). Un troisième, mari de Basch Sarolta, est enterré à Budapest.
 
