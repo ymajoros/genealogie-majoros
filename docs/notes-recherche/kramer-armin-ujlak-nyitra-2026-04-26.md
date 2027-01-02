@@ -23,7 +23,7 @@ L'index FS « Hungary, Jewish Vital Records Index, 1800-1945 » (collection **18
 
 ### 1. Notre famille — confirmée par recoupement
 
-- ⭐ **Mère = Braun Josefine** ↔ notre **Brunn Jozefa** (b 1840, †10.11.1925 Bp Kozma) — variante de transcription Josefine/Jozefa, et Brunn/Braun déjà documentée dans 4 actes FS Hungary CR (Zsigmond, Júlia, Sámuel, Róza)
+- ⭐ **Mère = Braun Josefine** ↔ notre **Brunn Jozefa** (b 1840, †10.11.1925 Bp, fille de [Braun Sámuel et Porész Juliánna](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)) — variante de transcription Josefine/Jozefa, et Brunn/Braun déjà documentée dans 4 actes FS Hungary CR (Zsigmond, Júlia, Sámuel, Róza)
 - ⭐ **Père = Kramer Herman** = notre **Krámer Ármin**. *Hermann* est l'équivalent germanique-yiddish standard de *Ármin* en milieu juif hongrois. La forme « Kramer Herman » figure dans l'index FS comme nom du père d'enfants nés à Ujlak/Nyitra.
 - ⭐ **Lieu = Ujlak, Nyitra** (NW Hongrie historique, aujourd'hui Slovaquie) — cohérent avec l'hypothèse antérieure d'origine NW Hongrie pour notre Ármin.
 

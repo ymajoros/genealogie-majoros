@@ -55,7 +55,7 @@ Le registre de naissance de Nyitra (24.12.1871) l'appelle **Hermán Kramer**, bo
 
 ### 2.3. Grands-parents maternels
 
-**Inconnus.** Beck János × Stein Rozália (Pécs), retenus en avril 2026, n'ont aucun lien établi avec nous.
+**[✓ source primaire image]** **Braun Sámuel et Porész Juliánna**, nommés par l'[acte de décès de Jozefa](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) (Budapest IX., 10 novembre 1925, n° 3651), tous deux morts avant elle. Beck János × Stein Rozália (Pécs), retenus en avril 2026, n'ont aucun lien établi avec nous.
 
 ## 3. Famille Beck (côté Sarolta — épouse de Zsigmond Kramer)
 

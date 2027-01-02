@@ -1,5 +1,7 @@
 # Famille Kramer Ármin × Brunn (Braun) Jozefa — découverte 25 avril 2026 (nuit)
 
+> ✅ **2 janvier 2027 : les parents de Jozefa sont connus.** Son [acte de décès](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) (Budapest IX., 10 novembre 1925, n° 3651) nomme **Braun Sámuel** et **Porész Juliánna**, et la dit née Braun.
+
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](notes-recherche/relecture-sources-primaires-2027-01-01.md)). La filiation Ármin × Brunn Jozefa est confirmée par les sept actes de naissance d'Ujlak. En revanche, l'idée d'un **second mariage d'Ármin avec Beck Nina**, présentée plus bas comme « hypothèse retenue », est **peu probable** : elle supposait Jozefa morte avant 1901, or l'[acte de mariage de son fils Sámuel](../actes/archives-web/familysearch/Kramer_Samuel_mariage_Gottler_1924-10-05_civil.md) ne la dit pas *néhai* en octobre 1924, et elle est morte le 10 novembre 1925 et fut inhumée comme « Kramer Árminné ». Beck Nina (Pécs, 1901) et Beck Nanetta (mère de Juliánna, 1896) sont plus vraisemblablement liées à un ou des homonymes.
 
 ## Découverte centrale
@@ -55,10 +57,10 @@ La recherche `surname=Braun, given=Jozefa, spouseSurname=Kramer, spouseGiven=Ár
 
 ## Conséquence sur la branche Beck
 
-La filiation maternelle de Zsigmond passe désormais par **Brunn Jozefa**, dont nous ne connaissons rien encore (lieu d'origine, parents, fratrie).
+La filiation maternelle de Zsigmond passe désormais par **Brunn Jozefa**, fille de **Braun Sámuel** et de **Porész Juliánna** ([acte de 1925](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md)). Son lieu d'origine et sa fratrie restent inconnus.
 
 Recherches ouvertes :
-- Acte de décès de **Brunn Jozefa** (probablement antérieur à 1928 puisque seul Kramer Ármin est dit « néhai » mais pas elle dans l'acte 785 — hmm, à vérifier)
+- ✅ Acte de décès de **Jozefa** : trouvé le 2 janvier 2027 (10 novembre 1925)
 - Acte de mariage **Kramer Ármin × Brunn Jozefa** (probablement 1860s-1870s, avant Zsigmond 1872)
 - Origines géographiques de la famille Brunn (Nyitra ? Komárom ? Budapest ?)
 
@@ -108,7 +110,7 @@ Mettre à jour `docs/famille_kramer_zsigmond_arbre_2026-04-25.md` (annexe princi
 - **Cimetière : Kozmatur** (= Kozma utcai izraelita temető)
 - ARK : `Q2WB-LX1R`
 
-→ Cohérent avec la lignée : si vraiment notre Brunn Jozefa, elle est née ~1840 et décédée 1925 Kozma utca. Inhumée au **même cimetière** que son fils Zsigmond (1928) et sa belle-fille Sarolta (1937).
+→ **Confirmé** par l'[acte de décès](../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) : même date (10 novembre 1925), même âge, et la déclarante est sa fille Róza. Inhumée au **même cimetière** que son fils Zsigmond (1928) et sa belle-fille Sarolta (1937).
 
 ### Lead alternatif Beck Nanetta (= Nina ?)
 

@@ -67,9 +67,9 @@ Krämer Izsák du couple × Hoffmann Mindel est **probablement un autre couple**
 
 ### Conclusion
 
-Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattachement de Krámer Rozália à notre famille reste non démontré**. La co-localisation funéraire (Kozma 40/66/34 vs Brunn Jozefa 40/66/20 à 12 jours d'intervalle nov. 1925) reste **le seul indice fort** d'un lien familial — pas une preuve.
+Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattachement de Krámer Rozália à notre famille reste non démontré**. La co-localisation funéraire (Kozma 40/66/34 vs Brunn Jozefa 40/66/20 à 12 jours d'intervalle nov. 1925) était le seul indice. **Il tombe le 2 janvier 2027** : la rangée s'est remplie dans l'ordre des décès, et les tombes voisines sont à des familles sans rapport ([relevé](cimetiere_kozma_famille_kramer_2026-04-25.md)).
 
-→ **À ne plus présenter comme « probable sœur d'Ármin »**. Présenter plutôt comme « possible parente de Brunn Jozefa via signature funéraire ».
+→ **À ne plus présenter comme « probable sœur d'Ármin »**. ~~Présenter plutôt comme « possible parente de Brunn Jozefa via signature funéraire ».~~ Aucun lien connu.
 
 ## Récapitulatif corrigé du devenir des 7 enfants Krámer Ujlak
 

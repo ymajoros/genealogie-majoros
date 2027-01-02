@@ -21,7 +21,9 @@ API découverte : `/wp-admin/admin-ajax.php?action=db_call&oper=search` (Angular
 |---|---|---|---|---|---|
 | **Kramer Árminné Braun Jozefin** | **1840** | **10 novembre 1925** | **85** | 91876 | parc. 40 / sor. 66 / sir. 20 |
 
-**Date de décès précise** : **10 novembre 1925**. Tombe individuelle (Kramer Ármin n'est PAS à côté).
+**Date de décès précise** : **10 novembre 1925**, confirmée par l'[acte civil](../../actes/archives-web/familysearch/Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md). Tombe individuelle (Kramer Ármin n'est PAS à côté).
+
+**Voisines de rangée : aucun sens familial.** Relevé du 2 janvier 2027 dans la base, sur une douzaine de noms courants et l'année 1925. Dans la rangée 40/66, les tombes suivent l'ordre des décès : 11 (28 octobre), 18 (7 novembre), **20 (Jozefa, le 10)**, 21 (le 11), 23 (le 13), 28 (le 19), 29 (le 20), **34 (Lichtblau Jakabné Krámer Róza, le 22)**, 35 (le 22), 37 (le 25), 46 (le 29), 49 et 50 (3 décembre), 54 (5 décembre).
 
 ### Frank Mórné Kramer Julia (sœur de Zsigmond) — tombe individuelle
 
