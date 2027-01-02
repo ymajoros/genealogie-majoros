@@ -17,7 +17,7 @@ FamilySearch : index [`1:1:HTN9-BGW2`](https://www.familysearch.org/ark:/61903/1
 
 ![Acte 2144](../../Montag_Jozsef_deces_1912-08-03_Budapest_VIII_acte2144.jpg)
 
-*Capture d'écran agrandie, à remplacer par le fichier complet de FamilySearch.*
+*Page complète, p. 358 (348 barré) ; c'est le 2ᵉ acte.* **Second exemplaire recopié** (*Halotti anyakönyvi másodpéldány*), sur un formulaire imprimé en **1947**. L'officier signe *s. k.* : sa signature est recopiée.
 
 ## Pourquoi c'est lui
 
@@ -33,7 +33,7 @@ Les huit mentions d'annuaires ont été relues **sur l'image** le 2 janvier 2027
 
 ## Pourquoi l'acte se trompe sans doute
 
-L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament la dit **sa femme**, et l'acte de mariage de décembre 1918 la cite **sans *néhai***, alors qu'il l'écrit pour József : elle vivait encore. L'hôpital, sans la famille, a probablement interverti les deux femmes.
+L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament la dit **sa femme**, et l'acte de mariage de décembre 1918 la cite **sans *néhai***, alors qu'il l'écrit pour József : elle vivait encore. L'hôpital, sans la famille, a probablement interverti les deux femmes. L'erreur peut aussi venir du copiste, 35 ans plus tard ou davantage : nous n'avons que le second exemplaire.
 
 **[✓] Confirmé le 2 janvier 2027** : « Montag Józsefné Hajduska Zsófia » est morte à Budapest le **3 février 1933** ([note](../../../docs/notes-recherche/zsofia-hajduska-mort-1933-et-fratrie-2027-01-02.md)). Elle était bien sa femme, et elle lui a survécu.
 
@@ -41,7 +41,7 @@ L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament l
 
 **Plus haut ?** Deux foyers Montag juifs vivent à Zenta en 1828, ceux de **Josephus** et de **Franciscus**. L'un d'eux est peut-être le père de Lajos **[? A · 2/5]** ([recensement de 1828](../../../docs/notes-recherche/recensement-1828-montag-hajduska-2027-01-02.md)).
 
-**Ce qui trancherait** : l'acte de mariage de József et Zsófia (Zenta ou environs, vers 1883), la naissance de József (vers 1861), ou son dossier de succession (Budapest, Ve arrondissement, n° 1912. Pv. V. 569).
+**Ce qui trancherait** : le premier exemplaire de l'acte n° 2144, qui dirait si l'erreur date de 1912 ou de la recopie, l'acte de mariage de József et Zsófia (Zenta ou environs, vers 1883), la naissance de József (vers 1861), ou son dossier de succession (Budapest, Ve arrondissement, n° 1912. Pv. V. 569).
 
 ## Sources et certitude
 
@@ -53,5 +53,5 @@ L'acte dit Hajduska Zsófia mère de József, et déjà morte. Or le testament l
 | C'est le père d'Ödön | testament de 1900 et son ordonnance de 1912 | A | **5/5** | un tribunal dit le testateur mort ce jour-là à Budapest |
 | Il vivait à Budapest avec Ödön en 1911 et 1912 | annuaires de 1911 et 1912, lus sur l'image | B | **4/5** | même adresse deux années de suite ; le lien de famille vient du testament |
 | Zsófia Hajduska est sa femme, et non sa mère | testament de 1900 ; mariage d'Ödön, 1918 | A | **5/5** | József la nomme « ma femme » ; elle vit encore en 1918 |
-| Son père est Lajos Montag | le même acte de décès | A | **3/5** | un seul acte, sur avis écrit de l'hôpital, avec une erreur sûre sur la mère |
+| Son père est Lajos Montag | le même acte de décès | A | **3/5** | un seul acte, sur avis écrit de l'hôpital et recopié en 1947 ou après, avec une erreur sûre sur la mère |
 | Sa mère est Róza Klein | le même acte de décès, corrigé | A | **3/5** | l'acte la dit épouse ; c'est nous qui supposons l'inversion |
