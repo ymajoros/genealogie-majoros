@@ -21,128 +21,130 @@ meta:
     - {tete: gueur-lucien-1922, nom: Gueur et Pillorget}
     - {tete: francois-janine-1925, nom: François et Delacharlerie}
 
+# « position » : latitude et longitude, pour les cartes. « position_probable » : le village est sans doute celui-là.
+# Un lieu qu'on ne sait pas situer s'écrit sans position : « Ujfalu: Ujfalu (comitat de Nyitra), Slovaquie ».
 lieux:
   # --- Hongrie ---
-  Budapest: Budapest, Hongrie
-  Baja: Baja, Hongrie
-  Eger: Eger, Hongrie
-  Erzsébetfalva: Erzsébetfalva (aujourd'hui Budapest XX.), Hongrie
-  Heves: Heves, Hongrie
-  Kaposvár: Kaposvár, Hongrie
-  Pestszenterzsébet: Pestszenterzsébet (aujourd'hui Budapest XX.), Hongrie
-  Püspökladány: Püspökladány, Hongrie
-  Rákospalota: Rákospalota (aujourd'hui Budapest XV.), Hongrie
-  Karász: Karász, Hongrie
-  Salgótarján: Salgótarján, Hongrie
-  Szeged: Szeged, Hongrie
+  Budapest: {nom: "Budapest, Hongrie", position: [47.4984, 19.0404]}
+  Baja: {nom: "Baja, Hongrie", position: [46.1830, 18.9531]}
+  Eger: {nom: "Eger, Hongrie", position: [47.9027, 20.3733]}
+  Erzsébetfalva: {nom: "Erzsébetfalva (aujourd'hui Budapest XX.), Hongrie", position: [47.4333, 19.1167]}
+  Heves: {nom: "Heves, Hongrie", position: [47.6000, 20.2833]}
+  Kaposvár: {nom: "Kaposvár, Hongrie", position: [46.3667, 17.8000]}
+  Pestszenterzsébet: {nom: "Pestszenterzsébet (aujourd'hui Budapest XX.), Hongrie", position: [47.4333, 19.1167]}
+  Püspökladány: {nom: "Püspökladány, Hongrie", position: [47.3167, 21.1167]}
+  Rákospalota: {nom: "Rákospalota (aujourd'hui Budapest XV.), Hongrie", position: [47.5645, 19.1221]}
+  Karász: {nom: "Karász, Hongrie", position_probable: [48.0948, 22.1046]}  # Nyírkarász
+  Salgótarján: {nom: "Salgótarján, Hongrie", position: [48.0987, 19.8030]}
+  Szeged: {nom: "Szeged, Hongrie", position: [46.2530, 20.1482]}
   # --- Slovaquie ---
-  Chrasť: Chrasť nad Hornádom, Slovaquie
-  Doľany: Doľany, Slovaquie
-  Dunaszerdahely: Dunaszerdahely (Dunajská Streda), Slovaquie
-  Érsekújvár: Érsekújvár (Nové Zámky), Slovaquie
-  Hadušovce: Hadušovce (Chrasť nad Hornádom), Slovaquie
-  Kežmarok: Kežmarok (Késmárk), Slovaquie
-  Komárom: Komárom (Komárno), Slovaquie
-  Lakáts: Lakáts (Lukáčovce), Slovaquie
-  Levoča: Levoča (Lőcse), Slovaquie
-  Markušovce: Markušovce, Slovaquie
-  Mocsonok: Mocsonok (Močenok), Slovaquie
-  Nagymácséd: Nagymácséd (Veľká Mača), Slovaquie
-  Nemeskürt: Nemeskürt (Zemianske Sady), Slovaquie
-  Nyitra: Nyitra (Nitra), Slovaquie
-  Nyitra-Apáti: Nyitra-Apáti (Výčapy-Opatovce), Slovaquie
-  Nyitraújlak: Nyitraújlak (Veľké Zálužie), Slovaquie
-  Paczolaj: Paczolaj (Obsolovce), Slovaquie
-  Pereszlény: Pereszlény (Preseľany), Slovaquie
-  Podolínec: Podolínec, Slovaquie
-  Poprad: Poprad, Slovaquie
-  Rippény: Rippény (Ripňany), Slovaquie
-  Sempte: Sempte (Schintau, Šintava), Slovaquie
-  Sopornya: Sopornya (Šoporňa), Slovaquie
-  Szered: Szered (Sereď), Slovaquie
-  Szklabinya: Szklabinya (comitat de Turóc), Slovaquie
-  Szölgyén: Szölgyén (Svodín), Slovaquie
+  Chrasť: {nom: "Chrasť nad Hornádom, Slovaquie", position: [48.9266, 20.6952]}
+  Doľany: {nom: "Doľany, Slovaquie", position: [49.0130, 20.6555]}
+  Dunaszerdahely: {nom: "Dunaszerdahely (Dunajská Streda), Slovaquie", position: [47.9927, 17.6121]}
+  Érsekújvár: {nom: "Érsekújvár (Nové Zámky), Slovaquie", position: [47.9854, 18.1620]}
+  Hadušovce: {nom: "Hadušovce (Chrasť nad Hornádom), Slovaquie", position_probable: [48.9682, 20.4742]}
+  Kežmarok: {nom: "Kežmarok (Késmárk), Slovaquie", position: [49.1357, 20.4335]}
+  Komárom: {nom: "Komárom (Komárno), Slovaquie", position: [47.7636, 18.1226]}
+  Lakáts: {nom: "Lakáts (Lukáčovce), Slovaquie", position: [48.3955, 17.9378]}
+  Levoča: {nom: "Levoča (Lőcse), Slovaquie", position: [49.0217, 20.5921]}
+  Markušovce: {nom: "Markušovce, Slovaquie", position: [48.9119, 20.6307]}
+  Mocsonok: {nom: "Mocsonok (Močenok), Slovaquie", position: [48.2277, 17.9307]}
+  Nagymácséd: {nom: "Nagymácséd (Veľká Mača), Slovaquie", position: [48.2415, 17.6899]}
+  Nemeskürt: {nom: "Nemeskürt (Zemianske Sady), Slovaquie", position: [48.3299, 17.8199]}
+  Nyitra: {nom: "Nyitra (Nitra), Slovaquie", position: [48.3076, 18.0845]}
+  Nyitra-Apáti: {nom: "Nyitra-Apáti (Výčapy-Opatovce), Slovaquie", position: [48.4115, 18.0822]}
+  Nyitraújlak: {nom: "Nyitraújlak (Veľké Zálužie), Slovaquie", position: [48.3084, 17.9387]}
+  Paczolaj: {nom: "Paczolaj (Obsolovce), Slovaquie", position: [48.5005, 18.0147]}
+  Pereszlény: {nom: "Pereszlény (Preseľany), Slovaquie", position: [48.4515, 18.0987]}
+  Podolínec: {nom: "Podolínec, Slovaquie", position: [49.2587, 20.5360]}
+  Poprad: {nom: "Poprad, Slovaquie", position: [49.0614, 20.2980]}
+  Rippény: {nom: "Rippény (Ripňany), Slovaquie", position_probable: [48.5029, 17.9787]}  # Veľké Ripňany
+  Sempte: {nom: "Sempte (Schintau, Šintava), Slovaquie", position: [48.2836, 17.7583]}
+  Sopornya: {nom: "Sopornya (Šoporňa), Slovaquie", position: [48.2537, 17.8166]}
+  Szered: {nom: "Szered (Sereď), Slovaquie", position: [48.2912, 17.7333]}
+  Szklabinya: {nom: "Szklabinya (comitat de Turóc), Slovaquie", position: [49.0448, 19.0028]}
+  Szölgyén: {nom: "Szölgyén (Svodín), Slovaquie", position: [47.9105, 18.4997]}
   Ujfalu: Ujfalu (comitat de Nyitra), Slovaquie
-  Vágszerdahely: Vágszerdahely, Slovaquie
-  Vágvecse: Vágvecse, Slovaquie
-  Vicsáp: Nyitra-Vicsáp (Výčapy-Opatovce), Slovaquie
+  Vágszerdahely: {nom: "Vágszerdahely, Slovaquie", position_probable: [48.2691, 17.7499]}  # Dolná Streda
+  Vágvecse: {nom: "Vágvecse, Slovaquie", position: [48.1678, 17.8977]}
+  Vicsáp: {nom: "Nyitra-Vicsáp (Výčapy-Opatovce), Slovaquie", position: [48.4115, 18.0822]}
   # --- Autres pays de l'Est ---
-  Szabadka: Szabadka (Subotica), Serbie
-  Topolya: Topolya (Bačka Topola), Serbie
-  Zenta: Zenta (Senta), Serbie
-  Kolozsvár: Kolozsvár (Cluj-Napoca), Roumanie
-  Tenke: Tenke (Tinca), Roumanie
-  Auschwitz: Auschwitz (Oświęcim), Pologne
-  Izbica: Izbica, Pologne
-  Varsovie: Varsovie, Pologne
-  Kamajai: Kamajai, Lituanie
-  Malaišiai: Malaišiai, Lituanie
-  Kaunas: Kaunas, Lituanie
-  Pakriaunys: Pakriaunys, Lituanie
-  Svėdasai: Svėdasai, Lituanie
+  Szabadka: {nom: "Szabadka (Subotica), Serbie", position: [46.1000, 19.6667]}
+  Topolya: {nom: "Topolya (Bačka Topola), Serbie", position: [45.8152, 19.6318]}
+  Zenta: {nom: "Zenta (Senta), Serbie", position: [45.9275, 20.0772]}
+  Kolozsvár: {nom: "Kolozsvár (Cluj-Napoca), Roumanie", position: [46.7667, 23.6000]}
+  Tenke: {nom: "Tenke (Tinca), Roumanie", position: [46.7753, 21.9330]}
+  Auschwitz: {nom: "Auschwitz (Oświęcim), Pologne", position: [50.0344, 19.2104]}
+  Izbica: {nom: "Izbica, Pologne", position: [50.8873, 23.1525]}
+  Varsovie: {nom: "Varsovie, Pologne", position: [52.2298, 21.0118]}
+  Kamajai: {nom: "Kamajai, Lituanie", position: [55.8197, 25.5066]}
+  Malaišiai: {nom: "Malaišiai, Lituanie", position: [55.7362, 25.4222]}
+  Kaunas: {nom: "Kaunas, Lituanie", position: [54.9016, 23.9091]}
+  Pakriaunys: {nom: "Pakriaunys, Lituanie", position: [55.8697, 25.7898]}
+  Svėdasai: {nom: "Svėdasai, Lituanie", position: [55.6836, 25.3656]}
   Russie: Russie (lieu non précisé)
-  Kazan: Kazan, Russie
+  Kazan: {nom: "Kazan, Russie", position: [55.7887, 49.1221]}
   # --- Belgique ---
-  Anseremme: Anseremme, Belgique
-  Aubel: Aubel, Belgique
-  Bolland: Bolland, Belgique
-  Bruxelles: Bruxelles, Belgique
-  Châtelineau: Châtelineau, Belgique
-  Court-Saint-Étienne: Court-Saint-Étienne, Belgique
-  Denée: Denée, Belgique
-  Dinant: Dinant, Belgique
-  Dison: Dison, Belgique
-  Ensival: Ensival, Belgique
-  Herve: Herve, Belgique
-  Heusy: Heusy (commune de Stembert en 1797), Belgique
-  Ermeton-sur-Biert: Ermeton-sur-Biert, Belgique
-  Fontaine-l'Évêque: Fontaine-l'Évêque, Belgique
-  Forchies-la-Marche: Forchies-la-Marche, Belgique
-  Gerpinnes: Gerpinnes, Belgique
-  Gilly: Gilly, Belgique
-  Gosselies: Gosselies, Belgique
-  Ham-sur-Heure: Ham-sur-Heure, Belgique
-  Hastière-Lavaux: Hastière-Lavaux, Belgique
-  Hodimont: Hodimont, Belgique
-  Hombourg: Hombourg, Belgique
-  Jumet: Jumet, Belgique
-  Liège: Liège, Belgique
-  Marchienne-au-Pont: Marchienne-au-Pont, Belgique
-  Marcinelle: Marcinelle, Belgique
-  Monceau-sur-Sambre: Monceau-sur-Sambre, Belgique
-  Mont-sur-Marchienne: Mont-sur-Marchienne, Belgique
-  Montigny-sur-Sambre: Montigny-sur-Sambre, Belgique
-  Ransart: Ransart, Belgique
-  Saint-Gérard: Saint-Gérard, Belgique
-  Sommière: Sommière, Belgique
-  Stembert: Stembert, Belgique
-  Simpelveld: Simpelveld, Pays-Bas
-  Teuven: Teuven, Belgique
-  Thimister: Thimister, Belgique
-  Tignée: Tignée (paroisse de Melen), Belgique
-  Vaucelles: Vaucelles, Belgique
-  Verviers: Verviers, Belgique
-  Wandre: Wandre, Belgique
-  Waulsort: Waulsort, Belgique
+  Anseremme: {nom: "Anseremme, Belgique", position: [50.2400, 4.8990]}
+  Aubel: {nom: "Aubel, Belgique", position: [50.7019, 5.8581]}
+  Bolland: {nom: "Bolland, Belgique", position: [50.6616, 5.7604]}
+  Bruxelles: {nom: "Bruxelles, Belgique", position: [50.8505, 4.3488]}
+  Châtelineau: {nom: "Châtelineau, Belgique", position: [50.4150, 4.5202]}
+  Court-Saint-Étienne: {nom: "Court-Saint-Étienne, Belgique", position: [50.6338, 4.5685]}
+  Denée: {nom: "Denée, Belgique", position: [50.3189, 4.7520]}
+  Dinant: {nom: "Dinant, Belgique", position: [50.2581, 4.9117]}
+  Dison: {nom: "Dison, Belgique", position: [50.6100, 5.8534]}
+  Ensival: {nom: "Ensival, Belgique", position: [50.5805, 5.8493]}
+  Herve: {nom: "Herve, Belgique", position: [50.6408, 5.7935]}
+  Heusy: {nom: "Heusy (commune de Stembert en 1797), Belgique", position: [50.5746, 5.8662]}
+  Ermeton-sur-Biert: {nom: "Ermeton-sur-Biert, Belgique", position: [50.2976, 4.7194]}
+  Fontaine-l'Évêque: {nom: "Fontaine-l'Évêque, Belgique", position: [50.4091, 4.3243]}
+  Forchies-la-Marche: {nom: "Forchies-la-Marche, Belgique", position: [50.4369, 4.3212]}
+  Gerpinnes: {nom: "Gerpinnes, Belgique", position: [50.3379, 4.5273]}
+  Gilly: {nom: "Gilly, Belgique", position: [50.4245, 4.4789]}
+  Gosselies: {nom: "Gosselies, Belgique", position: [50.4694, 4.4332]}
+  Ham-sur-Heure: {nom: "Ham-sur-Heure, Belgique", position: [50.3230, 4.3884]}
+  Hastière-Lavaux: {nom: "Hastière-Lavaux, Belgique", position: [50.2185, 4.8245]}
+  Hodimont: {nom: "Hodimont, Belgique", position: [50.5945, 5.8543]}
+  Hombourg: {nom: "Hombourg, Belgique", position: [50.7226, 5.9205]}
+  Jumet: {nom: "Jumet, Belgique", position: [50.4422, 4.4375]}
+  Liège: {nom: "Liège, Belgique", position: [50.6337, 5.5675]}
+  Marchienne-au-Pont: {nom: "Marchienne-au-Pont, Belgique", position: [50.4057, 4.3953]}
+  Marcinelle: {nom: "Marcinelle, Belgique", position: [50.3922, 4.4439]}
+  Monceau-sur-Sambre: {nom: "Monceau-sur-Sambre, Belgique", position: [50.4169, 4.3767]}
+  Mont-sur-Marchienne: {nom: "Mont-sur-Marchienne, Belgique", position: [50.3900, 4.4073]}
+  Montigny-sur-Sambre: {nom: "Montigny-sur-Sambre, Belgique", position: [50.4010, 4.4790]}
+  Ransart: {nom: "Ransart, Belgique", position: [50.4617, 4.4762]}
+  Saint-Gérard: {nom: "Saint-Gérard, Belgique", position: [50.3464, 4.7410]}
+  Sommière: {nom: "Sommière, Belgique", position: [50.2754, 4.8493]}
+  Stembert: {nom: "Stembert, Belgique", position: [50.5911, 5.8940]}
+  Simpelveld: {nom: "Simpelveld, Pays-Bas", position: [50.8342, 5.9819]}
+  Teuven: {nom: "Teuven, Belgique", position: [50.7518, 5.8757]}
+  Thimister: {nom: "Thimister, Belgique", position: [50.6554, 5.8642]}
+  Tignée: {nom: "Tignée (paroisse de Melen), Belgique", position: [50.6514, 5.7027]}
+  Vaucelles: {nom: "Vaucelles, Belgique", position: [50.1135, 4.7433]}
+  Verviers: {nom: "Verviers, Belgique", position: [50.5891, 5.8624]}
+  Wandre: {nom: "Wandre, Belgique", position: [50.6677, 5.6596]}
+  Waulsort: {nom: "Waulsort, Belgique", position: [50.2037, 4.8663]}
   # --- France et Algérie ---
-  Bordeaux: Bordeaux, France
-  Champeau: Champeau (Dordogne), France
-  L'Houmeau-Pontouvre: L'Houmeau-Pontouvre (Gond-Pontouvre, Charente), France
-  La Rochefoucauld: La Rochefoucauld (Charente), France
-  Marthon: Marthon (Charente), France
-  Paris: Paris, France
-  Rancogne: Rancogne (Charente), France
-  Saint-Mathieu: Saint-Mathieu (Haute-Vienne), France
-  Vilhonneur: Vilhonneur (Charente), France
-  Gastu: Gastu (Constantine), Algérie
+  Bordeaux: {nom: "Bordeaux, France", position: [44.8412, -0.5805]}
+  Champeau: {nom: "Champeau (Dordogne), France", position_probable: [45.4742, 0.5782]}  # Champeaux
+  L'Houmeau-Pontouvre: {nom: "L'Houmeau-Pontouvre (Gond-Pontouvre, Charente), France", position: [45.6833, 0.1667]}
+  La Rochefoucauld: {nom: "La Rochefoucauld (Charente), France", position: [45.7410, 0.3859]}
+  Marthon: {nom: "Marthon (Charente), France", position: [45.6147, 0.4429]}
+  Paris: {nom: "Paris, France", position: [48.8534, 2.3488]}
+  Rancogne: {nom: "Rancogne (Charente), France", position: [45.6970, 0.4039]}
+  Saint-Mathieu: {nom: "Saint-Mathieu (Haute-Vienne), France", position: [45.7062, 0.7587]}
+  Vilhonneur: {nom: "Vilhonneur (Charente), France", position: [45.6814, 0.4197]}
+  Gastu: {nom: "Gastu (Constantine), Algérie", position: [36.6986, 7.3067]}
   # --- Ailleurs ---
-  Vienne: Vienne, Autriche
-  Weppersdorf: Weppersdorf (Burgenland), Autriche
-  Cologne: Cologne, Allemagne
-  Düren: Düren, Allemagne
-  New York: New York, États-Unis
-  Rio de Janeiro: Rio de Janeiro, Brésil
-  São Paulo: São Paulo, Brésil
+  Vienne: {nom: "Vienne, Autriche", position: [48.2085, 16.3721]}
+  Weppersdorf: {nom: "Weppersdorf (Burgenland), Autriche", position: [47.5795, 16.4268]}
+  Cologne: {nom: "Cologne, Allemagne", position: [50.9333, 6.9500]}
+  Düren: {nom: "Düren, Allemagne", position: [50.8043, 6.4930]}
+  New York: {nom: "New York, États-Unis", position: [40.7143, -74.0060]}
+  Rio de Janeiro: {nom: "Rio de Janeiro, Brésil", position: [-22.9064, -43.1822]}
+  São Paulo: {nom: "São Paulo, Brésil", position: [-23.5475, -46.6361]}
 
 sources:
   # --- Majoros, Montag, Hajduska ---

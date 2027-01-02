@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#1f403e">
+<title>/*TITRE*/</title>
+<style>
+/*STYLE*/
+</style>
+</head>
+<body>
+<svg id="dessins" width="0" height="0" aria-hidden="true"></svg>
+<header>
+  <h1><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V22M24 34l-9-8M24 30l9-8"/><circle cx="24" cy="13" r="8"/><circle cx="12" cy="22" r="6.5"/><circle cx="36" cy="19" r="6.5"/></svg><span id="titre"></span></h1>
+  <div class="ecrans" role="group" aria-label="Vue">
+    <button id="e-arbre" type="button" aria-pressed="true">Arbre</button>
+    <button id="e-carte" type="button" aria-pressed="false">Carte</button>
+  </div>
+  <div class="cherche">
+    <input id="recherche" type="search" placeholder="Un nom, un lieu, un métier" autocomplete="off" spellcheck="false"
+      role="combobox" aria-expanded="false" aria-controls="resultats" aria-label="Chercher une personne">
+    <ul id="resultats" class="resultats" role="listbox" aria-label="Personnes trouvées" hidden></ul>
+  </div>
+  <nav aria-label="Panneaux">
+    <button id="b-metiers" type="button" aria-expanded="false">Métiers</button>
+    <button id="b-contradictions" type="button" aria-expanded="false">Contradictions <b></b></button>
+    <button id="b-isoles" type="button" aria-expanded="false">À relier <b></b></button>
+    <button id="b-legende" type="button" aria-expanded="false">Légende</button>
+  </nav>
+</header>
+
+<main id="toile" tabindex="0" aria-label="Arbre : glisser pour se déplacer, flèches au clavier, + et − pour le zoom">
+  <div class="outils haut">
+    <button id="b-retour" type="button" class="pilule" hidden>← Retour à la carte</button>
+    <div class="bloc" role="group" aria-label="Sens de l'arbre">
+      <button id="v-asc" type="button">Ascendance</button>
+      <button id="v-desc" type="button">Descendance</button>
+    </div>
+    <div class="bloc">
+      <select id="generations" aria-label="Nombre de générations affichées">
+        <option value="2">2 générations</option><option value="3">3 générations</option><option value="4">4 générations</option>
+        <option value="5">5 générations</option><option value="99">Tout</option>
+      </select>
+    </div>
+  </div>
+  <p id="avis" hidden></p>
+  <div id="plan"></div>
+  <div class="outils bas gauche"><div class="bloc" id="departs" role="group" aria-label="Revenir au départ"></div></div>
+  <div class="outils bas">
+    <div class="bloc" role="group" aria-label="Zoom">
+      <button id="z-moins" type="button" aria-label="Réduire">−</button>
+      <button id="z-tout" type="button">Tout voir</button>
+      <button id="z-plus" type="button" aria-label="Agrandir">+</button>
+    </div>
+  </div>
+</main>
+
+<section id="carte" aria-label="Carte de la famille" hidden>
+  <div id="monde" tabindex="0" aria-label="Carte : glisser pour se déplacer, flèches au clavier, + et − pour le zoom">
+    <div class="outils haut">
+      <button id="c-suivre" type="button" class="pilule forte">Suivre une lignée</button>
+      <button id="c-fleches" type="button" class="pilule" aria-pressed="false" title="Du lieu de chaque parent à celui de son enfant">Flèches<span class="large"> parents → enfants</span></button>
+    </div>
+    <p id="epoque" aria-hidden="true"></p>
+    <div class="outils bas">
+      <div class="bloc" role="group" aria-label="Zoom de la carte">
+        <button id="c-moins" type="button" aria-label="Réduire la carte">−</button>
+        <button id="c-tout" type="button">Tout voir</button>
+        <button id="c-plus" type="button" aria-label="Agrandir la carte">+</button>
+      </div>
+    </div>
+  </div>
+  <div id="barre"></div>
+</section>
+
+<aside id="panneau" aria-label="Détail" hidden></aside>
+<script>
+"use strict";
+/*SCRIPT*/
+</script>
+</body>
+</html>

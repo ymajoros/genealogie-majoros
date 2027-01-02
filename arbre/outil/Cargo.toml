@@ -1,0 +1,23 @@
+[package]
+name = "arbre"
+version = "1.0.0"
+edition = "2024"
+publish = false
+default-run = "arbre"
+description = "Vérifie arbre.yaml, puis en tire le GEDCOM, la page et la liste des contradictions"
+
+[[bin]]
+name = "fond-de-carte"
+required-features = ["fond"]
+
+[features]
+# Le fond des cartes change rarement : ses dépendances ne se compilent que sur demande.
+fond = ["dep:shapefile", "dep:zip"]
+
+[dependencies]
+indexmap = "2"
+regex = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+yaml-rust2 = { version = "0.13", default-features = false }
+shapefile = { version = "0.9", optional = true }
+zip = { version = "9", optional = true, default-features = false, features = ["deflate"] }

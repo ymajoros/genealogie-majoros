@@ -1,6 +1,6 @@
 # Contradictions entre les fiches
 
-Liste produite par `construire.py` ; elle se modifie dans [arbre.yaml](arbre.yaml), section `contradictions`.
+Liste produite par `arbre/outil` ; elle se modifie dans [arbre.yaml](arbre.yaml), section `contradictions`.
 Rien n'est tranché en silence : « retenu » dit ce que l'arbre affiche, et pourquoi.
 
 ## 1. Année de naissance de Sarolta Beck
