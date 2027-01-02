@@ -127,7 +127,7 @@ Source : **Dunainé Bognár Júlia – Kanyó Ferenc, „A második világhábor
 | Krämer Izsák (= Isák 1878 ?) | 1878 | 15.5.1957 | parc.30/B sor.27 sir.22 | enfant probable |
 | Fülöp Sándorné Krammer Rózsa | 1896 | 5.4.1962 | parc.40 sor.66 sir.62 | nièce/petite-cousine ? (parc/sor signature) |
 | Krámer Albert | 1891 | 2.5.1927 | parc.40 sor.52 sir.50 | parc.40 — autre branche ? |
-| Altmann Árminné Krámer Anna | 1867 | 27.2.1924 | parc.41 sor.33 sir.37 | ~~branche distincte~~ **très probablement notre Netti**, ⚭ Altmann Hermann/Ármin en [1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) |
+| Altmann Árminné Krámer Anna | 1867 | 27.2.1924 | parc.41 sor.33 sir.37 | ~~branche distincte~~ **notre Netti** ([acte de décès](../../actes/archives-web/familysearch/Kramer_Netti_Anna_deces_1924-02-27_civil.md)), ⚭ Altmann Hermann/Ármin en [1891](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) |
 | Blumenfeld Árminné Krámer Janka | 1866 | 20.3.1934 | parc.38 sor.6 sir.26 | « Dr. » — possible Netti 1865 ? Faible |
 
 ## Tableau récapitulatif des 7 enfants

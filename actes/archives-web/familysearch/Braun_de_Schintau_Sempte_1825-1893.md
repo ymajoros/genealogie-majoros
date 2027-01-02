@@ -1,6 +1,6 @@
 # Les Braun de Schintau (Sempte) — la famille de Jozefa
 
-Jozefa Braun se marie à **Schintau** en 1863, et elle en vient ([acte](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)). Les registres juifs de Szered et de Vágsellye montrent, dans ce village, un seul couple qui convienne : **Salamon et Julie Braun**. Son [acte de décès](Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) la dit fille de « Braun **Sámuel** » et de « Porész **Juliánna** ».
+Jozefa Braun se marie à **Schintau** en 1863, et elle en vient ([acte](Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)). Les registres juifs de Szered et de Vágsellye montrent, dans ce village, un couple qui convient : **Salamon et Julie Braun**. Un second Salamon Braun, plus jeune, y est cité aussi (voir plus bas). Son [acte de décès](Kramer_Arminne_Braun_Jozefin_deces_1925-11-10_civil.md) la dit fille de « Braun **Sámuel** » et de « Porész **Juliánna** ».
 
 Tous les actes cités ont été lus sur l'image le 2 janvier 2027, sauf mention contraire. Ils font partie de la collection 1554443 de FamilySearch.
 
@@ -18,20 +18,33 @@ Tous les actes cités ont été lus sur l'image le 2 janvier 2027, sauf mention 
 
 | Enfant | Naissance | Ce que disent les actes | Lien |
 |---|---|---|---|
-| **Mary** | 1825 | Registre de Vágsellye, n° 65 : fille de Salomon Braun et de July, « Sinta » ([`939F-1MW2-T`](https://www.familysearch.org/ark:/61903/3:1:939F-1MW2-T)). ⚭ **Josef Daniberg** (Damberger). Ils vivent à **Mocsonok** en 1858, à la naissance de leur fils Bernhard ([`939F-1M47-Q`](https://www.familysearch.org/ark:/61903/3:1:939F-1M47-Q)) ; un « Samu. Braun » est témoin. | [✓] |
+| **Mary** | 1825 | Registre de Vágsellye, n° 65 : fille de Salomon Braun et de July, « Sinta » ([`939F-1MW2-T`](https://www.familysearch.org/ark:/61903/3:1:939F-1MW2-T)). ⚭ **Josef Daniberg** (Damberger). Ils vivent à **Mocsonok** en 1858, à la naissance de leur fils Bernhard ([`939F-1M47-Q`](https://www.familysearch.org/ark:/61903/3:1:939F-1M47-Q)) ; un « Samu. Braun » est témoin. Josef Damberg, né à Vágszerdahely, fermier, meurt à Szered le **3 juillet 1884**, à 56 ans, « marié avec Mári née Braun » ([`939F-YXSN-ZK`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSN-ZK)) : elle vit encore | [✓] |
 | **Samú** | vers 1828 | Fermier (*földbérlő*) à Sempte, fils de **Braun Salamon et Julia**. Il épouse à Szered, le 11 octobre 1893, à 65 ans, Rózi Gross, veuve Goldberger ([`939F-YXSD-QG`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-QG)) | [✓] |
-| **Antonie** | vers 1831 | De Schintau, fille de **Salamon et Julie Braun**. Elle épouse à Schintau, le 24 octobre 1855, Moritz Diamant, marchand de fruits ([`939F-YXSD-J3`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-J3)) | [✓] |
+| **Antonie** | vers 1831 | De Schintau, fille de **Salamon et Julie Braun**. Elle épouse à Schintau, le 24 octobre 1855, Moritz Diamant, marchand de fruits ([`939F-YXSD-J3`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-J3)). « Antonia Braun, veuve Diamant », meurt à Schintau le **20 août 1877**, à 43 ans, d'une pneumonie (n° 37, [`939F-YXSJ-CP`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-CP)) | [✓] |
 | **Pepi = Jozefa** | vers 1840 | De Schintau. ⚭ 23 novembre 1863 **Herman Kramer**. L'acte ne nomme pas ses parents | [◐] |
 | **Adolf** | vers 1842 | Aubergiste (*Gastwirth*), de « Sintau ». Il épouse à **Mácséd**, le 29 avril 1866, July Stern. Témoins : **S. L. Braun** et **Josef Daniberg**, le mari de Mary ([`939F-YXSD-DT`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-DT)). L'acte ne nomme pas ses parents | [◐] |
 
 ## Pourquoi c'est très probablement la famille de Jozefa [◐]
 
-- **Le lieu** : elle vient de Schintau, et c'est le seul couple Braun de cette génération que nous y ayons trouvé.
+- **Le lieu et l'âge** : elle vient de Schintau, et c'est le seul couple Braun de ce village assez âgé pour avoir une fille née vers 1840.
 - **La mère** : Julie et Juliánna sont le même prénom.
 - **Les prénoms des enfants de Jozefa.** Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort. **Sámuel** naît en 1869, huit ans après la mort de Salamon ; **Júlia** naît en janvier 1877, trois ans après celle de Julie. Simple indice, mais il va dans le bon sens.
 - **Mácséd** : Adolf s'y marie en 1866. Sámuel Kramer, fils de Jozefa, épousera en 1894 une [Gizella Braun de Mácséd](Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Les deux villages se fréquentaient.
 
 **Ce qui résiste.** Le père s'appelle **Salamon** dans les registres et **Sámuel** dans l'acte de 1925. Et le nom **Porész** reste introuvable : aucun Porész, Pores ou Porges dans l'index des deux films de Szered, ni dans les registres de Galánta lus page à page.
+
+## Le second Salamon Braun
+
+Un autre Salamon Braun, plus jeune, apparaît dans les mêmes registres. Sa femme s'appelle **Resi** ou **Theresia**, deux formes du même prénom :
+
+| Date | Lieu | Acte |
+|---|---|---|
+| 13 février 1854 | **Keresztúr** | « Salamon und Resi Braun », aubergiste : naissance de leur fille Nette ([`939F-YJSR-VK`](https://www.familysearch.org/ark:/61903/3:1:939F-YJSR-VK)) |
+| 7 décembre 1854 | **Schintau** | « Salamon und Theresia Braun aus Schintau », parrain et marraine ([`939F-YJSR-5P`](https://www.familysearch.org/ark:/61903/3:1:939F-YJSR-5P)) |
+| 23 février 1876 | **Szered** | Salamon Braun et Resi **Schlesinger** : naissance de leur fils Ferdinand ([`939F-YXSF-BB`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSF-BB)) |
+| 8 novembre 1880 | **Sempte** | Mort de **Jozsefa Braun**, 4 ans et 3 mois, fille de Salamon ([`939F-YXSJ-8F`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSJ-8F)) |
+
+Ce couple a encore un enfant en 1876 : il est trop jeune pour être celui des parents de Jozefa, née vers 1840. Qu'il s'agisse chaque fois du même Salamon est probable, pas prouvé. Pour la petite Jozsefa, c'est même douteux : à en croire son âge, elle serait née en août 1876, six mois après Ferdinand. Le mot « Salamon » peut aussi y désigner **Samú**, qui vit à Sempte.
 
 ## Écartés
 
@@ -41,5 +54,5 @@ Tous les actes cités ont été lus sur l'image le 2 janvier 2027, sauf mention 
 ## Pistes
 
 - **Le mariage de Salamon et Julie**, avant 1825, donnerait le nom de la mère. Il précède les registres conservés de Szered.
-- **József Braun**, mort à Szered le 19 mars 1880 à 83 ans, **né à Nemeskürt**, le village où Salamon est enterré : peut-être son frère, à deux ans près du même âge. L'acte (n° 12 de 1880, [`939F-YJSY-R9`](https://www.familysearch.org/ark:/61903/3:1:939F-YJSY-R9)) ne nomme pas ses parents.
+- **József Braun**, mort à Szered le 19 mars 1880 à 83 ans, **né à Nemeskürt**, le village où Salamon est enterré : peut-être son frère, à deux ans près du même âge. L'acte (n° 12 de 1880, [`939F-YJSY-R9`](https://www.familysearch.org/ark:/61903/3:1:939F-YJSY-R9)), lu sur l'image, ne nomme pas ses parents.
 - **Regina Braun**, de Schintau, 21 ans, épouse Adolf Prezelmayer le 26 novembre 1873 ; témoin : Samuel Braun ([`939F-YXSD-Q5`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-Q5)). Elle est sans doute de la génération suivante, comme **Katharina Braun**, 23 ans, mariée le 2 novembre 1877 ([`939F-YXSD-3M`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-3M)). À vérifier.

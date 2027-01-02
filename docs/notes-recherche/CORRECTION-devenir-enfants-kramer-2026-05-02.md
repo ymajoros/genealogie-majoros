@@ -73,11 +73,29 @@ Le couple Lichtblau Jakab × Krámer Rozália est confirmé mais **le rattacheme
 
 → **À ne plus présenter comme « probable sœur d'Ármin »**. ~~Présenter plutôt comme « possible parente de Brunn Jozefa via signature funéraire ».~~ Aucun lien connu.
 
+## D. Regi et Adolf : candidats de Budapest écartés (2 janvier 2027)
+
+Chaque Kramer Regina ou Adolf de Budapest d'âge voisin a été comparé à nos deux enfants d'Ujlak : Regi, née le 5.3.1867, et Adolf, né le 12.8.1881.
+
+| Candidat | Ce que dit l'acte | Verdict |
+|---|---|---|
+| Kramer Regina × Fuchs József | mère de 38 ans en 1897, née à Devecser ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HY-D1W9-PL1)) | ✗ |
+| Kramer Regina × Engel Dávid Frigyes | une fille née en 1877 ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HY-6967-PQM)) | ✗ |
+| Kramer Regina × Wallner Jenő | 22 ans en 1896, née à Nyírbátor ([acte](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y3S9-31GC)) | ✗ |
+| Kramer Regina × Fischof Simon | une fille morte à 69 ans en 1911 ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HT-69Z3-J1P)) | ✗ |
+| Kramer Regina, célibataire | 27 ans en 1906, née à Rawa Ruska ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HT-D489-VRF)) | ✗ |
+| Kramer Regina × Guttmann Fülöp | 26 ans en 1898, née à Dunaszerdahely | ✗ |
+| Kramer Adolf × Weidlinger Janka, vinaigrier à Bia | 37 ans en octobre 1904, donc né vers 1867 | ✗ |
+| Kramer Regina, † 21.4.1915 à 50 ans (Kozma 43/21/40) | acte non trouvé dans l'index ; l'âge convient à deux ans près | [?] |
+| Kramer Regina × Lévai Lajos | une fille, Margit, morte à 26 ans le 29.6.1924 ([acte](https://www.familysearch.org/ark:/61903/3:1:S3HT-6LKZ-8Q1)) ; origine de la mère inconnue | [?] |
+
+Le cimetière de Kozma n'a aucun Kramer Adolf né vers 1881. La naissance de **Sámuel** (13.2.1869) manque aussi au registre de Szered : aucun Kramer entre 1867 et août 1869.
+
 ## Récapitulatif corrigé du devenir des 7 enfants Krámer Ujlak
 
 | # | Enfant | Né | Devenir | Statut |
 |---|---|---|---|---|
-| 1 | **Netti** | 7.5.1865 | ⚭ **Altmann Hermann (Ármin)**, Ujlak, 17.12.1891 ; très probablement « Altmann Árminné Kramer Anna » †27.2.1924 (Kozma 41/33/37) | ✅ [mariage](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) ; ◐ décès |
+| 1 | **Netti** | 7.5.1865 | ⚭ **Altmann Hermann (Ármin)**, Ujlak, 17.12.1891 ; = « Altmann Árminné Kramer Anna » †27.2.1924 (Kozma 41/33/37) | ✅ [mariage](../../actes/archives-web/familysearch/Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md) ; ✅ [décès](../../actes/archives-web/familysearch/Kramer_Netti_Anna_deces_1924-02-27_civil.md) |
 | 2 | **Regi** | 5.3.1867 | inconnu (NON = Krámer Róza, qui est Sali) | ❌ hypothèse réfutée le 1.1.2027 |
 | 3 | **Sigmund/Zsigmond** ⭐ | 24.12.1871 | = notre Zsigmond †16.5.1928 (Kozma 15/31/20) | ✅ acte civil 1928 |
 | 4 | **Sali** | 15.7.1873 | = Perlhäfter Fábiánné Kramer Róza / Rozália †20.12.1933 (Kozma 38/B/59/7) | ✅ [premier mariage, 1898](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md) ; [acte de mariage 1920](../../actes/archives-web/familysearch/Kramer_Rozalia_mariage_Perlhafter_1920-11-03_civil.md) |

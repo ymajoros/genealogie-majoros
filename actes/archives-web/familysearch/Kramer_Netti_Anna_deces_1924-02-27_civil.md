@@ -27,10 +27,6 @@
 
 1. **[✓] Netti est bien « Altmann Árminné Kramer Anna »**, de la tombe de Kozma utca (41/33/37). Les parents et le mari sont les siens ([mariage de 1891](Kramer_Netti_mariage_Altmann_1891-12-17_Nyitra.md)), et la commune de rattachement est celle où elle est née. L'identification n'était que probable.
 2. **[✓] Elle est morte avant sa mère.** Jozefa meurt le 10 novembre 1925. L'acte ne met *néhai* que devant le nom du père, ce qui concorde.
-3. **[✓] Son mari était déjà mort.** Cela renforce la piste de l'**Altmann Hermann** mort le 11 novembre 1918 et enterré à Kozma (43/51/9).
+3. **[✓] Son mari était déjà mort.** Il est mort le 10 novembre 1918, à la même rue ([acte](Altmann_Armin_deces_1918-11-10_civil.md)).
 4. **[✓] La famille était restée rattachée à Nyitraújlak.** Netti vivait à Budapest depuis trente ans, mais le traité de Trianon avait fait d'elle une citoyenne tchécoslovaque. La même chose a pu arriver à ses frères et sœurs.
 5. **L'âge est faux d'un an** : née le 7 mai 1865, elle avait 58 ans.
-
-## Piste
-
-- **Décès d'Altmann Hermann ou Ármin**, 11 novembre 1918 : son acte dirait s'il était le mari de Netti.
