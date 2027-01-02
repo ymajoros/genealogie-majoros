@@ -54,14 +54,14 @@ La durée du passage en France n'est pas documentée : au plus **cinq mois** ent
 
 ## Apport
 
-- **Nom** : Kramer → **Kantor**, avec K. Le changement date de **septembre 1945** : la décision du ministère de l'Intérieur n° 219/1945. II. est portée en marge de son [acte de naissance](familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md), trouvé le 2 janvier 2027.
+- **Nom** : Kramer → **Kantor**, avec K. Le changement est **antérieur au 14 août 1945** (mention sur l'acte de mariage) : la décision du ministère de l'Intérieur n° 219/1945. II. est portée en marge de son [acte de naissance](familysearch/Kramer_Laszlo_naissance_1903-04-20_civil.md), trouvé le 2 janvier 2027.
 - **Filiation** : les deux parents (Zsigmond Kramer, Sarolta Beck) identifient sans ambiguïté le László des faire-part de 1928 et 1937. L'acte de naissance de Budapest VII. le confirme.
 - **Profession** : chimiste. Le « dr. » de 1937 est compatible avec un doctorat technique, non retrouvé.
 - **État civil vide** : ne permet de conclure ni au veuvage ni au divorce.
 
 ## Pistes pour la suite et la descendance
 
-1. ⭐ **APESP** : l'archive délivre des *certidões* à partir des fiches de la *Delegacia Especializada de Estrangeiros* (1939-1984), avec recherche par nom, nationalité ou **filiation** ([FAQ](https://www.arquivoestado.sp.gov.br/apesp/canais_comunicacao/perguntas-frequentes-faq)). Demander **deux choses** : la fiche de Ladislas Kantor (registre 226.607, né le 20.4.1903) et toute fiche d'une **épouse Kantor** arrivée vers 1947. Service payant ; conditions à vérifier sur le site.
+1. ⭐ **APESP** : l'archive délivre des *certidões* à partir des fiches de la *Delegacia Especializada de Estrangeiros* (1939-1984), avec recherche par nom, nationalité ou **filiation** ([FAQ](https://www.arquivoestado.sp.gov.br/apesp/canais_comunicacao/perguntas-frequentes-faq)). Demander **deux choses** : la fiche de Ladislas Kantor (registre 226.607, né le 20.4.1903) et toute fiche d'une **épouse Kantor** arrivée vers 1947 : Janka Anna (*Joana*, *Ana*), née le 8.6.1912 à Budapest, filiation Ernő Bokor et Katalin Schmidl. Service payant ; conditions à vérifier sur le site.
 2. **FamilySearch** : accès restreint (voir plus haut). Réessayer avec le compte de Daniel Binon ou dans un centre FamilySearch, sans garantie.
 3. **Arquivo Nacional** ([sian.an.gov.br](https://sian.an.gov.br/)) : liste de passagers, Rio, 10 janvier 1947 ; navire à identifier. Dossier de la carteira 226.607, délivrée à Rio.
 4. **Cartórios de São Paulo** ([registrocivil.org.br](https://registrocivil.org.br/)) : mariage et enfants après 1947 ; premiers quartiers à cibler : Santa Cecília, Jardins, Itaim Bibi.
@@ -77,4 +77,4 @@ La page de titre et le colophon de cet exemplaire donneraient l'éditeur, l'ann�
 
 ## L'épouse
 
-« dr. Kramer Lászlóné » (faire-part de 1937) est **Bokor Panni**, épousée le 16 décembre 1933 (presse de Budapest). Son identité civile et son sort sont inconnus. Voir [README §3.5](../../README.md).
+« dr. Kramer Lászlóné » (faire-part de 1937) est **Bokor Janka Anna, dite Panni**, née à Budapest le **8 juin 1912**, fille de Bokor Ernő et de Schmidl Katalin, épousée le **14 décembre 1933** ([acte n° 927](familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Baptisée avec lui le 23 novembre 1940 ; sort ensuite inconnu. Voir [README §3.5](../../README.md).

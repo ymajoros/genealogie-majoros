@@ -45,7 +45,7 @@ Le profil GXXH-YFJ a été créé avec le NOM erroné « Simon Kramer » mais av
    - Naissance 20 avril 1903 (lieu à confirmer, Bp VI. d'abord)
    - Décès São Paulo, date à établir
    - Émigré Brésil 1947 sous le nom **Ladislas Kantor**
-   - Marié 16 décembre 1933 Budapest avec **Bokor Panni** (identité civile et sort inconnus)
+   - Marié le **14 décembre 1933**, Budapest V., n° 927, avec **Bokor Janka Anna** (« Panni »), née à Budapest le 8 juin 1912 ([acte de mariage](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)) ; sort inconnu après novembre 1940
    - Sources : fiche DEE São Paulo n° 226607 du 02.04.1947 + Hungaricana ADT (carrière vegyészmérnök, brevet 95816)
 6. **Ajouter parents** Krámer Ármin × Brunn Jozefa
 7. **Ajouter mariage** Sarolta Beck (date à confirmer)

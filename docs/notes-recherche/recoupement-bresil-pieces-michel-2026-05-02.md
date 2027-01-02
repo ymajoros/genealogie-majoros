@@ -85,7 +85,7 @@ Catalogues à reconsulter en navigateur :
 ## H. Yad Vashem — épouse Kramer Lászlóné = **Bokor Panni**
 
 ⭐ **L'identité de l'épouse de László est résolue par Hungaricana** (recoupement parallèle 2.5.2026) :
-- **Mariage László × Bokor Panni le 16 décembre 1933 Budapest**
+- ✅ **Mariage civil le 14 décembre 1933, Budapest V., n° 927** ([acte de mariage](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)) : elle s'appelle **Bokor Janka Anna**, née à Budapest le 8 juin 1912
 - Annonces dans 7 journaux pour les fiançailles 30.4.1933 ; 3 pour le mariage 16.12.1933 (*Pesti Napló, Pesti Hírlap, Magyarság*)
 - Bokor Panni = forme familière de **Anna Bokor**
 

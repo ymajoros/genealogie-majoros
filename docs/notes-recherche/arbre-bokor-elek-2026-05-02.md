@@ -1,5 +1,7 @@
 # Arbre Bokor / Elek — Bokor Panni épouse de László Krámer — 2 mai 2026 (nuit)
 
+> ❌ **Identification fausse.** L'épouse de László est **Bokor Janka Anna**, née à Budapest le 8 juin 1912 ([acte de mariage](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Ce document concerne une autre famille.
+
 ## Résumé exécutif
 
 - **Identité confirmée** : Bokor Panni = **Anna Elek** née 1909 Újpest = **Anna Bokor née Elek** (YV item 5019833) = **Dr. Bokor Anna gyógyszerész** = épouse de **László Krámer** mariée 16.12.1933.

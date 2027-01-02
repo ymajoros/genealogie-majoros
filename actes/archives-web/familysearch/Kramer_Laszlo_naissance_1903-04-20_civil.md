@@ -47,4 +47,4 @@ Lecture sûre, sauf le nom du dernier officier et le mot qui suit chaque signatu
 
 - **Dossier de changement de nom n° 219/1945. II. BM** (Archives nationales hongroises, ministère de l'Intérieur) : ces demandes donnent en général l'adresse, le métier, la situation de famille et un motif. Il dirait si Bokor Panni vivait encore en 1945.
 - **Registre de baptême de Rákospalota-MÁV-telep, n° 221/1940** : parrains, adresse, et peut-être l'épouse baptisée avec lui.
-- **Mariage avec Bokor Panni**, 16 décembre 1933 : acte civil à retrouver, sous le nom de Kramer.
+- ~~**Mariage avec Bokor Panni**~~ : ✅ **trouvé le 2 janvier 2027**, Budapest V., 14 décembre 1933, n° 927 ([acte](Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Il confirme que l'épouse a été baptisée avec lui (n° 222/1940).

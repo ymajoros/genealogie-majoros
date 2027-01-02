@@ -72,9 +72,9 @@ C'est donc très probablement **elle, et non Zsófia, la gagnante du gros lot de
 ## Suite
 
 1. **Registres israélites de Baja, 1853-1895, filmés par FamilySearch** ([catalogue 243455](https://www.familysearch.org/search/catalog/243455)), lus en partie le 2 janvier 2027 :
-   - **Mariages 1882 et 1883, lus en entier : Montag × Hajduska n'y est pas** (film 007951738, images 290 à 298 ; 17 et 22 mariages). Rien non plus dans les nos 11 à 22 de 1881 (images 287 à 289), ni 1 à 10 de 1884 (images 299 et 300).
-   - **Naissances 1859, nos 7 à 67 : Zsófia n'y est pas** (film 004432574, images 234 à 243).
+   - **Mariages 1881, 1882 et 1883, lus en entier, et 1884 nos 1 à 10 : Montag × Hajduska n'y est pas** (film 007951738, images 285 à 300).
+   - **Naissances 1859, nos 7 à 67, et janvier 1860, nos 1 à 6 : Zsófia n'y est pas** (film 004432574, images 234 à 244).
    - Le 18 juin 1859 (n° 34, image 238), la mère d'un enfant est **Katharina née Hajduska**, femme d'Ignatz Joseph Deutsch : une parente possible, déjà à Baja.
-   - Restent : mariages 1881 nos 1 à 10 (images 285 et 286) ; naissances 1858 (221 à 232), 1859 nos 1 à 6 (233) et 1860 (244 et suivantes).
+   - Restent, pour les naissances : 1858 (221 à 232), 1859 nos 1 à 6 (233) et 1860 à partir de l'image 245 ; pour les mariages, les années d'avant 1881.
 2. **Archives de Voïvodine, Novi Sad, F.402**, piste désormais la plus probable : Kula, Újvidék et Zenta, dans une seule demande, avec la naissance d'Ödön (3 avril 1884).
 3. **Faire-part entier de 1917** : l'extrait est haché. La page complète (*Pesti Hírlap*, 6 octobre 1917, abonnement Arcanum) donnerait toute la famille.

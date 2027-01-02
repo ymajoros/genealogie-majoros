@@ -1,5 +1,7 @@
 # Famille Elek d'Újpest — victimes de la Shoah (Yad Vashem) — 2 mai 2026
 
+> ❌ **Identification fausse.** L'épouse de László est **Bokor Janka Anna**, née à Budapest le 8 juin 1912, mariée le 14 décembre 1933 ([acte](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Ce document concerne une autre famille.
+
 ## Contexte
 
 Bokor Panni = **Dr. Anna Elek 1909 Újpest** = épouse de László Krámer (mariage 16.12.1933) = **murdered Shoah 1944**. Recherche élargie pour identifier les parents et la fratrie d'Anna Elek dans la communauté juive d'Újpest décimée pendant l'été 1944.

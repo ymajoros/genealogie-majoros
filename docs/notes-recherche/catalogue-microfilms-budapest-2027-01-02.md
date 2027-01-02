@@ -42,5 +42,5 @@ Notices : [V](https://www.familysearch.org/fr/search/catalog/koha:826277), [VI](
 ## Ce que le relevé permet de conclure
 
 - **Mariage Frank × Kramer, 1900** : l'index ne le montre pas, alors que le **VIII** est indexé toute l'année et le **VII** jusqu'en février. Restent à feuilleter le V, le VI, le VII à partir de février et le IX, puis les autres arrondissements.
-- **Mariage de László et Bokor Panni, 16 décembre 1933** : le VIII et le VI sont indexés et ne donnent rien. Restent surtout le **V (4430018)** et le **VII (4430672)**, aux images de la mi-décembre 1933. Budapest reste à confirmer comme lieu.
+- ✅ **Mariage de László et Bokor Panni : trouvé dans le V (4430018), image 678**, acte n° 927 du **14 décembre 1933** ([transcription](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md)). Le VII (4430672) avait d'abord été lu pour les 13 au 17 décembre (images 265 à 270), sans résultat.
 - **Mariage de Zsigmond et Sarolta, avant décembre 1898** : films indexés sans résultat pour le V (1896-1899), le VII (1896-1897) et le VIII (1898). Restent le VI (4430079, puis 4429775) et le VII (janv. - nov. 1898 : 4429921), ou un mariage à **Komárom**, chez la mariée.
