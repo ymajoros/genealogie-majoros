@@ -51,6 +51,15 @@ La « Beck Nina, férj. Kramer Árminné » du faire-part Stern Józsefné (Péc
 
 L'image donne aussi la profession, *magántisztviselő* (employé privé), et le domicile, V. Lipót-körút 11. Zsigmond est né à Nyitraújlak le **24 décembre 1871** : il avait 56 ans, et l'année 1872 de l'index n'est qu'un calcul.
 
+## Sa succession
+
+Deux dossiers existent aux archives de Budapest (fiches consultées le 2 janvier 2027, dossiers non lus) :
+
+- [VII.12.b – 1928 – 268237](https://archives.hungaricana.hu/hu/lear/Hagyateki/66069/), tribunal central de district : pas de testament, mais un **inventaire** ;
+- [VII.178.b – 1928 – 039](https://archives.hungaricana.hu/hu/lear/Hagyateki/17722/), notaire Barcs Béla : il précise le logement, **1er étage, porte 2**.
+
+Ils devraient nommer la veuve et tous les enfants. Ils ne sont pas en ligne ; rien n'a été demandé.
+
 ## Sources et certitude
 
 Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
@@ -62,3 +71,4 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
 | Il est le Sigmund né à Ujlak le 24 décembre 1871 | [registre juif de Nyitra](ujlak-nyitra-fratrie-kramer/README.md), et l'acte de 1898 qui donne cette date et ce lieu | A | 5/5 | date, lieu et parents concordent d'un acte à l'autre |
 | Il était *magántisztviselő*, V. Lipót körút 11 | le même acte, lu sur l'image | A | 5/5 | état au jour du décès, déclaré par un proche |
 | L'année 1872 et le prénom « Jozefa » détaché de « Braun » | index FamilySearch `1:1:6TFN-D6MW` | C | 0/5 | erreurs de l'index, corrigées par l'image |
+| Les deux dossiers de succession de 1928 sont les siens | fiches du catalogue des archives de Budapest, et cet acte | C, A | 5/5 | nom, jour de la mort, adresse et métier identiques |
