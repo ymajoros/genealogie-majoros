@@ -50,6 +50,19 @@ Les [annuaires](zsigmond-kramer-annuaires-1896-1928.md) en citent deux. Aucun n'
 - **Le marchand d'œufs** (VII. Dob u. 28, de 1908 à 1914, puis VI. Nagymező u. 64) : **écarté**. Le journal *Független Budapest* du 2 août 1916, p. 3 ([Hungaricana](https://library.hungaricana.hu/hu/view/FuggetlenBudapest_1916/?pg=174&layout=s)) le cite parmi trois négociants en œufs venus de **Galicie**, avec Friedländer Eisig. Ce dernier avait épousé à Budapest Krämmer Sente, née à Solotwina, en Galicie (VII, 5 mars 1901, n° 230, film 4430091, image 463). Il est encore à Budapest dans l'annuaire de 1922-1923, alors que l'homme de Szeged perd son fils à Szeged en janvier 1924.
 - **Le commis de Buda** (I. Kemenes u. 4 en 1910, puis I. Fehérvári út 9, jusqu'en 1916) : **c'est l'homme de Szeged**. L'[acte de naissance de Zoltán](../../actes/archives-web/familysearch/Kramer_Zoltan_naissance_1910-12-07_civil.md) donne cette même adresse. La famille a donc quitté Budapest entre 1916 et 1924.
 
+## Recherches faites sans résultat, le 2 janvier 2027 (après-midi)
+
+- **Mariage Kramer × Lőwinger** : aucune trace dans l'index FamilySearch, ni par l'épouse (Paula, Jozefa, Paula Jozefina, née en 1884-1889) ni par le mari. Le registre de Nyitraújlak après 1895 n'est pas en ligne : il est au **Štátny archív v Nitre**.
+- **Jugement déclaratif de décès** (*holttá nyilvánítás*) d'après-guerre : rien dans Arcanum sous Krammer, Krámer ou Kramer Izsák. L'annonce de 1927 déjà citée du *Budapesti Közlöny Hivatalos Értesítője* le montre **demandeur**, pas sujet.
+- **Presse de Szeged** : deux listes de patentes de commerce nomment « **Krämer / Kramer Izsákné** », le 21 décembre 1939 et le 19 novembre 1941 (*Délmagyarország*, *Szegedi Friss Ujság*), la seconde au **Tisza Lajos körút 38**, l'adresse du livre mémorial. La femme tenait donc le commerce sous son nom à elle après les lois antijuives. Cela conforte l'identité sans rien dire de l'origine d'Izsák.
+- **Acte de naissance de György** (films 007251807 et 007251806, non indexés) : **non lu**. Il donnerait l'âge des parents, pas leur origine : le rapport entre le coût de lecture et l'apport est mauvais.
+
+## Une trace de 1930 : Radnóti leur a loué une chambre
+
+*Múlt és Jövő*, 2012/3, p. 326 : Apró Ferenc, « Radnóti másik szegedi baráti köre » ([Arcanum](https://adt.arcanum.com/hu/view/MultEsJovo_2012/?pg=325)). L'étudiant **Miklós Radnóti** arrive à Szeged le 11 septembre 1930 et loge dans une maison dont l'annuaire donne le gardien (*gondnok*) : **Krammer Izsák (1878-1944)**, avec son fils **Krammer Zoltán (1910-1945)**, employé privé, et **Krammerné Löwinger Zsófia (1878-1944)**.
+
+L'article reprend de l'annuaire la même erreur que le livre mémorial sur le prénom de la femme (Zsófia pour Paula Jozefina) et ne dit rien de l'origine d'Izsák. Il confirme les dates, le métier et la cohabitation du père et du fils, et il ajoute une adresse de 1930, que les extraits lus ne donnent pas en entier.
+
 ## Ce qui trancherait
 
 1. L'**acte de mariage Kramer Izsák × Lőwinger Paula Jozefina**, avant décembre 1910 : lieu de naissance et parents des deux époux. L'index FamilySearch ne le donne pas, ni sous Paula ni sous Jozefa, alors que les mariages de Buda (Iᵉʳ et IIᵉ) y sont indexés. Il n'est pas au registre juif de Nyitra, lu jusqu'en 1904 (Ujlak compris). Il a sans doute eu lieu à Nyitraújlak après cette date, selon l'usage du mariage chez l'épouse. L'état civil de Nyitraújlak après 1895 est en Slovaquie (Štátny archív v Nitre).
