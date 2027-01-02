@@ -21,14 +21,16 @@ FamilySearch : index [`1:1:6JYP-2778`](https://www.familysearch.org/ark:/61903/1
 
 ## Pourquoi c'est le père de Zsófia
 
+**[✓] La preuve directe** : son [faire-part](../oszk-gyaszjelentesek/Hajduska_Fulop_1912_Baja.md) du 10 avril 1912 range « Montag Józsefné, née Hajduska Zsófia » parmi ses enfants, et Montag József parmi ses gendres. La maison mortuaire est à la même adresse que dans l'acte. Les indices suivants avaient mené au même résultat.
+
 1. **Le déclarant est son fils Arthur, de Budapest.** L'acte de décès d'Arthur (Budapest II., 4 octobre 1917, n° 1580 [lecture incertaine], [image](https://www.familysearch.org/ark:/61903/3:1:S3HY-6P4W-X58)) le dit fils de feu Hajduska Fülöp et de feue Weinberger Nóra. Les deux parents sont bien morts avant lui, en 1912 et en 1910.
 2. **Le faire-part d'Arthur** (*Pesti Hírlap*, 6 octobre 1917) cite parmi ses sœurs « Montag Józsefné » née Hajduska Zsófia, et Berta.
 3. **L'acte de décès de Berta** (Budapest XIV., 26 juillet 1949, n° 684, 90 ans, [image](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94V-QZXG)) la dit fille de feu Hajduska Fülöp et de feue **Beer Jozefa**.
 
-Zsófia porte le même nom de naissance que ces deux enfants de Fülöp. Aucun acte ne nomme encore ses parents directement.
+Le faire-part donne 75 ans révolus et le 10 avril à 1 heure du matin ; l'acte, 77 ans et le 9 avril à midi. On garde ici la date de l'acte.
 
 ![Acte 684](../../Hajduska_Berta_deces_1949-07-26_Budapest_XIV_acte684.jpg)
 
 ## Et sa mère ?
 
-**Beer Jozefa [◐].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa.
+**Beer Jozefa [◐].** Berta est née vers 1859, Zsófia en 1859 ou 1860, Arthur vers 1875. Seule Berta, la plus proche de Zsófia par l'âge, est dite fille de Beer Jozefa. Le faire-part ne nomme pas les mères.
