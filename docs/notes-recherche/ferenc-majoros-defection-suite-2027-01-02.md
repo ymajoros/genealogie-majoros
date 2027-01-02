@@ -47,7 +47,7 @@ Ferenc est donc le seul des trois à être venu de Budapest d'après son titre.
 - L'avis du **ministère de l'Intérieur**, dont dépend la sécurité d'État, **n'était pas arrivé**, pas plus que celui des Affaires étrangères. Six jours plus tard, le gouvernement approuve. Rien ne dit que l'avis soit venu entre-temps.
 - Le voyage devait aussi servir à préparer des liaisons aériennes avec le Japon avant les Jeux olympiques de 1964.
 
-**Pourquoi Londres ?** Aucune source ne le dit. Une étape sur le chemin du retour est possible **[? · 1/5]**.
+**Pourquoi Londres ?** Aucune source ne le dit. Une étape sur le chemin du retour est possible, mais c'est une simple supposition de notre part **[? E · 1/5]**.
 
 ## Düren, 1964
 
@@ -82,7 +82,16 @@ Rien n'est trouvé entre mai 1964 et 1969. Premier emploi connu : l'institut de 
 - Le [livre de Pál](https://real.mtak.hu/215822/) de 2024 sur la section anglo-américaine **ne nomme pas Ferenc** : index lu, p. 306.
 - Ne pas confondre avec R-8-016 « Caracas », un autre dossier.
 
-**À demander aussi : O-8-41/65**, dossier de travail du poste de renseignement de Londres (deux volumes), cité par Ungváry. Il contient un rapport sur la période du **1er juin 1963 au 31 mai 1964** (p. 236), qui couvre exactement l'affaire.
+**À demander aussi : O-8-41/65**, dossier de travail du poste de renseignement de Londres (deux volumes), cité par Ungváry. Le catalogue range tous les dossiers « O-8 » dans la série **3.2.5**, la même que « Medúza ». Il contient un rapport sur la période du **1er juin 1963 au 31 mai 1964** (p. 236), qui couvre exactement l'affaire.
+
+### Ce que montre le catalogue public
+
+Consulté le 2 janvier 2027, sans compte.
+
+- **La série existe bien** : [3.2.5, « Operatív dossziék (O-8-dossziék) »](https://lir.abtl.hu/ords/r/abtl/liron/archival-structure-browser), 89 mètres de rayonnages, dans le fonds du renseignement extérieur (BM III/I).
+- **Les dossiers n'y sont pas listés.** D'après la [FAQ](https://lir.abtl.hu/ords/r/abtl/liron/faq), seuls les chercheurs inscrits les voient. Un résultat nul ne veut donc rien dire.
+- **Un inventaire de la série est joint à sa fiche** (`3_2_5.pdf`) et ouvert à tous. Il pourrait donner tous les volumes de « Medúza ». **Pas encore lu** : il faut le télécharger.
+- **Recherche de personnes** : 55 fiches pour « Majoros », **ni Ferenc ni Ödön**. Environ 10 % des fiches seulement sont publiques : leur absence ne prouve rien.
 
 ## « Majoros Ferencné » (B-97156) : correction
 
@@ -100,7 +109,7 @@ Le nom est très répandu et aucune date de naissance n'est donnée : **rien ne 
 | Piste | Consulté | Résultat |
 |---|---|---|
 | Site de l'ÁBTL | FAQ, formulaires, tarifs, fonds | Rien encore sur la loi de 2026. Formulaires de recherche et de procuration en ligne. |
-| Catalogue de l'ÁBTL ([LIR](https://lir.abtl.hu/ords/r/abtl/liron/home)) | **non** | Il demande d'accepter ses cookies : décision de l'utilisateur. |
+| Catalogue de l'ÁBTL ([LIR](https://lir.abtl.hu/ords/r/abtl/liron/home)) | recherche par mot, par personne, et structure des fonds | « Medúza » et O-8-016 : zéro, mais « London » aussi. Le public ne voit pas les dossiers. Ferenc absent. Voir ci-dessous. |
 | Ungváry, *Századok* 2013/6, [p. 1513 et suiv.](https://library.hungaricana.hu/hu/view/Szazadok_2013/?pg=1556) | article lu en entier (texte) | **Ferenc n'y est pas.** Douze « provocateurs » signalés à l'ambassade en 1963 (ÁBTL 1.11.4, 67-2840/1963). |
 | [nyitottaktak.hu](https://nyitottaktak.hu/) | Majoros, Montag, par nom, mère et année | Aucun membre identifié de la famille. Dossiers B pas encore en ligne. |
 | Presse hongroise (Arcanum) | défection, asile, Londres, Tokyo, condamnation | Rien sur l'affaire. |
@@ -121,10 +130,20 @@ Le nom est très répandu et aucune date de naissance n'est donnée : **rien ne 
 ## Prochaines pistes
 
 1. ⭐ **Archives de la ville de Düren** : fiche domiciliaire de 1963-1967. Elle donnerait la date d'arrivée et l'adresse précédente.
-2. **ÁBTL** : les [deux demandes prêtes](abtl-demandes-ferenc-brouillons-2027-01-02.md), complétées avec O-8-41/65.
+2. **ÁBTL** : lire l'inventaire `3_2_5.pdf`, puis envoyer les [deux demandes prêtes](abtl-demandes-ferenc-brouillons-2027-01-02.md), complétées avec O-8-41/65.
 3. **Institut für Ostrecht, Munich** : correspondance avec l'auteur en 1963-1964.
 4. **Bundesarchiv** : procédure d'asile à Zirndorf, 1963-1964.
 5. **Archives de l'université de Cologne** : dossier du personnel, 1967, avec un curriculum.
+
+## Qui dit quoi sur la défection
+
+| Origine | Ce qu'elle dit | Ce qu'elle ne dit pas |
+|---|---|---|
+| **Documents d'époque vus** (A et B) | Il est délégué à Tokyo en septembre 1963, puis publie en Allemagne en 1964 avec Düren pour adresse d'auteur. | Ni Londres, ni défection, ni MI6. |
+| **Un historien** (D) : Pál, 2024 | Il n'est pas rentré de Londres à l'automne 1963. Pál s'appuie sur le rapport du 10.12.1963, **que nous n'avons pas vu**. | La date exacte et les circonstances. |
+| **La famille** (E) | Aucun témoignage sur ce départ n'est consigné dans le dépôt. | |
+
+Les documents d'époque **s'accordent** avec Pál, mais ne le confirment pas directement : seul le dossier « Medúza » le peut.
 
 ## Sources et certitude
 
@@ -132,6 +151,17 @@ Le nom est très répandu et aucune date de naissance n'est donnée : **rien ne 
 |---|---|---|---|---|
 | Ferenc est à Tokyo | acte final et procès-verbaux de l'OACI, extraits lus sur l'image | A | 5/5 | deux documents officiels, même titre que dans la décision du gouvernement |
 | Il y est encore le 3.9.1963 | procès-verbal, p. 223 et table p. v | A | 5/5 | il prend la parole |
-| Il ne rentre pas de Londres à l'automne 1963 | Pál 2024, p. 11 | D | 4/5 | nom et fonction exacts ; la pièce de 1963 n'est pas vue |
+| Il ne rentre pas de Londres à l'automne 1963 | Pál 2024, p. 11 | D | 4/5 | nom et fonction exacts, sans autre candidat ; les documents A et B d'avant et d'après concordent ; la pièce de 1963 n'est pas vue |
+| Il arrive en Allemagne avant la fin de 1964 | même table du *Jahrbuch* | B | 4/5 | lieu imprimé en 1964 ; aucune fiche d'arrivée |
+| Il y est dès le printemps 1964 | date de parution de l'article | B | 3/5 | déduction : il a pu l'écrire ailleurs |
+| « Ab 1962 » (Wikipédia) | décision 3304/1963, procès-verbaux de Tokyo | A | 0/5 | contredit par deux documents officiels |
+| Délégué à Guadalajara en 1961 | décision 3210/1961, lue sur l'image ; liste de l'OACI, extrait en texte | A | 5/5 | deux sources indépendantes |
+| Négociateur avec l'Autriche en mai 1959 | procès-verbal joint à la décision 3155/1959, lu sur l'image | A | 5/5 | acte direct |
+| Distinction d'avril 1960, exposés de 1960 et 1962 | extraits Arcanum | C | 3/5 | lecture automatique, pages non vues |
+| Cote O-8-016/3/2 | trois travaux de Pál ; série 3.2.5 au catalogue de l'ÁBTL | D | 4/5 | concordants, mais du même auteur ; le catalogue confirme la série, pas le dossier |
+| O-8-41/65 est dans la série 3.2.5 | intitulé de la série au catalogue | C | 3/5 | déduit du préfixe « O-8 » ; dossier non vu au catalogue |
+| Ferenc n'a pas de fiche à l'ÁBTL | recherche de personnes, zéro résultat | C | 1/5 | 10 % des fiches seulement sont publiques, et Pál cite un rapport qui le nomme |
+| B-97156 date de mars 1962 | page du registre et trois fiches voisines, lues sur l'image | A | 3/5 | la ligne elle-même n'est pas datée |
+| B-97156 concerne la famille | même page | A | 1/5 | seulement un nom très répandu |
 | Il vit à Düren en 1964 | *Jahrbuch für Ostrecht* V, p. 4, lu sur l'image | B | 4/5 | la revue donne le lieu de l'auteur, pas une adresse |
 | Il a été recruté par le MI6 | lecture de la sécurité d'État, rapportée par Pál | D | 1/5 | accusation d'un service adverse, sans preuve |
