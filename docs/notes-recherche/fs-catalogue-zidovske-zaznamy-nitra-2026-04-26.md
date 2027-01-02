@@ -8,6 +8,8 @@
 >
 > **Le mariage d'Ármin et de Jozefa n'était pas à Nyitra** : [23 novembre 1863, à Sempte, registre de Szered](../../actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md).
 >
+> **Vágsellye (Šaľa), Inv. 2537, film 004630123** (761 images) couvre aussi Mocsonok, Vágvecse, Tornóc et Királyi. **Les femmes nées avant 1851 y sont inscrites à part** : images 90 à 101, après les naissances courantes. Images 9 à 31 et 90 à 101 lues, sauf la 28.
+>
 > **La collection 1554443 est en partie indexée.** Ses registres de Szered, de Vágsellye et de Komárom se cherchent par nom, en filtrant par numéro de film. L'index reste très incomplet : les deux décès Beck de Komárom n'y sont pas.
 >
 > **Recensement des Juifs de 1848** : les comitats de Nyitra et de Pozsony manquent sur FamilySearch. Celui de Komárom y est (film 007953482), sans Lipót Beck.
