@@ -8,6 +8,9 @@
 > - **[✓]** — Source primaire disponible (reproduite ou annexée).
 > - **[◐]** — Recoupement de plusieurs sources secondaires indépendantes.
 > - **[?]** — Affirmation orale, déductive ou non encore vérifiée sur pièce.
+> - **[✗]** — Hypothèse écartée, document à l'appui.
+>
+> **Notes ajoutées depuis le 2 janvier 2027**, par exemple **[◐ A · 3/5]** : la lettre note la **qualité de la source** (A, acte d'époque lu sur l'image, à E, souvenir ou arbre sans source) ; le chiffre note la **certitude de la conclusion** (5, prouvé, à 0, écarté). Barème et règles : [docs/SOURCES-ET-CERTITUDE.md](docs/SOURCES-ET-CERTITUDE.md).
 
 ## 1. Vue d'ensemble
 
