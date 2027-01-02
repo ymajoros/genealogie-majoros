@@ -4,6 +4,7 @@
 
 **Image** : `actes/Majoros_Odon_Aranyoklevel_1963-09-16_Szeged_diplome-1908-Kolozsvar.jpg`
 **Provenance** : scans famille (Michel Majoros, e-mail du 2 mai 2026).
+**Statut** : **[✓ A · 5/5]** pour le diplôme de droit du 23 décembre 1908 ; détail en bas de page.
 
 ## Transcription (hongrois)
 
@@ -53,3 +54,15 @@
 | 2000- | Szegedi Tudományegyetem (SZTE) | République de Hongrie | hongrois |
 
 ⭐ = entités citées sur les pièces de notre dossier (diplôme 1908, aranyoklevél 1963).
+
+## Sources et certitude
+
+[Barème](../../docs/SOURCES-ET-CERTITUDE.md) : qualité de la source de A à E, certitude de 0 à 5.
+
+| Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
+|---|---|---|---|---|
+| Ödön reçoit son diplôme de droit à Kolozsvár le 23.12.1908, n° 913-1908/9 | diplôme d'or de l'université de Szeged, 16.9.1963, lu sur le scan | A | **5/5** | document officiel, avec date et numéro ; il est postérieur de 55 ans, mais l'université avait repris celle de Kolozsvár |
+| Il étudie d'abord à Budapest, en 1903-1904 | almanach de l'université, p. 144 (extrait) | C | **3/5** | lecture automatique ; page non vue sur l'image |
+| Il entre à Kolozsvár à l'automne 1906 | almanach de Kolozsvár 1907-1908, p. 80, lu sur l'image | B | **4/5** | nom rare, faculté et dates concordantes ; la page ne donne que le nom |
+| Il passe son baccalauréat à Zenta en 1902 | annuaire du lycée, p. 114 (extrait) | C | **3/5** | lecture automatique ; page non vue sur l'image |
+| Szeged a vérifié le diplôme dans ses propres archives | aucune source directe | E | **2/5** | déduction logique ; aucun document ne le dit |
