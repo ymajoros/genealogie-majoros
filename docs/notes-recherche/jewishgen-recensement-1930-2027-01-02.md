@@ -20,7 +20,7 @@ Recherche « KRAMER » (*is exactly*), 216 entrées dans le recensement de 1930,
 - **KRAMER, Adolf, né le 12 août 1881 à Nitraujlak**, **sous-locataire** (*lodger*) à **Kežmarok**
   (Késmárk), feuille 0336, maison KA1/1, boîte 0321.
 - **KRAMER, Johanna, née le 14 avril 1890 à « Karasz »**, **chef de ménage à Poprad**, **mariée le
-  12 septembre 1908**, feuille 0073, maison 124/7, avec sa fille **Olga (1er mai 1909,
+  12 juillet 1908** (l'image dit *12. júl*, l'index *September*), feuille 0073, maison 124/7, avec sa fille **Olga (1er mai 1909,
   Hadušovce)**.
 - Dans le ménage voisin, 124/8, feuille 0074 : **Ladislav (21 janvier 1912, Markušovce)**,
   **Alzbeta (5 juillet 1913, Doľany)**, **Stefania — colonne « son », donc Stefan — (14 août 1914,
@@ -28,7 +28,12 @@ Recherche « KRAMER » (*is exactly*), 216 entrées dans le recensement de 1930,
 
 Le détail et les scores sont dans [la note sur Adolf](adolf-kramer-levoca-2027-01-02.md). En deux
 mots : la date de naissance complète est celle de l'acte d'Ujlak, les trois fils sont ceux des
-fiches de Yad Vashem, Olga cesse d'être une hypothèse et **Alzbeta est une enfant de plus**.
+fiches de Yad Vashem, Olga cesse d'être une hypothèse et **Alžbeta est une enfant de plus**.
+
+**Les feuilles ont été lues sur l'image le jour même**, grâce aux cotes que donne cet index :
+voir [la fiche d'acte](../../actes/archives-web/slovakiana/Kramer_Adolf_recensement_1930-12-01_Kezmarok_Poprad.md).
+L'index a donc joué son rôle d'index, et les scores de cette famille reposent désormais sur les
+documents eux-mêmes, non sur lui.
 
 **« Karasz »** est très probablement **Nyírkarász**, dans le comitat de Szabolcs : les seuls
 Elefant de la même génération que Johanna trouvés dans ce recensement viennent de **Kemecse** et de
