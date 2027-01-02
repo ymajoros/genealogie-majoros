@@ -5,7 +5,7 @@ Le recensement fiscal hongrois de 1828 (*Az 1828. évi országos összeírás*, 
 **En bref**
 
 - **Zenta** compte deux foyers **Montag** juifs : **Josephus** et **Franciscus**. La famille y vit donc depuis 1828 au moins.
-- **Aucun Hajduska repéré à Zenta, à Baja ni à Kula.** Ils sont à **Topolya** (Bačka Topola, au nord de Kula) : cinq foyers juifs, dont un **Benjamin**. C'est probablement **Benő**, l'arrière-grand-père maternel d'Ödön **[◐ A · 3/5]**.
+- **Aucun Hajduska repéré à Zenta, à Baja ni à Kula.** Ils sont à **Topolya** (Bačka Topola, au nord de Kula) : cinq foyers juifs, dont un **Benjamin**. C'est presque sûrement **Benő**, l'arrière-grand-père maternel d'Ödön **[◐ A · 4/5]** : une fille de Fülöp est [née à Topolya](../../actes/archives-web/familysearch/Baron_Armin_naissance_1891-03-28_Szabadka.md).
 
 **Ce que dit la source.** Une ligne par foyer imposable : le nom du chef, le nombre de personnes de 18 à 60 ans, le métier, les bêtes. Les Juifs sont marqués « Jud. ». Ni âge, ni nom d'épouse ou d'enfant : un nom commun n'y prouve aucune parenté.
 
@@ -43,30 +43,43 @@ Les autres Montag trouvés dans le royaume (Torontál, Pest, Baranya, Krassó, Z
 
 ![Benjamin Hajduska à Topolya en 1828](../../actes/Recensement_1828_Topolya_Benjamin_Hajduska_n685.jpg)
 
-### Benjamin est-il notre Benő ? [◐ A · 3/5]
+### Benjamin est-il notre Benő ? [◐ A · 4/5]
 
 **Pour**
 
 1. **Le prénom.** Benő est une forme hongroise de Benjamin. Parmi les dix foyers Hajduska du tableau, un seul chef porte ce prénom.
 2. **L'âge.** Benő était déjà père vers 1824 : c'est l'année de naissance de son fils **Mór**, d'après l'âge donné par son [acte de décès de 1910](../../actes/archives-web/familysearch/Hajduska_Mor_deces_1910-03-26_civil.md). Il pouvait donc tenir un foyer de deux adultes en 1828.
-3. **La région.** Topolya est proche de Kula, où un Hajduska Fülöp est marchand en 1870.
+3. **Le lieu.** Cilli, fille de Fülöp et sœur de Zsófia, est **née à Topolya**, vers 1850-1858 : l'[acte de naissance de son fils Ármin](../../actes/archives-web/familysearch/Baron_Armin_naissance_1891-03-28_Szabadka.md), à Szabadka en 1891, le dit. La famille de Fülöp vivait donc dans le bourg où Benjamin est recensé trente ans plus tôt.
 
 **Contre**
 
-- **Aucun acte ne dit d'où venait Benő**, ni où sont nés Mór et Fülöp.
+- **Aucun acte ne dit d'où venait Benő lui-même**, ni où sont nés Mór et Fülöp.
 - Les prénoms se répètent chez les Hajduska : on connaît déjà trois Fülöp. Un autre Benő reste possible.
 
-Des Hajduska vivent encore à Topolya plus tard : l'index de FamilySearch y place la naissance de József, fils de Rudolf, en 1861 ([`1:1:2C4F-994`](https://www.familysearch.org/ark:/61903/1:1:2C4F-994)), et celle d'un fils de Katalin Hajduska et de Lipót Lederer en 1858 ([`1:1:Q2S1-F9R4`](https://www.familysearch.org/ark:/61903/1:1:Q2S1-F9R4)) **[◐ C · 3/5]**.
+Des Hajduska vivent encore à Topolya plus tard : l'index de FamilySearch y place la naissance de József, fils de Rudolf, en 1861 ([`1:1:2C4F-994`](https://www.familysearch.org/ark:/61903/1:1:2C4F-994)), et celle d'un fils de Katalin Hajduska et de Lipót Lederer en 1858 ([`1:1:Q2S1-F9R4`](https://www.familysearch.org/ark:/61903/1:1:Q2S1-F9R4)) **[◐ C · 3/5]**. L'index de JewishGen en dit une dizaine d'autres nés à Topolya. Et un [faire-part](https://dspace.oszk.hu/handle/20.500.12346/261967), lu sur l'image, annonce la mort à Topolya, le 12 juin 1916, de la veuve de Hajduska Manó, née Kafka Johanna, dans sa 92e année **[✓ B · 4/5]**.
+
+## Baja : d'autres familles alliées ? [? A · 1/5]
+
+Aucun Hajduska, mais des foyers juifs portent les noms des deux femmes attribuées à Benő, **Fischer** et **Scheffer** (lus sur l'image) :
+
+| Foyer | Chef | Page |
+|---|---|---|
+| n° 167 | Michl **Fischer**, juif | [page 18](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/10320502BE08471D873959C107A0077B/) |
+| n° 169 | **Schäffer**, juif, prénom peu lisible (Steph. ?) | la même |
+| n° 173 | Steph. **Schäfer**, juif | la même |
+| n° 224 | Jacob **Schäffer**, juif, marchand | [page 24](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/2552E13344664028E36923E1E9EBAAA7/) |
+
+Ces noms sont très répandus : ce n'est qu'une piste.
 
 ## Ce qui a été cherché
 
 - **Par nom**, dans tout le royaume : Montag, Montág, Hajduska (trouvés) ; Montagh, Heiduska, Heiduschka, Hajduschka, Haiduska, Heydusk\*, Haydusk\* (rien).
 - **Par page** : les pages de **Zenta**, de **Topolya** et de **Kula** où la machine a lu « Jud. », « Jus » ou « Judeus ». Nous y avons relu la liste des noms donnée par la machine, puis l'image des lignes retenues. Josephus Montag a été trouvé ainsi : la machine avait lu « Monták ».
-- **Baja : par nom seulement.** Ses pages n'ont pas été parcourues une à une. Un nom mal lu a pu nous échapper.
+- **Baja** : toutes les pages où la machine a lu « Jud », « Judaeus » ou « Israelita », et les deux premières pages de résultats pour « Judeus » et « Jus ». Nous y avons relu la liste des noms : ni Hajduska, ni Montag. L'image n'a été ouverte que pour les pages 12, 18, 24 et 36.
 
 ## Suite possible
 
-Les registres juifs de **Topolya**, s'ils existent, aux Archives de Voïvodine (fonds F.402) : naissances de Mór (vers 1824) et de Fülöp (vers 1835), premier mariage de Fülöp, naissance de Zsófia (vers 1860). Topolya est ajoutée au [brouillon de demande](archives-voivodine-demande-brouillon-2027-01-02.md), toujours non envoyé.
+Les registres juifs de **Topolya**, s'ils existent, aux Archives de Voïvodine (fonds F.402) : naissances de Mór (vers 1824) et de Fülöp (vers 1835), premier mariage de Fülöp, naissance de Zsófia (vers 1860). FamilySearch ne les a pas : son catalogue n'a pour Topolya que les registres catholiques et des écoles (vérifié le 2 janvier 2027). Topolya est en tête du [brouillon de demande](archives-voivodine-demande-brouillon-2027-01-02.md), toujours non envoyé.
 
 ## Sources et certitude
 
@@ -78,7 +91,8 @@ Les registres juifs de **Topolya**, s'ils existent, aux Archives de Voïvodine (
 | L'un des deux chefs est le père de Lajos Montag | les mêmes lignes | A | **2/5** | même nom, même ville ; aucun acte, et Lajos n'est lui-même qu'à 3/5 |
 | … et c'est Josephus | les mêmes lignes | A | **1/5** | seule la coutume des prénoms le suggère |
 | Un Benjamin Hajduska, juif, vit à Topolya en 1828 | recensement, n° 685, lu sur l'image | A | **5/5** | « Benj: Hajduska Jud: » |
-| Ce Benjamin est Benő, père de Fülöp | la même ligne ; acte de Mór, 1910 | A | **3/5** | prénom, âge et région concordent ; aucun acte ne le dit |
+| Ce Benjamin est Benő, père de Fülöp | la même ligne ; acte de Mór, 1910 ; [acte d'Ármin Báron, 1891](../../actes/archives-web/familysearch/Baron_Armin_naissance_1891-03-28_Szabadka.md) | A | **4/5** | prénom, âge et lieu concordent, sans autre candidat connu ; aucun acte ne le dit |
 | Des Hajduska vivent à Topolya en 1858 et en 1861 | index FamilySearch des naissances | C | **3/5** | index seul, images non lues |
 | Aucun Hajduska à Zenta ni à Kula en 1828 | pages des foyers juifs, noms lus par la machine | C | **3/5** | un nom mal lu ou non marqué « Jud. » a pu échapper |
-| Aucun Hajduska à Baja en 1828 | recherche par nom seulement | C | **2/5** | pages non parcourues |
+| Aucun Hajduska ni Montag à Baja en 1828 | pages des foyers juifs, noms lus par la machine | C | **3/5** | un nom mal lu ou non marqué « Jud. » a pu échapper |
+| Les Fischer ou les Schäffer de Baja sont les parents des femmes de Benő | les lignes citées, lues sur l'image | A | **1/5** | seuls les noms se ressemblent, et ils sont courants |
