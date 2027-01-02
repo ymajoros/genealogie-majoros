@@ -548,6 +548,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 - ⭐ [relecture-sources-primaires-2027-01-01.md](docs/notes-recherche/relecture-sources-primaires-2027-01-01.md) — relecture de tous les actes sur image : corrections avant/après, niveaux de certitude, nouvelles pistes. **Elle prévaut sur les notes d'avril et mai 2026.**
 
 **Pédigrees consolidés** :
+- ⭐ [arbre/](arbre/README.md) — **l'arbre complet** : [page à ouvrir](arbre/arbre.html), [GEDCOM](arbre/arbre.ged), [contradictions entre fiches](arbre/CONTRADICTIONS.md), et les [données](arbre/arbre.yaml) à compléter
 - [docs/famille_kramer_zsigmond_arbre_2026-04-25.md](docs/famille_kramer_zsigmond_arbre_2026-04-25.md) — pédigree Kramer-Beck consolidé
 - [docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md](docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md) — découverte Brunn Jozefa = mère biologique
 - [docs/famille_gueur.md](docs/famille_gueur.md) — branche maternelle : ascendance Gueur et François sur actes, comparée à l'arbre de Françoise Gueur. Couples mariés de 1803 à 1918 **[✓ A · 5/5]** pour la plupart ; jonction avec Lucien Gueur et avec la Charente **[◐ A · 3/5]**
