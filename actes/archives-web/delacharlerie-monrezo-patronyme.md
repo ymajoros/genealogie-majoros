@@ -24,3 +24,5 @@ Lors d'un premier WebFetch (avril 2026), le résumé renvoyé affirmait que la p
 **Conclusion** : la première réponse était probablement une hallucination du modèle de summarisation de WebFetch. Il faut considérer que **le site familial Delacharlerie n'a pas publiquement documenté la question Georges × Marie Bondarenko**. L'hypothèse « trou documenté chez le généalogiste de référence » n'est donc **pas** étayée en ligne.
 
 Le fichier `docs/recherche_Marie_Bondarenko.md` doit être corrigé sur ce point.
+
+**Complément du 2 janvier 2027** : la page patronyme ne dit rien du couple, mais l'**arbre détaillé** du même site a une [fiche Georges Alphonse Louis Joseph Delacharlerie](https://delacharlerie.monrezo.be/arbre/n1546.htm), né à Anseremme le 20 avril 1875, avec pour épouse « Bendarenko Marie ». Voir [la note mise à jour](../../docs/recherche_Marie_Bondarenko.md).

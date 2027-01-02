@@ -5,7 +5,7 @@
 ## Source de départ
 Faire-part de **Pauline Golière, veuve Louis Delacharlerie** (Vaucelles [Namur, BE] 29 avril 1860 – Marcinelle 21 août 1933, inhumée à Marcinelle le 24 août 1933).
 
-Enfants mentionnés :
+Personnes nommées :
 - M. et Mme **Franz Van-Erp-Delacharlerie**
 - M. **Jean Delacharlerie**
 - Mme veuve **Auguste Delacharlerie-Guilmin**
@@ -13,7 +13,24 @@ Enfants mentionnés :
 - M. et Mme **Frédéric Delacharlerie-Barbieux**
 - **M. et Mme Georges Delacharlerie-Bondarenko** ← sujet de la recherche
 
+**Correction (2 janvier 2027)** : ce ne sont pas tous des enfants de la défunte. Auguste (né en 1868), Élise (épouse Gouzou, née en 1870), Frédéric (né en 1872) et **Georges (né en 1875)** sont les **frères et sœur de son mari** Louis (né en 1862). Seuls Jean et Mme Van Erp, sans doute Madeleine, sont ses enfants. Voir la mise à jour ci-dessous.
+
 Familles alliées : Delacharlerie, Fries. Mortuaire : 33 rue Ernest Charles, Marcinelle.
+
+## Mise à jour du 2 janvier 2027 : qui est Georges, et où chercher
+
+- **[✓] Georges Alphonse Louis Joseph Delacharlerie est né à Anseremme le 20 avril 1875**, fils de Frédéric Henri, marchand brasseur, et de Fanny Félicie Lambert ([acte n° 11, lu sur l'image](../actes/archives-web/familysearch/Delacharlerie_Georges_naissance_1875-04-20_Anseremme.md)).
+- **[◐] C'est bien le mari de Marie Bondarenko.** Deux arbres en ligne le disent : `fgssoc` (Geneanet) et la [fiche de delacharlerie.monrezo.be](https://delacharlerie.monrezo.be/arbre/n1546.htm), qui écrit « Bendarenko ». Aucun acte lu ne le prouve.
+- **[◐] Le couple existait déjà en 1919.** `fgssoc` le cite d'après le faire-part de décès de **Louis Delacharlerie**, frère de Georges. Nous n'avons pas vu ce faire-part.
+- **[◐] Louis est mort à Kazan, en Russie, en 1919.** Les deux arbres s'accordent sur le lieu, mais pas sur le jour : 23 juillet pour `fgssoc`, 27 mars pour monrezo.be.
+- **[?] Georges a donc pu rencontrer Marie dans l'Empire russe**, où au moins un de ses frères vivait, et s'y marier avant 1919. Dans ce cas, l'acte de mariage n'est pas en Belgique. L'hypothèse d'une immigrée arrivée à Marcinelle dans les années 1920 (§ 4) devient peu probable.
+
+**Cherché sans résultat ce jour** : archives en ligne (OpenArchives) pour Bondarenko en Belgique : un seul mariage, à Saint-Gilles en 1907, sans rapport. Presse belge (BelgicaPress) : aucune page ne réunit les deux noms. Les pages qui associent Delacharlerie à Kazan (1895) ou à Ekaterinoslav (1898) sont des coïncidences.
+
+**À chercher en premier** :
+1. le **registre des étrangers et le registre de population** de Marcinelle (rue Ernest Charles, avant 1933), qui donnent le lieu et la date de naissance de Marie et souvent le lieu du mariage ;
+2. le **dossier de la Sûreté publique** (Archives générales du Royaume), au nom de Georges Delacharlerie comme au sien : Marie devient belge par son mariage ;
+3. les listes de **Belges rapatriés de Russie**, 1918-1921 (archives des Affaires étrangères).
 
 ## Ce que j'ai cherché en ligne (avril 2026)
 Requêtes croisées sur Google/WebSearch + tentatives de WebFetch sur Geneanet, FamilySearch, Archives de l'État belge, site familial *delacharlerie.monrezo.be*.
@@ -21,7 +38,7 @@ Requêtes croisées sur Google/WebSearch + tentatives de WebFetch sur Geneanet, 
 ## Ce que j'ai trouvé
 
 ### 1. Site familial de référence : delacharlerie.monrezo.be
-Site tenu par **André Delacharlerie** (~4150 individus, centré Namur/Haute-Meuse). Un premier WebFetch semblait indiquer que la page patronyme posait publiquement la question sur Marie Bondarenko, mais un second fetch a infirmé — **aucune mention publique du couple sur ce site**. La première réponse était une hallucination de l'outil de summarisation.
+Site tenu par **André Delacharlerie** (~4150 individus, centré Namur/Haute-Meuse). Un premier WebFetch semblait indiquer que la page patronyme posait publiquement la question sur Marie Bondarenko, mais un second fetch a infirmé — **aucune mention du couple sur la page patronyme**. *(Correction 2027 : l'arbre détaillé du même site a bien une [fiche Georges](https://delacharlerie.monrezo.be/arbre/n1546.htm), avec Marie « Bendarenko ».)* La première réponse était une hallucination de l'outil de summarisation.
 
 ➜ **Contact à activer quand même** : André Delacharlerie — via le site, ou [@delacha sur X](https://x.com/delacha), ou son profil pro (CTO Bepay, ex-Digital Wallonia). Même s'il n'a pas publiquement sollicité d'info, il est l'arbre de référence et a peut-être en base des éléments sur Georges.
 
@@ -40,7 +57,7 @@ Marcinelle = pôle minier de Charleroi. Une femme Bondarenko établie là avant 
 2. **Immigration ukrainienne de travail** (charbonnages wallons) à partir de 1923-1924, souvent Galiciens sous passeport polonais.
 3. **Anciens POW** de l'armée russe impériale restés en Europe occidentale après 1918.
 
-Statistiquement, filière 2 la plus probable pour un couple formé à Marcinelle entre ~1920 et 1933.
+Statistiquement, filière 2 la plus probable pour un couple formé à Marcinelle entre ~1920 et 1933. *(Dépassé : le couple est cité dès 1919, voir la mise à jour de 2027.)*
 
 ## Prochaines étapes (hors ligne)
 1. **Acte de mariage Georges Delacharlerie × Marie Bondarenko** — probablement à Marcinelle (commune de résidence au décès de la belle-mère en 1933). Les archives de Dinant détruites ne concernent que Dinant ; Marcinelle est en Hainaut, archives intactes. Acte donnera lieu de naissance + parents de Marie.
