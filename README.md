@@ -166,6 +166,8 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 
 **[ℹ Ármin = Hermann Kramer]** L'index FS appelle notre Ármin « **Kramer Herman** » (variante germanique-yiddish standard d'Ármin en milieu juif hongrois — Hermann/Herman remplace souvent Ármin/Áron dans les registres germanophones).
 
+**[✗ homonyme écarté]** Le **Kramer Hermann mort le 11 mars 1915** à 74 ans (Kozma 43/24/27) n'est pas notre Ármin. Son acte civil (Budapest VIII., 1915, n° 838, [image](https://www.familysearch.org/ark:/61903/3:1:S3HY-D412-7Y)) nomme Krammer Ármin, artisan de **Paks (Tolna)**, mari de Roder Fáni et fils de Krammer Fülöp. Le décès de notre Ármin reste à trouver, entre le **29 mars 1898** (vivant) et le **3 novembre 1920** (*néhai*) : ni l'index FamilySearch, ni la base de Kozma ne montrent d'acte qui lui convienne (2 janvier 2027).
+
 **[◐]** **Brunn Jozefa † 1925 Budapest, 85 ans** — Find a Grave [`Q2WB-LX1R`](https://www.familysearch.org/ark:/61903/1:1:Q2WB-LX1R) « Arminne Braun Kramer », Burial 1925 Kozma utca, Birth 1840. Sépulture cimetière Kozma utca confirmée par la base [database.budapestjewishcemetery.com](https://database.budapestjewishcemetery.com/) (parc.40/sor.66/sir.20).
 
 **[? peu probable]** **Beck Nina/Nanetta, seconde épouse d'Ármin ?** Un faire-part de Pécs (1901) cite Beck Nina, épouse d'un Kramer Ármin, et une Krammer Juliánna est née le 10.5.1896 (FS [`6JB3-SJ3R`](https://www.familysearch.org/ark:/61903/1:1:6JB3-SJ3R)). Mais Brunn Jozefa vivait encore (†1925) et a été inhumée comme « Kramer Árminné » : il s'agit plus vraisemblablement d'un **homonyme**, et Juliánna ne serait pas une demi-sœur de Zsigmond. Voir [docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md](docs/famille_kramer_armin_brunn_jozefa_2026-04-25.md).
