@@ -32,7 +32,7 @@ La jonction Montag ↔ Kramer se fait à Budapest en 1918 (fiançailles annoncé
 Nyitra (SK)  ──  Komárom (SK/HU)        Zenta (Bácska, SRB)                Kamajai (LT)             Verviers (BE)
 Braun Sámuel × Porész Juliánna          Hajduska Fülöp (Baja) † 1912 ⚭ Beer Jozefa [◐]
                    │                                               │
-Kramer Ármin × Braun Jozefa         Montag József † 1912 ⚭ Hajduska Zsófia †1933 Juozapas Smalstys  ⚭  Karolyna Grižaitė
+Kramer Ármin × Braun Jozefa         Montag József † 1912 ⚭ Hajduska Zsófia †1933 Juozapas Smalstys  ⚭  Karolina Gryžaitė
         │                                  │                                           │
 Kramer Zsigmond  ⚭  Beck Sarolta            │                                           │
          │                                  │                                           │
@@ -328,19 +328,31 @@ Sources convergentes : acte mariage Ödön × Mária 10.12.1918, faire-part *Pes
 
 ## 4. Smalstys / Geelens (Kamajai, Verviers)
 
-### 4.1. Juozapas Smalstys & Karolyna Grižaitė
+### 4.1. Juozapas Smalstys & Karolina Gryžaitė
 
-**[✓]** Couple de paysans lituaniens de **Kamajai**, parents de 13 enfants dont 5 survivants ([Wikipedia EN](https://en.wikipedia.org/wiki/Jurgis_Smolskis)).
+Paysans du bourg de **Kamajai**. Leurs [registres paroissiaux](actes/archives-web/kamajai/README.md) sont en ligne. Le nom s'y écrit **Smolski** (polonais) ou **Smalstis** (lituanien) selon les années, pour les mêmes personnes **[✓ A · 5/5]**.
 
-**[✓]** Dates approximatives (arbre Geneanet `michelmajoros`) : Juozapas ~1850 – ~1924 ; Karolyna ~1855 – ~1925.
+**[✓ A · 5/5]** **Juozapas** meurt à Kamajai le **7 mars 1927**, à 79 ans, et **Karolina** le **30 octobre 1925**, à 70 ans ([deux actes](actes/archives-web/kamajai/Smalstys_Juozapas_et_Karolina_deces_1925-1927.md)). Leur mariage, vers 1878-1879, n'est pas trouvé : il n'a pas eu lieu à Kamajai.
 
-**[✓]** **Sœur de Jurgis identifiée** : **Maryté SMOLSKI** (Smalstys → Smalstyté à partir de 1920) née 1890 Kamajai – † 1975 Kaunas (arbre Geneanet `michelmajoros`). Branche cousine lituanienne ayant vécu sous régime soviétique.
+**[◐ A · 4/5]** **Premier mariage de Juozapas** le 6 février 1876 avec Salomea Matiukas, morte en couches en octobre 1877 ([actes](actes/archives-web/kamajai/Smalstys_mariages_1848-1876.md)).
+
+**Générations précédentes**, d'après les mêmes actes :
+
+- parents de Juozapas **[◐ A · 4/5]** : **Wincenty Smolski** (né vers 1821) × **Elżbieta Matuzanis** (née vers 1829), mariés à Kamajai le 27 février 1848 ;
+- grands-parents de Juozapas **[◐ A · 4/5]** : **Justyn Smolski × Elżbieta Girun**, et **Wincenty Matuzanis × Anna Kozłowska** ;
+- père de Karolina **[◐ A · 4/5]** : **Dominykas Gryžas**.
+
+**[✓ A · 5/5]** **Onze enfants** baptisés de 1880 à 1898 ([tableau](actes/archives-web/kamajai/Smalstys_fratrie_1880-1898.md)) ; Wikipédia en compte treize, dont cinq survivants **[◐ D · 3/5]**. Trois vivent encore en 1927 : **Napoleonas**, **Antanas** et **Marijona**.
+
+**Marytė (Marijona) Smalstytė**, sœur de Jurgis : née le **3 décembre 1888** **[✓ A · 5/5]**, et non en 1890 ; morte à Kaunas en 1975 selon l'arbre Geneanet `michelmajoros` **[? E · 2/5]**.
 
 ### 4.2. Jurgis Smalstys = Jurgis Smolskis (1881 – 1919)
 
-**[✓]** Article [Wikipedia EN dédié](https://en.wikipedia.org/wiki/Jurgis_Smolskis). Né **3 mai 1881 Kamajai** ; exécuté par Petras Valasinavičius **6 juillet 1919** sur la route Pakriaunys → Obeliai.
+**[✓ A · 5/5]** Né à Kamajai le **3 mai 1881**, baptisé le 5 sous le nom de Georges Smolski, fils de Józef et de Karolina née Gryżas ([acte n° 74](actes/archives-web/kamajai/Smolski_Jurgis_bapteme_1881-05-05.md)).
 
-**Parcours** : Université Saint-Pétersbourg (1900-1905), Nouvelle Université de Bruxelles (1910-1913), membre LSDP, délégué au Grand Seimas de Vilnius, aide humanitaire aux réfugiés à Moscou (1917-1918). Mémorial 2009 à Pakriaunys.
+**[◐ D · 3/5]** Abattu par le soldat Petras Valasinavičius le **6 juillet 1919**, sur la route de Pakriaunys à Obeliai ([Wikipedia EN](https://en.wikipedia.org/wiki/Jurgis_Smolskis)). L'[acte de naissance de sa fille](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md) dit le 5.
+
+**[◐ D · 3/5]** **Parcours**, d'après la même notice : droit à l'Université de Saint-Pétersbourg (1900-1905), Nouvelle Université de Bruxelles (1910-1913), membre du LSDP, délégué au Grand Seimas de Vilnius, aide aux réfugiés à Moscou (1917-1918). Mémorial de 2009 à Pakriaunys.
 
 ### 4.3. Germaine « Maine » Geelens (1888 – 1960)
 
@@ -410,21 +422,21 @@ Source principale : [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/w
 
 ## 6. Jurgita / Georgette Smolski (Verviers 1920 – Bruxelles 2012)
 
-Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_smolski_jurgita.pdf)** (5 boîtes, déposées 2012-2013 par Michel Majoros) et **[Maitron — SMOLSKI Georgette dite Jurgita](https://maitron.fr/spip.php?article242204)**.
+Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_smolski_jurgita.pdf)** (5 boîtes, déposées 2012-2013 par Michel Majoros) et **[Maitron — SMOLSKI Georgette dite Jurgita](https://maitron.fr/spip.php?article242204)**. Les deux notices s'appuient sur ses propres papiers : elles comptent pour une seule source, notée D.
 
 **[✓ A · 5/5]** Née 8.2.1920 Verviers, après la mort de son père ([acte n° 82](actes/archives-web/familysearch/Smolski_Georgette_Jurgita_naissance_1920-02-08_Verviers.md)), † **Bruxelles** 15.1.2012 **[◐ D · 3/5]** ([Maitron](actes/archives-web/maitron-Smolski-Georgette.md)). Père Jurgis Smalstys, mère Germaine Geelens. Son mariage lui avait fait perdre la nationalité belge : elle déclare la garder à Varsovie, le 20 novembre 1948, et la recouvre en 1961.
 
-**[✓]** **Études** : ULB dès 1937 (histoire), Étudiants socialistes unifiés ; aide à l'Espagne républicaine (CArCoB PP 23).
+**[◐ D · 3/5]** **Études** : ULB dès 1937 (histoire), Étudiants socialistes unifiés ; aide à l'Espagne républicaine (CArCoB PP 23).
 
-**[✓]** **Résistance 1941-1944** : appareil clandestin PCB, courrière de Pierre Joye (*Drapeau Rouge*), pseudonyme « Carine ». Hébergea Joye chez sa mère. Adhésion PCB octobre 1941. Professeure Decroly dès 1942. Médaille Verhaegen ULB à la Libération.
+**[◐ D · 3/5]** **Résistance 1941-1944** : appareil clandestin PCB, courrière de Pierre Joye (*Drapeau Rouge*), pseudonyme « Carine ». Hébergea Joye chez sa mère. Adhésion PCB octobre 1941. Professeure Decroly dès 1942. Médaille Verhaegen ULB à la Libération.
 
-**[✓]** **Carrière journalistique 1945-1956** : *Drapeau Rouge*, *Front*, *Parallèle 50* (pseudonymes Carine, Anne Vincent, Claire Vincent, Anne Roland).
+**[◐ D · 3/5]** **Carrière journalistique 1945-1956** : *Drapeau Rouge*, *Front*, *Parallèle 50* (pseudonymes Carine, Anne Vincent, Claire Vincent, Anne Roland).
 
-**[✓]** **Séjour hongrois 1948-1956** : mariage avec Ferenc Majoros à Budapest (26.7.1948), départ Hongrie, adhésion PCH juillet 1948, correspondance pour le *Drapeau Rouge* et Radio Budapest. Divorce 1951. Retour Belgique 1956.
+**[◐ D · 3/5]** **Séjour hongrois 1948-1956** : mariage avec Ferenc Majoros à Budapest le 26.7.1948 **[✓ A · 5/5]**, départ en Hongrie (fin 1949 selon le Maitron, après Varsovie), adhésion PCH juillet 1948, correspondance pour le *Drapeau Rouge* et Radio Budapest. Divorce en 1951 (§ 5 ; le CArCoB dit 1956). Retour en Belgique en 1956.
 
-**[✓]** **Après 1956** : professeure d'histoire à Decroly, École normale Berkendael, École européenne. PCB jusqu'en 1991. Compagnon de fin de vie : Jean Evaldre. **Fondation Smolski-Geelens 1996** — bourses entre Université de Vilnius et ULB.
+**[◐ D · 3/5]** **Après 1956** : professeure d'histoire à Decroly, École normale Berkendael, École européenne. PCB jusqu'en 1991 selon le CArCoB. Compagnon de fin de vie : Jean Evaldre. **Fondation Smolski-Geelens 1996** — bourses entre Université de Vilnius et ULB.
 
-**[✓]** **Œuvre** : *Mano tėvas* (Vilnius, 1967, lituanien) ; « L'ULB devant la guerre d'Espagne » (*RBHC* 1987) ; *Vieno gyvenimo šviesa* (1998) ; *Jurgis Smalstys : un destin lituanien* (2001) ; *Maine, une Belge insolite* (s.d.) ; *Engagés volontaires : dix U.L.Bistes dans notre mémoire* (CArCoB, 2010).
+**[◐ D · 4/5]** **Œuvre** (notices croisées avec les catalogues de bibliothèques) : *Mano tėvas* (Vilnius, 1967, lituanien) ; « L'ULB devant la guerre d'Espagne » (*RBHC* 1987) ; *Vieno gyvenimo šviesa* (1998) ; *Jurgis Smalstys : un destin lituanien* (2001) ; *Maine, une Belge insolite* (s.d.) ; *Engagés volontaires : dix U.L.Bistes dans notre mémoire* (CArCoB, 2010).
 
 Étude universitaire : Raimonda Valaimaitė, *Histoire, mémoire et imagination dans l'œuvre de Jurgita Smolski*, Université de Vilnius, 2004.
 
@@ -516,6 +528,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
 | [Geneanet `mdelbrouck`](https://gw.geneanet.org/mdelbrouck) | Geelens-Nokin | Joseph Geelens 1855 commissionnaire en draperie : **confirmé** par les actes (§4.3) ; qualité **E** | (consulté en ligne) |
 | [Médaillés de Sainte-Hélène, fiche 16938](https://www.geneanet.org/cercles/view/colgnecmstehelene/16938) ; [Degroide, *Mille Belges honorés de la Légion d'Honneur*, 2026, p. 190](https://les-soldats-belges-de-napoleon.fr/documents/LH-volume%204.pdf) | Jean Joseph Parisis | 8ᵉ voltigeurs de la Garde, Légion d'honneur 1813 ; qualité **D** | résumé dans la [fiche Parisis × Gustin](actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md) |
 | FamilySearch, état civil de Verviers, Aubel, Thimister et Liège | Geelens, Parisis, Nokin, Stembert | 37 actes lus sur l'image, 1815-1920 : 35 de qualité **A**, 2 extraits de qualité **B** | 13 fiches dans [`familysearch/`](actes/archives-web/familysearch/), liées au §4.3 |
+| [epaveldas.lt](https://www.epaveldas.lt/preview?id=1301%2F1%2F8) et [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Kamaj%C5%B3_parapija) | Smalstys | Registres catholiques de Kamajai, 1659-1940 | [`kamajai/`](actes/archives-web/kamajai/README.md) |
 | [Wikipedia EN — Jurgis Smolskis](https://en.wikipedia.org/wiki/Jurgis_Smolskis) | Jurgis | Biographie politique | [`wikipedia-en-Jurgis_Smolskis.md`](actes/archives-web/wikipedia-en-Jurgis_Smolskis.md) |
 | [Wikipedia DE — Ferenc Majoros](https://de.wikipedia.org/wiki/Ferenc_Majoros) | Ferenc | Carrière universitaire | [`wikipedia-de-Ferenc_Majoros.md`](actes/archives-web/wikipedia-de-Ferenc_Majoros.md) |
 | [Maitron](https://maitron.fr/spip.php?article242204) | Jurgita | Notice biographique | [`maitron-Smolski-Georgette.md`](actes/archives-web/maitron-Smolski-Georgette.md) |
@@ -639,7 +652,7 @@ Chaque source est doublée d'une archive locale dans `actes/archives-web/` (capt
    (d) mariage **Kramer × Elefant**, vers 1910-1911, dans le Spiš.
 4. **Parents et fratrie de Kramer Ármin** (= Hermán) — Ujlak/Nyitraújlak/Veľké Zálužie. Le [mariage de 1863](actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md) le dit de **Sopornya**, et sa mère est très probablement [Gizella Weiss](actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md). Reste à trouver le nom de son père : il n'est ni aux décès juifs de Szered (années conservées), ni à ceux de Nyitra de 1856 à 1882. Le [recensement de 1828](docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md) donne trois candidats [? A · 1/5] : Philipp (Sárfő), Israel (Paczolaj) et Joachim Kramer (Vozokány). Cousinage avec les szinóbányai Kramer à écarter ou confirmer via les parents d'Ignácz Kramer 1789-1881. Autres Kramer de Nyitra, sans lien démontré : voir [docs/notes-recherche/cousinage-kramer-nyitra-2026-04-26.md](docs/notes-recherche/cousinage-kramer-nyitra-2026-04-26.md).
 5. **Demi-frère Gabor Majoros** — registre foncier Pozsonyi út 3, BFL, post-2041 (actes 90 ans).
-6. **Maryté Smolski (1890-1975 Kaunas)** — branche cousine lituanienne, descendance soviétique.
+6. **Marytė Smalstytė (1888 – Kaunas 1975 ?)** — son acte de naissance est trouvé (§ 4.1) ; restent son mariage et son décès. Et le **mariage de ses parents** (Smalstys × Gryžaitė, vers 1878-1879), dans une paroisse voisine de Kamajai.
 7. **Branche Komárom Kramer** — Lővinger Mórné née Kramer Júlia (1827-1909), faire-part OSZK [handle 154194](http://hdl.handle.net/20.500.12346/154194). Possible parente lointaine d'Ármin Kramer.
 8. **Marishka, visiteuse début années 1980 à Marbisous (Belgique)** — visite chez Michel Majoros avec Maria Kramer + Ferenc Majoros ; **2 photos archivées** (`docs/Maria Kramer Ferenc Marishka visite Michel vers 1980 jardin.jpg`, `docs/Maria Kramer avec petit-enfant vers 1980 interieur.jpg`). Photo intérieure datée **juin 1980** ; sur la photo de jardin, Yannick lui-même (3 ans, né 1977) à droite avec Ferenc. Marishka apparaît **âgée** (~75-85 ans). Identité **inconnue** — l'hypothèse antérieure « = Lea Kramer » est **invalidée** par la correction 25.4.2026 nuit (Lea n'est pas notre famille, cf. §3.6). **[?] Meilleure candidate : Mária Margit Lermer**, née à Budapest le 30 août 1907, fille de Róza et donc cousine germaine de Maria ; veuve en 1944, nommée Timár en 1953, elle aurait eu 72 ans en juin 1980 ([acte](actes/archives-web/familysearch/Kramer_Rozalia_mariage_Lermer_1898-01-05_civil.md)). Restent possibles une fille de Júlia et de Frank Mór, ou du premier mariage de Sámuel. **À demander à Michel : « Timár » ou « Lermer » lui disent-ils quelque chose ?** Détails : [docs/recherche_Marishka_Hongrie_annees_80.md](docs/recherche_Marishka_Hongrie_annees_80.md).
 9. **Inscription d'Ödön à Kolozsvár** (diplôme n° 913-1908/9) — entré à l'hiver **1906** [◐], § 2.2. Reste son dossier, qui donnerait sa naissance et l'état de son père :
