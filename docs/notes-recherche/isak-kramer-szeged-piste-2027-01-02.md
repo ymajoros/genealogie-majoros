@@ -36,7 +36,7 @@ Les [annuaires](zsigmond-kramer-annuaires-1896-1928.md) en citent deux : un marc
 ## Ce qui trancherait
 
 1. L'**acte de mariage Kramer Izsák × Lőwinger Paula**, vers 1905-1910, sans doute à Nyitraújlak (usage du mariage chez l'épouse) ou à Budapest : lieu de naissance et parents des deux époux. Rien dans l'index FamilySearch. L'état civil de Nyitraújlak après 1895 est en Slovaquie (Štátny archív v Nitre).
-2. L'**acte de naissance de Zoltán**, Budapest, 7 décembre 1910. Lus sans résultat : le VII (actes 3006 à 3113) et le VI (images 124 à 148 du film 7251779). Restent le V, le VIII, le IX et le X ; rien dans l'index. Voir le [catalogue](catalogue-microfilms-budapest-2027-01-02.md).
+2. L'**acte de naissance de Zoltán**, Budapest, 7 décembre 1910. Lus sans résultat : le VII (actes 3006 à 3113), le VI (images 124 à 148 du film 7251779) et le IX (actes 1729 à 1794). Le VIII et le X sont indexés, sans résultat. Le V n'est pas en ligne pour 1910 ; Buda n'a pas été lu. Voir le [catalogue](catalogue-microfilms-budapest-2027-01-02.md).
 3. L'**acte de naissance de György**, vers 1914-1915, lieu inconnu.
 4. La **liste de déportation de Szeged** (Szegedi Zsidó Archívum, fichier Excel de 352 Ko, *Final-expanded-Szeged-deportation-list2019*), **pas encore téléchargée** : elle peut contenir lieux de naissance et noms des mères.
 5. Un jugement déclaratif de décès d'après-guerre (Szeged).
