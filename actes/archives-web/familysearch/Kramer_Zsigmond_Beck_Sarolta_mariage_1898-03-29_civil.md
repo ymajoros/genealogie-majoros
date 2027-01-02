@@ -42,7 +42,7 @@ Trouvé et lu sur l'image le 2 janvier 2027. L'acte n'est pas indexé sur Family
 
 - **Forster Jenő** et **Schwarz Ármin** : parents, amis ou simples témoins ? Aucun n'est connu dans nos sources.
 - **Kmetty u. 24** : chercher les Beck et Békési à cette adresse dans les annuaires de 1897 à 1899.
-- **Mariage religieux** : registre de la communauté israélite de Pest, printemps 1898. Il donnerait peut-être la date de naissance exacte de Sarolta. Au registre de Komárom, la seule fille possible est **Sali, née le 13 août 1868** : six ans de plus que dans cet acte.
+- **Mariage religieux** : registre de la communauté israélite de Pest, printemps 1898. Il donnerait peut-être la date de naissance exacte de Sarolta. Il n'est pas en ligne : les films de cette communauté s'arrêtent en 1895. Au registre de Komárom, la seule fille possible est **Sali, née le 13 août 1868** : six ans de plus que dans cet acte.
 
 ## Registres lus pour le trouver
 
