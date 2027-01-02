@@ -1,8 +1,8 @@
 # Les Beck de Komárom — la famille de Sarolta
 
-Sarolta Beck était née à Komárom, fille de **Lipót Beck** et de **Mária Rausnitz**, tous deux morts avant mars 1898 ([mariage](Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md), [décès](Beck_Sarolta_deces_1937-07-03_civil.md)). Le registre juif de Komárom a été lu page à page le 2 janvier 2027 : naissances et décès de 1851 à 1875, décès de 1876 à 1895, mariages de 1851 à 1875. Il donne la mort des deux parents et la naissance de six enfants.
+Sarolta Beck était née à Komárom, fille de **Lipót Beck** et de **Mária Rausnitz**, tous deux morts avant mars 1898 ([mariage](Kramer_Zsigmond_Beck_Sarolta_mariage_1898-03-29_civil.md), [décès](Beck_Sarolta_deces_1937-07-03_civil.md)). Le registre juif de Komárom a été lu le 2 janvier 2027 : naissances, mariages et décès de 1851 à 1875, décès de 1876 à 1895, puis l'index des mariages et la lettre B des naissances de 1876 à 1895. Avec les tombes du cimetière, il donne la mort des deux parents et **sept enfants**.
 
-Tous les actes cités ont été lus sur l'image (FamilySearch, collection 1554443).
+Les actes ont été lus sur l'image (FamilySearch, collection 1554443). Les registres de 1876 à 1895 y sont des copies tardives, sur des formulaires slovaques. Les tombes ont été lues sur les photos de [JOWBR](https://www.jewishgen.org/databases/cemetery/), la base de cimetières de JewishGen (cimetière SLOV-01472). Ces photos appartiennent à leurs auteurs : elles ne sont pas copiées ici.
 
 ## Les parents
 
@@ -16,16 +16,24 @@ Tous les actes cités ont été lus sur l'image (FamilySearch, collection 155444
 
 « Russie » peut désigner la Pologne russe ou la Lituanie : l'acte n'en dit pas plus.
 
+**Leurs tombes sont au cimetière juif de Komárno.**
+
+- **Mari** (fiche J_SLOVAKIA_0044288) : morte en 1882, « dans sa 50e année ». Elle serait donc née vers 1832, et non vers 1830 comme le dit le registre. Son nom hébreu est **Mirel**, d'après la fiche ; l'hébreu n'est pas visible sur la photo.
+- **Lipót** (J_SLOVAKIA_0044461, [photo](https://data.jewishgen.org/imagedata/jowbr/SLOV-01472/KN_136_Lipot_Beck.jpg)) : mort le 10 juillet 1894, « dans sa 76e année », ce qui s'accorde avec le registre. Son nom hébreu est **Ber Lob**, toujours d'après la fiche.
+
+Aucune des deux ne donne le nom de leur père.
+
 ## Les enfants
 
 Le nom de la mère varie beaucoup : Rosnitz, Rosner, Rausnitz, Roznitz.
 
 | N° | Enfant | Naissance à Komárom | Suite | Image |
 |---|---|---|---|---|
-| 222 | **Jonas (Josef)** | 21 août 1854 | = **Békesi József**. En marge : nom changé en Békesi en 1881. † 1918, Budapest | [`33S7-L11P-6Y`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11P-6Y) |
-| 341 | **Rosi** | 9 janvier 1857 | ⚭ à Komárom, le **18 août 1875**, **Alois Dukesz**, 24 ans, d'Érsekújvár (Neuhäusel), fils d'Abraham Dukesz et de Regi Hirsch (n° 323, [`33S7-811P-DJ`](https://www.familysearch.org/ark:/61903/3:1:33S7-811P-DJ)) | [`33SQ-G11P-YX`](https://www.familysearch.org/ark:/61903/3:1:33SQ-G11P-YX) |
+| – | **Mór** | **vers 1853**, d'après son mariage ; absent du registre | **voiturier** comme son père. ⚭ à Komárom, le **14 septembre 1877**, **Juli Fleischmann** | mariage : [`33S7-811G-9CZ6`](https://www.familysearch.org/ark:/61903/3:1:33S7-811G-9CZ6) |
+| 222 | **Jonas (Josef)** | 21 août 1854 | = **Békesi József**. En marge : nom changé en Békesi en 1881. Rédacteur, à Vienne. ⚭ à Komárom, le **22 novembre 1881**, **Mari Ehrenfeld**. † 1918, Budapest | [`33S7-L11P-6Y`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11P-6Y) |
+| 341 | **Rosi** | 9 janvier 1857 | ⚭ à Komárom, le **18 août 1875**, **Alois Dukesz**, 24 ans, d'Érsekújvár (Neuhäusel), fils d'Abraham Dukesz et de Regi Hirsch (n° 323, [`33S7-811P-DJ`](https://www.familysearch.org/ark:/61903/3:1:33S7-811P-DJ)). **[◐]** Remariée à **Béla Weisz**, † **11 décembre 1933**, enterrée à Komárom | [`33SQ-G11P-YX`](https://www.familysearch.org/ark:/61903/3:1:33SQ-G11P-YX) |
 | 467 | **Béla** | 14 mai 1859 | inconnue | [`33SQ-G11P-PF`](https://www.familysearch.org/ark:/61903/3:1:33SQ-G11P-PF) |
-| 581 | **Leni** | septembre 1861 (le 28, selon l'acte ; nommée le 27) | inconnue | [`33S7-L11P-CX`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11P-CX) |
+| 581 | **Leni** | septembre 1861 (le 28, selon l'acte ; nommée le 27) | ⚭ à Komárom, le **19 novembre 1889**, **Béla Weisz**, boulanger. **[◐]** † février 1899, enterrée à Komárom | [`33S7-L11P-CX`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11P-CX) |
 | 725 | **Ignátz** | 5 juin 1864 | = **Beck Ignác**, † 1934, Budapest | [`33S7-L11P-DV`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11P-DV) |
 | 935 | **Sali** | **13 août 1868** | **[◐]** = notre **Sarolta** | [`33S7-811P-R6`](https://www.familysearch.org/ark:/61903/3:1:33S7-811P-R6) |
 
@@ -34,10 +42,10 @@ Le nom de la mère varie beaucoup : Rosnitz, Rosner, Rausnitz, Roznitz.
 ![Naissance de Sali Beck, n° 935 de 1868](../../Naissance_Beck_Sali_1868-08-13_Komarom_acte935.jpg)
 
 - **Les parents et la ville** sont ceux de Sarolta. Sarolta est une forme hongroise courante de Sali, comme de Charlotte.
-- **Aucune autre fille possible** : pas d'autre naissance Beck à Komárom de 1869 à 1875, et Mari Rausnitz avait 45 ans en 1875. Aucune petite Beck n'est morte entre 1851 et 1875.
+- **Aucune autre fille possible au registre** : pas d'autre naissance Beck à Komárom de 1869 à 1875, l'index le confirme, et Mari Rausnitz avait 43 à 45 ans en 1875. Aucune petite Beck n'est morte entre 1851 et 1875.
 - **L'âge ne va pas.** Les actes la disent née en 1873 ou 1874. L'acte de mariage écrit « 1874 », **sans jour ni mois**, alors qu'il les donne pour son mari. Elle se serait rajeunie de cinq ou six ans : elle en avait 29 à son mariage, et son mari 26.
 
-La réserve tient à cet écart. Une naissance oubliée au registre, vers 1873, reste possible.
+La réserve tient à cet écart. Une naissance oubliée au registre, vers 1873, reste possible : **le registre a bien oublié une naissance, celle de Mór**, pourtant dit né à Komárom. Le score reste donc à 3/5.
 
 **Les autres Sarolta ou Sára Beck nées vers 1868** ont été cherchées au cimetière de la Kozma utca et dans l'index de l'état civil. Aucune ne semble être Sali, ce qui renforce l'identification sans la prouver :
 
@@ -54,25 +62,67 @@ La réserve tient à cet écart. Une naissance oubliée au registre, vers 1873, 
 
 Aucun acte nouveau ne nomme l'origine de Lipót.
 
-- **[? A · 2/5] Rosi était peut-être morte, ou séparée, avant mi-1883.** Un **Alajos Dukes**, d'Érsekújvár, y a un fils, **Jakab**, le 9 mars 1884, avec **Hani Wiener**, de Verebély (image 91 : [`3:1:33S7-L11P-532`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11P-532)). Le couple a encore une fille, **Rózsi**, en février 1901 (image 153 : [`3:1:33SQ-G11P-5XT`](https://www.familysearch.org/ark:/61903/3:1:33SQ-G11P-5XT)). Le nom, la ville et l'époque sont ceux du mari de Rosi, mais aucun acte ne le dit veuf, et plusieurs familles Dukes vivent alors dans la ville : ce peut être un homonyme. Le décès de Rosi n'est pas dans l'index.
-- **Aucun enfant de Rosi et d'Alois** aux naissances juives d'Érsekújvár de juillet 1875 à mars 1884 (images 41 à 91, toutes lues). Ils ont pu vivre ailleurs.
-- **Béla, Leni** : rien dans l'index ni à la Kozma utca. Un Beck Béla (1863 - 19 juillet 1906) y repose, mais le nôtre est né en 1859 [?].
-- **Jenő (1886)** : non identifié.
-- **Békési József** repose à la Kozma utca, parcelle 5, rang 21, tombe 39A. Sa femme, **Ehrenfeld Mari**, † 27 juin 1908, est à côté, tombe 39.
+### Mór, l'aîné connu
+
+![Mariage de Mór Beck et de Juli Fleischmann, n° 11 de 1877](../../Mariage_Beck_Mor_Fleischmann_Juli_1877-09-14_Komarom_acte11.jpg)
+
+**[✓] Mór Beck**, *fuvaros*, né à Komárom, 24 ans, fils de **Beck Lipót** et de **Rauschnitz Mari**, épouse le 14 septembre 1877 **Juli Fleischmann**, 20 ans, née à « Sz. Groht » (lecture incertaine), fille d'Adolf Fleischman et de Johanna Kántor. Lipót Beck et Adolf Fleischman sont témoins (n° 11, image 7 sur 45).
+
+- Mór serait né entre septembre 1852 et septembre 1853. Son acte manque au registre de Komárom, et à l'index des villages voisins de 1852 à 1890 (lettre B).
+- Un fils est lu sur l'image : **Ignácz**, né le 13 juillet 1878 (n° 31, [`33S7-811P-CV`](https://www.familysearch.org/ark:/61903/3:1:33S7-811P-CV)).
+- L'index donne onze autres naissances Beck à Komárom jusqu'en 1894 : Ignác (1880), Jenő (1881), Mari (1883), Johanna (1884), Károly (1886), Rosa (1888), Móritz (1890), Sándor (1891), Mari (1892), Ilona (1893) et Erzsébet (1894). Ce sont sans doute ses enfants, mais leurs actes n'ont pas été ouverts [? C · 2/5].
+- Juli meurt le 24 novembre 1909, à 52 ans (tombe J_SLOVAKIA_0044065). La mort de Mór n'a pas été trouvée.
+
+### József, rédacteur à Vienne
+
+![Mariage de József Békesi et de Mari Ehrenfeld, n° 10 de 1881](../../Mariage_Bekesi_Jozsef_Ehrenfeld_Mari_1881-11-22_Komarom_acte10.jpg)
+
+**[✓] József Békesi**, *szerkesztő* (rédacteur de journal), né à Komárom, domicilié à **Vienne** (*Bécs*), 27 ans, fils de **Beck Lipót** et de **Rausnitz Mari**, épouse le 22 novembre 1881 **Mari Ehrenfeld**, 24 ans, née à Szölgyén, fille de Mihály Ehrenfeld et de Sarolta Fleischman (n° 10, image 14 sur 45, [`33SQ-G11G-9447`](https://www.familysearch.org/ark:/61903/3:1:33SQ-G11G-9447)). L'image réunit l'en-tête de la page et la ligne de l'acte.
+
+Ils reposent à la Kozma utca : József, parcelle 5, rang 21, tombe 39A ; Mari, † 27 juin 1908, à côté, tombe 39. Un Békési Lajos naît à Komárom en 1885 (n° 49, index) : peut-être leur fils.
+
+### Leni, puis Rosi, femmes du même boulanger
+
+![Mariage de Béla Weisz et de Léni Beck, n° 14 de 1889](../../Mariage_Weisz_Bela_Beck_Leni_1889-11-19_Komarom_acte14.jpg)
+
+**[✓] Leni Beck**, née à Komárom, 28 ans, fille de **Beck Lipót** et de **Rosnitz Mari**, épouse le 19 novembre 1889 **Béla Weisz**, *pék* (boulanger), 23 ans, fils de Jakab Weisz et d'Antonia Koch (n° 14, image 31 sur 45, [`33S7-L11G-9HWG`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11G-9HWG)). L'image réunit l'en-tête et la ligne.
+
+**[◐ B · 4/5] Elle meurt en février 1899.** Une tombe de Komárno est celle de « Weisz Béláné szül. Beck Helén », morte ce mois-là « dans sa 37e année » (J_SLOVAKIA_0044466, [photo](https://data.jewishgen.org/imagedata/jowbr/SLOV-01472/KN_098_Helen_Weisz_nee_Beck.jpg)). Le mari, la ville et l'âge sont ceux de Leni.
+
+**[◐ B · 4/5] Rosi épouse ensuite le veuf de sa sœur, et meurt le 11 décembre 1933.** Une seconde tombe porte « Weisz Béláné szül. Beck Rozália » (J_SLOVAKIA_0044196, [photo](https://data.jewishgen.org/imagedata/jowbr/SLOV-01472/KN_097_Rozalia_Weisz_nee_Beck.jpg)) :
+
+- son texte hébreu nomme sa mère, **Mirel** (שם אמה מירל), comme Mari ;
+- il donne sa mort, le 23 kislev 5694, soit le 11 décembre 1933. La fiche JewishGen écrit « 12 novembre », ce qui ne va pas avec la pierre ;
+- elle a 76 ans selon la fiche, donc née en 1857, comme Rosi. La pierre écrit 1858 ;
+- Rosi est la seule Rosi ou Rozália Beck née à Komárom à cette époque.
+
+Béla Weisz meurt le 20 janvier 1917, à 53 ans (J_SLOVAKIA_0044094). Le remariage se place donc entre 1899 et 1917. Son acte n'a pas été trouvé.
+
+### Rosi et son premier mari
+
+- **[✓ A · 5/5] Un fils** : **Miksa Dukesz**, né à Komárom le 4 septembre 1877, d'Alajos Dukesz et de **Beck Rosa**, parrain Ábrahám Dukesz (n° 47, [`33S7-L11G-9HPS`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11G-9HPS)). Il n'y en a pas d'autre de sûr. Les Dukesz nés à Komárom en 1876 et 1879 sont de Mór Dukesz et de Netti Löwy, une autre famille.
+- **[? A · 2/5] Alajos et Rosi ont peut-être divorcé avant mi-1883.** Un **Alajos Dukes**, d'Érsekújvár, a un fils, **Jakab**, le 9 mars 1884, avec **Hani Wiener**, de Verebély (image 91 : [`3:1:33S7-L11P-532`](https://www.familysearch.org/ark:/61903/3:1:33S7-L11P-532)), puis une fille, **Rózsi**, en février 1901 (image 153 : [`3:1:33SQ-G11P-5XT`](https://www.familysearch.org/ark:/61903/3:1:33SQ-G11P-5XT)). Le nom, la ville et l'époque sont ceux du mari de Rosi, mais ce peut être un homonyme.
+- **Correction.** Une version précédente de cette fiche supposait Rosi morte avant 1883. Sa tombe de 1933 écarte cette idée.
+- **Aucun enfant de Rosi et d'Alois** aux naissances juives d'Érsekújvár de juillet 1875 à mars 1884 (images 41 à 91, toutes lues).
+
+### Encore sans réponse
+
+- **Béla** : rien après sa naissance, ni mariage à Komárom avant 1895, ni tombe. Un Beck Béla (1863 - 19 juillet 1906) repose à la Kozma utca, mais le nôtre est né en 1859 [?].
+- **Jenő (1886)** : non identifié. Le Beck Jenő né à Komárom en 1881 (index) pourrait être un fils de Mór.
 - Aucun faire-part de la famille dans les listes de l'OSZK (Beck, Békési, Dukesz, Steiner).
 
 ## Pas de la famille
 
 - **Heinrich**, né en décembre 1858 (n° 443) : fils de Moritz Beck et de Peppi Schiff.
-- **[✗ A · 0/5] « Steiner Zsigmondné Beck Juli »**, repérée à Komárom vers 1877-1878. Une femme du même nom, avec le même mari, meurt à Budapest VIII. le 21 octobre 1938, à 83 ans : elle est fille de **Károly Beck** et d'**Antónia Wellisch** ([`3:1:S3HY-XCQV-34`](https://www.familysearch.org/ark:/61903/3:1:S3HY-XCQV-34), lu sur l'image). Que ce soit la même personne repose sur les deux noms. Le registre de Komárom ne donne d'ailleurs aucune Juli à Lipót et Mari.
+- **[✗ A · 0/5] « Steiner Zsigmondné Beck Juli »**, repérée à Komárom vers 1877-1878. Une femme du même nom, avec le même mari, meurt à Budapest VIII. le 21 octobre 1938, à 83 ans : elle est fille de **Károly Beck** et d'**Antónia Wellisch** ([`3:1:S3HY-XCQV-34`](https://www.familysearch.org/ark:/61903/3:1:S3HY-XCQV-34), lu sur l'image). Que ce soit la même personne repose sur les deux noms. Le registre de Komárom ne donne d'ailleurs aucune Juli à Lipót et Mari, et aucun mariage Steiner × Beck de 1851 à 1895.
 
 ## Le mariage de Lipót et Mari reste introuvable
 
-Il date d'environ 1850 à 1854. Registres juifs lus le 2 janvier 2027 :
+Il est en principe antérieur à septembre 1853, puisque Mór, d'après son âge, naît au plus tard à cette date. Registres juifs lus le 2 janvier 2027 :
 
 | Registre | Période lue | Résultat |
 |---|---|---|
-| Komárom | 1851-1875 | rien |
+| Komárom | 1851-1875, puis l'index de 1876 à 1895 | rien |
 | Nagymegyer | 1852-1856 | rien |
 | Dunaszerdahely, Inv. 756 | novembre 1850 - janvier 1854 | rien, puis lacune jusqu'en novembre 1856 |
 | Dunaszerdahely, **Inv. 762** | novembre 1850 - juin 1852, une page sans dates, puis 21 novembre 1856 - novembre 1857 (pages 31 à 37, images [`38`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6QW7-S5H), [`41`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6QW7-MKJ), [`42`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6QW7-MYX)) | rien ; il manque aussi tout jusqu'en novembre 1856 |
@@ -82,21 +132,22 @@ Il date d'environ 1850 à 1854. Registres juifs lus le 2 janvier 2027 :
 
 - **[◐ A · 3/5] L'Inv. 750 est très probablement le registre de Tata**, mal classé : le lieu s'y lit « Dotis » ou « Totis », et le rabbin est Aharon Kutna.
 - Le film 004528984, images 300 à 520 environ, qui contient des Rausnitz, est **interdit de consultation** en ligne.
-- Un mariage entre février 1854 et le 21 août 1854, date de naissance de József, tomberait dans la lacune de Dunaszerdahely.
+- **La lacune de Dunaszerdahely (1854-1856) n'explique plus rien** : Mór est né avant, si son âge est exact. Le registre y a été lu de novembre 1850 à janvier 1854, sans ce mariage. Il a donc eu lieu **avant novembre 1850**, ailleurs, ou sans être inscrit.
+- **JewishGen** : aucune réponse pour « Beck » et « Rausnitz » réunis dans les bases de Hongrie et de Slovaquie, sauf la tombe de Mari.
 
 ## Les Rausnitz
 
-La naissance et les parents de Mari (vers 1830) restent inconnus : aucun registre de naissances de cette époque n'a été trouvé pour Dunaszerdahely. Aucun lien n'est prouvé avec les personnes suivantes.
+La naissance de Mari (vers 1830-1832) reste inconnue : aucun registre de naissances de cette époque n'a été trouvé en ligne pour Dunaszerdahely.
 
-- **À Lakszakállas**, village proche de Komárom : **Sali**, 25 ans, fille de la veuve Mari Rausnitz, s'y marie le 20 septembre 1853, avec **Elias** Rausnitz pour témoin ([`9Q97-Y39Z-G93`](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y39Z-G93)) ; **Pepi** se marie le 17 octobre 1853.
-- **À Dunaszerdahely** : **Betti**, † 11 mars 1860 à 50 ans ([`3:1:S3HT-6QW7-9QK`](https://www.familysearch.org/ark:/61903/3:1:S3HT-6QW7-9QK), index) ; **Lazár** et Juli, parents d'Eszriel en 1857 (index) ; **Libetta** (1797-1859, Find a Grave) ; **Mari « Raustiz »**, orpheline de 20 ans, mariée en 1857 à Jakob Schwarz (Inv. 762, image 41) : trop jeune, ce n'est pas la nôtre.
-- **Rachel**, † 11 avril 1853 à 63 ans, et **Elias, Israel, Elkan** (film 004528541, index).
+**[? A · 2/5] Ses parents pourraient être Moses Rausnitz et Rosi Pollak**, de Dunaszerdahely. Moses est marchand. Leur fille **Johanna**, née vers 1826, se marie à Újpest en 1853, et un « Moises » au nom très proche est le seul de ce nom recensé en 1828 à Szerdahely et à Szerdahely-Ujfalu. Mais d'autres couples Rausnitz vivaient là vers 1840, et aucun acte ne relie Mari à l'un d'eux. Le détail, les autres Rausnitz et les recensements lus sont dans [la note sur les Rausnitz](../../../docs/notes-recherche/rausnitz-dunaszerdahely-2027-01-02.md).
 
 ## Pistes
 
-- **Mariage** : il faudrait un autre exemplaire du registre de Dunaszerdahely pour 1854-1856. Aucun n'a été trouvé en ligne.
+- **Mariage de Lipót et Mari** : il faudrait un registre d'avant novembre 1850. Aucun n'a été trouvé en ligne.
+- **Remariage de Rosi avec Béla Weisz**, entre 1899 et 1917, à l'état civil de Komárom : il nommerait ses parents et dirait si elle était veuve ou divorcée. L'index de JewishGen ne l'a pas.
+- **Parents de Mari** : le recensement des Juifs de 1848 dans le comitat de Pozsony (film 43504 des Archives nationales hongroises). JewishGen en a indexé une partie, apparemment sans Dunaszerdahely.
 - **Mariage religieux de Sarolta**, communauté israélite de Pest, printemps 1898 : il pourrait donner sa date de naissance exacte. C'est la meilleure chance de passer Sali de [◐] à [✓]. Il n'est pas en ligne : les films de la communauté de Pest s'arrêtent en 1895 ([liste de JewishGen](https://www.jewishgen.org/Hungary/Budapest_Vital_Records.htm)). Il faudrait écrire aux archives juives de Budapest.
-- **Mariage d'Alajos Dukes et de Hani Wiener**, vers 1876-1883, à Verebély ou Érsekújvár : il dirait s'il était veuf de Rosi.
+- **Mariage d'Alajos Dukes et de Hani Wiener**, vers 1878-1883, à Verebély ou Érsekújvár : il dirait s'il était divorcé de Rosi.
 
 ## Sources et certitude
 
@@ -108,10 +159,18 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../../../docs/SOURCES-ET-CERTITUDE.md).
 | Mari est née à Dunaszerdahely, vers 1830 | le même acte | A | 4/5 | de seconde main, aucune autre source |
 | Lipót Beck meurt à Komárom le 10 juillet 1894 | même registre, n° 28 de 1894, image lue | A | 5/5 | acte direct |
 | Lipót est né en Russie, vers 1819 | le même acte | A | 4/5 | de seconde main, aucune autre source, lieu imprécis |
+| Mór, né vers 1853, est leur fils | mariage n° 11 de 1877, image lue | A | 5/5 | l'acte nomme les deux parents, et Lipót est témoin |
+| József Békesi épouse Mari Ehrenfeld le 22 novembre 1881 | mariage n° 10 de 1881, image lue | A | 5/5 | acte direct, qui nomme les deux parents |
+| Leni épouse Béla Weisz le 19 novembre 1889 | mariage n° 14 de 1889, image lue | A | 5/5 | acte direct, qui nomme les deux parents |
+| Leni meurt en février 1899 | tombe de Weisz Béláné, Beck Helén, lue sur la photo | B | 4/5 | mari, ville et âge concordent ; le prénom diffère et l'acte de décès n'est pas lu |
+| Rosi est Rozália Weisz, † 11 décembre 1933 | tombe lue sur la photo, texte hébreu compris | B | 4/5 | mère nommée Mirel, comme Mari ; âge et ville concordent ; aucun acte ne le dit |
+| Mari s'appelait Mirel en hébreu | fiche JOWBR de sa tombe | C | 3/5 | l'hébreu n'est pas visible sur la photo |
 | Ce couple est celui des parents de Sarolta | le registre, et les actes de Sarolta de 1898 et de 1937 | A | 4/5 | mêmes noms, même ville, tous deux morts avant 1898 ; aucun autre couple à ces noms |
-| Sali, née le 13 août 1868, est Sarolta | naissance n° 935, image lue | A | 3/5 | mêmes parents, seule fille possible ; mais cinq ou six ans d'écart avec ses actes, non expliqués |
+| Sali, née le 13 août 1868, est Sarolta | naissance n° 935, image lue | A | 3/5 | mêmes parents, seule fille possible au registre ; mais cinq ou six ans d'écart avec ses actes, non expliqués, et un registre qui a oublié Mór |
 | Jonas Beck est Békesi József | sa naissance, n° 222, et la note en marge de 1881 | A | 5/5 | le changement de nom est écrit sur l'acte |
 | Rosi épouse Alois Dukesz le 18 août 1875 | mariage n° 323, image lue | A | 5/5 | acte direct |
-| Alajos Dukes, père de Jakab en 1884, est le mari de Rosi | naissances d'Érsekújvár, n° 13 de 1884, image lue | A | 2/5 | nom, ville et époque concordent ; homonyme possible |
+| Miksa Dukesz, né le 4 septembre 1877, est le fils de Rosi | naissance n° 47 de 1877, image lue | A | 5/5 | acte direct |
+| Alajos Dukes, père de Jakab en 1884, est le mari de Rosi | naissances d'Érsekújvár, n° 13 de 1884, image lue | A | 2/5 | nom, ville et époque concordent, mais Rosi vivait encore ; il faut un divorce ou un homonyme |
 | « Steiner Zsigmondné Beck Juli » est fille de Lipót et de Mari | son acte de décès de 1938, image lue | A | 0/5 | il nomme d'autres parents ; le lien avec la Juli de Komárom tient aux deux noms |
-| Lipót et Mari se sont mariés à Dunaszerdahely | aucune | – | 1/5 | c'est la ville de naissance de Mari, et le registre y a un trou |
+| Lipót et Mari se sont mariés à Dunaszerdahely | aucune | – | 1/5 | c'est la ville de naissance de Mari ; il faudrait que ce soit avant novembre 1850, car le registre n'a rien ensuite |
+| Mari est la fille de Moses Rausnitz et de Rosi Pollak | mariage de Johanna, Újpest 1853, image lue ; recensement de 1828 | A | 2/5 | même ville, même génération ; d'autres couples possibles, aucun acte |

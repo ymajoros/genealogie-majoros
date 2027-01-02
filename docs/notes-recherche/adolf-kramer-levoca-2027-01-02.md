@@ -1,9 +1,10 @@
 # Adolf Kramer (Ujlak, 12 août 1881) : Kežmarok, Poprad, Izbica
 
-**Statut : [◐] identité presque certaine depuis le 2 janvier 2027 au soir. Le recensement
-tchécoslovaque de 1930 donne sa date de naissance complète, `12 août 1881`, et le village,
-`Nitraujlak` : le jour même de l'acte de naissance d'Ujlak. Aucun document ne nomme encore ses
-parents, mais il n'y a plus de marge pour un homonyme.**
+**Statut : [◐ A · 4/5] identité tenue pour acquise depuis le 2 janvier 2027 au soir. Les
+feuilles de recensement de 1930 ont été lues sur l'image : Adolf Kramer, né le `12 août 1881` à
+`Nitriansky Újlak`, **ressortissant de Nyitraújlak** (*domovská príslušnosť*), vit à Kežmarok ;
+sa femme et ses **cinq** enfants sont à Poprad. Aucun document ne nomme encore ses parents —
+c'est tout ce qui manque pour 5/5.**
 
 > La note portait jusqu'ici le nom de « piste de Levoča » ; le fichier garde ce nom pour ne pas
 > casser les liens, mais **Adolf vit à Kežmarok en 1930**, et sa famille à **Poprad**. Levoča est
@@ -69,7 +70,7 @@ Sčítanie ľudu 1930**), recherche « KRAMER », lecture le 2 janvier 2027 sur 
 
 | Nom | Naissance | Lien | Feuille |
 |---|---|---|---|
-| **KRAMER, Johanna** | **14 avril 1890**, « Karasz » | **chef de ménage**, **mariée le 12 septembre 1908** | 0073, 124/7 |
+| **KRAMER, Johanna** | **14 avril 1890**, « Karasz » | **chef de ménage**, **mariée le 12 juillet 1908** (lecture de l'image ; l'index disait septembre) | 0073, 124/7 |
 | **KRAMER, Olga** | **1er mai 1909**, Hadušovce | fille | 0073, 124/7 |
 | **KRAMER, Ladislav** | **21 janvier 1912**, Markušovce | fils | 0074, 124/8 |
 | **KRAMER, Alzbeta** | **5 juillet 1913**, Doľany | fille | 0074, 124/8 |
@@ -91,13 +92,44 @@ Ce que cela change :
    le « Landasovce » est une mauvaise lecture de Hadušovce. Elle passe de [?] à [◐].
 5. **Une cinquième enfant, inconnue jusqu'ici : Alzbeta**, née le 5 juillet 1913 à Doľany. Aucune
    fiche de Yad Vashem ni de l'USHMM ne lui correspond à ce jour.
-6. **Le mariage date du 12 septembre 1908**, et non « vers 1910-1911 ». À chercher dans le Spiš ou
+6. **Le mariage date du 12 juillet 1908** (§ 4quater : l'index lisait « septembre »), et non « vers 1910-1911 ». À chercher dans le Spiš ou
    au lieu de naissance de Johanna, fin 1908.
 7. **Le couple vit séparé en 1930** : lui sous-locataire à Kežmarok, elle chef de ménage à Poprad à
    60 km de là, avec une domestique. Le recensement ne dit pas pourquoi.
 
 Le nom de jeune fille de Johanna n'apparaît **pas** dans cet index (la colonne « birth surname »
 est vide pour elle) : *Elefant* ne vient toujours que des fiches de ses fils.
+
+### 4quater. ⭐⭐ Les feuilles elles-mêmes, lues sur Slovakiana (2 janvier 2027)
+
+Les cotes données par l'index ont permis de retrouver les **trois feuilles de recensement** sur
+[Slovakiana](https://www.slovakiana.sk), et de les lire : **Kežmarok 0321/0336**, **Poprad
+0720/0073** et **0720/0074**. Tout est transcrit, avec les images, dans
+[la fiche d'acte](../../actes/archives-web/slovakiana/Kramer_Adolf_recensement_1930-12-01_Kezmarok_Poprad.md).
+
+Ce que l'image ajoute à l'index :
+
+1. ⭐ **La *domovská príslušnosť*.** Adolf, sa femme et leurs cinq enfants sont tous inscrits comme
+   ressortissants de **Nitriansky Újlak, okres Nitra**. Ce droit de cité est le rattachement légal
+   d'une personne à sa commune d'origine : il ne s'invente pas et se transmet du père à toute la
+   famille. Un homonyme vivant dans le Spiš n'aurait aucune raison d'en porter un de Nyitra.
+2. ⭐ **Sa propre note, de la main du recenseur** : *« Jeho rodina v Poprade býva »* — sa famille
+   habite à Poprad. C'est elle qui relie la feuille de Kežmarok aux deux ménages de Poprad.
+3. **La famille est complète** : Johanna déclare **cinq enfants nés vivants, aucun mort**, et les
+   cinq sont inscrits. Il n'y a pas d'enfant manquant.
+4. Adolf est **pálenník** — distillateur — à la **distillerie agricole Kramarčík et Cie** de
+   Kežmarok, où il loge ; il est arrivé de Poprad en **novembre 1930**, un mois avant le
+   recensement.
+5. Johanna est **couturière pour dames** à Poprad, à la tête d'un atelier assez grand pour employer
+   une ouvrière, Erna Weisz, inscrite « u firmy Kramer, Poprad ». Ce n'est pas une femme laissée
+   seule : c'est un couple dont chacun travaille, à treize kilomètres l'un de l'autre, et le fils
+   cadet, Imrich, est scolarisé à **Kežmarok**, là où travaille son père.
+6. Les lieux de naissance des enfants dessinent l'itinéraire : **Hadušovce** (1909), **Markušovce**
+   (1912), **Doľany** près de Levoča (1913 et 1914), **Chrasť** (1917), puis **Podolínec**, et
+   **Poprad** à partir du 1er novembre 1925.
+7. Trois corrections à l'index : le mariage est du **12 juillet** 1908 et non du 12 septembre ;
+   « Stefania » est **Štefan**, fils ; et Johanna est née à **Karász, en Hongrie** — le pays est
+   écrit sur la feuille.
 
 ### 4ter. Un quatrième nom, sans preuve
 
@@ -121,10 +153,21 @@ est vide pour elle) : *Elefant* ne vient toujours que des fiches de ses fils.
 
 ## Ce qui trancherait
 
-1. ✅ **Fait le 2 janvier 2027** : le recensement tchécoslovaque de 1930 (§ 4bis). Il donnait bien **date et lieu de naissance**. Une ligne « Adolf Kramer, 12.8.1881, Nyitraújlak » à Levoča fermerait la question. L'index demande un compte (gratuit).
-2. ⭐ **Slovakiana**, feuilles de recensement 1930/1939/1940 numérisées ([slovakiana.sk](https://www.slovakiana.sk/scitacie-harky)) : classées par commune, rue et maison, **sans index des noms** — Levoča compte 5 071 feuilles. Utilisable seulement avec une adresse, que le point 1 donnerait.
-3. **Štátny archív v Levoči** : état civil juif de Levoča et registres des habitants ; **Štátny archív v Nitre** pour Nyitraújlak après 1895.
-4. Le **mariage Kramer × Elefant**, vers 1910-1911, sans doute dans le Spiš.
+1. ✅ **Fait le 2 janvier 2027** : l'index JewishGen du recensement de 1930 (§ 4bis) a donné les
+   cotes exactes des feuilles.
+2. ✅ **Fait le même jour** : les **feuilles elles-mêmes, lues sur Slovakiana** (§ 4quater) —
+   Kežmarok 0321/0336, Poprad 0720/0073 et 0720/0074.
+3. **Le mariage du 12 juillet 1908**, désormais daté au jour près. **Cherché sans succès** le
+   2 janvier 2027 dans l'index FamilySearch de l'état civil hongrois (voir
+   [la fiche d'acte, § 5](../../actes/archives-web/slovakiana/Kramer_Adolf_recensement_1930-12-01_Kezmarok_Poprad.md)).
+   Reste à lire **le registre des mariages de Nyírkarász pour 1908** image par image, et les
+   registres du **Szepes**. C'est la pièce qui donnerait le nom de jeune fille de Johanna **et les
+   parents d'Adolf** — donc les 5/5 qui manquent.
+4. **Alžbeta Kramerová, née le 5 juillet 1913 à Doľany** : absente de toutes les bases de victimes.
+   Son sort est inconnu.
+5. **Štátny archív v Levoči** et **v Poprade** : registres des habitants, état civil juif, et les
+   dossiers de l'*arizácia* — la firme de couture Kramer de Poprad a forcément laissé une trace
+   administrative en 1940-1942. **Štátny archív v Nitre** pour Nyitraújlak après 1895.
 
 ## Sources et certitude
 
@@ -132,14 +175,14 @@ Barème : [docs/SOURCES-ET-CERTITUDE.md](../SOURCES-ET-CERTITUDE.md).
 
 | Affirmation | Source | Qualité | Certitude | Pourquoi ce score |
 |---|---|---|---|---|
-| Un Adolf Kramer né le **12 août 1881 à Nitraujlak** vit à Kežmarok en 1930 | index JewishGen du recensement tchécoslovaque de 1930 (SNA Bratislava) | C | 3/5 | index seul, plafonné par la règle 1 : la feuille de recensement n'a pas été vue |
-| Cet homme est notre Adolf, huitième enfant d'Ármin et de Braun Jozefa | la date de naissance complète du recensement, identique à l'[acte d'Ujlak](../../actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md) du 12 août 1881 | A et C | 4/5 | le jour **et** le village coïncident ; **aucun document ne nomme ses parents**, ce qui plafonne à 4/5 |
+| Un Adolf Kramer né le **12 août 1881 à Nitriansky Újlak** vit à Kežmarok en 1930 | [feuille 0321/0336, image lue](../../actes/archives-web/slovakiana/Kramer_Adolf_recensement_1930-12-01_Kezmarok_Poprad.md) | **A** | **5/5** | document officiel d'époque, lu sur l'image : date au jour près, village de naissance **et** droit de cité à Nyitraújlak |
+| Cet homme est notre Adolf, huitième enfant d'Ármin et de Braun Jozefa | la feuille de 1930 et l'[acte d'Ujlak](../../actes/archives-web/familysearch/ujlak-nyitra-fratrie-kramer/README.md) du 12 août 1881 | A et A | 4/5 | le jour, le village **et** la commune de rattachement coïncident ; **aucun document ne nomme ses parents**, ce qui plafonne à 4/5 (règle 2) |
 | Un Adolf Kramer né en 1881 à Nyitraújlak est déporté de Spišská Nová Ves vers Izbica le 29 mai 1942 | [Yad Vashem 5354404](https://collections.yadvashem.org/en/names/5354404), d'après les listes de transport slovaques | C | 4/5 | lecture indirecte d'une liste officielle d'époque, non vue sur l'image |
 | Le déporté de 1942 et l'homme du recensement sont le même | année et village de naissance, domicile dans le même district | C | 4/5 | deux index indépendants, mais le premier ne donne que l'année |
-| Sa femme est Johanna, née le 14 avril 1890, mariée le 12 septembre 1908 | recensement de 1930, ménage de Poprad | C | 3/5 | index seul ; la date du mariage et celle de sa naissance ne sont pas vérifiées sur un acte |
-| Son nom de jeune fille est Elefant | fiches de ses fils à Yad Vashem et à l'USHMM | C | 4/5 | trois fiches concordantes ; le recensement ne donne pas ce nom, et l'acte de mariage reste introuvable |
-| Olga (1909), Ladislav (1912), Alzbeta (1913), Stefan (1914) et Emerich (1917) sont leurs enfants | recensement de 1930 ; Yad Vashem et USHMM pour quatre d'entre eux | C | 4/5 | deux sources indépendantes pour quatre enfants, une seule pour Alzbeta ; aucune image |
+| Sa femme est Johanna, née le 14 avril 1890 **à Karász, en Hongrie**, mariée le **12 juillet 1908** | [feuille 0720/0073, image lue](../../actes/archives-web/slovakiana/Kramer_Adolf_recensement_1930-12-01_Kezmarok_Poprad.md) | **A** | **5/5** | elle est déclarée mariée, porte son nom, a sa *domovská príslušnosť*, et lui écrit que sa famille est à Poprad ; la date du mariage est portée sur la feuille |
+| Son nom de jeune fille est Elefant | fiches de ses fils à Yad Vashem et à l'USHMM | D | 3/5 | trois fiches d'après-guerre concordantes ; **la feuille de 1930 laisse la colonne vide**, et l'acte de mariage reste introuvable |
+| Olga (1909), Ladislav (1912), **Alžbeta** (1913), Štefan (1914) et Imrich (1917) sont leurs cinq enfants | [feuilles 0073 et 0074, images lues](../../actes/archives-web/slovakiana/Kramer_Adolf_recensement_1930-12-01_Kezmarok_Poprad.md) | **A** | **5/5** | déclarés fils et filles, même logement, même droit de cité ; et la mère déclare **exactement cinq** enfants nés vivants, aucun mort |
 | Ladislav, Stefan et Emerich meurent à Auschwitz en juillet 1942 | registres de décès d'Auschwitz via Yad Vashem 14923615, 5382882, 5382651 ; USHMM 12504639 | C | 4/5 | deux bases, certificats numérotés ; images non vues |
-| Olga est déportée de Poprad en mars 1942 | [YV 4730920](https://collections.yadvashem.org/en/names/4730920) (« Landasovce », lecture de Hadušovce) | C | 3/5 | la date de naissance est exacte au jour près, mais le lieu est déformé |
-| Le sort d'Alzbeta (née le 5 juillet 1913) | aucune source | — | — | absente de Yad Vashem et de l'USHMM au 2 janvier 2027 |
+| Olga est déportée de Poprad en mars 1942 | [YV 4730920](https://collections.yadvashem.org/en/names/4730920) (« Landasovce », lecture de Hadušovce) | C | **4/5** | la date de naissance est exacte au jour près et la feuille de 1930 la met bien à Poprad ; seul le nom du village est déformé |
+| Le sort d'**Alžbeta** (née le 5 juillet 1913 à Doľany) | aucune source | — | — | son existence est prouvée par la feuille de 1930 ; elle est absente de Yad Vashem et de l'USHMM au 2 janvier 2027 |
 | La firme « Kramer Adolf és Fiai » de Nitra est la sienne | presse et annuaires hongrois, extraits Arcanum | B | 0/5 | entreprise de Nitra attestée dès 1914, sans lien avec le boulanger d'Ujlak, et vivante après 1942 |
