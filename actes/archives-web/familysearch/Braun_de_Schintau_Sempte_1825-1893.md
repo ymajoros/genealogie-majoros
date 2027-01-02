@@ -51,10 +51,12 @@ Pourquoi cela compte :
 - « Porész » peut être une écriture hongroise de Porjes. Mais *Poresz* existe aussi tel quel : deux foyers **chrétiens** de ce nom vivent à Tőkés-Ujfalu, dans le comitat de Nyitra, [en 1828](https://adatbazisokonline.mnl.gov.hu/hwrview/1828/0D965CB6D8C24AAA0FC7BFF1A673A69D/).
 - **Fülöp (Philip) Porges** meurt à Bösing en novembre 1878, à 76 ans ([`3:1:939F-YJ9J-TJ`](https://www.familysearch.org/ark:/61903/3:1:939F-YJ9J-TJ)) : il est né vers 1802, comme Julie (vers 1803). Ils sont de la même génération.
 - **La génération d'avant est connue.** **Regine Porjes**, femme d'un marchand, meurt à Czajla le **20 août 1858**, à 82 ans (n° 10 de 1858, Inv. 1739, image 10 sur 44, [`3:1:939F-YJ9V-3M`](https://www.familysearch.org/ark:/61903/3:1:939F-YJ9V-3M)). **Isak Porjes**, marchand, né à Czajla, meurt à Bösing n° 295 le **20 mars 1860**, à 84 ans, veuf (n° 3 de 1860, image 12 sur 44, [`3:1:939F-YJ9J-KK`](https://www.familysearch.org/ark:/61903/3:1:939F-YJ9J-KK)). Nés tous deux vers 1776, ils ont l'âge d'être les parents de Philip, et de Julie si elle est de cette famille. Aucun des deux actes ne nomme un conjoint ou un enfant.
+- **En 1828, ils sont là, sous le nom de « Paris ».** Le [recensement](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md) compte à Czajla deux foyers juifs de ce nom : **Isac**, petit marchand, avec un fils, et **Filip**, marchand. Le nom s'écrit donc Porjes, Porges, Poris ou Paris selon le greffier, et « Porész » s'entend presque comme « Poris ».
+- **Mais le nom existe aussi près de Nyitra** : deux foyers juifs « Pariz » vivent à Felső-Elefánt la même année. Julie peut venir d'ailleurs que de Bösing.
 
 ![Décès de Regine (1858) et d'Isak Porjes (1860), Bösing](../../Deces_Porjes_Regine_1858_et_Isak_1860_Bosing.jpg)
 
-**Ce n'est qu'une hypothèse.** Aucun acte ne relie Julie à cette famille, ni Salamon à Abraham. D'autres Porges vivent à Szenc, à Dunaszerdahely, à Vágújhely et à Varin. À Dunaszerdahely, un Samuel Porges a lui aussi épousé une Braun, Fanni (index).
+**Ce n'est qu'une hypothèse.** Aucun acte ne relie Julie à cette famille, ni Salamon à Abraham. D'autres Porges vivent à Szenc, à Dunaszerdahely, à Vágújhely et à Varin ; un aubergiste, Jakob Poris, meurt à « Wök » le 10 novembre 1867, à 52 ans (registre juif de Nagymagyar, [`3:1:939F-Y65J-D`](https://www.familysearch.org/ark:/61903/3:1:939F-Y65J-D)) ; un Bernad « Paris », de Tallós, a un fils Philip en 1880 (registre juif de Jóka, n° 18, [`3:1:9Q97-Y39D-VJP`](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y39D-VJP)). À Dunaszerdahely, un Samuel Porges a lui aussi épousé une Braun, Fanni (index).
 
 ## Le second Salamon Braun
 
@@ -100,10 +102,11 @@ Ce couple a encore un enfant en 1876 : il est trop jeune pour être celui des pa
 | Isac est le père de Salamon | même source | A | **1/5** | pure possibilité |
 | József Braun (né vers 1797 à Nemeskürt) est son frère | décès n° 12 de 1880 | A | **1/5** | âge et village seulement |
 | Herman Braun de Nemeskürt épouse Catharina Porjes le 6.7.1857 | registre juif de Bösing, n° 3 de 1857 | A | **5/5** | acte direct, lu sur l'image |
-| « Porész » est le nom Porjes | acte de 1925 et registres de Bösing | A | **2/5** | sons proches, même milieu ; *Poresz* existe aussi sans rapport |
+| « Porész » est une forme du nom Porjes | acte de 1925 ; registres de Bösing ; recensement de 1828 | A | **3/5** | la même famille est écrite Porjes, Porges, Poris et Paris ; mais *Poresz* existe aussi chez des chrétiens |
+| Isak et Philip Porjes sont les « Paris » de Czajla en 1828 | recensement, nos 194 et 229 | A | **4/5** | prénoms, village, religion et métier concordent |
 | Isak et Regine Porjes sont mari et femme | décès de 1858 et 1860 | A | **3/5** | même âge, même village, elle mariée en 1858, lui veuf en 1860 ; non écrit |
-| **Julie Braun est une Porjes de Bösing** | aucun acte | — | **1/5** | simple piste, à chercher |
+| **Julie Braun est une Porjes de Bösing** | aucun acte | — | **1/5** | simple piste ; des Juifs « Pariz » vivent aussi près de Nyitra |
 
 **Ce que cela vaut pour nous.** La lignée de Jozefa vers Salamon et Julie vaut 3/5. Tout ce qui serait au-dessus ne peut pas valoir plus.
 
-**Recherches sans résultat.** « Porész », « Pores » et « Porges » : rien dans l'index des films de Szered, ni à Galánta (registres lus page à page), ni aux décès juifs de Nyitra de 1856 à 1882 (lus, sauf 1866). Décès juifs de Bösing (Inv. 1739) : lus sur l'image de janvier 1852 à décembre 1871 (images 3 à 28 sur 44). Après Isak (1860), le registre ne nomme plus que deux enfants Porjes, Sali (5 ans, † 7 novembre 1860) et Rosina « Poris » (10 mois, † 26 avril 1864), et un enfant Braun venu de Vienne, Moritz, fils de Markus (9 mois, † juillet 1870 à Czajla). **Aucun adulte ne relie les Porjes à Sempte.** De 1872 à 1885, seules quelques pages ont été vues.
+**Recherches sans résultat.** « Paris » et « Poris », comme nom de la mère d'un enfant Braun né entre 1820 et 1850 : rien dans l'index slovaque de FamilySearch (premiers résultats seulement ; les noms de mère y manquent souvent). « Porész », « Pores » et « Porges » : rien dans l'index des films de Szered, ni à Galánta (registres lus page à page), ni aux décès juifs de Nyitra de 1856 à 1882 (lus, sauf 1866). Décès juifs de Bösing (Inv. 1739) : lus sur l'image de janvier 1852 à décembre 1871 (images 3 à 28 sur 44). Après Isak (1860), le registre ne nomme plus que deux enfants Porjes, Sali (5 ans, † 7 novembre 1860) et Rosina « Poris » (10 mois, † 26 avril 1864), et un enfant Braun venu de Vienne, Moritz, fils de Markus (9 mois, † juillet 1870 à Czajla). **Aucun adulte ne relie les Porjes à Sempte.** De 1872 à 1885, seules quelques pages ont été vues.

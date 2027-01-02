@@ -147,7 +147,14 @@ Incohérences ou faiblesses :
 - Aucun acte de mariage Rosenthall × Kramer Mariska indexé sur OSZK ou FS
 - Pas mentionnée sur le faire-part *Pesti Hírlap* 1928 de Zsigmond (« Dr. Majoros Ödönné és Kramer László gyermekei »… mais ces sont les *enfants*, pas les *frères/sœurs*)
 
-**2 janvier 2027 : une piste qui mène ailleurs.** L'index FamilySearch connaît un couple **Rosenthal Miklós × Krammer Mária** à **Kéthely** (Somogy), loin de Nyitra : deux fils y naissent, Dezső le 3 novembre 1916 ([`3:1:33SQ-GBHL-S1M`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBHL-S1M)) et László le 16 décembre 1919 ([`3:1:33SQ-GBH2-9CTH`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBH2-9CTH)). Que cette Mária soit la Mariska de la tombe est possible **[? C · 2/5]** : mêmes noms, époque compatible. Images pas encore lues (site saturé) ; une naissance hongroise de ces années donne en général l'âge de la mère et son lieu de naissance, ce qui trancherait.
+**2 janvier 2027 : une piste qui mène ailleurs.** Un couple **Rosenthal Miklós × Krammer Mária**, israélite, vit à **Balatonújlak** (Somogy), loin de Nyitra. Deux fils y naissent ; les deux actes, au registre de **Kéthely**, ont été lus sur l'image :
+
+| Enfant | Acte | Le père | La mère |
+|---|---|---|---|
+| **Dezső**, 3 novembre 1916 | n° 80 de 1916, [`3:1:33SQ-GBHL-S1M`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBHL-S1M) | 32 ans, épicier (*szatócs*) | Krammer Mária, **26 ans** |
+| **László**, 16 décembre 1919 | n° 146 de 1919, [`3:1:33SQ-GBH2-9CTH`](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBH2-9CTH) | 34 ans, marchand | Krammer Mária, **28 ans** |
+
+Cette Mária est donc née **vers 1890-1891**, pas en 1888. Les actes ne disent pas où. Qu'elle soit la Mariska de la tombe reste possible **[? A · 2/5]** : mêmes noms, mais deux ou trois ans d'écart. Et si c'est elle, elle a encore moins de chances d'être une sœur de Zsigmond : Jozefa, née vers 1840, aurait eu 50 ans.
 
 → **À confirmer par BFL Budapest** (acte de mariage Rosenthall × Kramer Mariska) ou **FS Hungary Civil Registration** (recherche : naissance Mariska Kramer 1888 Budapest, mère Brunn/Braun Jozefa).
 
@@ -182,5 +189,6 @@ Une base de cimetière vaut **C** : c'est un relevé moderne. Seule, elle plafon
 | Júlia (Frank Mórné) repose en 38/D/33/26 | base du cimetière ; [acte de décès](../../actes/archives-web/familysearch/Kramer_Julia_deces_1962-10-21_civil.md) | C, A | **5/5** | même date |
 | Ármin n'est pas à Kozma utca | base du cimetière, plusieurs graphies cherchées, aucun résultat | C | **3/5** | une base peut avoir des trous ou une graphie non testée |
 | Stern Irén est la femme de notre László | index FamilySearch ; [mariage de László, 1933](../../actes/archives-web/familysearch/Kramer_Laszlo_Bokor_Janka_mariage_1933-12-14_civil.md) | C, A | **0/5** | elle a épousé un autre Krammer László ; le nôtre a épousé **Bokor Janka** en 1933 |
-| Kramer Mariska, femme Rosenthall (1888-1928), est une sœur de Zsigmond | base du cimetière ; index FamilySearch | C | **1/5** | un nom et une date proche ; Jozefa aurait eu 47 ou 48 ans ; un couple du même nom vit à Kéthely, loin de Nyitra ; aucun acte lu |
+| Kramer Mariska, femme Rosenthall (1888-1928), est une sœur de Zsigmond | base du cimetière ; naissances de Kéthely, 1916 et 1919 | C, A | **1/5** | un nom et une date proche ; Jozefa aurait eu 47 ou 48 ans ; un couple du même nom vit à Balatonújlak, loin de Nyitra ; aucun acte ne nomme ses parents |
+| La femme de Miklós Rosenthal, à Balatonújlak, est cette Mariska | deux naissances lues sur l'image | A | **2/5** | mêmes noms des deux époux ; l'âge de la mère donne 1890-1891, pas 1888 |
 | Le voisinage des tombes indique une parenté | relevé de la rangée 40/66 | C | **0/5** | la rangée s'est remplie dans l'ordre des décès |

@@ -14,8 +14,7 @@
 
 ### Conjointe et enfants
 
-- **Relation avec** : Valérie VANDERKELEN
-- **Enfants** : Lucie MAJOROS, Camille MAJOROS, Siméon MAJOROS
+Personnes vivantes : noms non repris ici.
 
 ### Fratrie
 

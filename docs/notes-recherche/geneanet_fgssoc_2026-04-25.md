@@ -29,10 +29,9 @@
 - Spouses listés pour Michel :
   - Christine Degehet
   - **Françoise Gueur (divorced) → Yannick + Nathanaël + Karim Majoros** ⭐ (les trois fils de Michel × Françoise)
-  - Valérie Vanderkelen
   - Nora Claes
 
-> Note : l'arbre `michelmajoros` rattachait à tort Nathanaël et Karim à Valérie Vanderkelen ; correction Yannick (25.4.2026) — les trois fils sont nés du mariage avec Françoise Gueur.
+> Note : l'arbre `michelmajoros` donnait à Michel une épouse de trop et lui rattachait à tort Nathanaël et Karim ; correction Yannick (25.4.2026) — les trois fils sont nés du mariage avec Françoise Gueur.
 
 ## Branche Geelens-Parisis-Stembert (Verviers)
 

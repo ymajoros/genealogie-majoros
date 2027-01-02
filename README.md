@@ -162,7 +162,7 @@ Kramer Mária   László Kramer       Montag Ödön → Majoros Ödön          
 **[◐ A · 4/5]** **Mariage d'Ármin et de Jozefa : 23 novembre 1863, à Sempte** (Schintau, aujourd'hui Šintava), registre juif de Szered, n° 16 ([acte](actes/archives-web/familysearch/Kramer_Herman_mariage_Braun_Pepi_1863-11-23_Szered.md)). « Herrman Kramer », 26 ans, vient de **Sopornya** (Šoporňa) ; « Pepi Braun », 23 ans, vient de Sempte. Ármin est donc né vers 1837. L'acte ne nomme pas les parents.
 
 **[◐ A · 3/5]** **Une génération de plus, des deux côtés** :
-- **Jozefa** serait la fille de **Salamon Braun** (vers 1798 – 27 juin 1861) et de **Julie** (vers 1803 – 18 décembre 1873), de Sempte, parents d'au moins trois autres enfants, sans doute quatre ([les Braun de Sempte](actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md)). Le prénom du père, *Sámuel* en 1925, *Salamon* dans les registres, reste la difficulté. Un second Salamon Braun, mari de Resi Schlesinger, est trop jeune pour être ce père. En 1828, un **Isac Braun**, juif, est fermier à Sempte : peut-être un proche [? A · 2/5]. Et le nom *Porész* a une piste, les **Porjes de Bösing** (Pezinok), alliés en 1857 à des Braun de Nemeskürt, où Salamon est enterré [? A · 1/5].
+- **Jozefa** serait la fille de **Salamon Braun** (vers 1798 – 27 juin 1861) et de **Julie** (vers 1803 – 18 décembre 1873), de Sempte, parents d'au moins trois autres enfants, sans doute quatre ([les Braun de Sempte](actes/archives-web/familysearch/Braun_de_Schintau_Sempte_1825-1893.md)). Le prénom du père, *Sámuel* en 1925, *Salamon* dans les registres, reste la difficulté. Un second Salamon Braun, mari de Resi Schlesinger, est trop jeune pour être ce père. En 1828, un **Isac Braun**, juif, est fermier à Sempte : peut-être un proche [? A · 2/5]. Et le nom *Porész* a une piste, les **Porjes de Bösing** (Pezinok), alliés en 1857 à des Braun de Nemeskürt, où Salamon est enterré [? A · 1/5]. Ils sont à Czajla dès 1828, écrits « Paris » ([recensement](docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md)).
 - **Ármin** serait le fils de **Gizella Weiss**, veuve Kramer, née vers 1795 à Pereszlény, domiciliée à Sopornya et morte à **Ujlak** le 18 décembre 1882 ([acte](actes/archives-web/familysearch/Weiss_Gizella_veuve_Kramer_deces_1882-12-18_Szered.md)). Son mari n'est pas nommé. Aucun Kramer ne vit encore à Sopornya au [recensement de 1828](docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md).
 
 **Devenir des enfants d'Ármin × Jozefa** :
@@ -433,7 +433,7 @@ Sources principales : **[CArCoB PP 23](http://www.carcob.eu/IMG/pdf/inventaire_s
 
 **[✓]** Maintient l'arbre Geneanet [`michelmajoros`](https://gw.geneanet.org/michelmajoros) (31 individus).
 
-**Mariages** : Christine Degehet ; **Françoise Gueur** (divorcée) → **Yannick + Nathanaël + Karim Majoros** ; Valérie Vanderkelen ; Nora Claes.
+**Mariages** : Christine Degehet ; **Françoise Gueur** (divorcée) → **Yannick + Nathanaël + Karim Majoros** ; Nora Claes.
 
 ## 8. Sources et archives
 
