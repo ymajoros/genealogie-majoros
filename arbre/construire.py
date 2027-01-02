@@ -38,7 +38,7 @@ FAITS_UNION = {"mariage": ("Mariage", "MARR"), "divorce": ("Divorce", "DIV")}
 
 CLES_PERSONNE = {"id", "nom", "prenom", "sexe", "autres_noms", "vivant", "parents", "liens", "faits", "notes",
                  "mort_presumee"}
-CLES_VIVANT = {"id", "vivant", "sexe", "parents"}
+CLES_VIVANT = {"id", "vivant", "nom", "prenom", "sexe", "parents"}
 CLES_PARENTS = {"qui", "source", "score", "pourquoi", "protege"}
 CLES_LIEN = {"a", "lien", "source", "score", "pourquoi"}
 CLES_FAIT = {"type", "date", "lieu", "precision", "valeur", "source", "score", "pourquoi"}
@@ -235,7 +235,7 @@ class Arbre:
 
     def nom(self, i):
         p = self.personnes[i]
-        if p.get("vivant"):
+        if p.get("vivant") and not p.get("nom"):
             return "Vivant"
         return " ".join(x for x in (p.get("prenom"), p.get("nom")) if x and x != "?")
 
@@ -421,8 +421,10 @@ def controler(a, racine=RACINE, aujourdhui=None):
 
     for i, p in connus.items():
         if p.get("vivant"):
-            # Dépôt public : rien sur une personne vivante, et un identifiant qui ne dit rien.
+            # Dépôt public : d'une personne vivante, le nom seul, et un identifiant qui ne dit rien.
             cles(p, CLES_VIVANT, f"{i} (personne vivante)")
+            if bool(p.get("nom")) != bool(p.get("prenom")):
+                err.append(f"{i} : le nom et le prénom d'une personne vivante vont ensemble, ou pas du tout")
             if not re.fullmatch(r"vivant-\d+", i):
                 err.append(f"{i} : l'identifiant d'une personne vivante est « vivant-N »")
         else:
@@ -606,8 +608,8 @@ def _vie_privee(a, aujourdhui):
             continue
         if nee.get(i, 9999) > limite:
             quand = f"née au plus tard en {nee[i]}" if i in nee else "sans aucune date"
-            err.append(f"{i} : sans décès connu et {quand} ; elle peut être en vie. Écrire « vivant: oui » sans rien "
-                       f"d'autre, ou « mort_presumee: <raison> »")
+            err.append(f"{i} : sans décès connu et {quand} ; elle peut être en vie. Écrire « vivant: oui » sans date "
+                       f"ni lieu, ou « mort_presumee: <raison> »")
     return err
 
 
@@ -684,7 +686,12 @@ class Gedcom:
         self.l(0, self.ind[i], "INDI")
         if p.get("vivant"):
             self.l(1, "RESN", "privacy")
-            self.l(1, "NAME", "Vivant")
+            if p.get("nom"):
+                self.l(1, "NAME", f"{p['prenom']} /{p['nom']}/")
+                self.l(2, "GIVN", p["prenom"])
+                self.l(2, "SURN", p["nom"])
+            else:
+                self.l(1, "NAME", "Vivant")
             self.l(1, "SEX", p.get("sexe", "U"))
         else:
             prenom, autres_prenoms, suffixe, remarques = prenoms(p["prenom"])
@@ -747,7 +754,7 @@ class Gedcom:
         self.l(1, "CHAR", "UTF-8")
         self.l(1, "LANG", "French")
         self.l(1, "NOTE", "Fichier produit par arbre/construire.py à partir de arbre/arbre.yaml. Qualité des sources de "
-                          "A à E, certitude de 0/5 à 5/5. Les personnes vivantes n'y sont pas nommées.")
+                          "A à E, certitude de 0/5 à 5/5. Les personnes vivantes n'ont ni date ni lieu.")
         self.l(0, "@U1@", "SUBM")
         self.l(1, "NAME", "Dépôt genealogie-majoros")
         self.l(1, "WWW", a.meta["depot"])
@@ -859,6 +866,8 @@ def donnees_page(a):
             d["par"] = [{"q": liste(f["qui"]), **preuve(f)} for f in liste(p["parents"])]
         if p.get("vivant"):
             d["vivant"] = 1
+            if p.get("nom"):
+                d["n"], d["p"] = p["nom"], p["prenom"]
             continue
         d["n"], d["p"] = p["nom"], p["prenom"]
         d["ne"], d["mort"] = premiere(i, "naissance", "bapteme"), premiere(i, "deces")

@@ -4,7 +4,7 @@
 # Mode d'emploi : README.md, dans ce dossier. Barème des scores : ../docs/SOURCES-ET-CERTITUDE.md.
 #
 # Règles :
-#   - dépôt public : une personne vivante porte « vivant: oui » et rien d'autre (ni nom, ni date, ni lieu) ;
+#   - dépôt public : une personne vivante porte « vivant: oui », et son nom s'il est déjà public ; jamais de date ni de lieu ;
 #   - chaque fait, chaque union et chaque filiation porte une source et un score (« A 5/5 ») ;
 #   - une hypothèse à 1/5 ou 2/5 est une note sur la personne, jamais un lien ; une piste à 0/5 n'entre pas ;
 #   - dates : 1871-12-24, 1871-12, 1871, « vers 1837 », « avant 1898-03-29 », « après 1936 », « entre 1877 et 1880 ».
@@ -260,10 +260,10 @@ sources:
   guilmin-legrand: {titre: "Guilmin et Legrand à Monceau-sur-Sambre : mariages de 1842 et de 1871", fiche: actes/archives-web/familysearch/Guilmin_Legrand_Monceau_1842-1871.md, lien: "https://www.familysearch.org/ark:/61903/3:1:939N-358J"}
 
 personnes:
-  # ===================== Départ (personnes vivantes : rien n'est publié) =====================
-  - {id: vivant-1, vivant: oui, parents: [{qui: [vivant-2, vivant-3], protege: oui}]}
-  - {id: vivant-2, vivant: oui, sexe: M, parents: [{qui: [majoros-ferenc-1923, smolski-jurgita-1920], protege: oui}]}
-  - {id: vivant-3, vivant: oui, sexe: F, parents: [{qui: [gueur-lucien-1922, francois-janine-1925], protege: oui}]}
+  # ===================== Départ (personnes vivantes : le nom seul) =====================
+  - {id: vivant-1, vivant: oui, nom: Majoros, prenom: Yannick, parents: [{qui: [vivant-2, vivant-3], protege: oui}]}
+  - {id: vivant-2, vivant: oui, nom: Majoros, prenom: Michel, sexe: M, parents: [{qui: [majoros-ferenc-1923, smolski-jurgita-1920], protege: oui}]}
+  - {id: vivant-3, vivant: oui, nom: Gueur, prenom: Françoise, sexe: F, parents: [{qui: [gueur-lucien-1922, francois-janine-1925], protege: oui}]}
 
   # ===================== Majoros (Montag), Zenta et Budapest =====================
   - id: majoros-ferenc-1923

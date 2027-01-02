@@ -44,7 +44,7 @@ Une personne s'écrit ainsi :
 
 ## Les règles
 
-- **Personnes vivantes.** Le dépôt est public. Une personne vivante porte `vivant: oui` et rien d'autre : ni nom, ni date, ni lieu. Le script refuse aussi toute personne sans décès connu qui pourrait être en vie (moins de 110 ans).
+- **Personnes vivantes.** Le dépôt est public. Une personne vivante porte `vivant: oui`, et son nom si le dépôt le publie déjà. Jamais de date, de lieu ni de note. Le script refuse aussi toute personne sans décès connu qui pourrait être en vie (moins de 110 ans).
 - **Scores.** Chaque fait, chaque union et chaque filiation porte une source et un score, selon [le barème](../docs/SOURCES-ET-CERTITUDE.md). Quand la fiche ne donnait pas de score, il a été attribué ici selon ce barème.
 - **Hypothèses.** Un lien à 1/5 ou 2/5 n'est pas une branche : c'est une note, avec `voir` pour pointer vers la personne supposée. Une piste écartée (0/5) n'entre pas.
 - **Contradictions.** Deux fiches en désaccord : ajouter une entrée dans `contradictions`, avec les versions et ce qui est retenu.
