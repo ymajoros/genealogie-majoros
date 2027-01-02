@@ -2,6 +2,8 @@
 
 > ⚠ **Corrigé le 1er janvier 2027** ([relecture des sources](relecture-sources-primaires-2027-01-01.md)). Mariage : **10 décembre 1918, n° 607**. Témoins : Bajor, **VIII. Rökk Szilárd u.** ; Fazekas, **V. Alkotmány u. 15** (il n'y a donc plus de contradiction de district). Kantor : passeport du **8.8.1946**, visa n° 2673 sans jour, cinq mois au plus entre Budapest et Rio. **Homonymes à retirer** : le *cégvezető* fêté en 1929 pour 30 ans de carrière (László est né en 1903) et le Zsigmond de 1876 (le nôtre avait 4 ans). **Identifications ramenées à [?]** : les survivants de Szolnok, le *Hídverők* de 1959, les mentions de commerce d'alcools et le domaine de 1 300 arpents à vendre en 1916.
 
+> ⚠ **Corrigé le 2 janvier 2027** ([études, carrière et guerre d'Ödön](odon-etudes-carriere-guerre-2027-01-02.md)). **Décret de 1905** : le texte du *Budapesti Közlöny* n'a pas été retrouvé. **10 septembre 1914** : pas de mutation à Marosvásárhely ; Ödön, greffier à Budapest, reçoit le pouvoir d'agir seul. **26 avril 1916** : il n'est pas greffier au 62e régiment, il en sort pour devenir lieutenant auditeur de réserve. **Transfert à Kolozsvár** : automne 1906.
+
 Méthode : ~45 requêtes ciblées via `https://adt.arcanum.com/hu/search/results/?list=<base64url>` + ouverture de pages SSR pour extraction de snippets. Aucun navigateur, tout en cURL parallèle. Toutes les références ci-dessous sont des hits ADT vérifiés.
 
 ## A. Annonce de mariage / fiançailles 1918
@@ -38,11 +40,11 @@ Multiples sources convergentes :
 - **Almanach de l'Université Royale de Budapest 1903-1904** (*ELTE_Almanach_1903* p. 144) : « **Montág Ödön 903 i ii** » → inscrit comme joghallgató pour le 1er + 2e semestre 1903 → Ödön a commencé son droit à **Budapest en automne 1903**
 - Le diplôme 1908 du **Kolozsvári Magyar Királyi Ferencz József Tudományegyetem** (pièce 2) → **transfert Budapest → Kolozsvár** entre 1903 et 1908. Pratique courante à l'époque pour l'examen final.
 
-**Action** : vérifier almanach Kolozsvár 1907-1908 et 1908-1909 pour la fin du cursus.
+**Fait le 2 janvier 2027** : l'almanach 1907-1908 de Kolozsvár, p. 80, inscrit « Majoros Ödön » à l'hiver **1906** ([note](odon-etudes-carriere-guerre-2027-01-02.md)).
 
 ## D. Magyarisation Montag → Majoros — **RÉSOLUE 26 août 1905**
 
-Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
+Décret publié le **26 août 1905** dans 5 journaux (~~et *Budapesti Közlöny*~~ : non retrouvé le 2 janvier 2027) :
 - *Független Magyarország*, *Magyarország*, *Pesti Napló*, *Pesti Hírlap*, *Az Ujság* du **1905-08-26**
 - Texte (formule reconstituée) : *« kk. **Montag Ödön zentai illetőségű, ugyanottani lakos** családi nevének **Majorosra** kért átváltoztatása engedélyeztetett »*
 
@@ -64,8 +66,8 @@ Décret publié le **26 août 1905** dans 4 journaux + *Budapesti Közlöny* :
 | 1910-03-26 | duel au sabre vs « Jenő, igazgatója a Művészház », ügyvédjelölt | Az Ujság 1910-03/2 |
 | 1913-04-15 | nomination par le ministre — ítélőtábla | Igazságügyi Közlöny 1913 |
 | 1914-06-25 | nommé jegyző au tribunal de commerce et change Bp | Pesti Hírlap, Pesti Napló, Bp Hírlap 1914-06-26 |
-| 1914-09-10 | mutation marosvásárhelyi ítélőtábla | Bp Közlöny 1914-09-10 ; Igazságügyi Közlöny 1914 |
-| 1916-04-26 | jegyző au 62e régiment d'infanterie, *hadbíró* | Bp Közlöny 1916-04-26 |
+| 1914-09-10 | ~~mutation marosvásárhelyi ítélőtábla~~ **pouvoir d'agir seul (*önálló működési kör*), Budapest** | Bp Közlöny 1914-09-10 ; Igazságügyi Közlöny 1914 |
+| 1916-04-26 | ~~jegyző au 62e régiment d'infanterie~~ **caporal de réserve au 62e régiment, nommé *főhadnagy hadbíró*** | Bp Közlöny 1916-04-26 |
 | 1918-04-30 | fiançailles avec Krámer Mariska, *cs. és kir. tart. főhadnagy hadbíró* | Az Est, Pesti Hírlap |
 | 1918-12-10 | **mariage civil**, Bp V., acte 607, p. 203 (pièce 1) | — |
 | 1920-1939 | ügyvéd, V. Lipót körút 11 ; nombreuses missions de *vagyonfelügyelő / csődbiztos / tömeggondnok* | TisztiCimtar + Bp Közlöny |

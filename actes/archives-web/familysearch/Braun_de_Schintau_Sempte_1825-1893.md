@@ -31,7 +31,27 @@ Tous les actes cités ont été lus sur l'image le 2 janvier 2027, sauf mention 
 - **Les prénoms des enfants de Jozefa.** Chez les Juifs ashkénazes, on donne d'ordinaire le prénom d'un parent mort. **Sámuel** naît en 1869, huit ans après la mort de Salamon ; **Júlia** naît en janvier 1877, trois ans après celle de Julie. Simple indice, mais il va dans le bon sens.
 - **Mácséd** : Adolf s'y marie en 1866. Sámuel Kramer, fils de Jozefa, épousera en 1894 une [Gizella Braun de Mácséd](Kramer_Samuel_mariage_Braun_Gizella_1894-05-06_Nyitra.md). Les deux villages se fréquentaient.
 
-**Ce qui résiste.** Le père s'appelle **Salamon** dans les registres et **Sámuel** dans l'acte de 1925. Et le nom **Porész** reste introuvable : aucun Porész, Pores ou Porges dans l'index des deux films de Szered, ni dans les registres de Galánta lus page à page.
+**Ce qui résiste.** Le père s'appelle **Salamon** dans les registres et **Sámuel** dans l'acte de 1925. Et le nom **Porész** n'apparaît ni à Szered (index des deux films), ni à Galánta (registres lus page à page), ni aux décès juifs de Nyitra. Il existe en revanche à Bösing, sous la forme **Porjes** ou **Porges** : voir ci-dessous.
+
+## Une piste pour « Porész » : les Porjes de Bösing [?]
+
+![Mariage n° 3 de 1857, Bösing](../../Mariage_Braun_Herman_Porjes_Catharina_1857-07-06_Bosing_acte3.jpg)
+
+Le 6 juillet 1857, à **Bösing** (Bazin, Pezinok), un Braun de Nemeskürt épouse une Porjes (registre juif, n° 3 de 1857, Inv. 1737, image 6 sur 39, [`3:1:939F-YJXB-J`](https://www.familysearch.org/ark:/61903/3:1:939F-YJXB-J)) :
+
+| | Lui | Elle |
+|---|---|---|
+| Nom | **Herman Braun**, 34 ans | **Catharina [Porjes]**, 24 ans |
+| Né(e) à | **Nemeskürt** (« Nemeschkort ») | Czajla (« Czaila »), près de Bösing |
+| Parents | **Abraham et Resi Braun**, de Nemeskürt | **Philip et Josepha Porjes**, de Bösing |
+| Domicile | Presbourg, n° 233 | Bösing, n° 63 |
+
+Pourquoi cela compte :
+- **Nemeskürt** est le village où Salamon est enterré. Un [Abraham Braun y vit en 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md).
+- « Porész » est très probablement une écriture hongroise de Porjes.
+- **Fülöp (Philip) Porges** meurt à Bösing en novembre 1878, à 76 ans ([`3:1:939F-YJ9J-TJ`](https://www.familysearch.org/ark:/61903/3:1:939F-YJ9J-TJ)) : il est né vers 1802, comme Julie (vers 1803). Ils sont de la même génération.
+
+**Ce n'est qu'une hypothèse.** Aucun acte ne relie Julie à cette famille, ni Salamon à Abraham. D'autres Porges vivent à Szenc, à Dunaszerdahely, à Vágújhely et à Varin. À Dunaszerdahely, un Samuel Porges a lui aussi épousé une Braun, Fanni (index).
 
 ## Le second Salamon Braun
 
@@ -54,5 +74,7 @@ Ce couple a encore un enfant en 1876 : il est trop jeune pour être celui des pa
 ## Pistes
 
 - **Le mariage de Salamon et Julie**, avant 1825, donnerait le nom de la mère. Il précède les registres conservés de Szered.
+- **Isac Braun**, juif, fermier à Sempte en 1828 : peut-être un proche, voire le père, de Salamon [?]. C'est le seul Braun repéré au village dans le [recensement de 1828](../../../docs/notes-recherche/recensement-1828-kramer-weisz-braun-2027-01-02.md).
+- **La tombe de Salamon**, à Nemeskürt, donnerait sans doute le prénom de son père. Le cimetière existe encore, mais il est envahi par la végétation, et la plus ancienne des 8 à 10 pierres relevées date de 1865.
 - **József Braun**, mort à Szered le 19 mars 1880 à 83 ans, **né à Nemeskürt**, le village où Salamon est enterré : peut-être son frère, à deux ans près du même âge. L'acte (n° 12 de 1880, [`939F-YJSY-R9`](https://www.familysearch.org/ark:/61903/3:1:939F-YJSY-R9)), lu sur l'image, ne nomme pas ses parents.
 - **Regina Braun**, de Schintau, 21 ans, épouse Adolf Prezelmayer le 26 novembre 1873 ; témoin : Samuel Braun ([`939F-YXSD-Q5`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-Q5)). Elle est sans doute de la génération suivante, comme **Katharina Braun**, 23 ans, mariée le 2 novembre 1877 ([`939F-YXSD-3M`](https://www.familysearch.org/ark:/61903/3:1:939F-YXSD-3M)). À vérifier.
