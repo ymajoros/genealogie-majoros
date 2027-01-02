@@ -273,22 +273,41 @@ Sources : [Mathias Geelens et Anne Marie Fryns, Aubel, 1823-1842](../actes/archi
 ## 30. Mère de Guillaume Paschal Joseph Stembert
 
 - Gertrude Fairon : acte de décès de 1836
-- Pétronille Fairon : Geneanet
+- Pétronille Fairon : baptêmes de 1764 et de 1766, décès de son frère en 1835, Geneanet
 
-**Retenu** : Gertrude, l'acte ; le prénom vaut 3/5.
+**Retenu** : Pétronille. Le déclarant de 1836 s'est trompé.
 
-Sources : [Mariage Stembert × Francotte, Verviers, 31.5.1815, n° 69, et décès liés](../actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md).
+Sources : [Stembert et Francotte, Verviers : mariage du 31.5.1815, naissances et décès](../actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md).
 
 ## 31. Âges de Catherine Bairin et de Jean François Guyot
 
-- 78 et 48 ans en 1823 : acte
+- 78 et 48 ans en 1823 : acte de mariage
 - nés en 1752 et 1780 : Geneanet
+- baptême du 3.8.1752 pour elle ; 42 ans en 1815 et 68 en 1839 pour lui
 
-**Retenu** : L'acte : vers 1745 et vers 1775.
+**Retenu** : Elle, 1752, à 4/5. Lui, entre 1771 et 1777.
+
+Sources : [Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872](../actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md) ; [Ascendants de Germaine Geelens au-delà des arrière-grands-parents, 1736-1847](../actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md).
+
+## 32. Jour de naissance de Jeanneton Guyot
+
+- 17.2.1803 : acte de naissance (28 pluviôse an XI) et extrait de 1823
+- 7.2.1803 : mariage de 1823
+
+**Retenu** : Le 17. Le mariage a mal recopié l'extrait.
 
 Sources : [Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872](../actes/archives-web/familysearch/Nokin_Guyot_Verviers_1823-1872.md).
 
-## 32. Mort de Marie Nokin
+## 33. Âge de Jeanne Coumont
+
+- 65 ans en février 1803
+- 85 ans en avril 1815
+
+**Retenu** : Entre 1730 et 1738 : rien ne départage.
+
+Sources : [Ascendants de Germaine Geelens au-delà des arrière-grands-parents, 1736-1847](../actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md).
+
+## 34. Mort de Marie Nokin
 
 - 19.4.1897 : acte
 - 19.4.1892 : arbre fgssoc
@@ -297,7 +316,7 @@ Sources : [Joseph Nokin et Jeanneton Guyot, Verviers, 1823-1872](../actes/archiv
 
 Sources : [Naissances et décès de Mathias Geelens et de Marie Nokin, 1827-1897](../actes/archives-web/familysearch/Geelens_Nokin_naissances_deces_1827-1897.md).
 
-## 33. Mort de Jean Joseph Parisis
+## 35. Mort de Jean Joseph Parisis
 
 - 23.12.1862 au soir : acte du 24
 - 24.12.1862 : deux relevés de légionnaires
@@ -306,7 +325,7 @@ Sources : [Naissances et décès de Mathias Geelens et de Marie Nokin, 1827-1897
 
 Sources : [Jean Joseph Parisis et Anne Barbe Gustin, Thimister et Verviers, 1819-1866](../actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md).
 
-## 34. Dates corrigées par un acte lu (arbre fgssoc)
+## 36. Dates corrigées par un acte lu (arbre fgssoc)
 
 - mariage Gheur × Demarche : 9.12.1818, pas 9.1
 - mariage Legrand × Mouchart : 28.12.1842, pas le 18
@@ -319,7 +338,7 @@ Sources : [Jean Joseph Parisis et Anne Barbe Gustin, Thimister et Verviers, 1819
 
 Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md) ; [Mariage Gheur × Demarche, Verviers, 9.12.1818, folio 55 ; baptême de 1793](../actes/archives-web/familysearch/Gheur_Demarche_mariage_1818-12-09_Verviers.md) ; [Guilmin et Legrand à Monceau-sur-Sambre : mariages de 1842 et de 1871](../actes/archives-web/familysearch/Guilmin_Legrand_Monceau_1842-1871.md) ; [Mariage François × Fay, Ermeton-sur-Biert, 28.2.1846, et actes liés](../actes/archives-web/familysearch/Francois_Fay_mariage_1846-02-28_Ermeton.md) ; [Mariage Pillorget × Lanoix, La Rochefoucauld, 17.10.1843, et naissances liées](../actes/archives-web/familysearch/Pillorget_Lanoix_mariage_1843-10-17_La_Rochefoucauld.md) ; [Delacharlerie et Lambert à Anseremme : quatre actes, 1835-1871](../actes/archives-web/familysearch/Delacharlerie_Lambert_Anseremme_1835-1871.md) ; [Delacharlerie et Coupienne à Waulsort : cinq actes, 1829-1904](../actes/archives-web/familysearch/Delacharlerie_Coupienne_Waulsort_1829-1904.md).
 
-## 35. Dates encore ouvertes entre fgssoc et un acte de seconde main
+## 37. Dates encore ouvertes entre fgssoc et un acte de seconde main
 
 - Jean Laurent Joseph Gheur : 20 ou 21.4.1793
 - Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée
@@ -334,7 +353,7 @@ Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes
 
 Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md).
 
-## 36. Mariage de Jean Pillorget et de Louise Rougier
+## 38. Mariage de Jean Pillorget et de Louise Rougier
 
 - Bordeaux, 20.6.1896 : arbre fgssoc
 - absent des tables de Bordeaux, de Gond-Pontouvre et d'Angoulême
@@ -343,7 +362,7 @@ Sources : [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes
 
 Sources : [Camille Gueur × Jeanne Pillorget : naissances et mariage, 1890-1918](../actes/archives-web/familysearch/Gueur_Pillorget_1890-1918.md) ; [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md).
 
-## 37. Mort de Marie Catherine Devigne
+## 39. Mort de Marie Catherine Devigne
 
 - 10.10.1834 : mariage de sa fille Fanny, née en 1835
 - 1844 : arbre fgssoc
@@ -352,7 +371,7 @@ Sources : [Camille Gueur × Jeanne Pillorget : naissances et mariage, 1890-1918]
 
 Sources : [Delacharlerie et Lambert à Anseremme : quatre actes, 1835-1871](../actes/archives-web/familysearch/Delacharlerie_Lambert_Anseremme_1835-1871.md) ; [Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes](../docs/famille_gueur.md).
 
-## 38. Mort d'Augustin Delacharlerie
+## 40. Mort d'Augustin Delacharlerie
 
 - 21.1.1829 : extrait de son acte du 22
 - 25.1.1829 : mariage de son fils, et arbre monrezo.be
@@ -361,7 +380,7 @@ Sources : [Delacharlerie et Lambert à Anseremme : quatre actes, 1835-1871](../a
 
 Sources : [Delacharlerie et Coupienne à Waulsort : cinq actes, 1829-1904](../actes/archives-web/familysearch/Delacharlerie_Coupienne_Waulsort_1829-1904.md).
 
-## 39. Mort de Louis Delacharlerie à Kazan
+## 41. Mort de Louis Delacharlerie à Kazan
 
 - 23.7.1919 : arbre fgssoc
 - 27.3.1919 : arbre monrezo.be
@@ -370,7 +389,7 @@ Sources : [Delacharlerie et Coupienne à Waulsort : cinq actes, 1829-1904](../ac
 
 Sources : [Marie Bondarenko et la fratrie Delacharlerie (faire-part de 1933, deux arbres en ligne)](../docs/recherche_Marie_Bondarenko.md).
 
-## 40. Frère de qui ? Remi Demarche, témoin en 1818
+## 42. Frère de qui ? Remi Demarche, témoin en 1818
 
 - « frère de l'époux » : l'acte
 - frère de l'épouse : il porte son nom

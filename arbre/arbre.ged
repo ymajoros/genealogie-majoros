@@ -17,19 +17,19 @@
 1 RESN privacy
 1 NAME Vivant
 1 SEX U
-1 FAMC @F94@
+1 FAMC @F96@
 0 @I2@ INDI
 1 RESN privacy
 1 NAME Vivant
 1 SEX M
 1 FAMC @F1@
-1 FAMS @F94@
+1 FAMS @F96@
 0 @I3@ INDI
 1 RESN privacy
 1 NAME Vivant
 1 SEX F
-1 FAMC @F61@
-1 FAMS @F94@
+1 FAMC @F63@
+1 FAMS @F96@
 0 @I4@ INDI
 1 NAME Ferenc Imre /Majoros/
 2 GIVN Ferenc Imre
@@ -237,7 +237,7 @@
 2 SOUR @S12@
 3 NOTE Qualité C, certitude 4/5.
 3 QUAY 2
-1 FAMC @F95@
+1 FAMC @F97@
 2 PEDI birth
 2 NOTE Filiation (Lajos Montag et Róza Klein). Qualité A, certitude 3/5. L'acte de décès intervertit sans doute l'épouse et la mère ; le père est plus sûr que la mère.
 1 FAMS @F3@
@@ -260,13 +260,13 @@
 2 SOUR @S11@
 3 NOTE Qualité A, certitude 3/5.
 3 QUAY 2
-1 FAMS @F95@
+1 FAMS @F97@
 0 @I9@ INDI
 1 NAME Róza /Klein/
 2 GIVN Róza
 2 SURN Klein
 1 SEX F
-1 FAMS @F95@
+1 FAMS @F97@
 1 NOTE Contradiction. Parents de József Montag dans son acte de décès : l'acte de 1912 donne Hajduska pour mère et Klein Róza pour épouse / le testament de 1900 et le mariage de 1918 donnent Zsófia Hajdusk
 2 CONC a pour épouse. Retenu : L'acte a sans doute interverti les deux femmes : Klein Róza est affichée comme mère, à 3/5.
 0 @I10@ INDI
@@ -348,11 +348,11 @@
 2 SOUR @S13@
 3 NOTE Qualité A, certitude 4/5. Le faire-part dit le 10 avril à 1 heure du matin.
 3 QUAY 2
-1 FAMC @F96@
+1 FAMC @F98@
 2 PEDI birth
 2 NOTE Filiation (Benő Hajduska). Qualité A, certitude 4/5. Un seul acte le dit, de seconde main ; celui de Mór va dans le même sens.
 2 NOTE Filiation (Sári Scheffer). Qualité A, certitude 3/5. Un seul acte, de seconde main ; celui de Mór nomme une autre femme.
-1 FAMS @F97@
+1 FAMS @F99@
 1 FAMS @F4@
 1 FAMS @F5@
 1 NOTE Contradiction. Mort et âge de Fülöp Hajduska : 9.4.1912 à midi, 77 ans : acte / 10.4.1912 à 1 h, 75 ans révolus : faire-part. Retenu : Le 9 avril, l'acte.
@@ -520,7 +520,7 @@
 2 SOUR @S14@
 3 NOTE Qualité B, certitude 4/5.
 3 QUAY 2
-1 FAMC @F97@
+1 FAMC @F99@
 2 PEDI birth
 2 NOTE Filiation (Fülöp Hajduska). Qualité B, certitude 4/5. Le faire-part la dit sa fille ; les actes de ses enfants confirment le nom de son mari.
 1 FAMS @F8@
@@ -658,7 +658,7 @@
 2 SOUR @S14@
 3 NOTE Qualité B, certitude 4/5.
 3 QUAY 2
-1 FAMC @F97@
+1 FAMC @F99@
 2 PEDI birth
 2 NOTE Filiation (Fülöp Hajduska). Qualité B, certitude 4/5. Un seul document fiable ; aucun acte lu.
 1 FAMS @F9@
@@ -677,21 +677,21 @@
 2 GIVN Benő
 2 SURN Hajduska
 1 SEX M
+1 FAMS @F100@
 1 FAMS @F98@
-1 FAMS @F96@
 1 NOTE Presque sûrement le Benjamin Hajduska recensé à Topolya en 1828. Qualité A, certitude 4/5. Prénom, âge et lieu concordent, car Cilli est née à Topolya ; aucun acte ne le dit.
 0 @I27@ INDI
 1 NAME Sári /Scheffer/
 2 GIVN Sári
 2 SURN Scheffer
 1 SEX F
-1 FAMS @F96@
+1 FAMS @F98@
 0 @I28@ INDI
 1 NAME Katalin /Fischer/
 2 GIVN Katalin
 2 SURN Fischer
 1 SEX F
-1 FAMS @F98@
+1 FAMS @F100@
 0 @I29@ INDI
 1 NAME Mór /Hajduska/
 2 GIVN Mór
@@ -713,7 +713,7 @@
 2 SOUR @S17@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F98@
+1 FAMC @F100@
 2 PEDI birth
 2 NOTE Filiation (Benő Hajduska). Qualité A, certitude 4/5. Même père, même adresse et même belle-sœur que Fülöp ; aucun acte ne dit « frère ».
 2 NOTE Filiation (Katalin Fischer). Qualité A, certitude 3/5. Un seul acte, de seconde main ; celui de Fülöp nomme une autre femme.
@@ -1022,7 +1022,7 @@
 2 SOUR @S48@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F99@
+1 FAMC @F101@
 2 PEDI birth
 2 NOTE Filiation (Lázár Schmidl et Franciska Kohn). Qualité A, certitude 4/5. Un seul acte, de seconde main.
 1 FAMS @F14@
@@ -1046,7 +1046,7 @@
 2 SOUR @S48@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F99@
+1 FAMS @F101@
 0 @I41@ INDI
 1 NAME Franciska /Kohn/
 2 GIVN Franciska
@@ -1057,7 +1057,7 @@
 2 SOUR @S48@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F99@
+1 FAMS @F101@
 0 @I42@ INDI
 1 NAME Sándor /Schmidl/
 2 GIVN Sándor
@@ -1113,7 +1113,7 @@
 2 SOUR @S31@
 3 NOTE Qualité A, certitude 4/5. Vivant au mariage de Zsigmond, dit « feu » à celui de Róza ; acte non trouvé.
 3 QUAY 2
-1 FAMC @F100@
+1 FAMC @F102@
 2 PEDI birth
 2 NOTE Filiation (Gizella Weiss). Qualité A, certitude 3/5. Mêmes villages, Sopornya et Ujlak ; aucun acte ne le dit. Le père est inconnu.
 1 FAMS @F15@
@@ -1204,7 +1204,7 @@
 2 SOUR @S24@
 3 NOTE Qualité A, certitude 4/5. La date vaut 5/5 ; l'acte écrit « Ujlak » sans préciser.
 3 QUAY 2
-1 FAMS @F100@
+1 FAMS @F102@
 0 @I46@ INDI
 1 NAME Moritz /Kramer/
 2 GIVN Moritz
@@ -1373,7 +1373,7 @@
 2 SOUR @S27@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F101@
+1 FAMC @F103@
 2 PEDI birth
 2 NOTE Filiation (Ignácz Altmann et Regi Spitzer). Qualité A, certitude 5/5. Deux actes concordent.
 1 FAMS @F17@
@@ -1397,7 +1397,7 @@
 2 SOUR @S27@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F101@
+1 FAMS @F103@
 0 @I54@ INDI
 1 NAME Regi /Spitzer/
 2 GIVN Regi
@@ -1408,7 +1408,7 @@
 2 SOUR @S27@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F101@
+1 FAMS @F103@
 0 @I55@ INDI
 1 NAME Aranka /Altmann/
 2 GIVN Aranka
@@ -1582,7 +1582,7 @@
 2 SOUR @S28@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F102@
+1 FAMC @F104@
 2 PEDI birth
 2 NOTE Filiation (Jakab Braun et Fanny Braun). Qualité A, certitude 5/5. Son mariage et son décès concordent.
 1 FAMS @F18@
@@ -1601,7 +1601,7 @@
 2 SOUR @S28@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F102@
+1 FAMS @F104@
 0 @I63@ INDI
 1 NAME Fanny /Braun/
 2 GIVN Fanny
@@ -1612,7 +1612,7 @@
 2 SOUR @S28@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F102@
+1 FAMS @F104@
 0 @I64@ INDI
 1 NAME Vilma /Kramer/
 2 GIVN Vilma
@@ -1801,7 +1801,7 @@
 2 SOUR @S29@
 3 NOTE Qualité C, certitude 3/5. Index seul.
 3 QUAY 2
-1 FAMC @F103@
+1 FAMC @F105@
 2 PEDI birth
 2 NOTE Filiation (Ignác Göttler et Janka Klein). Qualité A, certitude 5/5. Acte direct.
 1 FAMS @F19@
@@ -1819,7 +1819,7 @@
 2 SOUR @S29@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F103@
+1 FAMS @F105@
 0 @I74@ INDI
 1 NAME Janka /Klein/
 2 GIVN Janka
@@ -1830,7 +1830,7 @@
 2 SOUR @S29@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F103@
+1 FAMS @F105@
 0 @I75@ INDI
 1 NAME Róza /Kramer/
 2 GIVN Róza
@@ -1906,7 +1906,7 @@
 2 SOUR @S30@
 3 NOTE Qualité B, certitude 3/5. Tombe au nom de Lerner Salamon ; acte civil non trouvé.
 3 QUAY 2
-1 FAMC @F104@
+1 FAMC @F106@
 2 PEDI birth
 2 NOTE Filiation (Adolf Lermer et Róza Links (?)). Qualité A, certitude 5/5. Acte direct ; le nom de la mère se lit mal.
 1 FAMS @F22@
@@ -1919,14 +1919,14 @@
 2 GIVN Adolf
 2 SURN Lermer
 1 SEX M
-1 FAMS @F104@
+1 FAMS @F106@
 0 @I78@ INDI
 1 NAME Róza /Links/
 2 GIVN Róza
 2 SURN Links
 1 SEX F
 1 NOTE Nom de lecture incertaine.
-1 FAMS @F104@
+1 FAMS @F106@
 0 @I79@ INDI
 1 NAME Sándor /Lermer/
 2 GIVN Sándor
@@ -2194,7 +2194,7 @@
 2 SOUR @S32@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMC @F105@
+1 FAMC @F107@
 2 PEDI birth
 2 NOTE Filiation (Sámuel Perlhäfter). Qualité A, certitude 5/5. Acte direct ; le nom de la mère, Éva Hahn ou Stahn, est incertain.
 1 FAMS @F23@
@@ -2212,7 +2212,7 @@
 2 SOUR @S31@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F105@
+1 FAMS @F107@
 0 @I92@ INDI
 1 NAME Júlia /Kramer/
 2 GIVN Júlia
@@ -2281,7 +2281,7 @@
 2 SOUR @S34@
 3 NOTE Qualité A, certitude 4/5. Acte direct pour Frank Móricz, presque sûrement le mari de Júlia.
 3 QUAY 2
-1 FAMC @F106@
+1 FAMC @F108@
 2 PEDI birth
 2 NOTE Filiation (Simon Frank et Anna (Náni) Steiner). Qualité A, certitude 4/5. L'acte de 1933 est direct ; que Móricz soit le mari de Júlia vaut 4/5.
 1 FAMS @F26@
@@ -2299,7 +2299,7 @@
 2 SOUR @S34@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F106@
+1 FAMS @F108@
 0 @I95@ INDI
 1 NAME Anna /Steiner/
 2 GIVN Anna
@@ -2312,7 +2312,7 @@
 2 SOUR @S34@
 3 NOTE Qualité A, certitude 3/5. Morte au mariage d'Ignácz Izidor, son fils à 3/5.
 3 QUAY 2
-1 FAMS @F106@
+1 FAMS @F108@
 0 @I96@ INDI
 1 NAME Ignácz Izidor /Frank/
 2 GIVN Ignácz Izidor
@@ -2330,7 +2330,7 @@
 2 SOUR @S34@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F106@
+1 FAMC @F108@
 2 PEDI birth
 2 NOTE Filiation (Simon Frank et Anna (Náni) Steiner). Qualité A, certitude 3/5. Mêmes noms de parents.
 1 FAMS @F27@
@@ -2354,7 +2354,7 @@
 2 SOUR @S34@
 3 NOTE Qualité C, certitude 3/5.
 3 QUAY 2
-1 FAMC @F106@
+1 FAMC @F108@
 2 PEDI birth
 2 NOTE Filiation (Simon Frank et Anna (Náni) Steiner). Qualité C, certitude 3/5. Mêmes noms de parents ; index seul.
 1 FAMS @F28@
@@ -2433,7 +2433,7 @@
 2 SOUR @S37@
 3 NOTE Qualité D, certitude 3/5.
 3 QUAY 2
-1 FAMC @F107@
+1 FAMC @F109@
 2 PEDI birth
 2 NOTE Filiation (Hermann Lőwinger et Rozália Müller). Qualité D, certitude 3/5. Livre mémorial seul.
 1 FAMS @F29@
@@ -2450,7 +2450,7 @@
 2 GIVN Hermann
 2 SURN Lőwinger
 1 SEX M
-1 FAMS @F107@
+1 FAMS @F109@
 1 NOTE Contradiction. Parents de Paula Lőwinger : Hermann Lőwinger et Rozália Müller, 3/5 : livre mémorial de Szeged, cité en haut de la note / Herman Löwinger et Sali Müller, « rien ne le prouve », 2/5 : ba
 2 CONC s de la même note, d'après JewishGen. Retenu : 3/5, le livre mémorial. Les deux passages parlent sans doute du même couple et se confirment.
 0 @I103@ INDI
@@ -2458,7 +2458,7 @@
 2 GIVN Rozália
 2 SURN Müller
 1 SEX F
-1 FAMS @F107@
+1 FAMS @F109@
 1 NOTE Contradiction. Parents de Paula Lőwinger : Hermann Lőwinger et Rozália Müller, 3/5 : livre mémorial de Szeged, cité en haut de la note / Herman Löwinger et Sali Müller, « rien ne le prouve », 2/5 : ba
 2 CONC s de la même note, d'après JewishGen. Retenu : 3/5, le livre mémorial. Les deux passages parlent sans doute du même couple et se confirment.
 0 @I104@ INDI
@@ -3092,7 +3092,7 @@
 2 SOUR @S53@
 3 NOTE Qualité C, certitude 3/5. Base des cimetières.
 3 QUAY 2
-1 FAMC @F108@
+1 FAMC @F110@
 2 PEDI birth
 2 NOTE Filiation (Adolf Fleischman et Johanna Kántor). Qualité A, certitude 5/5.
 1 FAMS @F37@
@@ -3105,13 +3105,13 @@
 2 GIVN Adolf
 2 SURN Fleischman
 1 SEX M
-1 FAMS @F108@
+1 FAMS @F110@
 0 @I129@ INDI
 1 NAME Johanna /Kántor/
 2 GIVN Johanna
 2 SURN Kántor
 1 SEX F
-1 FAMS @F108@
+1 FAMS @F110@
 0 @I130@ INDI
 1 NAME Ignácz /Beck/
 2 GIVN Ignácz
@@ -3197,7 +3197,7 @@
 2 SOUR @S53@
 3 NOTE Qualité B, certitude 4/5.
 3 QUAY 2
-1 FAMC @F109@
+1 FAMC @F111@
 2 PEDI birth
 2 NOTE Filiation (Mihály Ehrenfeld et Sarolta Fleischman). Qualité A, certitude 5/5.
 1 FAMS @F38@
@@ -3210,13 +3210,13 @@
 2 GIVN Mihály
 2 SURN Ehrenfeld
 1 SEX M
-1 FAMS @F109@
+1 FAMS @F111@
 0 @I134@ INDI
 1 NAME Sarolta /Fleischman/
 2 GIVN Sarolta
 2 SURN Fleischman
 1 SEX F
-1 FAMS @F109@
+1 FAMS @F111@
 0 @I135@ INDI
 1 NAME Rosi /Beck/
 2 GIVN Rosi
@@ -3277,7 +3277,7 @@
 2 SOUR @S53@
 3 NOTE Qualité A, certitude 3/5. 24 ans à son mariage ; c'est la ville dont il vient.
 3 QUAY 2
-1 FAMC @F110@
+1 FAMC @F112@
 2 PEDI birth
 2 NOTE Filiation (Abraham Dukesz et Regi Hirsch). Qualité A, certitude 5/5.
 1 FAMS @F41@
@@ -3290,13 +3290,13 @@
 2 GIVN Abraham
 2 SURN Dukesz
 1 SEX M
-1 FAMS @F110@
+1 FAMS @F112@
 0 @I139@ INDI
 1 NAME Regi /Hirsch/
 2 GIVN Regi
 2 SURN Hirsch
 1 SEX F
-1 FAMS @F110@
+1 FAMS @F112@
 0 @I140@ INDI
 1 NAME Béla /Beck/
 2 GIVN Béla
@@ -3367,7 +3367,7 @@
 2 SOUR @S53@
 3 NOTE Qualité C, certitude 3/5. Base des cimetières.
 3 QUAY 2
-1 FAMC @F111@
+1 FAMC @F113@
 2 PEDI birth
 2 NOTE Filiation (Jakab Weisz et Antonia Koch). Qualité A, certitude 5/5.
 1 FAMS @F39@
@@ -3381,13 +3381,13 @@
 2 GIVN Jakab
 2 SURN Weisz
 1 SEX M
-1 FAMS @F111@
+1 FAMS @F113@
 0 @I144@ INDI
 1 NAME Antonia /Koch/
 2 GIVN Antonia
 2 SURN Koch
 1 SEX F
-1 FAMS @F111@
+1 FAMS @F113@
 0 @I145@ INDI
 1 NAME Ignác /Beck/
 2 GIVN Ignác
@@ -3520,7 +3520,7 @@
 2 SOUR @S58@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F112@
+1 FAMC @F114@
 2 PEDI birth
 2 NOTE Filiation (Dominykas Gryžas). Qualité A, certitude 4/5. Un seul acte, de seconde main ; la mère est inconnue.
 1 FAMS @F43@
@@ -3534,7 +3534,7 @@
 2 GIVN Dominykas
 2 SURN Gryžas
 1 SEX M
-1 FAMS @F112@
+1 FAMS @F114@
 0 @I150@ INDI
 1 NAME Salomea /Matiukas/
 2 GIVN Salomea
@@ -3551,7 +3551,7 @@
 2 SOUR @S59@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F113@
+1 FAMC @F115@
 2 PEDI birth
 2 NOTE Filiation (Dominik Matiukas et Urszula). Qualité A, certitude 5/5.
 1 FAMS @F44@
@@ -3565,12 +3565,12 @@
 2 GIVN Dominik
 2 SURN Matiukas
 1 SEX M
-1 FAMS @F113@
+1 FAMS @F115@
 0 @I152@ INDI
 1 NAME Urszula //
 2 GIVN Urszula
 1 SEX F
-1 FAMS @F113@
+1 FAMS @F115@
 0 @I153@ INDI
 1 NAME Kazimierz /Smalstys/
 2 GIVN Kazimierz
@@ -3607,7 +3607,7 @@
 2 SOUR @S59@
 3 NOTE Qualité A, certitude 3/5. 27 ans à son mariage.
 3 QUAY 2
-1 FAMC @F114@
+1 FAMC @F116@
 2 PEDI birth
 2 NOTE Filiation (Justyn Smolski et Elżbieta Girun). Qualité A, certitude 4/5. Un seul acte ; il ne dit pas si les parents sont présents.
 1 FAMS @F45@
@@ -3625,7 +3625,7 @@
 2 SOUR @S59@
 3 NOTE Qualité A, certitude 3/5. 19 ans à son mariage.
 3 QUAY 2
-1 FAMC @F115@
+1 FAMC @F117@
 2 PEDI birth
 2 NOTE Filiation (Wincenty Matuzanis et Anna Kozłowska). Qualité A, certitude 4/5. Un seul acte ; il ne dit pas si les parents sont présents.
 1 FAMS @F45@
@@ -3638,25 +3638,25 @@
 2 GIVN Justyn
 2 SURN Smolski
 1 SEX M
-1 FAMS @F114@
+1 FAMS @F116@
 0 @I157@ INDI
 1 NAME Elżbieta /Girun/
 2 GIVN Elżbieta
 2 SURN Girun
 1 SEX F
-1 FAMS @F114@
+1 FAMS @F116@
 0 @I158@ INDI
 1 NAME Wincenty /Matuzanis/
 2 GIVN Wincenty
 2 SURN Matuzanis
 1 SEX M
-1 FAMS @F115@
+1 FAMS @F117@
 0 @I159@ INDI
 1 NAME Anna /Kozłowska/
 2 GIVN Anna
 2 SURN Kozłowska
 1 SEX F
-1 FAMS @F115@
+1 FAMS @F117@
 0 @I160@ INDI
 1 NAME Napoleonas /Smalstys/
 2 GIVN Napoleonas
@@ -4290,12 +4290,12 @@
 1 NAME Mathy /Gelens/
 2 TYPE aka
 1 SEX M
-1 BIRT
+1 BAPM
 2 DATE 8 JUN 1753
 2 PLAC Aubel, Belgique
 2 SOUR @S75@
-3 NOTE Qualité A, certitude 4/5. Registre paroissial cité au mariage ; l'âge au décès concorde.
-3 QUAY 2
+3 NOTE Qualité A, certitude 5/5. Baptême lu ; le mariage de 1823 dit ce jour pour la naissance.
+3 QUAY 3
 1 OCCU tisserand en toiles
 2 DATE 1823
 2 PLAC Aubel, Belgique
@@ -4309,20 +4309,20 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F116@
+1 FAMC @F118@
 2 PEDI birth
-2 NOTE Filiation (Mathy (père) Gelens et Marie Catherine Delflys). Qualité A, certitude 4/5. Deux actes les nomment, mais après leur mort.
-1 FAMS @F118@
+2 NOTE Filiation (Mathy (père) Gelens et Marie Catherine Delflys). Qualité A, certitude 5/5. Nommés à son baptême ; deux actes concordent.
+1 FAMS @F120@
 1 FAMS @F54@
 1 FAMS @F52@
 1 FAMS @F53@
-1 NOTE Il a 69 ans à son troisième mariage et 73 à la naissance de son fils Mathias. Les actes le disent, ce n'est pas une erreur de saisie. Qualité A, certitude 4/5.
+1 NOTE Il a 69 ans à son troisième mariage et 73 à la naissance de son fils Mathias. Les actes le disent, ce n'est pas une erreur de saisie. Qualité A, certitude 5/5.
 1 NOTE Contradiction. Mathias Geelens, père à 73 ans : né le 8.6.1753 : mariage de 1823, décès de 1833 / né vers 1764 : Geneanet, d'après un index qui a lu 69 ans au lieu de 79. Retenu : 1753. L'acte d'Aube
 2 CONC l écrit « septante trois ans » à la naissance de son fils.
 1 SOUR @S75@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 4/5. Deux actes les nomment, mais après leur mort.
-2 QUAY 2
+2 NOTE Qualité A, certitude 5/5. Nommés à son baptême ; deux actes concordent.
+2 QUAY 3
 0 @I186@ INDI
 1 NAME Anne Marie /Fryns/
 2 GIVN Anne Marie
@@ -4333,9 +4333,10 @@
 1 BIRT
 2 DATE 26 DEC 1790
 2 PLAC Teuven, Belgique
+2 NOTE Reymersdal
 2 SOUR @S75@
-3 NOTE Qualité A, certitude 4/5. Citée au mariage ; baptême non lu.
-3 QUAY 2
+3 NOTE Qualité A, certitude 5/5. Baptême du même jour.
+3 QUAY 3
 1 OCCU servante à gages
 2 DATE 1823
 2 PLAC Hombourg, Belgique
@@ -4348,21 +4349,21 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F117@
+1 FAMC @F119@
 2 PEDI birth
-2 NOTE Filiation (Jacques Fryns). Qualité A, certitude 5/5. Présent au mariage.
-2 NOTE Filiation (Marie Joseph Baltus). Qualité A, certitude 4/5. Deux actes la nomment, mais après sa mort.
+2 NOTE Filiation (Jacques Fryns). Qualité A, certitude 5/5. Nommé au baptême, présent au mariage.
+2 NOTE Filiation (Marie Joseph Baltus). Qualité A, certitude 5/5. Nommée au baptême ; deux actes concordent.
 1 FAMS @F54@
 1 NOTE Contradiction. Mère de Jacques Fryns fils : frère de la mariée, 23 ans en mai 1823 : né vers 1800 / Marie Joseph Baltus, mère de la mariée, morte le 25.4.1798. Retenu : Seul le père est affiché. Demi-
 2 CONC frère, ou âge faux : rien ne le dit. Écart trouvé en construisant l'arbre.
 1 SOUR @S75@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 5/5. Présent au mariage.
+2 NOTE Qualité A, certitude 5/5. Nommé au baptême, présent au mariage.
 2 QUAY 3
 1 SOUR @S75@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 4/5. Deux actes la nomment, mais après sa mort.
-2 QUAY 2
+2 NOTE Qualité A, certitude 5/5. Nommée au baptême ; deux actes concordent.
+2 QUAY 3
 0 @I187@ INDI
 1 NAME Anne Marie /Ahn/
 2 GIVN Anne Marie
@@ -4397,7 +4398,7 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 3/5. 50 ans en 1833.
 3 QUAY 2
-1 FAMC @F118@
+1 FAMC @F120@
 2 PEDI birth
 2 NOTE Filiation (Mathias (Mathy) Geelens). Qualité A, certitude 5/5. Il se déclare fils ; sa mère, d'un lit précédent, n'est pas nommée.
 1 SOUR @S75@
@@ -4445,7 +4446,7 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1823.
 3 QUAY 2
-1 FAMS @F116@
+1 FAMS @F118@
 0 @I192@ INDI
 1 NAME Marie Catherine /Delflys/
 2 GIVN Marie Catherine
@@ -4461,7 +4462,7 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 3/5. Année peu nette sur l'image.
 3 QUAY 2
-1 FAMS @F116@
+1 FAMS @F118@
 0 @I193@ INDI
 1 NAME Jacques /Fryns/
 2 GIVN Jacques
@@ -4478,8 +4479,8 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F117@
 1 FAMS @F119@
+1 FAMS @F121@
 0 @I194@ INDI
 1 NAME Marie Joseph /Baltus/
 2 GIVN Marie Joseph
@@ -4495,7 +4496,7 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1823.
 3 QUAY 2
-1 FAMS @F117@
+1 FAMS @F119@
 1 NOTE Contradiction. Mère de Jacques Fryns fils : frère de la mariée, 23 ans en mai 1823 : né vers 1800 / Marie Joseph Baltus, mère de la mariée, morte le 25.4.1798. Retenu : Seul le père est affiché. Demi-
 2 CONC frère, ou âge faux : rien ne le dit. Écart trouvé en construisant l'arbre.
 0 @I195@ INDI
@@ -4509,7 +4510,7 @@
 2 SOUR @S75@
 3 NOTE Qualité A, certitude 3/5. 23 ans en 1823.
 3 QUAY 2
-1 FAMC @F119@
+1 FAMC @F121@
 2 PEDI birth
 2 NOTE Filiation (Jacques Fryns). Qualité A, certitude 4/5. Frère de la mariée en 1823 ; à 23 ans, il serait né après la mort de Marie Joseph Baltus : la mère reste ouverte.
 1 NOTE Contradiction. Mère de Jacques Fryns fils : frère de la mariée, 23 ans en mai 1823 : né vers 1800 / Marie Joseph Baltus, mère de la mariée, morte le 25.4.1798. Retenu : Seul le père est affiché. Demi-
@@ -4527,8 +4528,8 @@
 2 DATE 10 NOV 1790
 2 PLAC Verviers, Belgique
 2 SOUR @S76@
-3 NOTE Qualité A, certitude 4/5. Citée au mariage ; l'âge au décès tombe juste au jour près.
-3 QUAY 2
+3 NOTE Qualité A, certitude 5/5. Baptême du même jour ; l'âge au décès tombe juste.
+3 QUAY 3
 1 OCCU tisserand
 2 PLAC Verviers, Belgique
 2 SOUR @S76@
@@ -4540,20 +4541,20 @@
 2 SOUR @S76@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F120@
+1 FAMC @F122@
 2 PEDI birth
-2 NOTE Filiation (Jean Joseph (père) Nokin). Qualité A, certitude 4/5. Deux actes le nomment, mais après sa mort.
-2 NOTE Filiation (Catherine Joseph Bairin). Qualité A, certitude 5/5. Présente au mariage.
-1 FAMS @F122@
-1 FAMS @F56@
+2 NOTE Filiation (Jean Joseph (père) Nokin). Qualité A, certitude 5/5. Nommé au baptême ; les mariages concordent.
+2 NOTE Filiation (Catherine Joseph Bairin). Qualité A, certitude 5/5. Nommée au baptême, présente au mariage.
+1 FAMS @F124@
 1 FAMS @F55@
+1 FAMS @F56@
 1 SOUR @S76@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 4/5. Deux actes le nomment, mais après sa mort.
-2 QUAY 2
+2 NOTE Qualité A, certitude 5/5. Nommé au baptême ; les mariages concordent.
+2 QUAY 3
 1 SOUR @S76@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 5/5. Présente au mariage.
+2 NOTE Qualité A, certitude 5/5. Nommée au baptême, présente au mariage.
 2 QUAY 3
 0 @I197@ INDI
 1 NAME Jeanneton /Guyot/
@@ -4561,11 +4562,11 @@
 2 SURN Guyot
 1 SEX F
 1 BIRT
-2 DATE 7 FEB 1803
+2 DATE 17 FEB 1803
 2 PLAC Dison, Belgique
 2 SOUR @S76@
-3 NOTE Qualité A, certitude 4/5. Citée au mariage ; acte non lu.
-3 QUAY 2
+3 NOTE Qualité A, certitude 5/5. Acte de naissance lu ; le mariage dit le 7 par erreur.
+3 QUAY 3
 1 OCCU journalière
 2 DATE 1823
 2 SOUR @S76@
@@ -4577,13 +4578,15 @@
 2 SOUR @S76@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F121@
+1 FAMC @F123@
 2 PEDI birth
-2 NOTE Filiation (Jean François Guyot et Marie Joseph Polis). Qualité A, certitude 5/5. Présents au mariage.
+2 NOTE Filiation (Jean François Guyot et Marie Joseph Polis). Qualité A, certitude 5/5. Nommés à la naissance, présents au mariage.
 1 FAMS @F56@
+1 NOTE Contradiction. Jour de naissance de Jeanneton Guyot : 17.2.1803 : acte de naissance (28 pluviôse an XI) et extrait de 1823 / 7.2.1803 : mariage de 1823. Retenu : Le 17. Le mariage a mal recopié l'extr
+2 CONC ait.
 1 SOUR @S76@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 5/5. Présents au mariage.
+2 NOTE Qualité A, certitude 5/5. Nommés à la naissance, présents au mariage.
 2 QUAY 3
 0 @I198@ INDI
 1 NAME Marie Barbe Joséphine /Remy/
@@ -4614,16 +4617,16 @@
 2 SOUR @S71@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F122@
+1 FAMC @F124@
 2 PEDI birth
-2 NOTE Filiation (Joseph Nokin). Qualité A, certitude 4/5. Dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant le second mariage, sa mère n'est pas nommée.
+2 NOTE Filiation (Joseph Nokin). Qualité A, certitude 4/5. Dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant les deux mariages connus du père, sa mère n'est pas nommée.
 1 SOUR @S71@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 4/5. Dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant le second mariage, sa mère n'est pas nommée.
+2 NOTE Qualité A, certitude 4/5. Dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant les deux mariages connus du père, sa mère n'est pas nommée.
 2 QUAY 2
 1 SOUR @S76@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 4/5. Dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant le second mariage, sa mère n'est pas nommée.
+2 NOTE Qualité A, certitude 4/5. Dit frère de Marie en 1854 et fils du défunt en 1861 ; né avant les deux mariages connus du père, sa mère n'est pas nommée.
 2 QUAY 2
 0 @I200@ INDI
 1 NAME Catherine /Nokin/
@@ -4709,6 +4712,12 @@
 2 SURN Nokin
 2 NSFX père
 1 SEX M
+1 BAPM
+2 DATE 14 MAY 1747
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. Baptême lu ; un homonyme reste possible.
+3 QUAY 2
 1 OCCU tisserand
 2 PLAC Verviers, Belgique
 2 SOUR @S76@
@@ -4718,50 +4727,188 @@
 2 DATE 3 OCT 1795
 2 PLAC Verviers, Belgique
 2 SOUR @S76@
-3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1823.
+3 NOTE Qualité A, certitude 4/5. Cité aux mariages de 1820 et de 1823.
 3 QUAY 2
-1 FAMS @F120@
+1 FAMC @F125@
+2 PEDI birth
+2 NOTE Filiation (Joseph (grand-père) Nokin et Angéline Le Muse). Qualité A, certitude 3/5. Nommés au baptême de 1747, mais aucun acte ne relie l'enfant au mari de Catherine Bairin.
+1 FAMS @F122@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 3/5. Nommés au baptême de 1747, mais aucun acte ne relie l'enfant au mari de Catherine Bairin.
+2 QUAY 2
 0 @I205@ INDI
+1 NAME Joseph /Nokin/
+2 GIVN Joseph
+2 SURN Nokin
+1 SEX M
+1 NOTE Grand-père.
+1 FAMS @F125@
+1 NOTE Peut-être le Joseph Nokin baptisé à Verviers le 15 février 1717, fils de Joseph et d'Elisabeth Collette : vu dans la table seulement. Qualité C, certitude 2/5.
+0 @I206@ INDI
+1 NAME Angéline /Le Muse/
+2 GIVN Angéline
+2 SURN Le Muse
+1 NAME Angéline /Lemuse/
+2 TYPE aka
+1 SEX F
+1 FAMS @F125@
+0 @I207@ INDI
 1 NAME Catherine Joseph /Bairin/
 2 GIVN Catherine Joseph
 2 SURN Bairin
 1 SEX F
-1 BIRT
-2 DATE ABT 1745
-2 SOUR @S76@
-3 NOTE Qualité A, certitude 3/5. 78 ans en 1823 ; Geneanet dit 1752.
+1 BAPM
+2 DATE 3 AUG 1752
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 4/5. Le parrain de son fils porte le nom de son frère ; 78 ans en 1823 selon l'acte, mais elle en avait 71.
 3 QUAY 2
-1 FAMS @F120@
-1 NOTE Contradiction. Âges de Catherine Bairin et de Jean François Guyot : 78 et 48 ans en 1823 : acte / nés en 1752 et 1780 : Geneanet. Retenu : L'acte : vers 1745 et vers 1775.
-0 @I206@ INDI
+1 DEAT
+2 DATE AFT 20 AUG 1823
+2 SOUR @S76@
+3 NOTE Qualité A, certitude 4/5. Présente au mariage de son fils.
+3 QUAY 2
+1 FAMC @F126@
+2 PEDI birth
+2 NOTE Filiation (Gérard Bairin et Elisabeth Delvaux). Qualité A, certitude 4/5. Nommés au baptême de 1752 ; aucun acte ne relie l'enfant à l'épouse, mais pas d'autre candidate.
+1 FAMS @F122@
+1 NOTE Contradiction. Âges de Catherine Bairin et de Jean François Guyot : 78 et 48 ans en 1823 : acte de mariage / nés en 1752 et 1780 : Geneanet / baptême du 3.8.1752 pour elle ; 42 ans en 1815 et 68 en 18
+2 CONC 39 pour lui. Retenu : Elle, 1752, à 4/5. Lui, entre 1771 et 1777.
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Nommés au baptême de 1752 ; aucun acte ne relie l'enfant à l'épouse, mais pas d'autre candidate.
+2 QUAY 2
+0 @I208@ INDI
+1 NAME Gérard /Bairin/
+2 GIVN Gérard
+2 SURN Bairin
+1 SEX M
+1 FAMS @F126@
+0 @I209@ INDI
+1 NAME Elisabeth /Delvaux/
+2 GIVN Elisabeth
+2 SURN Delvaux
+1 SEX F
+1 FAMS @F126@
+0 @I210@ INDI
 1 NAME Jean François /Guyot/
 2 GIVN Jean François
 2 SURN Guyot
 1 SEX M
 1 BIRT
-2 DATE ABT 1775
-2 SOUR @S76@
-3 NOTE Qualité A, certitude 3/5. 48 ans en 1823 ; Geneanet dit 1780.
+2 DATE BET 1771 AND 1777
+2 PLAC Dison, Belgique
+2 NOTE Mont
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 42 ans en 1815, 48 en 1823 et en 1825, 68 en 1839 ; Geneanet dit 1780.
 3 QUAY 2
 1 OCCU tisserand
 2 DATE 1823
 2 SOUR @S76@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F121@
-1 NOTE Contradiction. Âges de Catherine Bairin et de Jean François Guyot : 78 et 48 ans en 1823 : acte / nés en 1752 et 1780 : Geneanet. Retenu : L'acte : vers 1745 et vers 1775.
-0 @I207@ INDI
+1 DEAT
+2 DATE 7 OCT 1839
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F127@
+2 PEDI birth
+2 NOTE Filiation (Jean Pierre Guyot et Jeanne (Geniton) Coumont). Qualité A, certitude 5/5. Trois actes concordent, dont un en présence de sa mère.
+1 FAMS @F123@
+1 NOTE Contradiction. Âges de Catherine Bairin et de Jean François Guyot : 78 et 48 ans en 1823 : acte de mariage / nés en 1752 et 1780 : Geneanet / baptême du 3.8.1752 pour elle ; 42 ans en 1815 et 68 en 18
+2 CONC 39 pour lui. Retenu : Elle, 1752, à 4/5. Lui, entre 1771 et 1777.
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Trois actes concordent, dont un en présence de sa mère.
+2 QUAY 3
+0 @I211@ INDI
+1 NAME Jean Pierre /Guyot/
+2 GIVN Jean Pierre
+2 SURN Guyot
+1 SEX M
+1 DEAT
+2 DATE BEF 17 FEB 1803
+2 PLAC Dison, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5. Sa femme est dite veuve à la naissance de Jeanneton.
+3 QUAY 3
+1 FAMS @F127@
+0 @I212@ INDI
+1 NAME Jeanne /Coumont/
+2 GIVN Jeanne
+2 SURN Coumont
+1 NAME Geniton /Coumont/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE BET 1730 AND 1738
+2 PLAC Dison, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 65 ans en 1803, 85 ans en 1815.
+3 QUAY 2
+1 DEAT
+2 DATE 6 APR 1815
+2 PLAC Dison, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMS @F127@
+1 FAMS @F61@
+1 NOTE Contradiction. Âge de Jeanne Coumont : 65 ans en février 1803 / 85 ans en avril 1815. Retenu : Entre 1730 et 1738 : rien ne départage.
+0 @I213@ INDI
+1 NAME Jean François /Minon/
+2 GIVN Jean François
+2 SURN Minon
+1 SEX M
+1 DEAT
+2 DATE BEF 17 FEB 1803
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 4/5. Sa veuve était déjà remariée et veuve de nouveau en 1803.
+3 QUAY 2
+1 FAMS @F61@
+0 @I214@ INDI
 1 NAME Marie Joseph /Polis/
 2 GIVN Marie Joseph
 2 SURN Polis
 1 SEX F
 1 BIRT
-2 DATE ABT 1776
-2 SOUR @S76@
-3 NOTE Qualité A, certitude 3/5. 47 ans en 1823.
+2 DATE BET 1774 AND 1776
+2 PLAC Herve, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 47 ans en 1823, 73 en 1847.
 3 QUAY 2
-1 FAMS @F121@
-0 @I208@ INDI
+1 DEAT
+2 DATE 12 MAY 1847
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F128@
+2 PEDI birth
+2 NOTE Filiation (Jacques Polis et Marie Joseph Bertholomy). Qualité A, certitude 4/5. Un seul acte, déclaré par un gendre.
+1 FAMS @F123@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Un seul acte, déclaré par un gendre.
+2 QUAY 2
+0 @I215@ INDI
+1 NAME Jacques /Polis/
+2 GIVN Jacques
+2 SURN Polis
+1 SEX M
+1 FAMS @F128@
+0 @I216@ INDI
+1 NAME Marie Joseph /Bertholomy/
+2 GIVN Marie Joseph
+2 SURN Bertholomy
+1 NAME Marie Joseph /Bertholome/
+2 TYPE aka
+1 SEX F
+1 FAMS @F128@
+0 @I217@ INDI
 1 NAME Jean Joseph /Parisis/
 2 GIVN Jean Joseph
 2 SURN Parisis
@@ -4770,8 +4917,8 @@
 2 DATE 8 FEB 1792
 2 PLAC Bolland, Belgique
 2 SOUR @S77@
-3 NOTE Qualité A, certitude 4/5. Citée au mariage ; acte non lu.
-3 QUAY 2
+3 NOTE Qualité A, certitude 5/5. Baptême du lendemain.
+3 QUAY 3
 1 OCCU teinturier (1819), cabaretier (1821), tisserand (1823), boulanger (1862)
 2 SOUR @S77@
 3 NOTE Qualité A, certitude 5/5.
@@ -4782,7 +4929,7 @@
 2 SOUR @S77@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F123@
+1 FAMC @F129@
 2 PEDI birth
 2 NOTE Filiation (Dieudonné Ferdinand Parisis et Marie Thérèse Fransen). Qualité A, certitude 5/5. Présents au mariage.
 1 FAMS @F58@
@@ -4793,7 +4940,7 @@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I209@ INDI
+0 @I218@ INDI
 1 NAME Anne Barbe /Gustin/
 2 GIVN Anne Barbe
 2 SURN Gustin
@@ -4802,23 +4949,23 @@
 2 DATE 3 DEC 1796
 2 PLAC Thimister, Belgique
 2 SOUR @S77@
-3 NOTE Qualité A, certitude 4/5. Citée au mariage ; acte non lu.
-3 QUAY 2
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
 1 DEAT
 2 DATE 20 MAY 1866
 2 PLAC Verviers, Belgique
 2 SOUR @S77@
-3 NOTE Qualité B, certitude 4/5. Extrait officiel de 1883.
-3 QUAY 2
-1 FAMC @F124@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F130@
 2 PEDI birth
-2 NOTE Filiation (Antoine Gustin et Anne Marie Mignot). Qualité A, certitude 5/5. Présents au mariage.
+2 NOTE Filiation (Antoine Joseph Gustin et Anne Marie Mignot). Qualité A, certitude 5/5. Présents au mariage.
 1 FAMS @F58@
 1 SOUR @S77@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I210@ INDI
+0 @I219@ INDI
 1 NAME Anne Marie Thérèse Jeanne /Parisis/
 2 GIVN Anne Marie Thérèse Jeanne
 2 SURN Parisis
@@ -4836,7 +4983,7 @@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5.
 2 QUAY 3
-0 @I211@ INDI
+0 @I220@ INDI
 1 NAME Adrien Joseph /Parisis/
 2 GIVN Adrien Joseph
 2 SURN Parisis
@@ -4854,7 +5001,7 @@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5.
 2 QUAY 3
-0 @I212@ INDI
+0 @I221@ INDI
 1 NAME Mathieu Jean Joseph /Parisis/
 2 GIVN Mathieu Jean Joseph
 2 SURN Parisis
@@ -4878,45 +5025,170 @@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5.
 2 QUAY 3
-0 @I213@ INDI
+0 @I222@ INDI
 1 NAME Dieudonné Ferdinand /Parisis/
 2 GIVN Dieudonné Ferdinand
 2 SURN Parisis
 1 SEX M
+1 BIRT
+2 DATE ABT 1749
+2 PLAC Bolland, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 72 ans en 1821, 77 ans en janvier 1826.
+3 QUAY 2
+1 RESI
+2 DATE 1792
+2 PLAC Bolland, Belgique
+2 NOTE la brasserie banale
+2 SOUR @S77@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
 1 OCCU journalier
 2 DATE 1819
 2 PLAC Verviers, Belgique
 2 SOUR @S77@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F123@
-0 @I214@ INDI
+1 DEAT
+2 DATE 8 JAN 1826
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F131@
+2 PEDI birth
+2 NOTE Filiation (Arnold Parisis). Qualité A, certitude 4/5. Un seul acte, de seconde main ; le nom de la mère est inconnu des déclarants.
+1 FAMS @F129@
+1 FAMS @F62@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Un seul acte, de seconde main ; le nom de la mère est inconnu des déclarants.
+2 QUAY 2
+0 @I223@ INDI
+1 NAME Arnold /Parisis/
+2 GIVN Arnold
+2 SURN Parisis
+1 SEX M
+1 FAMS @F131@
+0 @I224@ INDI
+1 NAME Marie Thérèse /Puissant/
+2 GIVN Marie Thérèse
+2 SURN Puissant
+1 SEX F
+1 DEAT
+2 DATE BEF 14 AUG 1819
+2 PLAC Bolland, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 4/5. Citée au décès de 1826.
+3 QUAY 2
+1 FAMS @F62@
+0 @I225@ INDI
 1 NAME Marie Thérèse /Fransen/
 2 GIVN Marie Thérèse
 2 SURN Fransen
 1 NAME Marie Thérèse /Frantzen/
 2 TYPE aka
+1 NAME Marie Thérèse /Fransenne/
+2 TYPE aka
 1 SEX F
-1 FAMS @F123@
-0 @I215@ INDI
-1 NAME Antoine /Gustin/
-2 GIVN Antoine
+1 BIRT
+2 DATE ABT 1761
+2 PLAC Simpelveld, Pays-Bas
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 60 ans en 1821.
+3 QUAY 2
+1 OCCU éplucheuse
+2 DATE 1821
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 DEAT
+2 DATE 25 DEC 1821
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F132@
+2 PEDI birth
+2 NOTE Filiation (Lambert Fransenne). Qualité A, certitude 4/5. Un seul acte, déclaré par son mari.
+2 NOTE Filiation (Marie Van Denachet). Qualité A, certitude 3/5. Le même acte ; nom difficile à lire.
+1 FAMS @F129@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Un seul acte, déclaré par son mari.
+2 QUAY 2
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 3/5. Le même acte ; nom difficile à lire.
+2 QUAY 2
+0 @I226@ INDI
+1 NAME Lambert /Fransenne/
+2 GIVN Lambert
+2 SURN Fransenne
+1 SEX M
+1 FAMS @F132@
+0 @I227@ INDI
+1 NAME Marie /Van Denachet/
+2 GIVN Marie
+2 SURN Van Denachet
+1 SEX F
+1 FAMS @F132@
+0 @I228@ INDI
+1 NAME Antoine Joseph /Gustin/
+2 GIVN Antoine Joseph
 2 SURN Gustin
 1 SEX M
+1 BIRT
+2 DATE ABT 1771
+2 PLAC Thimister, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 62 ans et demi en 1834.
+3 QUAY 2
 1 OCCU négociant
 2 DATE 1819
 2 PLAC Thimister, Belgique
 2 SOUR @S77@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F124@
-0 @I216@ INDI
+1 DEAT
+2 DATE 28 APR 1834
+2 PLAC Thimister, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F133@
+2 PEDI birth
+2 NOTE Filiation (Mathieu Gustin et Anne Barbe Doudelet). Qualité A, certitude 4/5. Un seul acte, après leur mort.
+1 FAMS @F130@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Un seul acte, après leur mort.
+2 QUAY 2
+0 @I229@ INDI
+1 NAME Mathieu /Gustin/
+2 GIVN Mathieu
+2 SURN Gustin
+1 SEX M
+1 FAMS @F133@
+0 @I230@ INDI
+1 NAME Anne Barbe /Doudelet/
+2 GIVN Anne Barbe
+2 SURN Doudelet
+1 SEX F
+1 FAMS @F133@
+0 @I231@ INDI
 1 NAME Anne Marie /Mignot/
 2 GIVN Anne Marie
 2 SURN Mignot
 1 SEX F
-1 FAMS @F124@
-0 @I217@ INDI
+1 BIRT
+2 DATE ABT 1776
+2 SOUR @S77@
+3 NOTE Qualité A, certitude 3/5. 20 ans en 1796.
+3 QUAY 2
+1 FAMS @F130@
+0 @I232@ INDI
 1 NAME Mathieu Joseph /Stembert/
 2 GIVN Mathieu Joseph
 2 SURN Stembert
@@ -4924,94 +5196,94 @@
 1 BIRT
 2 DATE 1 JUN 1795
 2 PLAC Verviers, Belgique
-2 SOUR @S78@
-3 NOTE Qualité A, certitude 4/5. Citée au mariage ; l'âge au décès tombe juste au jour près.
-3 QUAY 2
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5. Baptême du même jour ; l'âge au décès tombe juste.
+3 QUAY 3
 1 OCCU tisserand
 2 PLAC Verviers, Belgique
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 3 JUN 1861
 2 PLAC Verviers, Belgique
 2 NOTE rue des Raines 43
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F125@
+1 FAMC @F134@
 2 PEDI birth
 2 NOTE Filiation (Guillaume Paschal Joseph Stembert et Marie Catherine Bouillard). Qualité A, certitude 5/5. Présents au mariage.
 1 FAMS @F59@
-1 SOUR @S78@
+1 SOUR @S79@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I218@ INDI
+0 @I233@ INDI
 1 NAME Marie Jeanne Joseph /Francotte/
 2 GIVN Marie Jeanne Joseph
 2 SURN Francotte
 1 SEX F
 1 BIRT
 2 DATE 18 MAY 1797
-2 PLAC Stembert, Belgique
-2 SOUR @S78@
-3 NOTE Qualité A, certitude 4/5. Citée au mariage ; acte non lu.
-3 QUAY 2
+2 PLAC Heusy (commune de Stembert en 1797), Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5. Extrait officiel de 1815 ; l'âge au décès tombe juste.
+3 QUAY 3
 1 OCCU tisserande
 2 DATE 1815
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 30 AUG 1852
 2 PLAC Verviers, Belgique
-2 SOUR @S78@
-3 NOTE Qualité B, certitude 4/5. Extrait officiel de 1860.
-3 QUAY 2
-1 FAMC @F126@
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F135@
 2 PEDI birth
 2 NOTE Filiation (Toussaint Joseph Francotte et Jeanne Hubertine Gilson). Qualité A, certitude 5/5. Présents au mariage.
 1 FAMS @F59@
-1 SOUR @S78@
+1 SOUR @S79@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I219@ INDI
+0 @I234@ INDI
 1 NAME Guillaume Joseph /Stembert/
 2 GIVN Guillaume Joseph
 2 SURN Stembert
 1 SEX M
 1 BIRT
 2 DATE 1816
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité C, certitude 3/5.
 3 QUAY 2
 1 FAMC @F59@
 2 PEDI birth
 2 NOTE Filiation (Mathieu Joseph Stembert et Marie Jeanne Joseph Francotte). Qualité C, certitude 3/5. Index seul.
-1 SOUR @S78@
+1 SOUR @S79@
 2 PAGE Filiation
 2 NOTE Qualité C, certitude 3/5. Index seul.
 2 QUAY 2
-0 @I220@ INDI
+0 @I235@ INDI
 1 NAME Jeanne Hubertine /Stembert/
 2 GIVN Jeanne Hubertine
 2 SURN Stembert
 1 SEX F
 1 BIRT
 2 DATE 1819
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité C, certitude 3/5.
 3 QUAY 2
 1 FAMC @F59@
 2 PEDI birth
 2 NOTE Filiation (Mathieu Joseph Stembert et Marie Jeanne Joseph Francotte). Qualité C, certitude 3/5. Index seul.
-1 SOUR @S78@
+1 SOUR @S79@
 2 PAGE Filiation
 2 NOTE Qualité C, certitude 3/5. Index seul.
 2 QUAY 2
-0 @I221@ INDI
+0 @I236@ INDI
 1 NAME Mathieu Joseph /Stembert/ fils
 2 GIVN Mathieu Joseph
 2 SURN Stembert
@@ -5019,34 +5291,34 @@
 1 SEX M
 1 BIRT
 2 DATE 1821
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité C, certitude 3/5.
 3 QUAY 2
 1 FAMC @F59@
 2 PEDI birth
 2 NOTE Filiation (Mathieu Joseph Stembert et Marie Jeanne Joseph Francotte). Qualité C, certitude 3/5. Index seul.
-1 SOUR @S78@
+1 SOUR @S79@
 2 PAGE Filiation
 2 NOTE Qualité C, certitude 3/5. Index seul.
 2 QUAY 2
-0 @I222@ INDI
+0 @I237@ INDI
 1 NAME Jean Isidore /Stembert/
 2 GIVN Jean Isidore
 2 SURN Stembert
 1 SEX M
 1 BIRT
 2 DATE 1824
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité C, certitude 3/5.
 3 QUAY 2
 1 FAMC @F59@
 2 PEDI birth
 2 NOTE Filiation (Mathieu Joseph Stembert et Marie Jeanne Joseph Francotte). Qualité C, certitude 3/5. Index seul.
-1 SOUR @S78@
+1 SOUR @S79@
 2 PAGE Filiation
 2 NOTE Qualité C, certitude 3/5. Index seul.
 2 QUAY 2
-0 @I223@ INDI
+0 @I238@ INDI
 1 NAME Jacques /Stembert/
 2 GIVN Jacques
 2 SURN Stembert
@@ -5063,147 +5335,398 @@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère de la mariée en 1850.
 2 QUAY 2
-0 @I224@ INDI
+0 @I239@ INDI
 1 NAME Angéline /Stembert/
 2 GIVN Angéline
 2 SURN Stembert
 1 SEX F
 1 BIRT
 2 DATE 1832
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité C, certitude 3/5.
 3 QUAY 2
 1 FAMC @F59@
 2 PEDI birth
 2 NOTE Filiation (Mathieu Joseph Stembert et Marie Jeanne Joseph Francotte). Qualité C, certitude 3/5. Index seul.
-1 SOUR @S78@
+1 SOUR @S79@
 2 PAGE Filiation
 2 NOTE Qualité C, certitude 3/5. Index seul.
 2 QUAY 2
-0 @I225@ INDI
+0 @I240@ INDI
 1 NAME Guillaume Paschal Joseph /Stembert/
 2 GIVN Guillaume Paschal Joseph
 2 SURN Stembert
 1 SEX M
-1 BIRT
-2 DATE ABT APR 1764
-2 SOUR @S78@
-3 NOTE Qualité A, certitude 3/5. 72 ans et 13 jours à son décès.
-3 QUAY 2
+1 BAPM
+2 DATE 21 APR 1764
+2 PLAC Verviers, Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5. L'âge au décès, 72 ans et 13 jours, tombe juste.
+3 QUAY 3
 1 OCCU tisserand
 2 DATE 1836
 2 PLAC Verviers, Belgique
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 4 MAY 1836
 2 PLAC Verviers, Belgique
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F127@
+1 FAMC @F136@
 2 PEDI birth
-2 NOTE Filiation (Martin Joseph Stembert et Gertrude Fairon). Qualité A, certitude 4/5. L'acte de décès les nomme, longtemps après leur mort ; le prénom de la mère vaut 3/5.
-1 FAMS @F125@
+2 NOTE Filiation (Martin Joseph Stembert et Pétronille Fairon). Qualité A, certitude 5/5. Son baptême, celui de son frère et le décès de ce frère concordent.
+1 FAMS @F134@
 1 FAMS @F60@
-1 NOTE Un ou deux Martin Joseph Stembert, nés vers 1793, signent autour de lui : un frère « utérin », un oncle, ou un seul homme mal décrit. Qualité A, certitude 2/5.
-1 NOTE Contradiction. Mère de Guillaume Paschal Joseph Stembert : Gertrude Fairon : acte de décès de 1836 / Pétronille Fairon : Geneanet. Retenu : Gertrude, l'acte ; le prénom vaut 3/5.
-1 SOUR @S78@
+1 NOTE Contradiction. Mère de Guillaume Paschal Joseph Stembert : Gertrude Fairon : acte de décès de 1836 / Pétronille Fairon : baptêmes de 1764 et de 1766, décès de son frère en 1835, Geneanet. Retenu : Pét
+2 CONC ronille. Le déclarant de 1836 s'est trompé.
+1 SOUR @S79@
 2 PAGE Filiation
-2 NOTE Qualité A, certitude 4/5. L'acte de décès les nomme, longtemps après leur mort ; le prénom de la mère vaut 3/5.
-2 QUAY 2
-0 @I226@ INDI
+2 NOTE Qualité A, certitude 5/5. Son baptême, celui de son frère et le décès de ce frère concordent.
+2 QUAY 3
+0 @I241@ INDI
 1 NAME Marie Catherine /Bouillard/
 2 GIVN Marie Catherine
 2 SURN Bouillard
 1 SEX F
-1 DEAT
-2 DATE BEF 4 MAY 1836
+1 BAPM
+2 DATE 23 JAN 1771
+2 PLAC Verviers, Belgique
 2 SOUR @S78@
-3 NOTE Qualité A, certitude 4/5. Son mari est dit veuf ; Geneanet dit 1828.
+3 NOTE Qualité A, certitude 5/5. L'âge au décès tombe juste au jour près.
+3 QUAY 3
+1 DEAT
+2 DATE 1 APR 1828
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F137@
+2 PEDI birth
+2 NOTE Filiation (Mathieu Bouillard et Marie Catherine Hertay). Qualité A, certitude 5/5. Nommés au baptême ; deux décès concordent.
+1 FAMS @F134@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Nommés au baptême ; deux décès concordent.
+2 QUAY 3
+0 @I242@ INDI
+1 NAME Mathieu /Bouillard/
+2 GIVN Mathieu
+2 SURN Bouillard
+1 SEX M
+1 OCCU marchand
+2 DATE 1797
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMS @F137@
+0 @I243@ INDI
+1 NAME Marie Catherine /Hertay/
+2 GIVN Marie Catherine
+2 SURN Hertay
+1 NAME Marie Catherine /Hertait/
+2 TYPE aka
+1 NAME Marie Catherine /Hertai/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE ABT 1744
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 53 ans en 1797.
 3 QUAY 2
-1 FAMS @F125@
-0 @I227@ INDI
+1 DEAT
+2 DATE 3 MAY 1797
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMS @F137@
+0 @I244@ INDI
 1 NAME Anne Barbe /Jaspar/
 2 GIVN Anne Barbe
 2 SURN Jaspar
 1 SEX F
 1 FAMS @F60@
-0 @I228@ INDI
+0 @I245@ INDI
 1 NAME Martin Joseph /Stembert/
 2 GIVN Martin Joseph
 2 SURN Stembert
 1 SEX M
-1 DEAT
-2 DATE BEF 4 MAY 1836
+1 BAPM
+2 DATE 20 JAN 1736
 2 PLAC Verviers, Belgique
 2 SOUR @S78@
-3 NOTE Qualité A, certitude 4/5.
+3 NOTE Qualité A, certitude 4/5. Seul candidat de la table des baptêmes ; la marraine de Guillaume est une Aldenhoff.
 3 QUAY 2
-1 FAMS @F127@
-0 @I229@ INDI
-1 NAME Gertrude /Fairon/
-2 GIVN Gertrude
-2 SURN Fairon
-1 NAME Pétronille /Fairon/
+1 DEAT
+2 DATE BEF 17 SEP 1812
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 4/5. Feu au mariage de son fils.
+3 QUAY 2
+1 FAMC @F138@
+2 PEDI birth
+2 NOTE Filiation (Jean François Stembert et Marie Isabelle Aldenhove). Qualité A, certitude 4/5. Nommés au baptême de 1736 ; aucun acte ne relie l'enfant au père de Guillaume.
+1 FAMS @F136@
+1 FAMS @F139@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Nommés au baptême de 1736 ; aucun acte ne relie l'enfant au père de Guillaume.
+2 QUAY 2
+0 @I246@ INDI
+1 NAME Jean François /Stembert/
+2 GIVN Jean François
+2 SURN Stembert
+1 SEX M
+1 FAMS @F138@
+0 @I247@ INDI
+1 NAME Marie Isabelle /Aldenhove/
+2 GIVN Marie Isabelle
+2 SURN Aldenhove
+1 NAME Marie Isabelle /Aldenhof/
 2 TYPE aka
+1 SEX F
+1 FAMS @F138@
+0 @I248@ INDI
+1 NAME Marie Judith /Herset/
+2 GIVN Marie Judith
+2 SURN Herset
+1 SEX F
+1 FAMS @F139@
+0 @I249@ INDI
+1 NAME Martin Joseph /Stembert/
+2 GIVN Martin Joseph
+2 SURN Stembert
+1 SEX M
+1 BAPM
+2 DATE 1 SEP 1766
+2 PLAC Verviers, Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 DEAT
+2 DATE 21 DEC 1835
+2 PLAC Verviers, Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F136@
+2 PEDI birth
+2 NOTE Filiation (Martin Joseph Stembert et Pétronille Fairon). Qualité A, certitude 5/5. Nommés au baptême et au décès.
+1 SOUR @S79@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Nommés au baptême et au décès.
+2 QUAY 3
+0 @I250@ INDI
+1 NAME Martin Joseph /Stembert/
+2 GIVN Martin Joseph
+2 SURN Stembert
+1 SEX M
+1 BIRT
+2 DATE 22 JAN 1791
+2 PLAC Verviers, Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 4/5. Citée au mariage de 1812 ; l'âge au décès tombe juste.
+3 QUAY 2
+1 OCCU tisserand
+2 DATE 1812
+2 PLAC Verviers, Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 DEAT
+2 DATE 20 DEC 1868
+2 PLAC Verviers, Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F139@
+2 PEDI birth
+2 NOTE Filiation (Martin Joseph Stembert et Marie Judith Herset). Qualité A, certitude 5/5. Mariage de 1812, où ses deux demi-frères sont témoins ; le décès concorde.
+1 SOUR @S79@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Mariage de 1812, où ses deux demi-frères sont témoins ; le décès concorde.
+2 QUAY 3
+0 @I251@ INDI
+1 NAME Martin Joseph /Stembert/
+2 GIVN Martin Joseph
+2 SURN Stembert
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1793
+2 PLAC Verviers, Belgique
+2 SOUR @S79@
+3 NOTE Qualité A, certitude 4/5. Citée au mariage de 1813.
+3 QUAY 2
+1 DEAT
+2 DATE 16 SEP 1849
+2 SOUR @S79@
+3 NOTE Qualité B, certitude 4/5. Extrait officiel de 1866.
+3 QUAY 2
+1 FAMC @F134@
+2 PEDI birth
+2 NOTE Filiation (Guillaume Paschal Joseph Stembert et Marie Catherine Bouillard). Qualité A, certitude 5/5. Mariage de 1813 ; témoin et frère du marié en 1815.
+1 SOUR @S79@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Mariage de 1813 ; témoin et frère du marié en 1815.
+2 QUAY 3
+0 @I252@ INDI
+1 NAME Pétronille /Fairon/
+2 GIVN Pétronille
+2 SURN Fairon
 1 SEX F
 1 DEAT
 2 DATE BEF 4 MAY 1836
 2 PLAC Verviers, Belgique
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F127@
-1 NOTE Contradiction. Mère de Guillaume Paschal Joseph Stembert : Gertrude Fairon : acte de décès de 1836 / Pétronille Fairon : Geneanet. Retenu : Gertrude, l'acte ; le prénom vaut 3/5.
-0 @I230@ INDI
+1 FAMS @F136@
+1 NOTE Le décès de son fils, en 1836, l'appelle Gertrude : erreur du déclarant. Qualité A, certitude 5/5.
+1 NOTE Contradiction. Mère de Guillaume Paschal Joseph Stembert : Gertrude Fairon : acte de décès de 1836 / Pétronille Fairon : baptêmes de 1764 et de 1766, décès de son frère en 1835, Geneanet. Retenu : Pét
+2 CONC ronille. Le déclarant de 1836 s'est trompé.
+0 @I253@ INDI
 1 NAME Toussaint Joseph /Francotte/
 2 GIVN Toussaint Joseph
 2 SURN Francotte
 1 SEX M
-1 FAMS @F126@
-0 @I231@ INDI
+1 BIRT
+2 DATE ABT 1771
+2 PLAC Stembert, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 25 ans en 1797, 75 ans en 1846.
+3 QUAY 2
+1 OCCU tisserand
+2 DATE 1797
+2 PLAC Heusy (commune de Stembert en 1797), Belgique
+2 SOUR @S79@
+3 NOTE Qualité B, certitude 4/5.
+3 QUAY 2
+1 DEAT
+2 DATE 17 OCT 1846
+2 PLAC Ensival, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F140@
+2 PEDI birth
+2 NOTE Filiation (Pierre Francotte). Qualité A, certitude 4/5. Un seul acte, de seconde main.
+2 NOTE Filiation (Jeanne Joseph Pirard). Qualité A, certitude 5/5. Témoin à la naissance de 1797 et nommée au décès de 1846.
+1 FAMS @F135@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Un seul acte, de seconde main.
+2 QUAY 2
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Témoin à la naissance de 1797 et nommée au décès de 1846.
+2 QUAY 3
+0 @I254@ INDI
+1 NAME Pierre /Francotte/
+2 GIVN Pierre
+2 SURN Francotte
+1 SEX M
+1 FAMS @F140@
+0 @I255@ INDI
+1 NAME Jeanne Joseph /Pirard/
+2 GIVN Jeanne Joseph
+2 SURN Pirard
+1 SEX F
+1 BIRT
+2 DATE ABT 1747
+2 SOUR @S79@
+3 NOTE Qualité B, certitude 3/5. 50 ans en 1797.
+3 QUAY 2
+1 FAMS @F140@
+0 @I256@ INDI
 1 NAME Jeanne Hubertine /Gilson/
 2 GIVN Jeanne Hubertine
 2 SURN Gilson
 1 NAME Jeanne Hubertine /Gilsen/
 2 TYPE aka
 1 SEX F
-1 FAMS @F126@
-0 @I232@ INDI
+1 BIRT
+2 DATE ABT 1779
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 3/5. 64 ans en 1843.
+3 QUAY 2
+1 DEAT
+2 DATE 15 MAR 1843
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+1 FAMC @F141@
+2 PEDI birth
+2 NOTE Filiation (Nicolas Joseph Gilson). Qualité A, certitude 5/5. Témoin et dit beau-père en 1797 ; nommé au décès de 1843.
+2 NOTE Filiation (Marguerite Collette). Qualité A, certitude 4/5. Nommée au décès de 1843 et au mariage d'une autre fille de Nicolas.
+1 FAMS @F135@
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Témoin et dit beau-père en 1797 ; nommé au décès de 1843.
+2 QUAY 3
+1 SOUR @S78@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Nommée au décès de 1843 et au mariage d'une autre fille de Nicolas.
+2 QUAY 2
+0 @I257@ INDI
+1 NAME Nicolas Joseph /Gilson/
+2 GIVN Nicolas Joseph
+2 SURN Gilson
+1 SEX M
+1 BIRT
+2 DATE ABT 1751
+2 SOUR @S79@
+3 NOTE Qualité B, certitude 3/5. 46 ans en 1797.
+3 QUAY 2
+1 OCCU charretier
+2 PLAC Verviers, Belgique
+2 SOUR @S78@
+3 NOTE Qualité A, certitude 4/5.
+3 QUAY 2
+1 FAMS @F141@
+0 @I258@ INDI
+1 NAME Marguerite /Collette/
+2 GIVN Marguerite
+2 SURN Collette
+1 SEX F
+1 FAMS @F141@
+0 @I259@ INDI
 1 NAME Lucien /Gueur/
 2 GIVN Lucien
 2 SURN Gueur
 1 SEX M
 1 BIRT
 2 DATE 1922
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5. Acte trop récent pour être en ligne.
 3 QUAY 1
 1 OCCU horloger
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
 1 DEAT
 2 DATE 1986
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F62@
+1 FAMC @F64@
 2 PEDI birth
 2 NOTE Filiation (Camille (fils) Gueur et Jeanne Marguerite Emma Gilberte Pillorget). Qualité A, certitude 3/5. Tout concorde avec le mariage de 1918, mais aucun acte lu ne le dit ; un livret de famille suff
 3 CONC irait.
-1 FAMS @F61@
+1 FAMS @F63@
+1 SOUR @S81@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 3/5. Tout concorde avec le mariage de 1918, mais aucun acte lu ne le dit ; un livret de famille suffirait.
+2 QUAY 2
 1 SOUR @S80@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. Tout concorde avec le mariage de 1918, mais aucun acte lu ne le dit ; un livret de famille suffirait.
 2 QUAY 2
-1 SOUR @S79@
-2 PAGE Filiation
-2 NOTE Qualité A, certitude 3/5. Tout concorde avec le mariage de 1918, mais aucun acte lu ne le dit ; un livret de famille suffirait.
-2 QUAY 2
-0 @I233@ INDI
+0 @I260@ INDI
 1 NAME Camille /Gueur/ fils
 2 GIVN Camille
 2 SURN Gueur
@@ -5212,30 +5735,30 @@
 1 BIRT
 2 DATE 26 JUN 1890
 2 PLAC Mont-sur-Marchienne, Belgique
-2 SOUR @S80@
+2 SOUR @S81@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 OCCU ingénieur civil des Mines, sous les drapeaux
 2 DATE 1918
 2 PLAC Bordeaux, France
-2 SOUR @S80@
+2 SOUR @S81@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1943
 2 PLAC Gilly, Belgique
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F63@
+1 FAMC @F65@
 2 PEDI birth
 2 NOTE Filiation (Camille (père) Gueur et Irma Marie Joseph Deulin). Qualité A, certitude 5/5. Naissance et mariage concordent.
-1 FAMS @F62@
-1 SOUR @S80@
+1 FAMS @F64@
+1 SOUR @S81@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Naissance et mariage concordent.
 2 QUAY 3
-0 @I234@ INDI
+0 @I261@ INDI
 1 NAME Jeanne Marguerite Emma Gilberte /Pillorget/
 2 GIVN Jeanne Marguerite Emma Gilberte
 2 SURN Pillorget
@@ -5244,24 +5767,24 @@
 2 DATE 13 AUG 1897
 2 PLAC Bordeaux, France
 2 NOTE rue du Mirail
-2 SOUR @S80@
+2 SOUR @S81@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1993
 2 PLAC Gerpinnes, Belgique
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F72@
+1 FAMC @F74@
 2 PEDI birth
 2 NOTE Filiation (Jean Pillorget et Louise Rougier). Qualité A, certitude 5/5. Naissance et mariage concordent.
-1 FAMS @F62@
-1 SOUR @S80@
+1 FAMS @F64@
+1 SOUR @S81@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Naissance et mariage concordent.
 2 QUAY 3
-0 @I235@ INDI
+0 @I262@ INDI
 1 NAME Camille /Gueur/ père
 2 GIVN Camille
 2 SURN Gueur
@@ -5270,36 +5793,36 @@
 1 BIRT
 2 DATE 7 MAR 1859
 2 PLAC Châtelineau, Belgique
-2 SOUR @S81@
+2 SOUR @S82@
 3 NOTE Qualité A, certitude 3/5. Citée au mariage, qui se trompe pour Irma ; l'arbre dit le 6.
 3 QUAY 2
 1 OCCU industriel
 2 DATE 1890
 2 PLAC Mont-sur-Marchienne, Belgique
-2 SOUR @S80@
+2 SOUR @S81@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1951
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F65@
+1 FAMC @F67@
 2 PEDI birth
 2 NOTE Filiation (Jean Henri Joseph Gueur et Désirée Eugénie Roisin). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F63@
+1 FAMS @F65@
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
-1 SOUR @S81@
+1 SOUR @S82@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-1 SOUR @S83@
+1 SOUR @S84@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I236@ INDI
+0 @I263@ INDI
 1 NAME Irma Marie Joseph /Deulin/
 2 GIVN Irma Marie Joseph
 2 SURN Deulin
@@ -5307,23 +5830,23 @@
 1 BIRT
 2 DATE 26 MAY 1858
 2 PLAC Ransart, Belgique
-2 SOUR @S81@
+2 SOUR @S82@
 3 NOTE Qualité A, certitude 5/5. Acte de naissance lu ; le « 20 » du mariage est une erreur.
 3 QUAY 3
 1 DEAT
 2 DATE 1941
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F69@
+1 FAMC @F71@
 2 PEDI birth
 2 NOTE Filiation (Léandre Joseph Deulin et Marie Agnès Piérard). Qualité A, certitude 5/5. Deux actes concordent ; les parents sont présents au mariage.
-1 FAMS @F63@
-1 SOUR @S81@
+1 FAMS @F65@
+1 SOUR @S82@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Deux actes concordent ; les parents sont présents au mariage.
 2 QUAY 3
-0 @I237@ INDI
+0 @I264@ INDI
 1 NAME Ernest Jean Léandre /Gueur/
 2 GIVN Ernest Jean Léandre
 2 SURN Gueur
@@ -5331,18 +5854,18 @@
 1 BIRT
 2 DATE 10 NOV 1884
 2 PLAC Jumet, Belgique
-2 SOUR @S82@
+2 SOUR @S83@
 3 NOTE Qualité B, certitude 4/5.
 3 QUAY 2
-1 FAMC @F63@
+1 FAMC @F65@
 2 PEDI birth
 2 NOTE Filiation (Camille (père) Gueur et Irma Marie Joseph Deulin). Qualité B, certitude 4/5. Extrait officiel de 1913.
 1 NOTE Il se marie à Liège en mai 1913 (index ; épouse non lue). Qualité C, certitude 3/5.
-1 SOUR @S82@
+1 SOUR @S83@
 2 PAGE Filiation
 2 NOTE Qualité B, certitude 4/5. Extrait officiel de 1913.
 2 QUAY 2
-0 @I238@ INDI
+0 @I265@ INDI
 1 NAME Jeanne Marie Agnès Désirée /Gueur/
 2 GIVN Jeanne Marie Agnès Désirée
 2 SURN Gueur
@@ -5350,17 +5873,17 @@
 1 BIRT
 2 DATE 19 NOV 1886
 2 PLAC Marchienne-au-Pont, Belgique
-2 SOUR @S82@
+2 SOUR @S83@
 3 NOTE Qualité C, certitude 3/5.
 3 QUAY 2
-1 FAMC @F63@
+1 FAMC @F65@
 2 PEDI birth
 2 NOTE Filiation (Camille (père) Gueur et Irma Marie Joseph Deulin). Qualité C, certitude 3/5. Index seul.
-1 SOUR @S82@
+1 SOUR @S83@
 2 PAGE Filiation
 2 NOTE Qualité C, certitude 3/5. Index seul.
 2 QUAY 2
-0 @I239@ INDI
+0 @I266@ INDI
 1 NAME Jean Henri Joseph /Gueur/
 2 GIVN Jean Henri Joseph
 2 SURN Gueur
@@ -5370,55 +5893,55 @@
 1 BIRT
 2 DATE 6 APR 1821
 2 PLAC Verviers, Belgique
-2 SOUR @S83@
+2 SOUR @S84@
 3 NOTE Qualité A, certitude 4/5. Date de l'arbre ; l'âge au décès s'accorde à un mois près.
 3 QUAY 2
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité A, certitude 4/5. Date de l'arbre ; l'âge au décès s'accorde à un mois près.
 3 QUAY 2
 1 OCCU dessinateur
 2 DATE 1885
 2 PLAC Châtelineau, Belgique
-2 SOUR @S83@
+2 SOUR @S84@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 5 JUL 1885
 2 PLAC Châtelineau, Belgique
-2 SOUR @S83@
+2 SOUR @S84@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F66@
+1 FAMC @F68@
 2 PEDI birth
 2 NOTE Filiation (Jean Laurent Joseph Gheur et Catherine Demarche). Qualité A, certitude 4/5. Parents déclarés par un neveu ; lieu, noms et âge concordent, naissance non lue.
-1 FAMS @F65@
-1 FAMS @F64@
-1 SOUR @S83@
-2 PAGE Filiation
-2 NOTE Qualité A, certitude 4/5. Parents déclarés par un neveu ; lieu, noms et âge concordent, naissance non lue.
-2 QUAY 2
+1 FAMS @F67@
+1 FAMS @F66@
 1 SOUR @S84@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Parents déclarés par un neveu ; lieu, noms et âge concordent, naissance non lue.
 2 QUAY 2
-0 @I240@ INDI
+1 SOUR @S85@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 4/5. Parents déclarés par un neveu ; lieu, noms et âge concordent, naissance non lue.
+2 QUAY 2
+0 @I267@ INDI
 1 NAME Désirée Eugénie /Roisin/
 2 GIVN Désirée Eugénie
 2 SURN Roisin
 1 SEX F
-1 FAMS @F65@
-0 @I241@ INDI
+1 FAMS @F67@
+0 @I268@ INDI
 1 NAME Dieudonnée Joseph /Lambert/
 2 GIVN Dieudonnée Joseph
 2 SURN Lambert
 1 SEX F
 1 DEAT
 2 DATE BEF 5 JUL 1885
-2 SOUR @S83@
+2 SOUR @S84@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F64@
-0 @I242@ INDI
+1 FAMS @F66@
+0 @I269@ INDI
 1 NAME Jean Laurent Joseph /Gheur/
 2 GIVN Jean Laurent Joseph
 2 SURN Gheur
@@ -5428,35 +5951,35 @@
 1 BAPM
 2 DATE 21 APR 1793
 2 PLAC Wandre, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 BIRT
 2 DATE APR 1793
 2 PLAC Wandre, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 4/5. Le 20 ou le 21 : baptisé le 21.
 3 QUAY 2
 1 OCCU menuisier
 2 DATE 1818
 2 PLAC Verviers, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F128@
+1 FAMC @F142@
 2 PEDI birth
 2 NOTE Filiation (Jean Joseph Gheur et Anne Catherine Moureau). Qualité A, certitude 5/5. Baptême et mariage concordent.
-1 FAMS @F66@
+1 FAMS @F68@
 1 NOTE Contradiction. Dates corrigées par un acte lu (arbre fgssoc) : mariage Gheur × Demarche : 9.12.1818, pas 9.1 / mariage Legrand × Mouchart : 28.12.1842, pas le 18 / mariage François × Fay : 28.2.1846
 2 CONC , pas le 2 / naissance de Catherine Lanoix : 10.1.1825, pas le 11 / naissance de Fanny Lambert : 4.8.1835, pas le 14 / mort d'Henri Joseph Delacharlerie : 27.8.1904, pas le 25.7. Retenu : Les actes.
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
-1 SOUR @S84@
+1 SOUR @S85@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Baptême et mariage concordent.
 2 QUAY 3
-0 @I243@ INDI
+0 @I270@ INDI
 1 NAME Catherine /Demarche/
 2 GIVN Catherine
 2 SURN Demarche
@@ -5464,28 +5987,28 @@
 1 BIRT
 2 DATE JUL 1794
 2 PLAC Tignée (paroisse de Melen), Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 3/5. Le 25 ou le 26, par acte de notoriété ; l'arbre dit 23.10.1793.
 3 QUAY 2
 1 OCCU journalière
 2 DATE 1818
 2 PLAC Verviers, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F129@
+1 FAMC @F143@
 2 PEDI birth
 2 NOTE Filiation (Jean Demarche et Marie Louise Neujean). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F66@
+1 FAMS @F68@
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
 1 NOTE Contradiction. Frère de qui ? Remi Demarche, témoin en 1818 : « frère de l'époux » : l'acte / frère de l'épouse : il porte son nom. Retenu : Frère de l'épouse, à 3/5.
-1 SOUR @S84@
+1 SOUR @S85@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I244@ INDI
+0 @I271@ INDI
 1 NAME Jean Joseph /Gheur/
 2 GIVN Jean Joseph
 2 SURN Gheur
@@ -5495,11 +6018,11 @@
 1 DEAT
 2 DATE 15 SEP 1818
 2 PLAC Wandre, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de son fils.
 3 QUAY 2
-1 FAMS @F128@
-0 @I245@ INDI
+1 FAMS @F142@
+0 @I272@ INDI
 1 NAME Anne Catherine /Moureau/
 2 GIVN Anne Catherine
 2 SURN Moureau
@@ -5507,11 +6030,11 @@
 1 DEAT
 2 DATE 3 JAN 1816
 2 PLAC Wandre, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de son fils.
 3 QUAY 2
-1 FAMS @F128@
-0 @I246@ INDI
+1 FAMS @F142@
+0 @I273@ INDI
 1 NAME Jean /Demarche/
 2 GIVN Jean
 2 SURN Demarche
@@ -5519,41 +6042,41 @@
 1 OCCU tondeur
 2 DATE 1818
 2 PLAC Verviers, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F129@
-0 @I247@ INDI
+1 FAMS @F143@
+0 @I274@ INDI
 1 NAME Marie Louise /Neujean/
 2 GIVN Marie Louise
 2 SURN Neujean
 1 SEX F
-1 FAMS @F129@
-0 @I248@ INDI
+1 FAMS @F143@
+0 @I275@ INDI
 1 NAME Remi /Demarche/
 2 GIVN Remi
 2 SURN Demarche
 1 SEX M
 1 BIRT
 2 DATE ABT 1795
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 3/5. 23 ans en 1818.
 3 QUAY 2
 1 OCCU tondeur
 2 DATE 1818
 2 PLAC Verviers, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F129@
+1 FAMC @F143@
 2 PEDI birth
 2 NOTE Filiation (Jean Demarche et Marie Louise Neujean). Qualité A, certitude 3/5. L'acte le dit « frère de l'époux », sans doute de l'épouse.
 1 NOTE Contradiction. Frère de qui ? Remi Demarche, témoin en 1818 : « frère de l'époux » : l'acte / frère de l'épouse : il porte son nom. Retenu : Frère de l'épouse, à 3/5.
-1 SOUR @S84@
+1 SOUR @S85@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. L'acte le dit « frère de l'époux », sans doute de l'épouse.
 2 QUAY 2
-0 @I249@ INDI
+0 @I276@ INDI
 1 NAME Léandre Joseph /Deulin/
 2 GIVN Léandre Joseph
 2 SURN Deulin
@@ -5561,33 +6084,33 @@
 1 BIRT
 2 DATE 25 NOV 1818
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU négociant (1855), propriétaire (1883)
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-2 SOUR @S81@
+2 SOUR @S82@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1906
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F70@
+1 FAMC @F72@
 2 PEDI birth
 2 NOTE Filiation (Antoine Joseph Deulin et Marie Thérèse Victoire Derbaix). Qualité A, certitude 5/5. Père présent au mariage de 1855.
+1 FAMS @F71@
 1 FAMS @F69@
-1 FAMS @F67@
-1 FAMS @F68@
-1 SOUR @S85@
+1 FAMS @F70@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Père présent au mariage de 1855.
 2 QUAY 3
-0 @I250@ INDI
+0 @I277@ INDI
 1 NAME Marie Agnès /Piérard/
 2 GIVN Marie Agnès
 2 SURN Piérard
@@ -5595,23 +6118,23 @@
 1 BIRT
 2 DATE 7 NOV 1816
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 DEAT
 2 DATE 1900
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F71@
+1 FAMC @F73@
 2 PEDI birth
 2 NOTE Filiation (Lambert Joseph Piérard et Marie Joseph Dusart). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F69@
-1 SOUR @S85@
+1 FAMS @F71@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I251@ INDI
+0 @I278@ INDI
 1 NAME Augustine /Coyet/
 2 GIVN Augustine
 2 SURN Coyet
@@ -5619,11 +6142,11 @@
 1 DEAT
 2 DATE 8 OCT 1844
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1855.
 3 QUAY 2
-1 FAMS @F67@
-0 @I252@ INDI
+1 FAMS @F69@
+0 @I279@ INDI
 1 NAME Anne Marie Joseph /Piérard/
 2 GIVN Anne Marie Joseph
 2 SURN Piérard
@@ -5631,63 +6154,63 @@
 1 DEAT
 2 DATE 24 JUN 1854
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1855.
 3 QUAY 2
-1 FAMC @F71@
+1 FAMC @F73@
 2 PEDI birth
 2 NOTE Filiation (Lambert Joseph Piérard et Marie Joseph Dusart). Qualité A, certitude 4/5. Sœur d'Agnès : l'acte de 1855 dit la mariée belle-sœur du marié.
-1 FAMS @F68@
-1 SOUR @S85@
+1 FAMS @F70@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Sœur d'Agnès : l'acte de 1855 dit la mariée belle-sœur du marié.
 2 QUAY 2
-0 @I253@ INDI
+0 @I280@ INDI
 1 NAME Edouard /Piérard/
 2 GIVN Edouard
 2 SURN Piérard
 1 SEX M
 1 BIRT
 2 DATE ABT 1827
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 3/5. 28 ans en 1855.
 3 QUAY 2
 1 OCCU négociant
 2 DATE 1855
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F71@
+1 FAMC @F73@
 2 PEDI birth
 2 NOTE Filiation (Lambert Joseph Piérard et Marie Joseph Dusart). Qualité A, certitude 4/5. Dit frère de la mariée en 1855.
-1 SOUR @S85@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère de la mariée en 1855.
 2 QUAY 2
-0 @I254@ INDI
+0 @I281@ INDI
 1 NAME Louis /Deulin/
 2 GIVN Louis
 2 SURN Deulin
 1 SEX M
 1 BIRT
 2 DATE ABT 1813
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 3/5. 42 ans en 1855.
 3 QUAY 2
 1 OCCU cultivateur
 2 DATE 1855
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F70@
+1 FAMC @F72@
 2 PEDI birth
 2 NOTE Filiation (Antoine Joseph Deulin et Marie Thérèse Victoire Derbaix). Qualité A, certitude 4/5. Dit frère du marié en 1855.
-1 SOUR @S85@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère du marié en 1855.
 2 QUAY 2
-0 @I255@ INDI
+0 @I282@ INDI
 1 NAME Antoine Joseph /Deulin/
 2 GIVN Antoine Joseph
 2 SURN Deulin
@@ -5695,29 +6218,29 @@
 1 BIRT
 2 DATE ABT 1778
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 3/5. 26 ans en 1804.
 3 QUAY 2
 1 OCCU marchand de moutons, puis rentier
 2 DATE 1804
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1863
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F130@
+1 FAMC @F144@
 2 PEDI birth
 2 NOTE Filiation (Pierre Joseph (père) Deulin et Jeanne Joseph Stassart). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F70@
-1 SOUR @S85@
+1 FAMS @F72@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I256@ INDI
+0 @I283@ INDI
 1 NAME Marie Thérèse Victoire /Derbaix/
 2 GIVN Marie Thérèse Victoire
 2 SURN Derbaix
@@ -5725,24 +6248,24 @@
 1 BIRT
 2 DATE ABT 1779
 2 PLAC Gosselies, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 3/5. 25 ans en 1804.
 3 QUAY 2
 1 DEAT
 2 DATE 27 JAN 1852
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de son fils.
 3 QUAY 2
-1 FAMC @F131@
+1 FAMC @F145@
 2 PEDI birth
 2 NOTE Filiation (André Derbaix et Marie Anne Joseph Pierart). Qualité A, certitude 5/5. Père présent au mariage.
-1 FAMS @F70@
-1 SOUR @S85@
+1 FAMS @F72@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Père présent au mariage.
 2 QUAY 3
-0 @I257@ INDI
+0 @I284@ INDI
 1 NAME Pierre Joseph /Deulin/ fils
 2 GIVN Pierre Joseph
 2 SURN Deulin
@@ -5750,22 +6273,22 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1757
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 3/5. 47 ans en 1804.
 3 QUAY 2
 1 OCCU cultivateur
 2 DATE 1804
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F130@
+1 FAMC @F144@
 2 PEDI birth
 2 NOTE Filiation (Pierre Joseph (père) Deulin et Jeanne Joseph Stassart). Qualité A, certitude 4/5. Dit frère de l'époux en 1804.
-1 SOUR @S85@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère de l'époux en 1804.
 2 QUAY 2
-0 @I258@ INDI
+0 @I285@ INDI
 1 NAME Pierre Joseph /Deulin/ père
 2 GIVN Pierre Joseph
 2 SURN Deulin
@@ -5774,17 +6297,17 @@
 1 OCCU cultivateur
 2 DATE 1804
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F130@
-0 @I259@ INDI
+1 FAMS @F144@
+0 @I286@ INDI
 1 NAME Jeanne Joseph /Stassart/
 2 GIVN Jeanne Joseph
 2 SURN Stassart
 1 SEX F
-1 FAMS @F130@
-0 @I260@ INDI
+1 FAMS @F144@
+0 @I287@ INDI
 1 NAME André /Derbaix/
 2 GIVN André
 2 SURN Derbaix
@@ -5792,11 +6315,11 @@
 1 OCCU censier
 2 DATE 1804
 2 PLAC Gosselies, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F131@
-0 @I261@ INDI
+1 FAMS @F145@
+0 @I288@ INDI
 1 NAME Marie Anne Joseph /Pierart/
 2 GIVN Marie Anne Joseph
 2 SURN Pierart
@@ -5804,11 +6327,11 @@
 1 DEAT
 2 DATE 16 JUL 1794
 2 PLAC Gosselies, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1804.
 3 QUAY 2
-1 FAMS @F131@
-0 @I262@ INDI
+1 FAMS @F145@
+0 @I289@ INDI
 1 NAME Lambert Joseph /Piérard/
 2 GIVN Lambert Joseph
 2 SURN Piérard
@@ -5816,23 +6339,23 @@
 1 BIRT
 2 DATE 15 JAN 1783
 2 PLAC Montigny-sur-Sambre, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU colporteur (1810), cultivateur (1855)
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F132@
+1 FAMC @F146@
 2 PEDI birth
 2 NOTE Filiation (Jean Martin Piérard et Marie Catherine Heine). Qualité A, certitude 5/5. Père présent au mariage.
-1 FAMS @F71@
-1 SOUR @S85@
+1 FAMS @F73@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Père présent au mariage.
 2 QUAY 3
-0 @I263@ INDI
+0 @I290@ INDI
 1 NAME Marie Joseph /Dusart/
 2 GIVN Marie Joseph
 2 SURN Dusart
@@ -5842,18 +6365,18 @@
 1 BIRT
 2 DATE 29 MAY 1786
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
-1 FAMC @F133@
+1 FAMC @F147@
 2 PEDI birth
 2 NOTE Filiation (Pierre Joseph Dusart et Marie Thérèse Chimique). Qualité A, certitude 5/5. Père présent au mariage.
-1 FAMS @F71@
-1 SOUR @S85@
+1 FAMS @F73@
+1 SOUR @S86@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Père présent au mariage.
 2 QUAY 3
-0 @I264@ INDI
+0 @I291@ INDI
 1 NAME Jean Martin /Piérard/
 2 GIVN Jean Martin
 2 SURN Piérard
@@ -5861,17 +6384,17 @@
 1 RESI
 2 DATE 1810
 2 PLAC Montigny-sur-Sambre, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F132@
-0 @I265@ INDI
+1 FAMS @F146@
+0 @I292@ INDI
 1 NAME Marie Catherine /Heine/
 2 GIVN Marie Catherine
 2 SURN Heine
 1 SEX F
-1 FAMS @F132@
-0 @I266@ INDI
+1 FAMS @F146@
+0 @I293@ INDI
 1 NAME Pierre Joseph /Dusart/
 2 GIVN Pierre Joseph
 2 SURN Dusart
@@ -5879,17 +6402,17 @@
 1 OCCU laboureur
 2 DATE 1810
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F133@
-0 @I267@ INDI
+1 FAMS @F147@
+0 @I294@ INDI
 1 NAME Marie Thérèse /Chimique/
 2 GIVN Marie Thérèse
 2 SURN Chimique
 1 SEX F
-1 FAMS @F133@
-0 @I268@ INDI
+1 FAMS @F147@
+0 @I295@ INDI
 1 NAME Jean /Pillorget/
 2 GIVN Jean
 2 SURN Pillorget
@@ -5898,36 +6421,36 @@
 2 DATE 11 FEB 1870
 2 PLAC Vilhonneur (Charente), France
 2 NOTE Puy du Four
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 3/5. Acte lu ; l'identité avec le coiffeur de Bordeaux vaut 3/5.
 3 QUAY 2
 1 OCCU coiffeur
 2 DATE 1897
 2 PLAC Bordeaux, France
 2 NOTE rue du Mirail
-2 SOUR @S80@
+2 SOUR @S81@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1949
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F73@
+1 FAMC @F75@
 2 PEDI birth
 2 NOTE Filiation (Pierre (1846) Pillorget et Marguerite Dufray). Qualité A, certitude 3/5. Fils prouvé, mais que ce Jean de Vilhonneur soit le coiffeur de Bordeaux ne tient qu'à l'âge et à l'arbre.
-1 FAMS @F72@
+1 FAMS @F74@
 1 NOTE Contradiction. Mariage de Jean Pillorget et de Louise Rougier : Bordeaux, 20.6.1896 : arbre fgssoc / absent des tables de Bordeaux, de Gond-Pontouvre et d'Angoulême. Retenu : « Avant le 13 août 1897 »
 2 CONC , jour où Louise est dite épouse. La date de l'arbre (1/5) n'est pas reprise.
-1 SOUR @S86@
+1 SOUR @S87@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. Fils prouvé, mais que ce Jean de Vilhonneur soit le coiffeur de Bordeaux ne tient qu'à l'âge et à l'arbre.
 2 QUAY 2
-1 SOUR @S80@
+1 SOUR @S81@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. Fils prouvé, mais que ce Jean de Vilhonneur soit le coiffeur de Bordeaux ne tient qu'à l'âge et à l'arbre.
 2 QUAY 2
-0 @I269@ INDI
+0 @I296@ INDI
 1 NAME Louise /Rougier/
 2 GIVN Louise
 2 SURN Rougier
@@ -5935,35 +6458,35 @@
 1 BIRT
 2 DATE 9 OCT 1878
 2 PLAC L'Houmeau-Pontouvre (Gond-Pontouvre, Charente), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 3/5. Acte lu ; l'identité avec la femme de Jean vaut 3/5.
 3 QUAY 2
 1 OCCU coiffeuse
 2 DATE 1897
 2 PLAC Bordeaux, France
-2 SOUR @S80@
+2 SOUR @S81@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1935
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F76@
+1 FAMC @F78@
 2 PEDI birth
 2 NOTE Filiation (Pierre Rougier et Jeanne Bouquet). Qualité A, certitude 3/5. Fille prouvée, mais que cette Louise soit la femme du coiffeur de Bordeaux ne tient qu'à l'âge et à l'arbre.
-1 FAMS @F72@
+1 FAMS @F74@
 1 NOTE Contradiction. Mariage de Jean Pillorget et de Louise Rougier : Bordeaux, 20.6.1896 : arbre fgssoc / absent des tables de Bordeaux, de Gond-Pontouvre et d'Angoulême. Retenu : « Avant le 13 août 1897 »
 2 CONC , jour où Louise est dite épouse. La date de l'arbre (1/5) n'est pas reprise.
-1 SOUR @S89@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. Fille prouvée, mais que cette Louise soit la femme du coiffeur de Bordeaux ne tient qu'à l'âge et à l'arbre.
 2 QUAY 2
-1 SOUR @S80@
+1 SOUR @S81@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. Fille prouvée, mais que cette Louise soit la femme du coiffeur de Bordeaux ne tient qu'à l'âge et à l'arbre.
 2 QUAY 2
-0 @I270@ INDI
+0 @I297@ INDI
 1 NAME Pierre /Pillorget/
 2 GIVN Pierre
 2 SURN Pillorget
@@ -5971,27 +6494,27 @@
 1 BIRT
 2 DATE 16 JAN 1846
 2 PLAC La Rochefoucauld (Charente), France
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 OCCU carrier
 2 PLAC Vilhonneur (Charente), France
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F74@
+1 FAMC @F76@
 2 PEDI birth
 2 NOTE Filiation (Pierre (1817) Pillorget et Catherine Lanoix). Qualité A, certitude 5/5. Deux actes concordent ; la mère est présente au mariage.
-1 FAMS @F73@
+1 FAMS @F75@
+1 SOUR @S88@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Deux actes concordent ; la mère est présente au mariage.
+2 QUAY 3
 1 SOUR @S87@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Deux actes concordent ; la mère est présente au mariage.
 2 QUAY 3
-1 SOUR @S86@
-2 PAGE Filiation
-2 NOTE Qualité A, certitude 5/5. Deux actes concordent ; la mère est présente au mariage.
-2 QUAY 3
-0 @I271@ INDI
+0 @I298@ INDI
 1 NAME Marguerite /Dufray/
 2 GIVN Marguerite
 2 SURN Dufray
@@ -5999,28 +6522,28 @@
 1 BIRT
 2 DATE 10 DEC 1843
 2 PLAC Vilhonneur (Charente), France
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 DEAT
 2 DATE 2 MAY 1894
 2 PLAC Vilhonneur (Charente), France
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F75@
+1 FAMC @F77@
 2 PEDI birth
 2 NOTE Filiation (Pierre Dufray et Marie Monpion). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F73@
-1 SOUR @S86@
+1 FAMS @F75@
+1 SOUR @S87@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-1 SOUR @S88@
+1 SOUR @S89@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I272@ INDI
+0 @I299@ INDI
 1 NAME Pierre /Pillorget/
 2 GIVN Pierre
 2 SURN Pillorget
@@ -6028,29 +6551,29 @@
 1 BIRT
 2 DATE 7 FEB 1817
 2 PLAC La Rochefoucauld (Charente), France
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU carrier
 2 DATE 1843
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 9 SEP 1865
 2 PLAC Gastu (Constantine), Algérie
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de son fils.
 3 QUAY 2
-1 FAMC @F134@
+1 FAMC @F148@
 2 PEDI birth
 2 NOTE Filiation (Pierre (père) Pillorget et Antoinette Mayoux). Qualité A, certitude 5/5. Mère présente au mariage.
-1 FAMS @F74@
-1 SOUR @S87@
+1 FAMS @F76@
+1 SOUR @S88@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
 2 QUAY 3
-0 @I273@ INDI
+0 @I300@ INDI
 1 NAME Catherine /Lanoix/
 2 GIVN Catherine
 2 SURN Lanoix
@@ -6058,25 +6581,25 @@
 1 BIRT
 2 DATE 10 JAN 1825
 2 PLAC La Rochefoucauld (Charente), France
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5. Déclarée le 11, née la veille.
 3 QUAY 3
 1 OCCU lingère
 2 DATE 1843
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F135@
+1 FAMC @F149@
 2 PEDI birth
 2 NOTE Filiation (Jean Lanoix et Anne Reynaud). Qualité A, certitude 5/5. Deux actes concordent.
-1 FAMS @F74@
+1 FAMS @F76@
 1 NOTE Contradiction. Dates corrigées par un acte lu (arbre fgssoc) : mariage Gheur × Demarche : 9.12.1818, pas 9.1 / mariage Legrand × Mouchart : 28.12.1842, pas le 18 / mariage François × Fay : 28.2.1846
 2 CONC , pas le 2 / naissance de Catherine Lanoix : 10.1.1825, pas le 11 / naissance de Fanny Lambert : 4.8.1835, pas le 14 / mort d'Henri Joseph Delacharlerie : 27.8.1904, pas le 25.7. Retenu : Les actes.
-1 SOUR @S87@
+1 SOUR @S88@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Deux actes concordent.
 2 QUAY 3
-0 @I274@ INDI
+0 @I301@ INDI
 1 NAME Pierre /Pillorget/ père
 2 GIVN Pierre
 2 SURN Pillorget
@@ -6084,33 +6607,33 @@
 1 SEX M
 1 DEAT
 2 DATE BEF 17 OCT 1843
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F134@
-0 @I275@ INDI
+1 FAMS @F148@
+0 @I302@ INDI
 1 NAME Antoinette /Mayoux/
 2 GIVN Antoinette
 2 SURN Mayoux
 1 SEX F
-1 FAMS @F134@
-0 @I276@ INDI
+1 FAMS @F148@
+0 @I303@ INDI
 1 NAME Jean /Lanoix/
 2 GIVN Jean
 2 SURN Lanoix
 1 SEX M
 1 BIRT
 2 DATE ABT 1802
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 3/5. 22 ans en janvier 1825.
 3 QUAY 2
 1 OCCU bâtier (fabricant de bâts)
 2 PLAC La Rochefoucauld (Charente), France
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F135@
-0 @I277@ INDI
+1 FAMS @F149@
+0 @I304@ INDI
 1 NAME Anne /Reynaud/
 2 GIVN Anne
 2 SURN Reynaud
@@ -6119,11 +6642,11 @@
 1 SEX F
 1 DEAT
 2 DATE BEF 17 OCT 1843
-2 SOUR @S87@
+2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F135@
-0 @I278@ INDI
+1 FAMS @F149@
+0 @I305@ INDI
 1 NAME Pierre /Dufray/
 2 GIVN Pierre
 2 SURN Dufray
@@ -6131,29 +6654,29 @@
 1 BIRT
 2 DATE 2 DEC 1809
 2 PLAC Vilhonneur (Charente), France
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU propriétaire
 2 DATE 1868
 2 PLAC Vilhonneur (Charente), France
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE BEF 16 APR 1891
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 4/5. Sa femme meurt veuve.
 3 QUAY 2
-1 FAMC @F136@
+1 FAMC @F150@
 2 PEDI birth
 2 NOTE Filiation (Jean (père) Dufray et Marguerite Chabroux). Qualité A, certitude 5/5. Mère présente au mariage.
-1 FAMS @F75@
-1 SOUR @S88@
+1 FAMS @F77@
+1 SOUR @S89@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
 2 QUAY 3
-0 @I279@ INDI
+0 @I306@ INDI
 1 NAME Marie /Monpion/
 2 GIVN Marie
 2 SURN Monpion
@@ -6165,24 +6688,24 @@
 1 BIRT
 2 DATE 3 JUN 1814
 2 PLAC Champeau (Dordogne), France
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 DEAT
 2 DATE 16 APR 1891
 2 PLAC Vilhonneur (Charente), France
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F137@
+1 FAMC @F151@
 2 PEDI birth
 2 NOTE Filiation (Jean Monpion et Marie Melingue). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F75@
-1 SOUR @S88@
+1 FAMS @F77@
+1 SOUR @S89@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I280@ INDI
+0 @I307@ INDI
 1 NAME Jean /Dufray/ père
 2 GIVN Jean
 2 SURN Dufray
@@ -6191,22 +6714,22 @@
 1 DEAT
 2 DATE 2 DEC 1821
 2 PLAC Vilhonneur (Charente), France
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 3/5. Cité au mariage de son fils ; l'arbre dit le 1er.
 3 QUAY 2
-1 FAMS @F136@
+1 FAMS @F150@
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
-0 @I281@ INDI
+0 @I308@ INDI
 1 NAME Marguerite /Chabroux/
 2 GIVN Marguerite
 2 SURN Chabroux
 1 NAME Marguerite /Chabrout/
 2 TYPE aka
 1 SEX F
-1 FAMS @F136@
-0 @I282@ INDI
+1 FAMS @F150@
+0 @I309@ INDI
 1 NAME Jean /Dufray/ fils
 2 GIVN Jean
 2 SURN Dufray
@@ -6214,49 +6737,49 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1820
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 3/5. 48 ans en 1868.
 3 QUAY 2
-1 FAMC @F136@
+1 FAMC @F150@
 2 PEDI birth
 2 NOTE Filiation (Jean (père) Dufray et Marguerite Chabroux). Qualité A, certitude 3/5. Dit oncle de Marguerite en 1868 ; parents déduits.
-1 SOUR @S86@
+1 SOUR @S87@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. Dit oncle de Marguerite en 1868 ; parents déduits.
 2 QUAY 2
-0 @I283@ INDI
+0 @I310@ INDI
 1 NAME Jean /Monpion/
 2 GIVN Jean
 2 SURN Monpion
 1 SEX M
 1 BIRT
 2 DATE ABT 1785
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 3/5. 83 ans en 1868.
 3 QUAY 2
 1 OCCU propriétaire
 2 DATE 1868
-2 SOUR @S86@
+2 SOUR @S87@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE BEF 16 APR 1891
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F137@
-0 @I284@ INDI
+1 FAMS @F151@
+0 @I311@ INDI
 1 NAME Marie /Melingue/
 2 GIVN Marie
 2 SURN Melingue
 1 SEX F
 1 DEAT
 2 DATE BEF 16 APR 1891
-2 SOUR @S88@
+2 SOUR @S89@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F137@
-0 @I285@ INDI
+1 FAMS @F151@
+0 @I312@ INDI
 1 NAME Pierre /Rougier/
 2 GIVN Pierre
 2 SURN Rougier
@@ -6264,27 +6787,27 @@
 1 BIRT
 2 DATE 13 APR 1841
 2 PLAC Rancogne (Charente), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5. Le mariage dit le 14, jour de la déclaration.
 3 QUAY 3
 1 OCCU cultivateur (1864), manœuvre (1908)
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1919
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F77@
+1 FAMC @F79@
 2 PEDI birth
 2 NOTE Filiation (François (1810) Rougier et Marie Nivelle). Qualité A, certitude 5/5. Deux actes concordent.
-1 FAMS @F76@
-1 SOUR @S89@
+1 FAMS @F78@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Deux actes concordent.
 2 QUAY 3
-0 @I286@ INDI
+0 @I313@ INDI
 1 NAME Jeanne /Bouquet/
 2 GIVN Jeanne
 2 SURN Bouquet
@@ -6292,46 +6815,46 @@
 1 BIRT
 2 DATE 26 JAN 1844
 2 PLAC Saint-Mathieu (Haute-Vienne), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 DEAT
 2 DATE 11 MAR 1908
 2 PLAC L'Houmeau-Pontouvre (Gond-Pontouvre, Charente), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F138@
+1 FAMC @F152@
 2 PEDI birth
 2 NOTE Filiation (Marie Bouquet). Qualité A, certitude 5/5. Mère présente au mariage ; père inconnu, fille naturelle.
-1 FAMS @F76@
-1 SOUR @S89@
+1 FAMS @F78@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage ; père inconnu, fille naturelle.
 2 QUAY 3
-0 @I287@ INDI
+0 @I314@ INDI
 1 NAME Marcel /Rougier/
 2 GIVN Marcel
 2 SURN Rougier
 1 SEX M
 1 BIRT
 2 DATE ABT 1886
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 3/5. 22 ans en 1908.
 3 QUAY 2
 1 OCCU imprimeur
 2 DATE 1908
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F76@
+1 FAMC @F78@
 2 PEDI birth
 2 NOTE Filiation (Pierre Rougier et Jeanne Bouquet). Qualité A, certitude 4/5. Fils de Jeanne selon l'acte de 1908 ; il porte le nom de Pierre.
-1 SOUR @S89@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Fils de Jeanne selon l'acte de 1908 ; il porte le nom de Pierre.
 2 QUAY 2
-0 @I288@ INDI
+0 @I315@ INDI
 1 NAME François /Rougier/
 2 GIVN François
 2 SURN Rougier
@@ -6339,25 +6862,25 @@
 1 BIRT
 2 DATE ABT JUN 1810
 2 PLAC Marthon (Charente), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 3/5. 26 ans et 11 mois en mai 1837, extrait délivré par le maire de Marthon ; l'arbre dit le 4.7.1810.
 3 QUAY 2
 1 OCCU fusilier au 16e de ligne (1837), puis cultivateur
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F139@
+1 FAMC @F153@
 2 PEDI birth
 2 NOTE Filiation (François (père) Rougier et Jeanne Brouillet). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F77@
+1 FAMS @F79@
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
-1 SOUR @S89@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I289@ INDI
+0 @I316@ INDI
 1 NAME Marie /Nivelle/
 2 GIVN Marie
 2 SURN Nivelle
@@ -6365,18 +6888,18 @@
 1 BIRT
 2 DATE ABT SEP 1814
 2 PLAC Rancogne (Charente), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 3/5. 22 ans et 8 mois en mai 1837.
 3 QUAY 2
-1 FAMC @F140@
+1 FAMC @F154@
 2 PEDI birth
 2 NOTE Filiation (Paul Nivelle et Marie Dumontet). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F77@
-1 SOUR @S89@
+1 FAMS @F79@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I290@ INDI
+0 @I317@ INDI
 1 NAME François /Rougier/ père
 2 GIVN François
 2 SURN Rougier
@@ -6385,39 +6908,39 @@
 1 OCCU cultivateur
 2 DATE 1837
 2 PLAC Rancogne (Charente), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F139@
-0 @I291@ INDI
+1 FAMS @F153@
+0 @I318@ INDI
 1 NAME Jeanne /Brouillet/
 2 GIVN Jeanne
 2 SURN Brouillet
 1 SEX F
-1 FAMS @F139@
-0 @I292@ INDI
+1 FAMS @F153@
+0 @I319@ INDI
 1 NAME François /Rougier/
 2 GIVN François
 2 SURN Rougier
 1 SEX M
 1 BIRT
 2 DATE ABT 1814
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 3/5. 23 ans en 1837.
 3 QUAY 2
 1 OCCU domestique
 2 DATE 1837
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F139@
+1 FAMC @F153@
 2 PEDI birth
 2 NOTE Filiation (François (père) Rougier et Jeanne Brouillet). Qualité A, certitude 4/5. Dit frère du marié en 1837.
-1 SOUR @S89@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère du marié en 1837.
 2 QUAY 2
-0 @I293@ INDI
+0 @I320@ INDI
 1 NAME Paul /Nivelle/
 2 GIVN Paul
 2 SURN Nivelle
@@ -6425,63 +6948,63 @@
 1 OCCU cultivateur
 2 DATE 1837
 2 PLAC Rancogne (Charente), France
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F140@
-0 @I294@ INDI
+1 FAMS @F154@
+0 @I321@ INDI
 1 NAME Marie /Dumontet/
 2 GIVN Marie
 2 SURN Dumontet
 1 SEX F
-1 FAMS @F140@
-0 @I295@ INDI
+1 FAMS @F154@
+0 @I322@ INDI
 1 NAME Pierre /Nivelle/
 2 GIVN Pierre
 2 SURN Nivelle
 1 SEX M
 1 BIRT
 2 DATE ABT 1819
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 3/5. 45 ans en 1864.
 3 QUAY 2
-1 FAMC @F140@
+1 FAMC @F154@
 2 PEDI birth
 2 NOTE Filiation (Paul Nivelle et Marie Dumontet). Qualité A, certitude 3/5. Dit oncle du marié en 1864 ; parents déduits.
-1 SOUR @S89@
+1 SOUR @S90@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 3/5. Dit oncle du marié en 1864 ; parents déduits.
 2 QUAY 2
-0 @I296@ INDI
+0 @I323@ INDI
 1 NAME Marie /Bouquet/
 2 GIVN Marie
 2 SURN Bouquet
 1 SEX F
 1 BIRT
 2 DATE ABT 1821
-2 SOUR @S89@
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 3/5. 43 ans en 1864.
 3 QUAY 2
-1 FAMS @F138@
-0 @I297@ INDI
+1 FAMS @F152@
+0 @I324@ INDI
 1 NAME Janine /François/
 2 GIVN Janine
 2 SURN François
 1 SEX F
 1 BIRT
 2 DATE 1925
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5. Acte trop récent pour être en ligne.
 3 QUAY 1
 1 DEAT
 2 DATE 2006
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMS @F61@
+1 FAMS @F63@
 1 NOTE Ses parents seraient Gaston François et Suzanne Delacharlerie. Seul l'arbre de famille le dit. Ce n'est pas un doute : aucun acte n'a été consulté. Son acte de naissance ou un livret de famille suffir
 2 CONC ait à relier la branche. Qualité E, certitude 2/5.
-0 @I298@ INDI
+0 @I325@ INDI
 1 NAME Gaston Maximilien Hippolyte Louis /François/
 2 GIVN Gaston Maximilien Hippolyte Louis
 2 SURN François
@@ -6489,18 +7012,18 @@
 1 BIRT
 2 DATE 10 SEP 1886
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F78@
+1 FAMC @F80@
 2 PEDI birth
 2 NOTE Filiation (Hippolyte (fils) François et Louise Bazin). Qualité A, certitude 5/5. Acte de naissance lu.
 1 NOTE Il aurait épousé Suzanne Delacharlerie en 1923 et serait le père de Janine François. Seul l'arbre de famille le dit. Qualité E, certitude 2/5.
-1 SOUR @S90@
+1 SOUR @S91@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Acte de naissance lu.
 2 QUAY 3
-0 @I299@ INDI
+0 @I326@ INDI
 1 NAME Hippolyte /François/ fils
 2 GIVN Hippolyte
 2 SURN François
@@ -6509,33 +7032,33 @@
 1 BIRT
 2 DATE 19 AUG 1858
 2 PLAC Denée, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 OCCU instituteur communal
 2 DATE 1885
 2 PLAC Forchies-la-Marche, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1941
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F79@
+1 FAMC @F81@
 2 PEDI birth
 2 NOTE Filiation (Hypolite Joseph (père) François et Julie Joseph Gislaine Faÿ). Qualité A, certitude 5/5. Naissance et mariage concordent.
-1 FAMS @F78@
+1 FAMS @F80@
+1 SOUR @S92@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Naissance et mariage concordent.
+2 QUAY 3
 1 SOUR @S91@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Naissance et mariage concordent.
 2 QUAY 3
-1 SOUR @S90@
-2 PAGE Filiation
-2 NOTE Qualité A, certitude 5/5. Naissance et mariage concordent.
-2 QUAY 3
-0 @I300@ INDI
+0 @I327@ INDI
 1 NAME Louise /Bazin/
 2 GIVN Louise
 2 SURN Bazin
@@ -6545,23 +7068,23 @@
 1 BIRT
 2 DATE 2 OCT 1860
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1922
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F82@
+1 FAMC @F84@
 2 PEDI birth
 2 NOTE Filiation (Célestin Louis Joseph Bazin et Christophorine Marie André). Qualité A, certitude 5/5. Née hors mariage, légitimée en 1863 par deux actes concordants.
-1 FAMS @F78@
-1 SOUR @S90@
+1 FAMS @F80@
+1 SOUR @S91@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Née hors mariage, légitimée en 1863 par deux actes concordants.
 2 QUAY 3
-0 @I301@ INDI
+0 @I328@ INDI
 1 NAME Hypolite Joseph /François/ père
 2 GIVN Hypolite Joseph
 2 SURN François
@@ -6570,31 +7093,31 @@
 1 BIRT
 2 DATE 12 MAR 1818
 2 PLAC Denée, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU journalier
 2 PLAC Denée, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1 AUG 1878
 2 PLAC Denée, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité B, certitude 4/5. Extrait officiel de 1883.
 3 QUAY 2
-1 FAMC @F80@
+1 FAMC @F82@
 2 PEDI birth
 2 NOTE Filiation (Pierre Grégoire François et Rosalie Joseph Mine). Qualité A, certitude 5/5. Père présent, trois actes concordent.
-1 FAMS @F79@
+1 FAMS @F81@
 1 NOTE Contradiction. Dates corrigées par un acte lu (arbre fgssoc) : mariage Gheur × Demarche : 9.12.1818, pas 9.1 / mariage Legrand × Mouchart : 28.12.1842, pas le 18 / mariage François × Fay : 28.2.1846
 2 CONC , pas le 2 / naissance de Catherine Lanoix : 10.1.1825, pas le 11 / naissance de Fanny Lambert : 4.8.1835, pas le 14 / mort d'Henri Joseph Delacharlerie : 27.8.1904, pas le 25.7. Retenu : Les actes.
-1 SOUR @S91@
+1 SOUR @S92@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Père présent, trois actes concordent.
 2 QUAY 3
-0 @I302@ INDI
+0 @I329@ INDI
 1 NAME Julie Joseph Gislaine /Faÿ/
 2 GIVN Julie Joseph Gislaine
 2 SURN Faÿ
@@ -6606,45 +7129,45 @@
 1 BIRT
 2 DATE 8 NOV 1816
 2 PLAC Ermeton-sur-Biert, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU couturière
 2 DATE 1846
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F81@
+1 FAMC @F83@
 2 PEDI birth
 2 NOTE Filiation (Nicolas Joseph Faÿ et Marie Joseph Guilmin). Qualité A, certitude 5/5. Mère présente au mariage.
-1 FAMS @F79@
-1 SOUR @S91@
-2 PAGE Filiation
-2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
-2 QUAY 3
+1 FAMS @F81@
 1 SOUR @S92@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
 2 QUAY 3
-0 @I303@ INDI
+1 SOUR @S93@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
+2 QUAY 3
+0 @I330@ INDI
 1 NAME Constant Joseph /François/
 2 GIVN Constant Joseph
 2 SURN François
 1 SEX M
 1 BIRT
 2 DATE 20 DEC 1809
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 4/5. Citée à son mariage.
 3 QUAY 2
-1 FAMC @F80@
+1 FAMC @F82@
 2 PEDI birth
 2 NOTE Filiation (Pierre Grégoire François et Rosalie Joseph Mine). Qualité A, certitude 5/5.
 1 NOTE Il se marie à Denée le 11 septembre 1832. Qualité A, certitude 5/5.
-1 SOUR @S91@
+1 SOUR @S92@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5.
 2 QUAY 3
-0 @I304@ INDI
+0 @I331@ INDI
 1 NAME Pierre Grégoire /François/
 2 GIVN Pierre Grégoire
 2 SURN François
@@ -6653,11 +7176,11 @@
 1 SEX M
 1 OCCU cultivateur, moissonneur (aoûteron)
 2 PLAC Denée, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F80@
-0 @I305@ INDI
+1 FAMS @F82@
+0 @I332@ INDI
 1 NAME Rosalie Joseph /Mine/
 2 GIVN Rosalie Joseph
 2 SURN Mine
@@ -6665,11 +7188,11 @@
 1 DEAT
 2 DATE 25 JAN 1829
 2 PLAC Denée, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 4/5. Cité dans deux mariages.
 3 QUAY 2
-1 FAMS @F80@
-0 @I306@ INDI
+1 FAMS @F82@
+0 @I333@ INDI
 1 NAME Nicolas Joseph /Faÿ/
 2 GIVN Nicolas Joseph
 2 SURN Faÿ
@@ -6677,35 +7200,35 @@
 1 BIRT
 2 DATE 5 DEC 1765
 2 PLAC Saint-Gérard, Belgique
-2 SOUR @S92@
+2 SOUR @S93@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU fermier (1803), domestique (cité en 1846)
 2 PLAC Ermeton-sur-Biert, Belgique
-2 SOUR @S92@
+2 SOUR @S93@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 8 JAN 1824
 2 PLAC Ermeton-sur-Biert, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 3/5. Cité au mariage de sa fille ; l'arbre dit le 9.
 3 QUAY 2
-1 FAMC @F141@
+1 FAMC @F155@
 2 PEDI birth
 2 NOTE Filiation (Jean Faÿ et Wauterman). Qualité A, certitude 4/5. L'acte ne dit pas les parents présents ; prénom de la mère illisible.
-1 FAMS @F81@
+1 FAMS @F83@
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
-1 SOUR @S92@
+1 SOUR @S93@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. L'acte ne dit pas les parents présents ; prénom de la mère illisible.
 2 QUAY 2
-0 @I307@ INDI
+0 @I334@ INDI
 1 NAME Marie Joseph /Guilmin/
 2 GIVN Marie Joseph
 2 SURN Guilmin
@@ -6713,24 +7236,24 @@
 1 BIRT
 2 DATE 6 SEP 1779
 2 PLAC Sommière, Belgique
-2 SOUR @S92@
+2 SOUR @S93@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU cabaretière
 2 DATE 1846
 2 PLAC Ermeton-sur-Biert, Belgique
-2 SOUR @S91@
+2 SOUR @S92@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F142@
+1 FAMC @F156@
 2 PEDI birth
 2 NOTE Filiation (Jean François Guilmin et Marie Jeanne Tilman). Qualité A, certitude 4/5. L'acte ne dit pas les parents présents.
-1 FAMS @F81@
-1 SOUR @S92@
+1 FAMS @F83@
+1 SOUR @S93@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. L'acte ne dit pas les parents présents.
 2 QUAY 2
-0 @I308@ INDI
+0 @I335@ INDI
 1 NAME Jean /Faÿ/
 2 GIVN Jean
 2 SURN Faÿ
@@ -6738,17 +7261,17 @@
 1 RESI
 2 DATE 1803
 2 PLAC Saint-Gérard, Belgique
-2 SOUR @S92@
+2 SOUR @S93@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F141@
-0 @I309@ INDI
+1 FAMS @F155@
+0 @I336@ INDI
 1 NAME /Wauterman/
 2 SURN Wauterman
 1 SEX F
-1 FAMS @F141@
+1 FAMS @F155@
 1 NOTE Prénom raturé et illisible sur l'acte de 1803. L'arbre fgssoc la nomme Catherine.
-0 @I310@ INDI
+0 @I337@ INDI
 1 NAME Jean François /Guilmin/
 2 GIVN Jean François
 2 SURN Guilmin
@@ -6756,17 +7279,17 @@
 1 RESI
 2 DATE 1803
 2 PLAC Sommière, Belgique
-2 SOUR @S92@
+2 SOUR @S93@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F142@
-0 @I311@ INDI
+1 FAMS @F156@
+0 @I338@ INDI
 1 NAME Marie Jeanne /Tilman/
 2 GIVN Marie Jeanne
 2 SURN Tilman
 1 SEX F
-1 FAMS @F142@
-0 @I312@ INDI
+1 FAMS @F156@
+0 @I339@ INDI
 1 NAME Célestin Louis Joseph /Bazin/
 2 GIVN Célestin Louis Joseph
 2 SURN Bazin
@@ -6774,30 +7297,30 @@
 1 BIRT
 2 DATE 19 JAN 1834
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU horloger
 2 DATE 1863
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 23 JUL 1884
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de sa fille.
 3 QUAY 2
-1 FAMC @F143@
+1 FAMC @F157@
 2 PEDI birth
 2 NOTE Filiation (Espérante Bazin). Qualité A, certitude 4/5. Fils naturel ; mère morte au mariage, naissance de 1834 non lue ; père inconnu.
-1 FAMS @F82@
-1 SOUR @S90@
+1 FAMS @F84@
+1 SOUR @S91@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Fils naturel ; mère morte au mariage, naissance de 1834 non lue ; père inconnu.
 2 QUAY 2
-0 @I313@ INDI
+0 @I340@ INDI
 1 NAME Christophorine Marie /André/
 2 GIVN Christophorine Marie
 2 SURN André
@@ -6805,23 +7328,23 @@
 1 BIRT
 2 DATE 25 JUL 1829
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU lingère
 2 DATE 1863
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F144@
+1 FAMC @F158@
 2 PEDI birth
 2 NOTE Filiation (Jean Joseph André et Catherine Dumont). Qualité A, certitude 5/5. Mère présente au mariage.
-1 FAMS @F82@
-1 SOUR @S90@
+1 FAMS @F84@
+1 SOUR @S91@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
 2 QUAY 3
-0 @I314@ INDI
+0 @I341@ INDI
 1 NAME Espérante /Bazin/
 2 GIVN Espérante
 2 SURN Bazin
@@ -6829,18 +7352,18 @@
 1 DEAT
 2 DATE 12 NOV 1848
 2 PLAC Ham-sur-Heure, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de son fils.
 3 QUAY 2
-1 FAMC @F145@
+1 FAMC @F159@
 2 PEDI birth
 2 NOTE Filiation (Hippolyte Bazin et Louise Mathieu). Qualité A, certitude 4/5. Tous morts quand l'acte de 1863 les nomme.
-1 FAMS @F143@
-1 SOUR @S90@
+1 FAMS @F157@
+1 SOUR @S91@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Tous morts quand l'acte de 1863 les nomme.
 2 QUAY 2
-0 @I315@ INDI
+0 @I342@ INDI
 1 NAME Hippolyte /Bazin/
 2 GIVN Hippolyte
 2 SURN Bazin
@@ -6848,11 +7371,11 @@
 1 DEAT
 2 DATE 11 APR 1828
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1863.
 3 QUAY 2
-1 FAMS @F145@
-0 @I316@ INDI
+1 FAMS @F159@
+0 @I343@ INDI
 1 NAME Louise /Mathieu/
 2 GIVN Louise
 2 SURN Mathieu
@@ -6860,11 +7383,11 @@
 1 DEAT
 2 DATE 29 OCT 1852
 2 PLAC Ham-sur-Heure, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de 1863.
 3 QUAY 2
-1 FAMS @F145@
-0 @I317@ INDI
+1 FAMS @F159@
+0 @I344@ INDI
 1 NAME Jean Joseph /André/
 2 GIVN Jean Joseph
 2 SURN André
@@ -6872,17 +7395,17 @@
 1 DEAT
 2 DATE 18 DEC 1850
 2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 4/5. Cité au mariage de sa fille.
 3 QUAY 2
-1 FAMS @F144@
-0 @I318@ INDI
+1 FAMS @F158@
+0 @I345@ INDI
 1 NAME Catherine /Dumont/
 2 GIVN Catherine
 2 SURN Dumont
 1 SEX F
-1 FAMS @F144@
-0 @I319@ INDI
+1 FAMS @F158@
+0 @I346@ INDI
 1 NAME Suzanne Augusta Elise Fany Ghislaine /Delacharlerie/
 2 GIVN Suzanne Augusta Elise Fany Ghislaine
 2 SURN Delacharlerie
@@ -6890,18 +7413,18 @@
 1 BIRT
 2 DATE 24 OCT 1897
 2 PLAC Mont-sur-Marchienne, Belgique
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F83@
+1 FAMC @F85@
 2 PEDI birth
 2 NOTE Filiation (Auguste Edouard Joseph Delacharlerie et Laure Euphrasie Marie Guilmin). Qualité A, certitude 5/5. Acte de naissance lu.
 1 NOTE Elle aurait épousé Gaston François en 1923 et serait la mère de Janine François. Seul l'arbre de famille le dit. Qualité E, certitude 2/5.
-1 SOUR @S93@
+1 SOUR @S94@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Acte de naissance lu.
 2 QUAY 3
-0 @I320@ INDI
+0 @I347@ INDI
 1 NAME Auguste Edouard Joseph /Delacharlerie/
 2 GIVN Auguste Edouard Joseph
 2 SURN Delacharlerie
@@ -6909,33 +7432,33 @@
 1 BIRT
 2 DATE 4 SEP 1868
 2 PLAC Anseremme, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 OCCU employé
 2 DATE 1897
 2 PLAC Monceau-sur-Sambre, Belgique
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1900
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F84@
+1 FAMC @F86@
 2 PEDI birth
 2 NOTE Filiation (Henri Frédéric Delacharlerie et Fanny Félicie Lambert). Qualité A, certitude 5/5. Deux actes concordent ; les parents sont présents au mariage.
-1 FAMS @F83@
+1 FAMS @F85@
+1 SOUR @S95@
+2 PAGE Filiation
+2 NOTE Qualité A, certitude 5/5. Deux actes concordent ; les parents sont présents au mariage.
+2 QUAY 3
 1 SOUR @S94@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Deux actes concordent ; les parents sont présents au mariage.
 2 QUAY 3
-1 SOUR @S93@
-2 PAGE Filiation
-2 NOTE Qualité A, certitude 5/5. Deux actes concordent ; les parents sont présents au mariage.
-2 QUAY 3
-0 @I321@ INDI
+0 @I348@ INDI
 1 NAME Laure Euphrasie Marie /Guilmin/
 2 GIVN Laure Euphrasie Marie
 2 SURN Guilmin
@@ -6943,23 +7466,23 @@
 1 BIRT
 2 DATE 6 JAN 1873
 2 PLAC Monceau-sur-Sambre, Belgique
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 DEAT
 2 DATE 1951
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F91@
+1 FAMC @F93@
 2 PEDI birth
 2 NOTE Filiation (Théodore François Guilmin et Élise Marie Legrand). Qualité A, certitude 5/5. Parents vivants, qui reçoivent un acte respectueux.
-1 FAMS @F83@
-1 SOUR @S93@
+1 FAMS @F85@
+1 SOUR @S94@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Parents vivants, qui reçoivent un acte respectueux.
 2 QUAY 3
-0 @I322@ INDI
+0 @I349@ INDI
 1 NAME Henri Frédéric /Delacharlerie/
 2 GIVN Henri Frédéric
 2 SURN Delacharlerie
@@ -6967,28 +7490,28 @@
 1 BIRT
 2 DATE 11 JAN 1837
 2 PLAC Waulsort, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage ; l'arbre dit Anseremme.
 3 QUAY 2
 1 OCCU commis-voyageur (1861), marchand brasseur (1868), journalier (1897)
+2 SOUR @S95@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
 2 SOUR @S94@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-2 SOUR @S93@
-3 NOTE Qualité A, certitude 5/5.
-3 QUAY 3
-1 FAMC @F89@
+1 FAMC @F91@
 2 PEDI birth
 2 NOTE Filiation (Henri Joseph Delacharlerie et Henriette Joseph Coupienne). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F84@
+1 FAMS @F86@
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
-1 SOUR @S94@
+1 SOUR @S95@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I323@ INDI
+0 @I350@ INDI
 1 NAME Fanny Félicie /Lambert/
 2 GIVN Fanny Félicie
 2 SURN Lambert
@@ -6996,46 +7519,46 @@
 1 BIRT
 2 DATE 4 AUG 1835
 2 PLAC Anseremme, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F146@
+1 FAMC @F160@
 2 PEDI birth
 2 NOTE Filiation (Louis Antoine Lambert et Marie Catherine Devigne). Qualité A, certitude 5/5. Le père déclare la naissance ; le mariage concorde.
-1 FAMS @F84@
+1 FAMS @F86@
 1 NOTE Contradiction. Dates corrigées par un acte lu (arbre fgssoc) : mariage Gheur × Demarche : 9.12.1818, pas 9.1 / mariage Legrand × Mouchart : 28.12.1842, pas le 18 / mariage François × Fay : 28.2.1846
 2 CONC , pas le 2 / naissance de Catherine Lanoix : 10.1.1825, pas le 11 / naissance de Fanny Lambert : 4.8.1835, pas le 14 / mort d'Henri Joseph Delacharlerie : 27.8.1904, pas le 25.7. Retenu : Les actes.
 1 NOTE Contradiction. Mort de Marie Catherine Devigne : 10.10.1834 : mariage de sa fille Fanny, née en 1835 / 1844 : arbre fgssoc. Retenu : 1844, à 2/5 : 1834 est impossible.
-1 SOUR @S94@
+1 SOUR @S95@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Le père déclare la naissance ; le mariage concorde.
 2 QUAY 3
-0 @I324@ INDI
+0 @I351@ INDI
 1 NAME Louis /Delacharlerie/
 2 GIVN Louis
 2 SURN Delacharlerie
 1 SEX M
 1 BIRT
 2 DATE 1862
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité D, certitude 3/5.
 3 QUAY 2
 1 DEAT
 2 DATE 1919
 2 PLAC Kazan, Russie
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité D, certitude 3/5. Même lieu dans deux arbres, mais deux dates.
 3 QUAY 2
-1 FAMC @F84@
+1 FAMC @F86@
 2 PEDI birth
 2 NOTE Filiation (Henri Frédéric Delacharlerie et Fanny Félicie Lambert). Qualité D, certitude 3/5. Deux arbres en ligne et le faire-part de 1933 ; acte non lu.
-1 FAMS @F85@
+1 FAMS @F87@
 1 NOTE Contradiction. Mort de Louis Delacharlerie à Kazan : 23.7.1919 : arbre fgssoc / 27.3.1919 : arbre monrezo.be. Retenu : « 1919 », sans le jour.
-1 SOUR @S97@
+1 SOUR @S98@
 2 PAGE Filiation
 2 NOTE Qualité D, certitude 3/5. Deux arbres en ligne et le faire-part de 1933 ; acte non lu.
 2 QUAY 2
-0 @I325@ INDI
+0 @I352@ INDI
 1 NAME Pauline /Golière/
 2 GIVN Pauline
 2 SURN Golière
@@ -7043,105 +7566,105 @@
 1 BIRT
 2 DATE 29 APR 1860
 2 PLAC Vaucelles, Belgique
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité B, certitude 4/5. Faire-part de 1933.
 3 QUAY 2
 1 DEAT
 2 DATE 21 AUG 1933
 2 PLAC Marcinelle, Belgique
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité B, certitude 4/5. Faire-part de 1933.
 3 QUAY 2
-1 FAMS @F85@
-0 @I326@ INDI
+1 FAMS @F87@
+0 @I353@ INDI
 1 NAME Fernand /Delacharlerie/
 2 GIVN Fernand
 2 SURN Delacharlerie
 1 SEX M
 1 BIRT
 2 DATE ABT 1867
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 3/5. 30 ans en 1897.
 3 QUAY 2
 1 OCCU professeur d'armes au 2e chasseurs à pied
 2 DATE 1897
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F84@
+1 FAMC @F86@
 2 PEDI birth
 2 NOTE Filiation (Henri Frédéric Delacharlerie et Fanny Félicie Lambert). Qualité A, certitude 4/5. Témoin en 1897 ; parenté non écrite, noms et âges concordent.
-1 SOUR @S93@
+1 SOUR @S94@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Témoin en 1897 ; parenté non écrite, noms et âges concordent.
 2 QUAY 2
-0 @I327@ INDI
+0 @I354@ INDI
 1 NAME Élise /Delacharlerie/
 2 GIVN Élise
 2 SURN Delacharlerie
 1 SEX F
 1 BIRT
 2 DATE 1870
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité D, certitude 3/5.
 3 QUAY 2
-1 FAMC @F84@
+1 FAMC @F86@
 2 PEDI birth
 2 NOTE Filiation (Henri Frédéric Delacharlerie et Fanny Félicie Lambert). Qualité D, certitude 3/5. Arbres en ligne et faire-part de 1933 ; acte non lu.
-1 FAMS @F86@
-1 SOUR @S97@
+1 FAMS @F88@
+1 SOUR @S98@
 2 PAGE Filiation
 2 NOTE Qualité D, certitude 3/5. Arbres en ligne et faire-part de 1933 ; acte non lu.
 2 QUAY 2
-0 @I328@ INDI
+0 @I355@ INDI
 1 NAME Fernand /Gouzou/
 2 GIVN Fernand
 2 SURN Gouzou
 1 SEX M
 1 BIRT
 2 DATE ABT 1870
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 3/5. 27 ans en 1897.
 3 QUAY 2
 1 OCCU employé
 2 DATE 1897
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F86@
-0 @I329@ INDI
+1 FAMS @F88@
+0 @I356@ INDI
 1 NAME Frédéric /Delacharlerie/
 2 GIVN Frédéric
 2 SURN Delacharlerie
 1 SEX M
 1 BIRT
 2 DATE 1872
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité D, certitude 3/5. 25 ans en 1897.
 3 QUAY 2
 1 OCCU employé
 2 DATE 1897
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F84@
+1 FAMC @F86@
 2 PEDI birth
 2 NOTE Filiation (Henri Frédéric Delacharlerie et Fanny Félicie Lambert). Qualité A, certitude 4/5. Témoin en 1897 ; parenté non écrite, noms et âges concordent.
-1 FAMS @F87@
-1 SOUR @S93@
+1 FAMS @F89@
+1 SOUR @S94@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Témoin en 1897 ; parenté non écrite, noms et âges concordent.
 2 QUAY 2
-1 SOUR @S97@
+1 SOUR @S98@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Témoin en 1897 ; parenté non écrite, noms et âges concordent.
 2 QUAY 2
-0 @I330@ INDI
+0 @I357@ INDI
 1 NAME /Barbieux/
 2 SURN Barbieux
 1 SEX F
-1 FAMS @F87@
-0 @I331@ INDI
+1 FAMS @F89@
+0 @I358@ INDI
 1 NAME Georges Alphonse Louis Joseph /Delacharlerie/
 2 GIVN Georges Alphonse Louis Joseph
 2 SURN Delacharlerie
@@ -7149,27 +7672,27 @@
 1 BIRT
 2 DATE 20 APR 1875
 2 PLAC Anseremme, Belgique
-2 SOUR @S96@
+2 SOUR @S97@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F84@
+1 FAMC @F86@
 2 PEDI birth
 2 NOTE Filiation (Henri Frédéric Delacharlerie et Fanny Félicie Lambert). Qualité A, certitude 5/5. Naissance déclarée par le père.
-1 FAMS @F88@
-1 SOUR @S96@
+1 FAMS @F90@
+1 SOUR @S97@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Naissance déclarée par le père.
 2 QUAY 3
-0 @I332@ INDI
+0 @I359@ INDI
 1 NAME Marie /Bondarenko/
 2 GIVN Marie
 2 SURN Bondarenko
 1 NAME Marie /Bendarenko/
 2 TYPE aka
 1 SEX F
-1 FAMS @F88@
+1 FAMS @F90@
 1 NOTE Elle a peut-être connu Georges dans l'Empire russe, avant 1919. Qualité D, certitude 2/5.
-0 @I333@ INDI
+0 @I360@ INDI
 1 NAME Henri Joseph /Delacharlerie/
 2 GIVN Henri Joseph
 2 SURN Delacharlerie
@@ -7177,35 +7700,35 @@
 1 BIRT
 2 DATE 26 JUN 1806
 2 PLAC Waulsort, Belgique
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU agriculteur, puis propriétaire
 2 PLAC Waulsort, Belgique
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 27 AUG 1904
 2 PLAC Waulsort, Belgique
 2 NOTE à 98 ans
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5. Acte direct ; deux arbres disent le 25 juillet.
 3 QUAY 3
-1 FAMC @F90@
+1 FAMC @F92@
 2 PEDI birth
 2 NOTE Filiation (Augustin Delacharlerie et Catherine Pirlot). Qualité A, certitude 5/5. Mère présente au mariage ; le décès concorde.
-1 FAMS @F89@
+1 FAMS @F91@
 1 NOTE Contradiction. Dates corrigées par un acte lu (arbre fgssoc) : mariage Gheur × Demarche : 9.12.1818, pas 9.1 / mariage Legrand × Mouchart : 28.12.1842, pas le 18 / mariage François × Fay : 28.2.1846
 2 CONC , pas le 2 / naissance de Catherine Lanoix : 10.1.1825, pas le 11 / naissance de Fanny Lambert : 4.8.1835, pas le 14 / mort d'Henri Joseph Delacharlerie : 27.8.1904, pas le 25.7. Retenu : Les actes.
-1 SOUR @S95@
+1 SOUR @S96@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage ; le décès concorde.
 2 QUAY 3
-0 @I334@ INDI
+0 @I361@ INDI
 1 NAME Henriette Joseph /Coupienne/
 2 GIVN Henriette Joseph
 2 SURN Coupienne
@@ -7215,25 +7738,25 @@
 1 BIRT
 2 DATE 25 JUL 1807
 2 PLAC Hastière-Lavaux, Belgique
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 DEAT
 2 DATE 30 MAR 1885
 2 PLAC Waulsort, Belgique
 2 NOTE Moniat
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F147@
+1 FAMC @F161@
 2 PEDI birth
 2 NOTE Filiation (Toussaint Coupienne et Antoinette Guilmin). Qualité A, certitude 5/5. Présents au mariage.
-1 FAMS @F89@
-1 SOUR @S95@
+1 FAMS @F91@
+1 SOUR @S96@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Présents au mariage.
 2 QUAY 3
-0 @I335@ INDI
+0 @I362@ INDI
 1 NAME Anne Euphrasie /Delacharlerie/
 2 GIVN Anne Euphrasie
 2 SURN Delacharlerie
@@ -7242,17 +7765,17 @@
 2 DATE 9 OCT 1833
 2 PLAC Waulsort, Belgique
 2 NOTE Moniat
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité B, certitude 4/5. Acte du 10, née la veille.
 3 QUAY 2
-1 FAMC @F89@
+1 FAMC @F91@
 2 PEDI birth
 2 NOTE Filiation (Henri Joseph Delacharlerie et Henriette Joseph Coupienne). Qualité B, certitude 4/5. Extrait officiel de 1856.
-1 SOUR @S95@
+1 SOUR @S96@
 2 PAGE Filiation
 2 NOTE Qualité B, certitude 4/5. Extrait officiel de 1856.
 2 QUAY 2
-0 @I336@ INDI
+0 @I363@ INDI
 1 NAME Augustin /Delacharlerie/
 2 GIVN Augustin
 2 SURN Delacharlerie
@@ -7260,78 +7783,78 @@
 1 BIRT
 2 DATE ABT 1765
 2 PLAC Waulsort, Belgique
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité B, certitude 3/5. 64 ans en janvier 1829.
 3 QUAY 2
 1 OCCU cultivateur
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité B, certitude 4/5.
 3 QUAY 2
 1 DEAT
 2 DATE 21 JAN 1829
 2 PLAC Waulsort, Belgique
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité B, certitude 4/5. Le mariage de 1832 dit le 25 ; l'acte du 22 l'exclut.
 3 QUAY 2
-1 FAMC @F148@
+1 FAMC @F162@
 2 PEDI birth
 2 NOTE Filiation (Pierre Delacharlerie et Magdelaine Joseph Delobbe). Qualité B, certitude 4/5. Extrait officiel de son décès ; les arbres concordent.
-1 FAMS @F90@
+1 FAMS @F92@
 1 NOTE Contradiction. Mort d'Augustin Delacharlerie : 21.1.1829 : extrait de son acte du 22 / 25.1.1829 : mariage de son fils, et arbre monrezo.be. Retenu : Le 21.
-1 SOUR @S95@
+1 SOUR @S96@
 2 PAGE Filiation
 2 NOTE Qualité B, certitude 4/5. Extrait officiel de son décès ; les arbres concordent.
 2 QUAY 2
-0 @I337@ INDI
+0 @I364@ INDI
 1 NAME Catherine /Pirlot/
 2 GIVN Catherine
 2 SURN Pirlot
 1 SEX F
-1 FAMS @F90@
-0 @I338@ INDI
+1 FAMS @F92@
+0 @I365@ INDI
 1 NAME Toussaint /Coupienne/
 2 GIVN Toussaint
 2 SURN Coupienne
 1 SEX M
 1 OCCU cabaretier
 2 DATE 1832
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE BEF 30 MAR 1885
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F147@
-0 @I339@ INDI
+1 FAMS @F161@
+0 @I366@ INDI
 1 NAME Antoinette /Guilmin/
 2 GIVN Antoinette
 2 SURN Guilmin
 1 SEX F
 1 OCCU cabaretière
 2 DATE 1832
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE BEF 30 MAR 1885
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F147@
-0 @I340@ INDI
+1 FAMS @F161@
+0 @I367@ INDI
 1 NAME Pierre /Delacharlerie/
 2 GIVN Pierre
 2 SURN Delacharlerie
 1 SEX M
 1 DEAT
 2 DATE BEF 22 JAN 1829
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité B, certitude 4/5.
 3 QUAY 2
-1 FAMS @F148@
-0 @I341@ INDI
+1 FAMS @F162@
+0 @I368@ INDI
 1 NAME Magdelaine Joseph /Delobbe/
 2 GIVN Magdelaine Joseph
 2 SURN Delobbe
@@ -7342,11 +7865,11 @@
 1 SEX F
 1 DEAT
 2 DATE BEF 22 JAN 1829
-2 SOUR @S95@
+2 SOUR @S96@
 3 NOTE Qualité B, certitude 4/5.
 3 QUAY 2
-1 FAMS @F148@
-0 @I342@ INDI
+1 FAMS @F162@
+0 @I369@ INDI
 1 NAME Louis Antoine /Lambert/
 2 GIVN Louis Antoine
 2 SURN Lambert
@@ -7354,126 +7877,126 @@
 1 BIRT
 2 DATE ABT 1782
 2 PLAC Anseremme, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 3/5. 89 ans en 1871.
 3 QUAY 2
 1 OCCU brasseur, bourgmestre d'Anseremme
 2 PLAC Anseremme, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 18 SEP 1871
 2 PLAC Anseremme, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F149@
+1 FAMC @F163@
 2 PEDI birth
 2 NOTE Filiation (François Lambert et Marie Josephe Parent). Qualité A, certitude 4/5. Parents morts, déclarés 89 ans après sa naissance.
-1 FAMS @F146@
-1 SOUR @S94@
+1 FAMS @F160@
+1 SOUR @S95@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Parents morts, déclarés 89 ans après sa naissance.
 2 QUAY 2
-0 @I343@ INDI
+0 @I370@ INDI
 1 NAME Marie Catherine /Devigne/
 2 GIVN Marie Catherine
 2 SURN Devigne
 1 SEX F
 1 DEAT
 2 DATE 1844
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5. L'acte de 1861 dit « 1834 », ce qui est impossible.
 3 QUAY 1
-1 FAMS @F146@
+1 FAMS @F160@
 1 NOTE Contradiction. Mort de Marie Catherine Devigne : 10.10.1834 : mariage de sa fille Fanny, née en 1835 / 1844 : arbre fgssoc. Retenu : 1844, à 2/5 : 1834 est impossible.
-0 @I344@ INDI
+0 @I371@ INDI
 1 NAME Édouard /Lambert/
 2 GIVN Édouard
 2 SURN Lambert
 1 SEX M
 1 BIRT
 2 DATE ABT 1817
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 3/5. 44 ans en 1861.
 3 QUAY 2
 1 OCCU avocat
 2 DATE 1861
 2 PLAC Dinant, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F146@
+1 FAMC @F160@
 2 PEDI birth
 2 NOTE Filiation (Louis Antoine Lambert et Marie Catherine Devigne). Qualité A, certitude 4/5. Dit frère de la mariée en 1861.
-1 SOUR @S94@
+1 SOUR @S95@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère de la mariée en 1861.
 2 QUAY 2
-0 @I345@ INDI
+0 @I372@ INDI
 1 NAME Jules /Lambert/
 2 GIVN Jules
 2 SURN Lambert
 1 SEX M
 1 BIRT
 2 DATE ABT 1819
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 3/5. 42 ans en 1861.
 3 QUAY 2
 1 OCCU marchand brasseur
 2 DATE 1861
 2 PLAC Anseremme, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F146@
+1 FAMC @F160@
 2 PEDI birth
 2 NOTE Filiation (Louis Antoine Lambert et Marie Catherine Devigne). Qualité A, certitude 4/5. Dit frère de la mariée en 1861.
-1 SOUR @S94@
+1 SOUR @S95@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère de la mariée en 1861.
 2 QUAY 2
-0 @I346@ INDI
+0 @I373@ INDI
 1 NAME Auguste /Lambert/
 2 GIVN Auguste
 2 SURN Lambert
 1 SEX M
 1 BIRT
 2 DATE ABT 1826
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 3/5. 35 ans en 1861.
 3 QUAY 2
 1 OCCU commissionnaire
 2 DATE 1861
 2 PLAC Dinant, Belgique
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMC @F146@
+1 FAMC @F160@
 2 PEDI birth
 2 NOTE Filiation (Louis Antoine Lambert et Marie Catherine Devigne). Qualité A, certitude 4/5. Dit frère de la mariée en 1861.
-1 SOUR @S94@
+1 SOUR @S95@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Dit frère de la mariée en 1861.
 2 QUAY 2
-0 @I347@ INDI
+0 @I374@ INDI
 1 NAME François /Lambert/
 2 GIVN François
 2 SURN Lambert
 1 SEX M
 1 OCCU cultivateur
-2 SOUR @S94@
+2 SOUR @S95@
 3 NOTE Qualité A, certitude 4/5.
 3 QUAY 2
-1 FAMS @F149@
-0 @I348@ INDI
+1 FAMS @F163@
+0 @I375@ INDI
 1 NAME Marie Josephe /Parent/
 2 GIVN Marie Josephe
 2 SURN Parent
 1 SEX F
-1 FAMS @F149@
-0 @I349@ INDI
+1 FAMS @F163@
+0 @I376@ INDI
 1 NAME Théodore François /Guilmin/
 2 GIVN Théodore François
 2 SURN Guilmin
@@ -7481,31 +8004,31 @@
 1 BIRT
 2 DATE 19 DEC 1840
 2 PLAC Court-Saint-Étienne, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU serrurier (1871), négociant (1897)
 2 PLAC Monceau-sur-Sambre, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-2 SOUR @S93@
+2 SOUR @S94@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1908
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F92@
+1 FAMC @F94@
 2 PEDI birth
 2 NOTE Filiation (François Joseph Guilmin et Marie Joseph Delsart). Qualité A, certitude 5/5. Mère présente au mariage.
-1 FAMS @F91@
-1 SOUR @S98@
+1 FAMS @F93@
+1 SOUR @S99@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
 2 QUAY 3
-0 @I350@ INDI
+0 @I377@ INDI
 1 NAME Élise Marie /Legrand/
 2 GIVN Élise Marie
 2 SURN Legrand
@@ -7513,34 +8036,34 @@
 1 BIRT
 2 DATE 16 FEB 1843
 2 PLAC Monceau-sur-Sambre, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 DEAT
 2 DATE 1918
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F93@
+1 FAMC @F95@
 2 PEDI birth
 2 NOTE Filiation (Adolphe Joseph Legrand et Rosalie Victoire Mouchart). Qualité A, certitude 5/5. Le père, vivant, reçoit l'acte respectueux.
-1 FAMS @F91@
-1 SOUR @S98@
+1 FAMS @F93@
+1 SOUR @S99@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Le père, vivant, reçoit l'acte respectueux.
 2 QUAY 3
-0 @I351@ INDI
+0 @I378@ INDI
 1 NAME François Joseph /Guilmin/
 2 GIVN François Joseph
 2 SURN Guilmin
 1 SEX M
 1 DEAT
 2 DATE BEF 29 NOV 1871
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F92@
-0 @I352@ INDI
+1 FAMS @F94@
+0 @I379@ INDI
 1 NAME Marie Joseph /Delsart/
 2 GIVN Marie Joseph
 2 SURN Delsart
@@ -7548,11 +8071,11 @@
 1 RESI
 2 DATE 1871
 2 PLAC Court-Saint-Étienne, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F92@
-0 @I353@ INDI
+1 FAMS @F94@
+0 @I380@ INDI
 1 NAME Adolphe Joseph /Legrand/
 2 GIVN Adolphe Joseph
 2 SURN Legrand
@@ -7560,30 +8083,30 @@
 1 BIRT
 2 DATE 17 MAY 1812
 2 PLAC Marchienne-au-Pont, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage.
 3 QUAY 2
 1 OCCU cultivateur (1842), meunier (1871)
 2 PLAC Monceau-sur-Sambre, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1879
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F150@
+1 FAMC @F164@
 2 PEDI birth
 2 NOTE Filiation (Dieudonné Joseph Legrand et Marie Françoise Jaume). Qualité A, certitude 5/5. Mère présente au mariage.
-1 FAMS @F93@
+1 FAMS @F95@
 1 NOTE Contradiction. Dates corrigées par un acte lu (arbre fgssoc) : mariage Gheur × Demarche : 9.12.1818, pas 9.1 / mariage Legrand × Mouchart : 28.12.1842, pas le 18 / mariage François × Fay : 28.2.1846
 2 CONC , pas le 2 / naissance de Catherine Lanoix : 10.1.1825, pas le 11 / naissance de Fanny Lambert : 4.8.1835, pas le 14 / mort d'Henri Joseph Delacharlerie : 27.8.1904, pas le 25.7. Retenu : Les actes.
-1 SOUR @S98@
+1 SOUR @S99@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 5/5. Mère présente au mariage.
 2 QUAY 3
-0 @I354@ INDI
+0 @I381@ INDI
 1 NAME Rosalie Victoire /Mouchart/
 2 GIVN Rosalie Victoire
 2 SURN Mouchart
@@ -7591,74 +8114,74 @@
 1 BIRT
 2 DATE 7 MAR 1813
 2 PLAC Marchienne-au-Pont, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 4/5. Citée au mariage ; l'arbre dit Monceau.
 3 QUAY 2
 1 OCCU fermière
 2 DATE 1842
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 1 DEAT
 2 DATE 1851
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5.
 3 QUAY 1
-1 FAMC @F151@
+1 FAMC @F165@
 2 PEDI birth
 2 NOTE Filiation (Emmanuel Joseph Mouchart et Françoise Joseph André). Qualité A, certitude 4/5. Les deux parents sont morts au mariage.
-1 FAMS @F93@
+1 FAMS @F95@
 1 NOTE Contradiction. Dates encore ouvertes entre fgssoc et un acte de seconde main : Jean Laurent Joseph Gheur : 20 ou 21.4.1793 / Catherine Demarche : 23.10.1793 à Melen, ou 25-26.7.1794 à Tignée / Camill
 2 CONC e Gueur père : 6 ou 7.3.1859 / Henri Frédéric Delacharlerie : né à Anseremme ou à Waulsort / Rosalie Mouchart : née à Monceau ou à Marchienne-au-Pont / François Rougier : 4.7.1810 ou vers le 4.6.181
 2 CONC 0 / Jean Dufray : mort le 1er ou le 2.12.1821 / Nicolas Faÿ : mort le 8 ou le 9.1.1824. Retenu : La version de l'acte, avec un score de 3/5 ou de 4/5. Aucune n'est tranchée.
-1 SOUR @S98@
+1 SOUR @S99@
 2 PAGE Filiation
 2 NOTE Qualité A, certitude 4/5. Les deux parents sont morts au mariage.
 2 QUAY 2
-0 @I355@ INDI
+0 @I382@ INDI
 1 NAME Dieudonné Joseph /Legrand/
 2 GIVN Dieudonné Joseph
 2 SURN Legrand
 1 SEX M
 1 DEAT
 2 DATE BEF 28 DEC 1842
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F150@
-0 @I356@ INDI
+1 FAMS @F164@
+0 @I383@ INDI
 1 NAME Marie Françoise /Jaume/
 2 GIVN Marie Françoise
 2 SURN Jaume
 1 SEX F
 1 OCCU propriétaire
 2 DATE 1842
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F150@
-0 @I357@ INDI
+1 FAMS @F164@
+0 @I384@ INDI
 1 NAME Emmanuel Joseph /Mouchart/
 2 GIVN Emmanuel Joseph
 2 SURN Mouchart
 1 SEX M
 1 DEAT
 2 DATE BEF 28 DEC 1842
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F151@
-0 @I358@ INDI
+1 FAMS @F165@
+0 @I385@ INDI
 1 NAME Françoise Joseph /André/
 2 GIVN Françoise Joseph
 2 SURN André
 1 SEX F
 1 DEAT
 2 DATE BEF 28 DEC 1842
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-1 FAMS @F151@
+1 FAMS @F165@
 0 @F1@ FAM
 1 HUSB @I4@
 1 WIFE @I171@
@@ -8235,10 +8758,12 @@
 0 @F55@ FAM
 1 HUSB @I196@
 1 WIFE @I198@
-1 NOTE Union sans date connue. Qualité A, certitude 5/5. Dit au mariage de 1823 et au décès de 1861.
-1 SOUR @S76@
-2 NOTE Qualité A, certitude 5/5. Dit au mariage de 1823 et au décès de 1861.
-2 QUAY 3
+1 MARR
+2 DATE 12 APR 1820
+2 PLAC Verviers, Belgique
+2 SOUR @S76@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
 0 @F56@ FAM
 1 HUSB @I196@
 1 WIFE @I197@
@@ -8261,12 +8786,12 @@
 3 NOTE Qualité C, certitude 3/5. Index seul.
 3 QUAY 2
 0 @F58@ FAM
-1 HUSB @I208@
-1 WIFE @I209@
-1 CHIL @I210@
+1 HUSB @I217@
+1 WIFE @I218@
+1 CHIL @I219@
 1 CHIL @I183@
-1 CHIL @I211@
-1 CHIL @I212@
+1 CHIL @I220@
+1 CHIL @I221@
 1 MARR
 2 DATE 14 AUG 1819
 2 PLAC Thimister, Belgique
@@ -8274,592 +8799,655 @@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F59@ FAM
-1 HUSB @I217@
-1 WIFE @I218@
-1 CHIL @I219@
-1 CHIL @I220@
-1 CHIL @I221@
-1 CHIL @I222@
+1 HUSB @I232@
+1 WIFE @I233@
+1 CHIL @I234@
+1 CHIL @I235@
+1 CHIL @I236@
+1 CHIL @I237@
 1 CHIL @I184@
-1 CHIL @I224@
-1 CHIL @I223@
+1 CHIL @I239@
+1 CHIL @I238@
 1 MARR
 2 DATE 31 MAY 1815
 2 PLAC Verviers, Belgique
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F60@ FAM
-1 HUSB @I225@
-1 WIFE @I227@
+1 HUSB @I240@
+1 WIFE @I244@
 1 MARR
 2 DATE BEF 4 MAY 1836
-2 SOUR @S78@
+2 SOUR @S79@
 3 NOTE Qualité A, certitude 4/5. Il est dit veuf d'elle à son décès.
 3 QUAY 2
 0 @F61@ FAM
-1 HUSB @I232@
-1 WIFE @I297@
+1 HUSB @I213@
+1 WIFE @I212@
+1 NOTE Union sans date connue. Qualité A, certitude 5/5. Dit au décès de 1815.
+1 SOUR @S78@
+2 NOTE Qualité A, certitude 5/5. Dit au décès de 1815.
+2 QUAY 3
+0 @F62@ FAM
+1 HUSB @I222@
+1 WIFE @I224@
+1 NOTE Union sans date connue. Qualité A, certitude 5/5. Dit au décès de 1826, déclaré par son fils.
+1 SOUR @S78@
+2 NOTE Qualité A, certitude 5/5. Dit au décès de 1826, déclaré par son fils.
+2 QUAY 3
+0 @F63@ FAM
+1 HUSB @I259@
+1 WIFE @I324@
 1 CHIL @I3@
 1 MARR
 2 DATE 1947
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5. Acte trop récent pour être en ligne.
 3 QUAY 1
-0 @F62@ FAM
-1 HUSB @I233@
-1 WIFE @I234@
-1 CHIL @I232@
+0 @F64@ FAM
+1 HUSB @I260@
+1 WIFE @I261@
+1 CHIL @I259@
 1 MARR
 2 DATE 27 AUG 1918
 2 PLAC Bordeaux, France
-2 SOUR @S80@
-3 NOTE Qualité A, certitude 5/5.
-3 QUAY 3
-0 @F63@ FAM
-1 HUSB @I235@
-1 WIFE @I236@
-1 CHIL @I237@
-1 CHIL @I238@
-1 CHIL @I233@
-1 MARR
-2 DATE 24 NOV 1883
-2 PLAC Ransart, Belgique
 2 SOUR @S81@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-0 @F64@ FAM
-1 HUSB @I239@
-1 WIFE @I241@
+0 @F65@ FAM
+1 HUSB @I262@
+1 WIFE @I263@
+1 CHIL @I264@
+1 CHIL @I265@
+1 CHIL @I260@
+1 MARR
+2 DATE 24 NOV 1883
+2 PLAC Ransart, Belgique
+2 SOUR @S82@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+0 @F66@ FAM
+1 HUSB @I266@
+1 WIFE @I268@
 1 NOTE Union sans date connue. Qualité A, certitude 4/5. Déclaré par un neveu ; mariage de 1852 non lu.
-1 SOUR @S83@
+1 SOUR @S84@
 2 NOTE Qualité A, certitude 4/5. Déclaré par un neveu ; mariage de 1852 non lu.
 2 QUAY 2
-0 @F65@ FAM
-1 HUSB @I239@
-1 WIFE @I240@
-1 CHIL @I235@
+0 @F67@ FAM
+1 HUSB @I266@
+1 WIFE @I267@
+1 CHIL @I262@
 1 MARR
 2 DATE 1857
 2 PLAC Châtelineau, Belgique
-2 SOUR @S79@
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5. Couple prouvé, date de l'arbre seulement.
 3 QUAY 1
-0 @F66@ FAM
-1 HUSB @I242@
-1 WIFE @I243@
-1 CHIL @I239@
+0 @F68@ FAM
+1 HUSB @I269@
+1 WIFE @I270@
+1 CHIL @I266@
 1 MARR
 2 DATE 9 DEC 1818
 2 PLAC Verviers, Belgique
-2 SOUR @S84@
+2 SOUR @S85@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-0 @F67@ FAM
-1 HUSB @I249@
-1 WIFE @I251@
+0 @F69@ FAM
+1 HUSB @I276@
+1 WIFE @I278@
 1 NOTE Union sans date connue. Qualité A, certitude 5/5. Dit au mariage de 1855.
-1 SOUR @S85@
+1 SOUR @S86@
 2 NOTE Qualité A, certitude 5/5. Dit au mariage de 1855.
 2 QUAY 3
-0 @F68@ FAM
-1 HUSB @I249@
-1 WIFE @I252@
+0 @F70@ FAM
+1 HUSB @I276@
+1 WIFE @I279@
 1 NOTE Union sans date connue. Qualité A, certitude 5/5. Dit au mariage de 1855 ; d'où la dispense royale.
-1 SOUR @S85@
+1 SOUR @S86@
 2 NOTE Qualité A, certitude 5/5. Dit au mariage de 1855 ; d'où la dispense royale.
 2 QUAY 3
-0 @F69@ FAM
-1 HUSB @I249@
-1 WIFE @I250@
-1 CHIL @I236@
+0 @F71@ FAM
+1 HUSB @I276@
+1 WIFE @I277@
+1 CHIL @I263@
 1 MARR
 2 DATE 12 SEP 1855
 2 PLAC Ransart, Belgique
-2 SOUR @S85@
-3 NOTE Qualité A, certitude 5/5.
-3 QUAY 3
-0 @F70@ FAM
-1 HUSB @I255@
-1 WIFE @I256@
-1 CHIL @I254@
-1 CHIL @I249@
-1 MARR
-2 DATE 14 NOV 1804
-2 PLAC Ransart, Belgique
-2 SOUR @S85@
-3 NOTE Qualité A, certitude 5/5.
-3 QUAY 3
-0 @F71@ FAM
-1 HUSB @I262@
-1 WIFE @I263@
-1 CHIL @I250@
-1 CHIL @I253@
-1 CHIL @I252@
-1 MARR
-2 DATE 20 JAN 1810
-2 PLAC Ransart, Belgique
-2 SOUR @S85@
+2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F72@ FAM
-1 HUSB @I268@
-1 WIFE @I269@
-1 CHIL @I234@
+1 HUSB @I282@
+1 WIFE @I283@
+1 CHIL @I281@
+1 CHIL @I276@
 1 MARR
-2 DATE BEF 13 AUG 1897
-2 SOUR @S80@
-3 NOTE Qualité A, certitude 4/5. Louise est dite « son épouse » en 1897 ; acte introuvable.
-3 QUAY 2
+2 DATE 14 NOV 1804
+2 PLAC Ransart, Belgique
+2 SOUR @S86@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
 0 @F73@ FAM
-1 HUSB @I270@
-1 WIFE @I271@
-1 CHIL @I268@
+1 HUSB @I289@
+1 WIFE @I290@
+1 CHIL @I277@
+1 CHIL @I280@
+1 CHIL @I279@
 1 MARR
-2 DATE 21 MAY 1868
-2 PLAC Vilhonneur (Charente), France
+2 DATE 20 JAN 1810
+2 PLAC Ransart, Belgique
 2 SOUR @S86@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F74@ FAM
-1 HUSB @I272@
-1 WIFE @I273@
-1 CHIL @I270@
+1 HUSB @I295@
+1 WIFE @I296@
+1 CHIL @I261@
 1 MARR
-2 DATE 17 OCT 1843
-2 PLAC La Rochefoucauld (Charente), France
+2 DATE BEF 13 AUG 1897
+2 SOUR @S81@
+3 NOTE Qualité A, certitude 4/5. Louise est dite « son épouse » en 1897 ; acte introuvable.
+3 QUAY 2
+0 @F75@ FAM
+1 HUSB @I297@
+1 WIFE @I298@
+1 CHIL @I295@
+1 MARR
+2 DATE 21 MAY 1868
+2 PLAC Vilhonneur (Charente), France
 2 SOUR @S87@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-0 @F75@ FAM
-1 HUSB @I278@
-1 WIFE @I279@
-1 CHIL @I271@
+0 @F76@ FAM
+1 HUSB @I299@
+1 WIFE @I300@
+1 CHIL @I297@
 1 MARR
-2 DATE 13 FEB 1833
-2 PLAC Vilhonneur (Charente), France
+2 DATE 17 OCT 1843
+2 PLAC La Rochefoucauld (Charente), France
 2 SOUR @S88@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
-0 @F76@ FAM
-1 HUSB @I285@
-1 WIFE @I286@
-1 CHIL @I269@
-1 CHIL @I287@
-1 MARR
-2 DATE 17 MAY 1864
-2 PLAC L'Houmeau-Pontouvre (Gond-Pontouvre, Charente), France
-2 SOUR @S89@
-3 NOTE Qualité A, certitude 5/5.
-3 QUAY 3
 0 @F77@ FAM
-1 HUSB @I288@
-1 WIFE @I289@
-1 CHIL @I285@
+1 HUSB @I305@
+1 WIFE @I306@
+1 CHIL @I298@
 1 MARR
-2 DATE 8 MAY 1837
-2 PLAC Rancogne (Charente), France
+2 DATE 13 FEB 1833
+2 PLAC Vilhonneur (Charente), France
 2 SOUR @S89@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F78@ FAM
-1 HUSB @I299@
-1 WIFE @I300@
-1 CHIL @I298@
+1 HUSB @I312@
+1 WIFE @I313@
+1 CHIL @I296@
+1 CHIL @I314@
 1 MARR
-2 DATE 23 MAY 1885
-2 PLAC Fontaine-l'Évêque, Belgique
+2 DATE 17 MAY 1864
+2 PLAC L'Houmeau-Pontouvre (Gond-Pontouvre, Charente), France
 2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F79@ FAM
-1 HUSB @I301@
-1 WIFE @I302@
-1 CHIL @I299@
+1 HUSB @I315@
+1 WIFE @I316@
+1 CHIL @I312@
 1 MARR
-2 DATE 28 FEB 1846
-2 PLAC Ermeton-sur-Biert, Belgique
-2 SOUR @S91@
+2 DATE 8 MAY 1837
+2 PLAC Rancogne (Charente), France
+2 SOUR @S90@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F80@ FAM
-1 HUSB @I304@
-1 WIFE @I305@
-1 CHIL @I303@
-1 CHIL @I301@
+1 HUSB @I326@
+1 WIFE @I327@
+1 CHIL @I325@
 1 MARR
-2 DATE 1805
-2 PLAC Denée, Belgique
-2 SOUR @S79@
-3 NOTE Qualité E, certitude 2/5. Couple prouvé, date de l'arbre seulement.
-3 QUAY 1
+2 DATE 23 MAY 1885
+2 PLAC Fontaine-l'Évêque, Belgique
+2 SOUR @S91@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
 0 @F81@ FAM
-1 HUSB @I306@
-1 WIFE @I307@
-1 CHIL @I302@
+1 HUSB @I328@
+1 WIFE @I329@
+1 CHIL @I326@
 1 MARR
-2 DATE 23 JAN 1803
+2 DATE 28 FEB 1846
 2 PLAC Ermeton-sur-Biert, Belgique
 2 SOUR @S92@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F82@ FAM
-1 HUSB @I312@
-1 WIFE @I313@
-1 CHIL @I300@
+1 HUSB @I331@
+1 WIFE @I332@
+1 CHIL @I330@
+1 CHIL @I328@
 1 MARR
-2 DATE 18 FEB 1863
-2 PLAC Fontaine-l'Évêque, Belgique
-2 SOUR @S90@
-3 NOTE Qualité A, certitude 5/5.
-3 QUAY 3
+2 DATE 1805
+2 PLAC Denée, Belgique
+2 SOUR @S80@
+3 NOTE Qualité E, certitude 2/5. Couple prouvé, date de l'arbre seulement.
+3 QUAY 1
 0 @F83@ FAM
-1 HUSB @I320@
-1 WIFE @I321@
-1 CHIL @I319@
+1 HUSB @I333@
+1 WIFE @I334@
+1 CHIL @I329@
 1 MARR
-2 DATE 5 JUN 1897
-2 PLAC Monceau-sur-Sambre, Belgique
+2 DATE 23 JAN 1803
+2 PLAC Ermeton-sur-Biert, Belgique
 2 SOUR @S93@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F84@ FAM
-1 HUSB @I322@
-1 WIFE @I323@
-1 CHIL @I324@
-1 CHIL @I326@
-1 CHIL @I320@
+1 HUSB @I339@
+1 WIFE @I340@
 1 CHIL @I327@
-1 CHIL @I329@
-1 CHIL @I331@
 1 MARR
-2 DATE 12 FEB 1861
-2 PLAC Anseremme, Belgique
-2 SOUR @S94@
+2 DATE 18 FEB 1863
+2 PLAC Fontaine-l'Évêque, Belgique
+2 SOUR @S91@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F85@ FAM
-1 HUSB @I324@
-1 WIFE @I325@
-1 NOTE Union sans date connue. Qualité B, certitude 4/5. Faire-part de 1933.
-1 SOUR @S97@
-2 NOTE Qualité B, certitude 4/5. Faire-part de 1933.
-2 QUAY 2
+1 HUSB @I347@
+1 WIFE @I348@
+1 CHIL @I346@
+1 MARR
+2 DATE 5 JUN 1897
+2 PLAC Monceau-sur-Sambre, Belgique
+2 SOUR @S94@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
 0 @F86@ FAM
-1 HUSB @I328@
-1 WIFE @I327@
+1 HUSB @I349@
+1 WIFE @I350@
+1 CHIL @I351@
+1 CHIL @I353@
+1 CHIL @I347@
+1 CHIL @I354@
+1 CHIL @I356@
+1 CHIL @I358@
+1 MARR
+2 DATE 12 FEB 1861
+2 PLAC Anseremme, Belgique
+2 SOUR @S95@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+0 @F87@ FAM
+1 HUSB @I351@
+1 WIFE @I352@
 1 NOTE Union sans date connue. Qualité B, certitude 4/5. Faire-part de 1933.
-1 SOUR @S97@
+1 SOUR @S98@
 2 NOTE Qualité B, certitude 4/5. Faire-part de 1933.
 2 QUAY 2
-0 @F87@ FAM
-1 HUSB @I329@
-1 WIFE @I330@
+0 @F88@ FAM
+1 HUSB @I355@
+1 WIFE @I354@
+1 NOTE Union sans date connue. Qualité B, certitude 4/5. Faire-part de 1933.
+1 SOUR @S98@
+2 NOTE Qualité B, certitude 4/5. Faire-part de 1933.
+2 QUAY 2
+0 @F89@ FAM
+1 HUSB @I356@
+1 WIFE @I357@
 1 MARR
 2 DATE BEF 24 AUG 1933
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité B, certitude 4/5. Faire-part de 1933.
 3 QUAY 2
-0 @F88@ FAM
-1 HUSB @I331@
-1 WIFE @I332@
+0 @F90@ FAM
+1 HUSB @I358@
+1 WIFE @I359@
 1 MARR
 2 DATE BEF 1920
-2 SOUR @S97@
+2 SOUR @S98@
 3 NOTE Qualité D, certitude 3/5. L'arbre fgssoc cite le couple d'après le faire-part de Louis, mort en 1919.
 3 QUAY 2
 1 MARR
 2 DATE BEF 24 AUG 1933
+2 SOUR @S98@
+3 NOTE Qualité B, certitude 4/5. Faire-part de 1933 et deux arbres ; acte de mariage non lu.
+3 QUAY 2
 2 SOUR @S97@
 3 NOTE Qualité B, certitude 4/5. Faire-part de 1933 et deux arbres ; acte de mariage non lu.
 3 QUAY 2
-2 SOUR @S96@
-3 NOTE Qualité B, certitude 4/5. Faire-part de 1933 et deux arbres ; acte de mariage non lu.
-3 QUAY 2
-0 @F89@ FAM
-1 HUSB @I333@
-1 WIFE @I334@
-1 CHIL @I335@
-1 CHIL @I322@
+0 @F91@ FAM
+1 HUSB @I360@
+1 WIFE @I361@
+1 CHIL @I362@
+1 CHIL @I349@
 1 MARR
 2 DATE 26 APR 1832
 2 PLAC Waulsort, Belgique
-2 SOUR @S95@
-3 NOTE Qualité A, certitude 5/5.
-3 QUAY 3
-0 @F90@ FAM
-1 HUSB @I336@
-1 WIFE @I337@
-1 CHIL @I333@
-1 MARR
-2 DATE 1797
-2 PLAC Waulsort, Belgique
-2 SOUR @S79@
-3 NOTE Qualité E, certitude 2/5. Couple prouvé, date de l'arbre seulement.
-3 QUAY 1
-0 @F91@ FAM
-1 HUSB @I349@
-1 WIFE @I350@
-1 CHIL @I321@
-1 MARR
-2 DATE 29 NOV 1871
-2 PLAC Monceau-sur-Sambre, Belgique
-2 SOUR @S98@
+2 SOUR @S96@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F92@ FAM
-1 HUSB @I351@
-1 WIFE @I352@
-1 CHIL @I349@
+1 HUSB @I363@
+1 WIFE @I364@
+1 CHIL @I360@
 1 MARR
-2 DATE 1837
-2 SOUR @S79@
+2 DATE 1797
+2 PLAC Waulsort, Belgique
+2 SOUR @S80@
 3 NOTE Qualité E, certitude 2/5. Couple prouvé, date de l'arbre seulement.
 3 QUAY 1
 0 @F93@ FAM
-1 HUSB @I353@
-1 WIFE @I354@
-1 CHIL @I350@
+1 HUSB @I376@
+1 WIFE @I377@
+1 CHIL @I348@
 1 MARR
-2 DATE 28 DEC 1842
+2 DATE 29 NOV 1871
 2 PLAC Monceau-sur-Sambre, Belgique
-2 SOUR @S98@
+2 SOUR @S99@
 3 NOTE Qualité A, certitude 5/5.
 3 QUAY 3
 0 @F94@ FAM
+1 HUSB @I378@
+1 WIFE @I379@
+1 CHIL @I376@
+1 MARR
+2 DATE 1837
+2 SOUR @S80@
+3 NOTE Qualité E, certitude 2/5. Couple prouvé, date de l'arbre seulement.
+3 QUAY 1
+0 @F95@ FAM
+1 HUSB @I380@
+1 WIFE @I381@
+1 CHIL @I377@
+1 MARR
+2 DATE 28 DEC 1842
+2 PLAC Monceau-sur-Sambre, Belgique
+2 SOUR @S99@
+3 NOTE Qualité A, certitude 5/5.
+3 QUAY 3
+0 @F96@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
 1 CHIL @I1@
-0 @F95@ FAM
+0 @F97@ FAM
 1 HUSB @I8@
 1 WIFE @I9@
 1 CHIL @I7@
-0 @F96@ FAM
+0 @F98@ FAM
 1 HUSB @I26@
 1 WIFE @I27@
 1 CHIL @I11@
-0 @F97@ FAM
+0 @F99@ FAM
 1 HUSB @I11@
 1 CHIL @I18@
 1 CHIL @I24@
-0 @F98@ FAM
+0 @F100@ FAM
 1 HUSB @I26@
 1 WIFE @I28@
 1 CHIL @I29@
-0 @F99@ FAM
+0 @F101@ FAM
 1 HUSB @I40@
 1 WIFE @I41@
 1 CHIL @I38@
-0 @F100@ FAM
+0 @F102@ FAM
 1 WIFE @I45@
 1 CHIL @I43@
-0 @F101@ FAM
+0 @F103@ FAM
 1 HUSB @I53@
 1 WIFE @I54@
 1 CHIL @I52@
-0 @F102@ FAM
+0 @F104@ FAM
 1 HUSB @I62@
 1 WIFE @I63@
 1 CHIL @I61@
-0 @F103@ FAM
+0 @F105@ FAM
 1 HUSB @I73@
 1 WIFE @I74@
 1 CHIL @I72@
-0 @F104@ FAM
+0 @F106@ FAM
 1 HUSB @I77@
 1 WIFE @I78@
 1 CHIL @I76@
-0 @F105@ FAM
+0 @F107@ FAM
 1 HUSB @I91@
 1 CHIL @I90@
-0 @F106@ FAM
+0 @F108@ FAM
 1 HUSB @I94@
 1 WIFE @I95@
 1 CHIL @I96@
 1 CHIL @I98@
 1 CHIL @I93@
-0 @F107@ FAM
+0 @F109@ FAM
 1 HUSB @I102@
 1 WIFE @I103@
 1 CHIL @I101@
-0 @F108@ FAM
+0 @F110@ FAM
 1 HUSB @I128@
 1 WIFE @I129@
 1 CHIL @I127@
-0 @F109@ FAM
+0 @F111@ FAM
 1 HUSB @I133@
 1 WIFE @I134@
 1 CHIL @I132@
-0 @F110@ FAM
+0 @F112@ FAM
 1 HUSB @I138@
 1 WIFE @I139@
 1 CHIL @I137@
-0 @F111@ FAM
+0 @F113@ FAM
 1 HUSB @I143@
 1 WIFE @I144@
 1 CHIL @I142@
-0 @F112@ FAM
+0 @F114@ FAM
 1 HUSB @I149@
 1 CHIL @I148@
-0 @F113@ FAM
+0 @F115@ FAM
 1 HUSB @I151@
 1 WIFE @I152@
 1 CHIL @I150@
-0 @F114@ FAM
+0 @F116@ FAM
 1 HUSB @I156@
 1 WIFE @I157@
 1 CHIL @I154@
-0 @F115@ FAM
+0 @F117@ FAM
 1 HUSB @I158@
 1 WIFE @I159@
 1 CHIL @I155@
-0 @F116@ FAM
+0 @F118@ FAM
 1 HUSB @I191@
 1 WIFE @I192@
 1 CHIL @I185@
-0 @F117@ FAM
+0 @F119@ FAM
 1 HUSB @I193@
 1 WIFE @I194@
 1 CHIL @I186@
-0 @F118@ FAM
+0 @F120@ FAM
 1 HUSB @I185@
 1 CHIL @I189@
-0 @F119@ FAM
+0 @F121@ FAM
 1 HUSB @I193@
 1 CHIL @I195@
-0 @F120@ FAM
-1 HUSB @I204@
-1 WIFE @I205@
-1 CHIL @I196@
-0 @F121@ FAM
-1 HUSB @I206@
-1 WIFE @I207@
-1 CHIL @I197@
 0 @F122@ FAM
+1 HUSB @I204@
+1 WIFE @I207@
+1 CHIL @I196@
+0 @F123@ FAM
+1 HUSB @I210@
+1 WIFE @I214@
+1 CHIL @I197@
+0 @F124@ FAM
 1 HUSB @I196@
 1 CHIL @I199@
-0 @F123@ FAM
-1 HUSB @I213@
-1 WIFE @I214@
-1 CHIL @I208@
-0 @F124@ FAM
+0 @F125@ FAM
+1 HUSB @I205@
+1 WIFE @I206@
+1 CHIL @I204@
+0 @F126@ FAM
+1 HUSB @I208@
+1 WIFE @I209@
+1 CHIL @I207@
+0 @F127@ FAM
+1 HUSB @I211@
+1 WIFE @I212@
+1 CHIL @I210@
+0 @F128@ FAM
 1 HUSB @I215@
 1 WIFE @I216@
-1 CHIL @I209@
-0 @F125@ FAM
-1 HUSB @I225@
-1 WIFE @I226@
+1 CHIL @I214@
+0 @F129@ FAM
+1 HUSB @I222@
+1 WIFE @I225@
 1 CHIL @I217@
-0 @F126@ FAM
-1 HUSB @I230@
+0 @F130@ FAM
+1 HUSB @I228@
 1 WIFE @I231@
 1 CHIL @I218@
-0 @F127@ FAM
-1 HUSB @I228@
-1 WIFE @I229@
+0 @F131@ FAM
+1 HUSB @I223@
+1 CHIL @I222@
+0 @F132@ FAM
+1 HUSB @I226@
+1 WIFE @I227@
 1 CHIL @I225@
-0 @F128@ FAM
-1 HUSB @I244@
-1 WIFE @I245@
-1 CHIL @I242@
-0 @F129@ FAM
+0 @F133@ FAM
+1 HUSB @I229@
+1 WIFE @I230@
+1 CHIL @I228@
+0 @F134@ FAM
+1 HUSB @I240@
+1 WIFE @I241@
+1 CHIL @I251@
+1 CHIL @I232@
+0 @F135@ FAM
+1 HUSB @I253@
+1 WIFE @I256@
+1 CHIL @I233@
+0 @F136@ FAM
+1 HUSB @I245@
+1 WIFE @I252@
+1 CHIL @I240@
+1 CHIL @I249@
+0 @F137@ FAM
+1 HUSB @I242@
+1 WIFE @I243@
+1 CHIL @I241@
+0 @F138@ FAM
 1 HUSB @I246@
 1 WIFE @I247@
-1 CHIL @I243@
-1 CHIL @I248@
-0 @F130@ FAM
-1 HUSB @I258@
-1 WIFE @I259@
-1 CHIL @I257@
-1 CHIL @I255@
-0 @F131@ FAM
-1 HUSB @I260@
-1 WIFE @I261@
-1 CHIL @I256@
-0 @F132@ FAM
-1 HUSB @I264@
-1 WIFE @I265@
-1 CHIL @I262@
-0 @F133@ FAM
-1 HUSB @I266@
-1 WIFE @I267@
-1 CHIL @I263@
-0 @F134@ FAM
-1 HUSB @I274@
-1 WIFE @I275@
-1 CHIL @I272@
-0 @F135@ FAM
-1 HUSB @I276@
-1 WIFE @I277@
-1 CHIL @I273@
-0 @F136@ FAM
-1 HUSB @I280@
-1 WIFE @I281@
-1 CHIL @I278@
-1 CHIL @I282@
-0 @F137@ FAM
-1 HUSB @I283@
-1 WIFE @I284@
-1 CHIL @I279@
-0 @F138@ FAM
-1 WIFE @I296@
-1 CHIL @I286@
+1 CHIL @I245@
 0 @F139@ FAM
-1 HUSB @I290@
-1 WIFE @I291@
-1 CHIL @I288@
-1 CHIL @I292@
+1 HUSB @I245@
+1 WIFE @I248@
+1 CHIL @I250@
 0 @F140@ FAM
+1 HUSB @I254@
+1 WIFE @I255@
+1 CHIL @I253@
+0 @F141@ FAM
+1 HUSB @I257@
+1 WIFE @I258@
+1 CHIL @I256@
+0 @F142@ FAM
+1 HUSB @I271@
+1 WIFE @I272@
+1 CHIL @I269@
+0 @F143@ FAM
+1 HUSB @I273@
+1 WIFE @I274@
+1 CHIL @I270@
+1 CHIL @I275@
+0 @F144@ FAM
+1 HUSB @I285@
+1 WIFE @I286@
+1 CHIL @I284@
+1 CHIL @I282@
+0 @F145@ FAM
+1 HUSB @I287@
+1 WIFE @I288@
+1 CHIL @I283@
+0 @F146@ FAM
+1 HUSB @I291@
+1 WIFE @I292@
+1 CHIL @I289@
+0 @F147@ FAM
 1 HUSB @I293@
 1 WIFE @I294@
-1 CHIL @I289@
-1 CHIL @I295@
-0 @F141@ FAM
-1 HUSB @I308@
-1 WIFE @I309@
-1 CHIL @I306@
-0 @F142@ FAM
+1 CHIL @I290@
+0 @F148@ FAM
+1 HUSB @I301@
+1 WIFE @I302@
+1 CHIL @I299@
+0 @F149@ FAM
+1 HUSB @I303@
+1 WIFE @I304@
+1 CHIL @I300@
+0 @F150@ FAM
+1 HUSB @I307@
+1 WIFE @I308@
+1 CHIL @I305@
+1 CHIL @I309@
+0 @F151@ FAM
 1 HUSB @I310@
 1 WIFE @I311@
-1 CHIL @I307@
-0 @F143@ FAM
-1 WIFE @I314@
-1 CHIL @I312@
-0 @F144@ FAM
+1 CHIL @I306@
+0 @F152@ FAM
+1 WIFE @I323@
+1 CHIL @I313@
+0 @F153@ FAM
 1 HUSB @I317@
 1 WIFE @I318@
-1 CHIL @I313@
-0 @F145@ FAM
-1 HUSB @I315@
-1 WIFE @I316@
-1 CHIL @I314@
-0 @F146@ FAM
+1 CHIL @I315@
+1 CHIL @I319@
+0 @F154@ FAM
+1 HUSB @I320@
+1 WIFE @I321@
+1 CHIL @I316@
+1 CHIL @I322@
+0 @F155@ FAM
+1 HUSB @I335@
+1 WIFE @I336@
+1 CHIL @I333@
+0 @F156@ FAM
+1 HUSB @I337@
+1 WIFE @I338@
+1 CHIL @I334@
+0 @F157@ FAM
+1 WIFE @I341@
+1 CHIL @I339@
+0 @F158@ FAM
+1 HUSB @I344@
+1 WIFE @I345@
+1 CHIL @I340@
+0 @F159@ FAM
 1 HUSB @I342@
 1 WIFE @I343@
-1 CHIL @I344@
-1 CHIL @I345@
-1 CHIL @I346@
-1 CHIL @I323@
-0 @F147@ FAM
-1 HUSB @I338@
-1 WIFE @I339@
-1 CHIL @I334@
-0 @F148@ FAM
-1 HUSB @I340@
-1 WIFE @I341@
-1 CHIL @I336@
-0 @F149@ FAM
-1 HUSB @I347@
-1 WIFE @I348@
-1 CHIL @I342@
-0 @F150@ FAM
-1 HUSB @I355@
-1 WIFE @I356@
-1 CHIL @I353@
-0 @F151@ FAM
-1 HUSB @I357@
-1 WIFE @I358@
-1 CHIL @I354@
+1 CHIL @I341@
+0 @F160@ FAM
+1 HUSB @I369@
+1 WIFE @I370@
+1 CHIL @I371@
+1 CHIL @I372@
+1 CHIL @I373@
+1 CHIL @I350@
+0 @F161@ FAM
+1 HUSB @I365@
+1 WIFE @I366@
+1 CHIL @I361@
+0 @F162@ FAM
+1 HUSB @I367@
+1 WIFE @I368@
+1 CHIL @I363@
+0 @F163@ FAM
+1 HUSB @I374@
+1 WIFE @I375@
+1 CHIL @I369@
+0 @F164@ FAM
+1 HUSB @I382@
+1 WIFE @I383@
+1 CHIL @I380@
+0 @F165@ FAM
+1 HUSB @I384@
+1 WIFE @I385@
+1 CHIL @I381@
 0 @S1@ SOUR
 1 TITL Synthèse du dépôt
 1 REPO @R1@
@@ -9299,125 +9887,131 @@
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Parisis_Gustin_Thimister_Verviers_1819-1862.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:33S7-95FG-KSG
 0 @S78@ SOUR
-1 TITL Mariage Stembert × Francotte, Verviers, 31.5.1815, n° 69, et décès liés
+1 TITL Ascendants de Germaine Geelens au-delà des arrière-grands-parents, 1736-1847
+1 REPO @R1@
+2 CALN actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md
+1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Ascendants_Germaine_Geelens_1736-1847.md
+1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSZV-6S4P-K
+0 @S79@ SOUR
+1 TITL Stembert et Francotte, Verviers : mariage du 31.5.1815, naissances et décès
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Stembert_Francotte_mariage_1815-05-31_Verviers.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:939F-DX9W-4B
-0 @S79@ SOUR
+0 @S80@ SOUR
 1 TITL Famille Gueur : synthèse et arbre Geneanet fgssoc comparé aux actes
 1 REPO @R1@
 2 CALN docs/famille_gueur.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/docs/famille_gueur.md
 1 NOTE En ligne : https://gw.geneanet.org/fgssoc
-0 @S80@ SOUR
+0 @S81@ SOUR
 1 TITL Camille Gueur × Jeanne Pillorget : naissances et mariage, 1890-1918
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Gueur_Pillorget_1890-1918.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Gueur_Pillorget_1890-1918.md
 1 NOTE En ligne : https://archives.bordeaux-metropole.fr/ark:/75241/vta8e4f6c90d87aa878/daoloc/0/161
-0 @S81@ SOUR
+0 @S82@ SOUR
 1 TITL Mariage Gueur × Deulin, Ransart, 24.11.1883, n° 42 ; naissance d'Irma, 1858
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Gueur_Deulin_mariage_1883-11-24_Ransart.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Gueur_Deulin_mariage_1883-11-24_Ransart.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:9Q97-Y99S-8W5
-0 @S82@ SOUR
+0 @S83@ SOUR
 1 TITL Extrait de naissance d'Ernest Gueur, Jumet, 10.11.1884
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Gueur_Ernest_naissance_1884-11-10_Jumet.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Gueur_Ernest_naissance_1884-11-10_Jumet.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9SV-39FD-R
-0 @S83@ SOUR
+0 @S84@ SOUR
 1 TITL Décès de Jean Henri Joseph Gueur, Châtelineau, 5.7.1885, n° 103
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Gueur_Jean_Henri_Joseph_deces_1885-07-05_Chatelineau.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:9392-WJ9R-R8
-0 @S84@ SOUR
+0 @S85@ SOUR
 1 TITL Mariage Gheur × Demarche, Verviers, 9.12.1818, folio 55 ; baptême de 1793
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Gheur_Demarche_mariage_1818-12-09_Verviers.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Gheur_Demarche_mariage_1818-12-09_Verviers.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:939F-DXJM-B
-0 @S85@ SOUR
+0 @S86@ SOUR
 1 TITL Deulin, Derbaix, Piérard et Dusart : mariages à Ransart, 1804-1855
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Deulin_Derbaix_Pierard_Dusart_Ransart_1804-1855.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Deulin_Derbaix_Pierard_Dusart_Ransart_1804-1855.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:S3HT-6SD9-ZZ4
-0 @S86@ SOUR
+0 @S87@ SOUR
 1 TITL Mariage Pillorget × Dufray, Vilhonneur, 21.5.1868, n° 1 ; naissance de Jean, 1870
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Pillorget_Dufray_mariage_1868-05-21_Vilhonneur.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Pillorget_Dufray_mariage_1868-05-21_Vilhonneur.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:3QHV-L3N3-M91F-Y
-0 @S87@ SOUR
+0 @S88@ SOUR
 1 TITL Mariage Pillorget × Lanoix, La Rochefoucauld, 17.10.1843, et naissances liées
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Pillorget_Lanoix_mariage_1843-10-17_La_Rochefoucauld.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Pillorget_Lanoix_mariage_1843-10-17_La_Rochefoucauld.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:3QHV-L3NS-6VYV
-0 @S88@ SOUR
+0 @S89@ SOUR
 1 TITL Mariage Dufray × Monpion, Vilhonneur, 13.2.1833, n° 7, et décès liés
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Dufray_Monpion_mariage_1833-02-13_Vilhonneur.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Dufray_Monpion_mariage_1833-02-13_Vilhonneur.md
 1 NOTE En ligne : https://lasource.archives.lacharente.fr/ark:/61904/s00552b5fe55f36d/dao/0/185
-0 @S89@ SOUR
+0 @S90@ SOUR
 1 TITL Rougier, Nivelle et Bouquet : cinq actes de Charente, 1837-1908
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Rougier_Nivelle_Bouquet_Charente_1837-1908.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Rougier_Nivelle_Bouquet_Charente_1837-1908.md
 1 NOTE En ligne : https://lasource.archives.lacharente.fr/ark:/61904/s00552b5fdd0014b/dao/0/67
-0 @S90@ SOUR
+0 @S91@ SOUR
 1 TITL François, Bazin et André : quatre actes de Fontaine-l'Évêque, 1860-1886
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Francois_Bazin_Andre_Fontaine_1860-1886.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Francois_Bazin_Andre_Fontaine_1860-1886.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:9Q97-Y999-22K
-0 @S91@ SOUR
+0 @S92@ SOUR
 1 TITL Mariage François × Fay, Ermeton-sur-Biert, 28.2.1846, et actes liés
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Francois_Fay_mariage_1846-02-28_Ermeton.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Francois_Fay_mariage_1846-02-28_Ermeton.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:33SQ-G5TZ-937L
-0 @S92@ SOUR
+0 @S93@ SOUR
 1 TITL Mariage Faÿ × Guilmin, Ermeton-sur-Biert, 23.1.1803
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Fay_Guilmin_mariage_1803-01-23_Ermeton.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Fay_Guilmin_mariage_1803-01-23_Ermeton.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:33S7-95TZ-9S2N
-0 @S93@ SOUR
+0 @S94@ SOUR
 1 TITL Mariage Delacharlerie × Guilmin, Monceau-sur-Sambre, 5.6.1897, n° 33 ; naissance de Suzanne
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Delacharlerie_Guilmin_1897.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Delacharlerie_Guilmin_1897.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:9Q97-Y933-7Y
-0 @S94@ SOUR
+0 @S95@ SOUR
 1 TITL Delacharlerie et Lambert à Anseremme : quatre actes, 1835-1871
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Delacharlerie_Lambert_Anseremme_1835-1871.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Delacharlerie_Lambert_Anseremme_1835-1871.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:33SQ-G5TF-9MLX
-0 @S95@ SOUR
+0 @S96@ SOUR
 1 TITL Delacharlerie et Coupienne à Waulsort : cinq actes, 1829-1904
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Delacharlerie_Coupienne_Waulsort_1829-1904.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Delacharlerie_Coupienne_Waulsort_1829-1904.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:33S7-9RVX-2PY
-0 @S96@ SOUR
+0 @S97@ SOUR
 1 TITL Naissance de Georges Delacharlerie, Anseremme, 20.4.1875, n° 11
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Delacharlerie_Georges_naissance_1875-04-20_Anseremme.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/actes/archives-web/familysearch/Delacharlerie_Georges_naissance_1875-04-20_Anseremme.md
 1 NOTE En ligne : https://www.familysearch.org/ark:/61903/3:1:33S7-9RF9-SJQ
-0 @S97@ SOUR
+0 @S98@ SOUR
 1 TITL Marie Bondarenko et la fratrie Delacharlerie (faire-part de 1933, deux arbres en ligne)
 1 REPO @R1@
 2 CALN docs/recherche_Marie_Bondarenko.md
 1 NOTE Fiche : https://github.com/ymajoros/genealogie-majoros/blob/main/docs/recherche_Marie_Bondarenko.md
-0 @S98@ SOUR
+0 @S99@ SOUR
 1 TITL Guilmin et Legrand à Monceau-sur-Sambre : mariages de 1842 et de 1871
 1 REPO @R1@
 2 CALN actes/archives-web/familysearch/Guilmin_Legrand_Monceau_1842-1871.md
